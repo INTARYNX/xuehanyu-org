@@ -14,7 +14,7 @@
         "fr": "« 是 » relie deux noms : A est B. On ne l'emploie pas devant un adjectif (on dit 我很高兴, pas 我是高兴).",
         "en": "“是” links two nouns: A is B. It is not used before an adjective (say 我很高兴, not 我是高兴)."
       },
-      "line": 2,
+      "line": 1,
       "mark": "我是老师",
       "rx": "是"
     },
@@ -30,7 +30,7 @@
         "fr": "Un adjectif attribut est le plus souvent précédé de 很. Ici le sens est faible : 很高兴 = content, pas forcément « très ».",
         "en": "A predicate adjective usually takes 很 in front of it. The meaning is weak here: 很高兴 = happy, not necessarily “very”."
       },
-      "line": 0,
+      "line": 2,
       "mark": "很高兴",
       "rx": "很"
     },
@@ -46,7 +46,7 @@
         "fr": "Ajoutez 吗 à la fin d'une phrase affirmative pour poser une question oui/non. On répond avec le verbe (是) ou 不 + verbe.",
         "en": "Add 吗 to the end of a statement to ask a yes/no question. Answer with the verb (是) or 不 + verb."
       },
-      "line": 8,
+      "line": 9,
       "mark": "你明天还来吗",
       "rx": "吗"
     },
@@ -62,7 +62,7 @@
         "fr": "« 也 » se place toujours devant le verbe ou l'adjectif, jamais en fin de phrase comme « aussi » en français.",
         "en": "“也” always goes before the verb or adjective, never at the end of the sentence like “too”."
       },
-      "line": 1,
+      "line": 3,
       "mark": "我也很高兴",
       "rx": "也"
     },
@@ -78,7 +78,7 @@
         "fr": "呢 reprend la question précédente pour un autre sujet : 你呢 ? = Et toi ?",
         "en": "呢 repeats the previous question for a new subject: 你呢? = And you?"
       },
-      "line": 2,
+      "line": 1,
       "mark": "你呢",
       "rx": "呢"
     },
@@ -94,7 +94,7 @@
         "fr": "Le lieu de l'action se place AVANT le verbe : 我在大学学习 (je à l'université étudie).",
         "en": "The place of an action goes BEFORE the verb: 我在大学学习 (I at university study)."
       },
-      "line": 3,
+      "line": 4,
       "mark": "在大学学习",
       "rx": "在[^那这哪]"
     },
@@ -110,7 +110,7 @@
         "fr": "们 met au pluriel les pronoms (我们, 你们, 他们) et certains noms de personnes, jamais les choses.",
         "en": "们 makes pronouns plural (我们, 你们, 他们) and some nouns for people, never things."
       },
-      "line": 9,
+      "line": 10,
       "mark": "我们明天见",
       "rx": "[我你他她]们"
     },
@@ -187,11 +187,11 @@
         "en": "想: to want, to feel like"
       },
       "text": {
-        "fr": "想 = avoir envie de, vouloir (plus doux que 要) : 我想去超市, j'aimerais aller au supermarché.",
-        "en": "想 = to want, to feel like (softer than 要): 我想去超市, I'd like to go to the supermarket."
+        "fr": "想 = avoir envie de, vouloir (plus doux que 要) : 我想买水果, je veux acheter des fruits.",
+        "en": "想 = to want, to feel like (softer than 要): 我想买水果, I want to buy some fruit."
       },
-      "line": 0,
-      "mark": "我想去超市",
+      "line": 1,
+      "mark": "我想买水果",
       "rx": "想"
     },
     {
@@ -206,7 +206,7 @@
         "fr": "有 = avoir, il y a. Question : 有…吗 ? 有便宜的吗 ? = Y en a-t-il de moins cher ? Après un adjectif, 的 remplace le nom : 便宜的 = un(e) moins cher(ère).",
         "en": "有 = to have, there is. Question: 有…吗? 有便宜的吗? = Is there a cheaper one? After an adjective, 的 stands for the noun: 便宜的 = a cheaper one."
       },
-      "line": 4,
+      "line": 3,
       "mark": "有便宜的吗",
       "rx": "有"
     },
@@ -222,7 +222,7 @@
         "fr": "Entre un nombre (ou 这/那) et un nom, il faut un classificateur. 个 est le plus courant : 这个, 两个.",
         "en": "Between a number (or 这/那) and a noun a measure word is needed. 个 is the most common: 这个, 两个."
       },
-      "line": 6,
+      "line": 5,
       "mark": "我要两个",
       "rx": "[两三四五六七八九十这那哪]个"
     },
@@ -238,7 +238,7 @@
         "fr": "Devant un classificateur, « deux » se dit 两 : 两块, 两个. 二 sert pour compter et dans les nombres (二十).",
         "en": "Before a measure word, “two” is 两: 两块, 两个. 二 is for counting and inside numbers (二十)."
       },
-      "line": 5,
+      "line": 4,
       "mark": "这个两块",
       "rx": "两"
     },
@@ -350,7 +350,7 @@
         "fr": "的 relie le possesseur ou le qualificatif au nom : 你的工作 (ton travail).",
         "en": "的 links the owner or a qualifier to the noun: 你的工作 (your job)."
       },
-      "line": 6,
+      "line": 2,
       "mark": "你的工作",
       "rx": "[你我他她们]的[^。？！]"
     },
@@ -366,8 +366,8 @@
         "fr": "上 + activité = commencer ou suivre : 上班 (aller travailler), 上课 (aller en cours), 上学 (aller à l'école).",
         "en": "上 + activity = to start or attend: 上班 (go to work), 上课 (go to class), 上学 (go to school)."
       },
-      "line": 2,
-      "mark": "去上班",
+      "line": 3,
+      "mark": "八点上班",
       "rx": "上[班课学]"
     },
     {
@@ -398,7 +398,7 @@
         "fr": "Entre un possessif et un proche, on omet souvent 的 : 我哥哥, 我姐姐, 我爸爸.",
         "en": "Between a possessive and a close relative, 的 is often left out: 我哥哥, 我姐姐, 我爸爸."
       },
-      "line": 5,
+      "line": 3,
       "mark": "我哥哥",
       "rx": "[我你他她][哥姐爸妈弟妹]"
     },
@@ -510,7 +510,7 @@
         "fr": "好一些 = un peu mieux ; 好多了 = bien mieux. Pas besoin de 比 quand on compare avec avant.",
         "en": "好一些 = a bit better; 好多了 = much better. No 比 is needed when comparing with before."
       },
-      "line": 6,
+      "line": 8,
       "mark": "好一些了",
       "rx": "好一些|好多了"
     },
@@ -526,7 +526,7 @@
         "fr": "好好 + verbe = bien, sérieusement : 好好休息 (repose-toi bien).",
         "en": "好好 + verb = properly, seriously: 好好休息 (get a good rest)."
       },
-      "line": 8,
+      "line": 10,
       "mark": "好好休息",
       "rx": "好好"
     },
@@ -542,7 +542,7 @@
         "fr": "要 peut aussi vouloir dire devoir, falloir : 我要看医生 (je dois voir un médecin), 你要好好休息.",
         "en": "要 can also mean must, need to: 我要看医生 (I need to see a doctor), 你要好好休息."
       },
-      "line": 3,
+      "line": 5,
       "mark": "我要看医生",
       "rx": "要"
     },
@@ -571,11 +571,11 @@
         "en": "非常: extremely"
       },
       "text": {
-        "fr": "非常 = extrêmement, plus fort que 很 : 非常好.",
-        "en": "非常 = extremely, stronger than 很: 非常好."
+        "fr": "非常 = extrêmement, plus fort que 很 : 非常漂亮.",
+        "en": "非常 = extremely, stronger than 很: 非常漂亮."
       },
-      "line": 8,
-      "mark": "非常好",
+      "line": 3,
+      "mark": "非常漂亮",
       "rx": "非常"
     },
     {
@@ -590,7 +590,7 @@
         "fr": "On répond souvent en répétant le verbe de la question, sans sujet : 你去吗 ? – 去. / 明天去.",
         "en": "People often answer by repeating the verb of the question, without a subject: 你去吗? – 去. / 明天去."
       },
-      "line": 4,
+      "line": 5,
       "mark": "明天去",
       "rx": null
     },
@@ -603,11 +603,11 @@
         "en": "会: can, to know how to"
       },
       "text": {
-        "fr": "会 = savoir (une compétence apprise) : 他会中文吗 ? = Parle-t-il chinois ? Aussi 会说, 会写…",
+        "fr": "会 = savoir (une compétence apprise) : 你会说中文吗 ? = Tu sais parler chinois ? Aussi 会说, 会写…",
         "en": "会 = can, to know how to (a learned skill): 他会中文吗? = Does he speak Chinese? Also 会说, 会写…"
       },
-      "line": 6,
-      "mark": "他会中文",
+      "line": 5,
+      "mark": "你会说中文吗",
       "rx": "会"
     },
     {
@@ -622,7 +622,7 @@
         "fr": "这是… = voici, c'est ; 那是… = c'est là-bas : 这是我的朋友.",
         "en": "这是… = this is; 那是… = that is: 这是我的朋友."
       },
-      "line": 5,
+      "line": 3,
       "mark": "这是我的朋友",
       "rx": "[这那]是"
     },
@@ -638,7 +638,7 @@
         "fr": "一点儿 après un adjectif = un peu (trop) : 来晚了一点儿 (je suis un peu en retard).",
         "en": "一点儿 after an adjective = a little (too): 来晚了一点儿 (I'm a little late)."
       },
-      "line": 1,
+      "line": 0,
       "mark": "晚了一点儿",
       "rx": "一点儿"
     },
@@ -654,7 +654,7 @@
         "fr": "Un adjectif d'une syllabe se place souvent directement devant le nom, sans 很 ni 的 : 新学生 (un nouvel élève), 小朋友, 好书.",
         "en": "A one-syllable adjective often goes straight before the noun, without 很 or 的: 新学生 (a new student), 小朋友, 好书."
       },
-      "line": 2,
+      "line": 1,
       "mark": "新学生",
       "rx": "新学生|小学生|小朋友|好书"
     },
@@ -734,7 +734,7 @@
         "fr": "不是 = ne pas être, non : 不是。他会中文. Pour nier 是, on utilise 不 (jamais 没).",
         "en": "不是 = to not be, no: 不是。他会中文. To negate 是, use 不 (never 没)."
       },
-      "line": 10,
+      "line": 8,
       "mark": "不是",
       "rx": "不是"
     },
@@ -766,7 +766,7 @@
         "fr": "On ajoute 上 (sur), 里 (dans), 边 (côté) après le nom : 桌子上, 房间里, 外边.",
         "en": "Add 上 (on), 里 (in), 边 (side) after the noun: 桌子上, 房间里, 外边."
       },
-      "line": 9,
+      "line": 3,
       "mark": "在桌子上",
       "rx": "[子间][上里]|外边"
     },
@@ -782,7 +782,7 @@
         "fr": "verbe + 见 = percevoir : 看见, 听见. Négatif : 看不见 (ne pas parvenir à voir).",
         "en": "verb + 见 = to perceive: 看见, 听见. Negative: 看不见 (can't see)."
       },
-      "line": 8,
+      "line": 5,
       "mark": "我看不见",
       "rx": "[看听]见|不见"
     },
@@ -795,11 +795,11 @@
         "en": "吧: suggestion"
       },
       "text": {
-        "fr": "吧 en fin de phrase adoucit un ordre ou propose : 回来坐吧 (reviens t'asseoir).",
-        "en": "吧 at the end of a sentence softens an order or suggests: 回来坐吧 (come back and sit)."
+        "fr": "吧 en fin de phrase adoucit un ordre ou propose : 我们坐在这儿看书吧 (on s'assoit ici pour lire).",
+        "en": "吧 at the end of a sentence softens an order or suggests: 我们坐在这儿看书吧 (let's sit here and read)."
       },
-      "line": 11,
-      "mark": "回来坐吧",
+      "line": 9,
+      "mark": "看书吧",
       "rx": "吧"
     },
     {
@@ -814,7 +814,7 @@
         "fr": "给 + personne + verbe = faire quelque chose pour ou à quelqu'un : 我给老师打电话 (j'appelle le professeur).",
         "en": "给 + person + verb = to do something for or to someone: 我给老师打电话 (I call the teacher)."
       },
-      "line": 2,
+      "line": 1,
       "mark": "我给老师打电话",
       "rx": "给.{1,3}[打做写买]"
     },
@@ -830,7 +830,7 @@
         "fr": "那 en début de phrase = alors, dans ce cas : 那我晚一点儿打电话.",
         "en": "那 at the start of a sentence = then, in that case: 那我晚一点儿打电话."
       },
-      "line": 4,
+      "line": 3,
       "mark": "那我能晚一点儿打电话",
       "rx": "^那"
     },
@@ -846,7 +846,7 @@
         "fr": "在 devant un verbe = être en train de : 她在看电视. Même sens que 正在, en plus court.",
         "en": "在 before a verb = to be in the middle of: 她在看电视. Same meaning as 正在, shorter."
       },
-      "line": 9,
+      "line": 8,
       "mark": "他在写东西",
       "rx": "在[看吃写做听打]"
     },
@@ -990,7 +990,7 @@
         "fr": "Après un moment, 前 = avant, 后 = après : 三点前, 三点后. Heures : 点 (heure), 分 (minute) : 三点十分.",
         "en": "After a time, 前 = before, 后 = after: 三点前, 三点后. Clock: 点 (hour), 分 (minute): 三点十分."
       },
-      "line": 8,
+      "line": 3,
       "mark": "三点前到",
       "rx": "点[前后]"
     },
@@ -1006,7 +1006,7 @@
         "fr": "可以 = pouvoir (permission), être acceptable : 可以吗 ? = Ça va ? – 可以.",
         "en": "可以 = may, to be acceptable: 可以吗? = Is that OK? – 可以."
       },
-      "line": 12,
+      "line": 8,
       "mark": "可以吗",
       "rx": "可以"
     },
@@ -1022,7 +1022,7 @@
         "fr": "Devant une durée, 要 = il faut, ça prend : 坐火车要多少分钟 ? (combien de minutes faut-il en train ?)",
         "en": "Before a duration, 要 = it takes: 坐火车要多少分钟? (how many minutes does the train take?)"
       },
-      "line": 10,
+      "line": 4,
       "mark": "要多少分钟",
       "rx": "要多少"
     },
@@ -1038,7 +1038,7 @@
         "fr": "哪 = quel ; il faut un classificateur : 哪个朋友 ? Au pluriel : 哪些.",
         "en": "哪 = which; a measure word is needed: 哪个朋友? Plural: 哪些."
       },
-      "line": 15,
+      "line": 11,
       "mark": "哪个朋友",
       "rx": "哪个"
     },
@@ -1102,7 +1102,7 @@
         "fr": "Le classificateur dépend du nom : 件 pour les vêtements, 本 pour les livres, 个 par défaut : 一件新衣服.",
         "en": "The measure word depends on the noun: 件 for clothes, 本 for books, 个 by default: 一件新衣服."
       },
-      "line": 3,
+      "line": 5,
       "mark": "一件新衣服",
       "rx": "件"
     },
@@ -1118,7 +1118,7 @@
         "fr": "有的…, 有些… = certains…, d'autres… : 有的面包很贵，有些便宜.",
         "en": "有的…, 有些… = some…, others…: 有的面包很贵，有些便宜."
       },
-      "line": 15,
+      "line": 12,
       "mark": "有的面包很贵",
       "rx": "有的|有些"
     },
@@ -1134,7 +1134,7 @@
         "fr": "想要 + nom = avoir envie de, vouloir avoir : 我也想要一些菜.",
         "en": "想要 + noun = to want to have: 我也想要一些菜."
       },
-      "line": 7,
+      "line": 6,
       "mark": "我也想要一些菜",
       "rx": "想要"
     },
@@ -1147,11 +1147,11 @@
         "en": "第: ordinals"
       },
       "text": {
-        "fr": "第 devant un nombre forme l'ordinal : 第十本书 (le dixième livre).",
-        "en": "第 before a number makes an ordinal: 第十本书 (the tenth book)."
+        "fr": "第 devant un nombre forme l'ordinal : 第十本 (le dixième).",
+        "en": "第 before a number makes an ordinal: 第十本 (the tenth one)."
       },
-      "line": 8,
-      "mark": "第十本书",
+      "line": 10,
+      "mark": "第一千零一本",
       "rx": "第"
     },
     {
@@ -1182,7 +1182,7 @@
         "fr": "再 = encore, de nouveau (pour une action à venir) : 我想再买一些.",
         "en": "再 = again, more (for an action still to come): 我想再买一些."
       },
-      "line": 12,
+      "line": 11,
       "mark": "再买一些",
       "rx": "再[买吃去看做来]"
     },
@@ -1230,7 +1230,7 @@
         "fr": "它 = il, elle pour un animal ou une chose ; 它们 au pluriel. 她们 = elles. 他, 她, 它 se prononcent tous tā.",
         "en": "它 = it for an animal or a thing; 它们 in the plural. 她们 = they (women). 他, 她, 它 are all pronounced tā."
       },
-      "line": 10,
+      "line": 12,
       "mark": "它是什么",
       "rx": "它"
     },
@@ -1246,7 +1246,7 @@
         "fr": "哪国人 ? = de quel pays ? ; 哪些人 ? = lesquels, qui (pluriel). 哪 + 国 sans classificateur.",
         "en": "哪国人? = from which country? 哪些人? = which ones (plural). 哪 + 国 takes no measure word."
       },
-      "line": 14,
+      "line": 10,
       "mark": "哪国人",
       "rx": "哪国|哪些"
     },
@@ -1262,7 +1262,7 @@
         "fr": "Nationalité = pays + 人 : 中国人 (Chinois). 你是哪国人 ? – 我是中国人.",
         "en": "Nationality = country + 人: 中国人 (Chinese). 你是哪国人? – 我是中国人."
       },
-      "line": 15,
+      "line": 17,
       "mark": "我是中国人",
       "rx": "国人"
     },
@@ -1295,7 +1295,7 @@
         "en": "知道 = to know (a fact: the time); 认识 = to know (a person); 会 = to know how to (a skill)."
       },
       "line": 0,
-      "mark": "你知道时间吗",
+      "mark": "你知道现在几点吗",
       "rx": "知道"
     },
     {
@@ -1390,7 +1390,7 @@
         "fr": "verbe + 了 + durée = a fait pendant… : 我学了半年 (j'ai étudié six mois). Comparez 三年了 (ça fait trois ans).",
         "en": "verb + 了 + duration = did for…: 我学了半年 (I studied for half a year). Compare 三年了 (it has been three years)."
       },
-      "line": 11,
+      "line": 10,
       "mark": "我学了半年",
       "rx": "了[半一两三]年|了半年"
     },
@@ -1406,7 +1406,7 @@
         "fr": "多 et 少 s'emploient surtout comme attribut après le nom : 学生多, 学生少. Devant un nom : 很多, 不少.",
         "en": "多 and 少 are mostly used as predicates after the noun: 学生多, 学生少. Before a noun: 很多, 不少."
       },
-      "line": 12,
+      "line": 15,
       "mark": "今天学生少",
       "rx": "学生[多少]"
     },
@@ -1422,7 +1422,7 @@
         "fr": "Une phrase affirmative devient question avec une intonation montante, sans 吗 : 你住在那里 ?",
         "en": "A statement becomes a question with rising intonation, without 吗: 你住在那里?"
       },
-      "line": 6,
+      "line": 7,
       "mark": "你住在那里",
       "rx": null
     }

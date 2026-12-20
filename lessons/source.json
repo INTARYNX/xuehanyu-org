@@ -16,44 +16,49 @@
       ],
       "lines": [
         {
-          "hanzi": "您好！很高兴认识你。你的名字很好。",
-          "fr": "Bonjour ! Ravie de faire ta connaissance. Ton nom est très joli.",
-          "en": "Hello! Nice to meet you. Your name is very nice."
+          "hanzi": "你好！我叫小雪。你叫什么名字？",
+          "fr": "Bonjour ! Je m'appelle Xiaoxue. Et toi, comment tu t'appelles ?",
+          "en": "Hello! My name is Xiaoxue. What's your name?"
         },
         {
-          "hanzi": "你好！谢谢！我也很高兴。你是老师吗？",
-          "fr": "Bonjour ! Merci ! Moi aussi, je suis content. Tu es professeur ?",
-          "en": "Hello! Thank you! Nice to meet you too. Are you a teacher?"
+          "hanzi": "你好，小雪！我叫小雨。我是老师。你呢？",
+          "fr": "Bonjour, Xiaoxue ! Je m'appelle Xiaoyu. Je suis professeur. Et toi ?",
+          "en": "Hello, Xiaoxue! I'm Xiaoyu. I'm a teacher. And you?"
         },
         {
-          "hanzi": "我是老师。你呢？",
-          "fr": "Je suis professeur. Et toi ?",
-          "en": "I'm a teacher. And you?"
+          "hanzi": "我是学生。很高兴认识你。",
+          "fr": "Je suis étudiant. Ça me fait plaisir de faire ta connaissance.",
+          "en": "I'm a student. Nice to meet you."
         },
         {
-          "hanzi": "我是学生。我在大学学习中文。",
-          "fr": "Je suis étudiant. J'étudie le chinois à l'université.",
-          "en": "I'm a student. I study Chinese at university."
+          "hanzi": "我也很高兴。你学习中文吗？",
+          "fr": "À moi aussi. Tu étudies le chinois ?",
+          "en": "Nice to meet you too. Do you study Chinese?"
         },
         {
-          "hanzi": "你学中文几年了？",
-          "fr": "Depuis combien d'années étudies-tu le chinois ?",
+          "hanzi": "是。我在大学学习中文。",
+          "fr": "Oui. J'étudie le chinois à l'université.",
+          "en": "Yes. I study Chinese at university."
+        },
+        {
+          "hanzi": "你学习中文几年了？",
+          "fr": "Depuis combien d'années tu étudies le chinois ?",
           "en": "How many years have you been studying Chinese?"
         },
         {
-          "hanzi": "我学中文三年了。",
+          "hanzi": "我学习中文三年了。",
           "fr": "J'étudie le chinois depuis trois ans.",
           "en": "I've been studying Chinese for three years."
         },
         {
           "hanzi": "很好！你今天学习几个小时？",
           "fr": "Très bien ! Tu étudies combien d'heures aujourd'hui ?",
-          "en": "Great! How many hours do you study today?"
+          "en": "Great! How many hours are you studying today?"
         },
         {
           "hanzi": "我今天学习一个小时。谢谢老师！",
           "fr": "J'étudie une heure aujourd'hui. Merci, professeur !",
-          "en": "I study for one hour today. Thank you, teacher!"
+          "en": "I'm studying for one hour today. Thank you, teacher!"
         },
         {
           "hanzi": "好。你明天还来吗？",
@@ -82,8 +87,8 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！你要吃什么？",
-          "fr": "Bonjour ! Que veux-tu manger ?",
+          "hanzi": "你好！请问，你要吃什么？",
+          "fr": "Bonjour ! Qu'est-ce que tu veux manger ?",
           "en": "Hello! What would you like to eat?"
         },
         {
@@ -92,29 +97,29 @@
           "en": "I'll have rice and an egg."
         },
         {
-          "hanzi": "我们饭店的面条儿很好。要面条儿吗？",
+          "hanzi": "我们饭店的面条儿很好。你要面条儿吗？",
           "fr": "Les nouilles de notre restaurant sont très bonnes. Tu veux des nouilles ?",
-          "en": "Our restaurant's noodles are very good. Would you like noodles?"
+          "en": "Our restaurant's noodles are very good. Would you like some?"
         },
         {
-          "hanzi": "不要米饭。要面条儿和鸡蛋。",
-          "fr": "Non, pas de riz. Je prends des nouilles et un œuf.",
-          "en": "No rice. I'll have noodles and an egg."
+          "hanzi": "好，我要面条儿，不要米饭。",
+          "fr": "D'accord, je prends des nouilles, sans riz.",
+          "en": "Okay, I'll have noodles, no rice."
         },
         {
           "hanzi": "好。你喝茶吗？",
-          "fr": "Bien. Tu veux boire du thé ?",
-          "en": "Okay. Would you like to drink some tea?"
+          "fr": "Bien. Tu veux du thé ?",
+          "en": "Good. Would you like some tea?"
         },
         {
-          "hanzi": "要茶。多少钱？",
-          "fr": "Oui, du thé. C'est combien ?",
-          "en": "Yes, tea. How much is it?"
+          "hanzi": "要。茶多少钱？",
+          "fr": "Oui. Le thé, c'est combien ?",
+          "en": "Yes. How much is the tea?"
         },
         {
-          "hanzi": "二十块。",
-          "fr": "Vingt yuans.",
-          "en": "Twenty yuan."
+          "hanzi": "茶二十块。",
+          "fr": "Le thé coûte vingt yuans.",
+          "en": "The tea is twenty yuan."
         },
         {
           "hanzi": "太贵了！",
@@ -122,19 +127,29 @@
           "en": "That's too expensive!"
         },
         {
-          "hanzi": "不贵。茶很便宜。",
-          "fr": "Ce n'est pas cher. Le thé est très bon marché.",
-          "en": "It's not expensive. The tea is very cheap."
+          "hanzi": "不贵。我们饭店的茶很好，很便宜。",
+          "fr": "Ce n'est pas cher. Le thé de notre restaurant est très bon et très bon marché.",
+          "en": "It's not expensive. Our restaurant's tea is very good and very cheap."
         },
         {
-          "hanzi": "好。给你钱。",
-          "fr": "D'accord. Voici l'argent.",
-          "en": "Okay. Here's the money."
+          "hanzi": "好。我要茶。给你二十块。",
+          "fr": "D'accord, je prends du thé. Voici vingt yuans.",
+          "en": "Okay, I'll have the tea. Here's twenty yuan."
         },
         {
-          "hanzi": "谢谢！再见！",
-          "fr": "Merci ! Au revoir !",
-          "en": "Thank you! Goodbye!"
+          "hanzi": "谢谢！",
+          "fr": "Merci !",
+          "en": "Thank you!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -153,19 +168,14 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！我想去超市买水果和牛奶。",
-          "fr": "Bonjour ! Je veux aller au supermarché acheter des fruits et du lait.",
-          "en": "Hello! I want to go to the supermarket to buy fruit and milk."
+          "hanzi": "你好！我们超市的水果很好。你想买什么？",
+          "fr": "Bonjour ! Les fruits de notre supermarché sont très bons. Qu'est-ce que tu veux acheter ?",
+          "en": "Hello! Our supermarket's fruit is very good. What would you like to buy?"
         },
         {
-          "hanzi": "你好！我们超市的水果很好。",
-          "fr": "Bonjour ! Les fruits de notre supermarché sont très bons.",
-          "en": "Hello! Our supermarket's fruit is very good."
-        },
-        {
-          "hanzi": "好。苹果多少钱？",
-          "fr": "Bien. Combien coûtent les pommes ?",
-          "en": "Good. How much are the apples?"
+          "hanzi": "我想买水果。苹果多少钱？",
+          "fr": "Je veux acheter des fruits. Combien coûtent les pommes ?",
+          "en": "I'd like to buy some fruit. How much are the apples?"
         },
         {
           "hanzi": "五块一个。",
@@ -174,38 +184,33 @@
         },
         {
           "hanzi": "太贵了！有便宜的吗？",
-          "fr": "C'est trop cher ! Il y en a des moins chers ?",
-          "en": "That's too expensive! Is there a cheaper one?"
+          "fr": "C'est trop cher ! Tu en as des moins chers ?",
+          "en": "That's too expensive! Do you have cheaper ones?"
         },
         {
           "hanzi": "有。这个两块一个。",
-          "fr": "Oui. Celui-ci, deux yuans la pièce.",
-          "en": "Yes. This one is two yuan each."
+          "fr": "Oui. Ceux-ci sont à deux yuans la pièce.",
+          "en": "Yes. These are two yuan each."
         },
         {
-          "hanzi": "好。我要两个苹果和牛奶。",
-          "fr": "D'accord. Je prends deux pommes et du lait.",
-          "en": "Okay. I'll take two apples and some milk."
+          "hanzi": "好。我要两个苹果和牛奶。我有十块钱。",
+          "fr": "D'accord. Je prends deux pommes et du lait. J'ai dix yuans.",
+          "en": "Okay. I'll take two apples and some milk. I have ten yuan."
         },
         {
-          "hanzi": "好。给你。",
-          "fr": "Bien. Tiens.",
-          "en": "Okay. Here you are."
+          "hanzi": "好。苹果四块，牛奶六块。",
+          "fr": "Très bien. Quatre yuans les pommes, six yuans le lait.",
+          "en": "Good. Four yuan for the apples, six yuan for the milk."
         },
         {
-          "hanzi": "谢谢！给你钱。",
-          "fr": "Merci ! Voici l'argent.",
-          "en": "Thanks! Here's the money."
+          "hanzi": "给你十块钱。",
+          "fr": "Voici dix yuans.",
+          "en": "Here's ten yuan."
         },
         {
-          "hanzi": "谢谢！",
-          "fr": "Merci !",
-          "en": "Thank you!"
-        },
-        {
-          "hanzi": "再见！",
-          "fr": "Au revoir !",
-          "en": "Goodbye!"
+          "hanzi": "谢谢！再见！",
+          "fr": "Merci ! Au revoir !",
+          "en": "Thank you! Goodbye!"
         },
         {
           "hanzi": "再见！",
@@ -228,13 +233,13 @@
       ],
       "lines": [
         {
-          "hanzi": "请问，电影院在哪儿？",
-          "fr": "Excuse-moi, où est le cinéma ?",
-          "en": "Excuse me, where is the cinema?"
+          "hanzi": "您好！请问，电影院在哪儿？",
+          "fr": "Bonjour ! Excuse-moi, où est le cinéma ?",
+          "en": "Hello! Excuse me, where is the cinema?"
         },
         {
           "hanzi": "在那边。",
-          "fr": "C'est là-bas.",
+          "fr": "Là-bas.",
           "en": "Over there."
         },
         {
@@ -243,34 +248,39 @@
           "en": "How do I get there?"
         },
         {
-          "hanzi": "坐出租车去。我也去电影院。",
-          "fr": "Prends un taxi. Je vais aussi au cinéma.",
-          "en": "Take a taxi. I'm going to the cinema too."
+          "hanzi": "坐出租车去。",
+          "fr": "Prends un taxi.",
+          "en": "Take a taxi."
         },
         {
-          "hanzi": "出租车在哪儿？",
-          "fr": "Où est le taxi ?",
-          "en": "Where is the taxi?"
+          "hanzi": "出租车在这边吗？",
+          "fr": "Le taxi est par ici ?",
+          "en": "Is the taxi over here?"
         },
         {
-          "hanzi": "在那边。",
-          "fr": "Là-bas.",
-          "en": "Over there."
+          "hanzi": "不。也在那边。",
+          "fr": "Non. Il est aussi là-bas.",
+          "en": "No. It's over there too."
         },
         {
-          "hanzi": "我们坐出租车去，好吗？",
-          "fr": "On y va en taxi, d'accord ?",
-          "en": "Shall we take a taxi there?"
+          "hanzi": "好。谢谢你！",
+          "fr": "D'accord. Merci !",
+          "en": "Okay. Thank you!"
         },
         {
-          "hanzi": "好。现在去吗？",
-          "fr": "D'accord. On y va maintenant ?",
-          "en": "Okay. Shall we go now?"
+          "hanzi": "不客气。",
+          "fr": "De rien.",
+          "en": "You're welcome."
         },
         {
-          "hanzi": "好。现在去。谢谢你！",
-          "fr": "D'accord. On y va maintenant. Merci !",
-          "en": "Okay. Let's go now. Thank you!"
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -290,33 +300,33 @@
       "lines": [
         {
           "hanzi": "你现在在哪儿工作？",
-          "fr": "Où travailles-tu maintenant ?",
+          "fr": "Où travailles-tu en ce moment ?",
           "en": "Where do you work now?"
         },
         {
-          "hanzi": "我在一家公司工作。去年我也在这儿工作。",
-          "fr": "Je travaille dans une entreprise. L'an dernier, je travaillais aussi ici.",
-          "en": "I work at a company. Last year I worked here too."
+          "hanzi": "我在一家公司工作。",
+          "fr": "Je travaille dans une entreprise.",
+          "en": "I work at a company."
         },
         {
-          "hanzi": "你早上几点去上班？",
-          "fr": "À quelle heure vas-tu travailler le matin ?",
-          "en": "What time do you go to work in the morning?"
+          "hanzi": "你的工作忙吗？",
+          "fr": "Ton travail est-il prenant ?",
+          "en": "Is your job busy?"
         },
         {
-          "hanzi": "我八点上班。",
-          "fr": "Je commence à huit heures.",
-          "en": "I start at eight."
+          "hanzi": "很忙。我八点上班。",
+          "fr": "Très occupé. Je commence à huit heures.",
+          "en": "Very busy. I start work at eight."
         },
         {
-          "hanzi": "下午呢？",
-          "fr": "Et l'après-midi ?",
-          "en": "And in the afternoon?"
+          "hanzi": "早上八点吗？",
+          "fr": "Huit heures du matin ?",
+          "en": "Eight in the morning?"
         },
         {
-          "hanzi": "我下午五点下班。",
-          "fr": "Je finis à cinq heures de l'après-midi.",
-          "en": "I finish at five in the afternoon."
+          "hanzi": "是。下午五点下班。今年工作很多，去年也很多。",
+          "fr": "Oui. Je finis à cinq heures de l'après-midi. Cette année, il y a beaucoup de travail, et l'an dernier aussi.",
+          "en": "Yes. I finish at five in the afternoon. There's a lot of work this year, and last year too."
         },
         {
           "hanzi": "你喜欢你的工作吗？",
@@ -324,19 +334,24 @@
           "en": "Do you like your job?"
         },
         {
-          "hanzi": "喜欢。今年我工作很忙。",
-          "fr": "Oui. Cette année, je suis très occupé au travail.",
-          "en": "Yes. I'm very busy at work this year."
+          "hanzi": "喜欢。你也工作吗？",
+          "fr": "Oui. Et toi, tu travailles ?",
+          "en": "I do. Do you work too?"
         },
         {
-          "hanzi": "我也很忙。我要休息了。",
-          "fr": "Moi aussi, je suis très occupée. Je vais me reposer.",
-          "en": "I'm very busy too. I'm going to rest."
+          "hanzi": "是，我也在公司工作。我也很忙。我要休息了。",
+          "fr": "Oui, je travaille aussi dans une entreprise. Moi aussi, je suis très occupé. Je vais me reposer.",
+          "en": "Yes, I also work at a company. I'm very busy too. I'm going to rest."
         },
         {
           "hanzi": "好。明天见！",
           "fr": "D'accord. À demain !",
           "en": "Okay. See you tomorrow!"
+        },
+        {
+          "hanzi": "明天见！",
+          "fr": "À demain !",
+          "en": "See you tomorrow!"
         }
       ]
     },
@@ -356,13 +371,13 @@
       "lines": [
         {
           "hanzi": "你家人多吗？",
-          "fr": "Ta famille est nombreuse ?",
-          "en": "Is your family big?"
+          "fr": "Tu as une grande famille ?",
+          "en": "Do you have a big family?"
         },
         {
-          "hanzi": "有五口人。",
-          "fr": "Il y a cinq personnes.",
-          "en": "There are five people."
+          "hanzi": "我家有五口人。",
+          "fr": "Nous sommes cinq à la maison.",
+          "en": "There are five people in my family."
         },
         {
           "hanzi": "你家有谁？",
@@ -370,9 +385,9 @@
           "en": "Who is in your family?"
         },
         {
-          "hanzi": "我爸爸、妈妈、一个哥哥和一个姐姐。",
-          "fr": "Mon père, ma mère, un frère aîné et une sœur aînée.",
-          "en": "My father, my mother, an older brother and an older sister."
+          "hanzi": "我爸爸、我妈妈、我哥哥和我姐姐。",
+          "fr": "Mon père, ma mère, mon frère aîné et ma sœur aînée.",
+          "en": "My father, my mother, my older brother and my older sister."
         },
         {
           "hanzi": "你哥哥做什么工作？",
@@ -380,9 +395,9 @@
           "en": "What does your older brother do?"
         },
         {
-          "hanzi": "我哥哥是老师，我姐姐学习中文。",
-          "fr": "Mon frère aîné est professeur, ma sœur aînée étudie le chinois.",
-          "en": "My older brother is a teacher, and my older sister studies Chinese."
+          "hanzi": "我哥哥是老师。我姐姐学习中文。",
+          "fr": "Mon frère aîné est professeur. Ma sœur aînée étudie le chinois.",
+          "en": "My older brother is a teacher. My older sister studies Chinese."
         },
         {
           "hanzi": "你妈妈也工作吗？",
@@ -392,22 +407,27 @@
         {
           "hanzi": "不。她在家。我爸爸是医生，他很忙。",
           "fr": "Non. Elle est à la maison. Mon père est médecin, il est très occupé.",
-          "en": "No. She is at home. My father is a doctor, he's very busy."
+          "en": "No. She's at home. My father is a doctor, he's very busy."
         },
         {
           "hanzi": "你们家人都好吗？",
-          "fr": "Et toute ta famille va bien ?",
+          "fr": "Tout le monde va bien dans ta famille ?",
           "en": "Is everyone in your family doing well?"
         },
         {
           "hanzi": "都很好。谢谢你！",
           "fr": "Tout le monde va bien. Merci !",
-          "en": "Everyone is doing well. Thank you!"
+          "en": "Everyone is fine. Thank you!"
         },
         {
           "hanzi": "好。再见！",
           "fr": "Très bien. Au revoir !",
-          "en": "Great. Goodbye!"
+          "en": "Good. Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -431,8 +451,8 @@
         },
         {
           "hanzi": "很好。没有下雨。",
-          "fr": "Très beau. Il ne pleut pas.",
-          "en": "Very nice. It's not raining."
+          "fr": "Il fait très beau. Il ne pleut pas.",
+          "en": "It's very nice. It's not raining."
         },
         {
           "hanzi": "明天呢？",
@@ -446,7 +466,7 @@
         },
         {
           "hanzi": "星期天你做什么？",
-          "fr": "Que fais-tu dimanche ?",
+          "fr": "Qu'est-ce que tu fais dimanche ?",
           "en": "What are you doing on Sunday?"
         },
         {
@@ -455,29 +475,19 @@
           "en": "I'm going to the cinema with a friend."
         },
         {
-          "hanzi": "好玩儿吗？",
-          "fr": "C'est sympa ?",
-          "en": "Is it fun?"
+          "hanzi": "我也想去，晚上我有时间。",
+          "fr": "Moi aussi, j'ai envie d'y aller. J'ai du temps le soir.",
+          "en": "I'd like to go too, I have time in the evening."
         },
         {
-          "hanzi": "很好玩儿。你也想去看电影吗？",
-          "fr": "C'est très sympa. Tu veux aussi aller au cinéma ?",
-          "en": "It's a lot of fun. Do you want to go to the cinema too?"
+          "hanzi": "好！我们星期天晚上六点见。",
+          "fr": "D'accord ! On se retrouve dimanche soir à six heures.",
+          "en": "Great! Let's meet on Sunday evening at six."
         },
         {
-          "hanzi": "想。我们几点去？",
-          "fr": "Oui, avec plaisir. À quelle heure on y va ?",
-          "en": "Yes, I'd like to. What time shall we go?"
-        },
-        {
-          "hanzi": "晚上七点。",
-          "fr": "À sept heures du soir.",
-          "en": "At seven in the evening."
-        },
-        {
-          "hanzi": "好！晚上见！",
-          "fr": "D'accord ! À ce soir !",
-          "en": "Okay! See you tonight!"
+          "hanzi": "好。星期天晚上见！",
+          "fr": "D'accord. À dimanche soir !",
+          "en": "Okay. See you Sunday evening!"
         }
       ]
     },
@@ -503,37 +513,47 @@
         {
           "hanzi": "我生病了。",
           "fr": "Je suis malade.",
-          "en": "I'm ill."
+          "en": "I'm sick."
+        },
+        {
+          "hanzi": "几天了？",
+          "fr": "Depuis combien de jours ?",
+          "en": "For how many days?"
+        },
+        {
+          "hanzi": "三天了。",
+          "fr": "Depuis trois jours.",
+          "en": "For three days."
         },
         {
           "hanzi": "你要去看病吗？",
-          "fr": "Tu vas voir un médecin ?",
+          "fr": "Tu vas aller voir un médecin ?",
           "en": "Are you going to see a doctor?"
         },
         {
-          "hanzi": "是的。我要看医生。",
+          "hanzi": "是。我要看医生。",
           "fr": "Oui. Je dois voir un médecin.",
           "en": "Yes. I need to see a doctor."
         },
         {
-          "hanzi": "好。你去医院吧。",
-          "fr": "Bon. Va à l'hôpital.",
-          "en": "Okay. Go to the hospital."
+          "hanzi": "好。你去医院。我下午去看你。",
+          "fr": "Bien. Va à l'hôpital. Je viens te voir cet après-midi.",
+          "en": "Okay. Go to the hospital. I'll come see you this afternoon."
         },
         {
-          "hanzi": "谢谢！我现在去。",
-          "fr": "Merci ! J'y vais maintenant.",
-          "en": "Thanks! I'm going now."
+          "hanzi": "谢谢你！",
+          "fr": "Merci !",
+          "en": "Thank you!"
         },
         {
-          "hanzi": "你回来了。你好一些了吗？",
-          "fr": "Te voilà de retour. Tu vas mieux ?",
-          "en": "You're back. Are you feeling better?"
+          "hanzi": "不客气。你的病好一些了吗？",
+          "fr": "De rien. Tu te sens un peu mieux ?",
+          "en": "You're welcome. Are you feeling a bit better?"
         },
         {
-          "hanzi": "病好了。谢谢你！",
-          "fr": "Je suis guéri. Merci !",
-          "en": "I'm better now. Thank you!"
+          "hanzi": "好一些了。谢谢你！",
+          "fr": "Je vais un peu mieux. Merci !",
+          "en": "A little better. Thank you!"
         },
         {
           "hanzi": "不客气。你要好好休息。",
@@ -544,6 +564,11 @@
           "hanzi": "好。再见！",
           "fr": "D'accord. Au revoir !",
           "en": "Okay. Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -567,49 +592,39 @@
           "en": "What do you like to do?"
         },
         {
-          "hanzi": "我喜欢唱歌。",
-          "fr": "J'aime chanter.",
-          "en": "I like singing."
+          "hanzi": "我喜欢唱歌，也喜欢听歌。",
+          "fr": "J'aime chanter, et j'aime aussi écouter des chansons.",
+          "en": "I like singing, and I also like listening to songs."
         },
         {
-          "hanzi": "我喜欢看电影和听歌。",
-          "fr": "J'aime regarder des films et écouter des chansons.",
-          "en": "I like watching films and listening to songs."
+          "hanzi": "我也喜欢唱歌。你喜欢看电影吗？",
+          "fr": "Moi aussi, j'aime chanter. Tu aimes regarder des films ?",
+          "en": "I like singing too. Do you like watching films?"
         },
         {
-          "hanzi": "你想去电影院吗？",
-          "fr": "Tu veux aller au cinéma ?",
-          "en": "Do you want to go to the cinema?"
+          "hanzi": "喜欢。那家电影院非常漂亮。",
+          "fr": "Oui. Ce cinéma est très beau.",
+          "en": "Yes. That cinema is very beautiful."
         },
         {
-          "hanzi": "想。明天去。",
-          "fr": "Oui. Demain.",
-          "en": "Yes. Tomorrow."
+          "hanzi": "明天你有时间吗？我们去看电影。",
+          "fr": "Tu as du temps demain ? On va voir un film.",
+          "en": "Do you have time tomorrow? Let's go see a film."
         },
         {
-          "hanzi": "我也想去。我们几点去？",
-          "fr": "Moi aussi, je veux y aller. À quelle heure on y va ?",
-          "en": "I want to go too. What time shall we go?"
-        },
-        {
-          "hanzi": "下午三点。",
-          "fr": "À trois heures de l'après-midi.",
-          "en": "At three in the afternoon."
-        },
-        {
-          "hanzi": "好。那家电影院很漂亮。",
-          "fr": "Bien. Ce cinéma est très beau.",
-          "en": "Okay. That cinema is very beautiful."
-        },
-        {
-          "hanzi": "对！非常好。我也叫朋友去。",
-          "fr": "Oui ! Très beau. Je vais aussi demander à un ami de venir.",
-          "en": "Yes! Very nice. I'll ask a friend to come too."
+          "hanzi": "有。明天去。看电影很好玩儿。",
+          "fr": "Oui. Demain. Aller au cinéma, c'est sympa.",
+          "en": "Yes. Tomorrow. Going to the cinema is fun."
         },
         {
           "hanzi": "好。明天见！",
           "fr": "D'accord. À demain !",
           "en": "Okay. See you tomorrow!"
+        },
+        {
+          "hanzi": "明天见！",
+          "fr": "À demain !",
+          "en": "See you tomorrow!"
         }
       ]
     },
@@ -628,64 +643,49 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！",
-          "fr": "Bonjour !",
-          "en": "Hello!"
-        },
-        {
           "hanzi": "你好！对不起，我来晚了一点儿。",
           "fr": "Bonjour ! Pardon, je suis un peu en retard.",
           "en": "Hello! Sorry, I'm a little late."
         },
         {
-          "hanzi": "没关系。我是新学生。你是这里的老师吗？",
-          "fr": "Ce n'est rien. Je suis une nouvelle étudiante. Tu es professeur ici ?",
-          "en": "It's okay. I'm a new student. Are you a teacher here?"
+          "hanzi": "没关系。你是新学生吗？",
+          "fr": "Ce n'est rien. Tu es nouveau ici ?",
+          "en": "That's alright. Are you a new student?"
         },
         {
-          "hanzi": "是。我在这里工作。",
-          "fr": "Oui. Je travaille ici.",
-          "en": "Yes. I work here."
+          "hanzi": "是。我叫小雨。认识你很高兴。",
+          "fr": "Oui. Je m'appelle Xiaoyu. Ravi de faire ta connaissance.",
+          "en": "Yes. My name is Xiaoyu. Nice to meet you."
         },
         {
-          "hanzi": "你认识这里的老师吗？",
-          "fr": "Tu connais les professeurs ici ?",
-          "en": "Do you know the teachers here?"
+          "hanzi": "我也很高兴。这是我的朋友，她叫小月。",
+          "fr": "Moi aussi. Voici mon amie, elle s'appelle Xiaoyue.",
+          "en": "Nice to meet you too. This is my friend, her name is Xiaoyue."
         },
         {
-          "hanzi": "认识。这是我的朋友，他是老师。很高兴认识你。",
-          "fr": "Oui. C'est mon ami, il est professeur. Enchanté de faire ta connaissance.",
-          "en": "Yes. This is my friend, he's a teacher. Nice to meet you."
+          "hanzi": "你好，小月！很高兴认识你！",
+          "fr": "Bonjour, Xiaoyue ! Ravi de faire ta connaissance !",
+          "en": "Hello, Xiaoyue! Nice to meet you!"
         },
         {
-          "hanzi": "他会中文吗？",
-          "fr": "Il parle chinois ?",
-          "en": "Does he speak Chinese?"
+          "hanzi": "我们也很高兴。你会说中文吗？",
+          "fr": "Nous aussi, on est contents. Tu sais parler chinois ?",
+          "en": "We're happy too. Can you speak Chinese?"
         },
         {
-          "hanzi": "会。他是中文老师。",
-          "fr": "Oui. Il est professeur de chinois.",
-          "en": "Yes. He's a Chinese teacher."
+          "hanzi": "会一点儿。",
+          "fr": "Un peu.",
+          "en": "A little."
         },
         {
-          "hanzi": "这里的学生认识他吗？",
-          "fr": "Les élèves ici le connaissent ?",
-          "en": "Do the students here know him?"
+          "hanzi": "你的中文很好！",
+          "fr": "Ton chinois est très bon !",
+          "en": "Your Chinese is very good!"
         },
         {
-          "hanzi": "认识。他们都是他的学生。",
-          "fr": "Oui. Ce sont tous ses élèves.",
-          "en": "Yes. They are all his students."
-        },
-        {
-          "hanzi": "好。我也很高兴认识你。谢谢你！",
-          "fr": "Très bien. Moi aussi, je suis ravie de faire ta connaissance. Merci !",
-          "en": "Great. Nice to meet you too. Thank you!"
-        },
-        {
-          "hanzi": "不客气。明天见！",
-          "fr": "De rien. À demain !",
-          "en": "You're welcome. See you tomorrow!"
+          "hanzi": "谢谢！明天见！",
+          "fr": "Merci ! À demain !",
+          "en": "Thank you! See you tomorrow!"
         },
         {
           "hanzi": "明天见！",
@@ -711,7 +711,7 @@
       "lines": [
         {
           "hanzi": "你早上几点起床？",
-          "fr": "À quelle heure te lèves-tu le matin ?",
+          "fr": "À quelle heure tu te lèves le matin ?",
           "en": "What time do you get up in the morning?"
         },
         {
@@ -725,29 +725,29 @@
           "en": "Do you eat breakfast?"
         },
         {
-          "hanzi": "吃。我吃一个包子。",
-          "fr": "Oui. Je mange un petit pain à la vapeur.",
-          "en": "Yes. I eat a steamed bun."
+          "hanzi": "吃。我吃一个包子，喝牛奶。",
+          "fr": "Oui. Je mange un petit pain à la vapeur et je bois du lait.",
+          "en": "Yes. I eat a steamed bun and drink milk."
         },
         {
           "hanzi": "你现在正在吃早饭吗？",
           "fr": "Tu es en train de prendre ton petit-déjeuner maintenant ?",
-          "en": "Are you having breakfast right now?"
+          "en": "Are you eating breakfast right now?"
         },
         {
           "hanzi": "是。我上午上课。",
           "fr": "Oui. J'ai cours le matin.",
-          "en": "Yes. I have classes in the morning."
+          "en": "Yes. I have class in the morning."
         },
         {
           "hanzi": "上午的课多吗？",
           "fr": "Tu as beaucoup de cours le matin ?",
-          "en": "Do you have a lot of classes in the morning?"
+          "en": "Do you have many classes in the morning?"
         },
         {
           "hanzi": "很多。中午十二点吃午饭。",
-          "fr": "Beaucoup. À douze heures, je déjeune.",
-          "en": "A lot. I have lunch at twelve."
+          "fr": "Beaucoup. À midi, à douze heures, je déjeune.",
+          "en": "A lot. At noon, at twelve, I have lunch."
         },
         {
           "hanzi": "下午呢？",
@@ -755,23 +755,23 @@
           "en": "And in the afternoon?"
         },
         {
-          "hanzi": "下午有课。五点吃晚饭。",
-          "fr": "J'ai cours l'après-midi. Je dîne à cinq heures.",
-          "en": "I have classes in the afternoon. I have dinner at five."
+          "hanzi": "下午有课。六点吃晚饭。",
+          "fr": "J'ai cours l'après-midi. Je dîne à six heures.",
+          "en": "I have class in the afternoon. I have dinner at six."
         },
         {
-          "hanzi": "晚上做什么？",
-          "fr": "Que fais-tu le soir ?",
+          "hanzi": "晚上你做什么？",
+          "fr": "Qu'est-ce que tu fais le soir ?",
           "en": "What do you do in the evening?"
         },
         {
           "hanzi": "我晚上读书、写字。",
           "fr": "Le soir, je lis et j'écris.",
-          "en": "In the evening I read and write."
+          "en": "In the evening, I read and write."
         },
         {
           "hanzi": "你几点睡觉？",
-          "fr": "À quelle heure te couches-tu ?",
+          "fr": "À quelle heure tu te couches ?",
           "en": "What time do you go to bed?"
         },
         {
@@ -780,14 +780,24 @@
           "en": "I go to bed at nine."
         },
         {
-          "hanzi": "白天忙吗？",
-          "fr": "Tu es très occupé dans la journée ?",
-          "en": "Are you busy during the day?"
+          "hanzi": "你睡几个小时？",
+          "fr": "Tu dors combien d'heures ?",
+          "en": "How many hours do you sleep?"
         },
         {
-          "hanzi": "白天很忙，晚上早睡。",
-          "fr": "Je suis très occupé le jour, et le soir je me couche tôt.",
-          "en": "I'm very busy during the day, and I go to bed early in the evening."
+          "hanzi": "我睡八个小时。白天很忙。",
+          "fr": "Je dors huit heures. Je suis très occupé dans la journée.",
+          "en": "I sleep eight hours. I'm very busy during the day."
+        },
+        {
+          "hanzi": "好。谢谢你！",
+          "fr": "Très bien. Merci !",
+          "en": "Good. Thank you!"
+        },
+        {
+          "hanzi": "不客气。",
+          "fr": "De rien.",
+          "en": "You're welcome."
         }
       ]
     },
@@ -809,22 +819,22 @@
         {
           "hanzi": "你家有几口人？",
           "fr": "Combien de personnes y a-t-il dans ta famille ?",
-          "en": "How many people are there in your family?"
+          "en": "How many people are in your family?"
         },
         {
-          "hanzi": "我们家四口人。",
+          "hanzi": "我家有四口人。",
           "fr": "Nous sommes quatre à la maison.",
           "en": "There are four of us at home."
         },
         {
-          "hanzi": "家里都有谁？",
-          "fr": "Qui est à la maison ?",
-          "en": "Who is at home?"
+          "hanzi": "你家有谁？",
+          "fr": "Qui est dans ta famille ?",
+          "en": "Who is in your family?"
         },
         {
-          "hanzi": "我爸爸、妈妈、一个妹妹和我。",
+          "hanzi": "我爸爸，我妈妈，一个妹妹和我。",
           "fr": "Mon père, ma mère, une petite sœur et moi.",
-          "en": "My father, my mother, a younger sister and me."
+          "en": "My father, my mother, my younger sister and me."
         },
         {
           "hanzi": "你没有弟弟吗？",
@@ -833,27 +843,17 @@
         },
         {
           "hanzi": "我没有弟弟。你有弟弟吗？",
-          "fr": "Je n'ai pas de petit frère. Tu as un petit frère ?",
+          "fr": "Je n'ai pas de petit frère. Et toi, tu as un petit frère ?",
           "en": "I don't have a younger brother. Do you have one?"
         },
         {
-          "hanzi": "有。我有一个弟弟。",
-          "fr": "Oui. J'ai un petit frère.",
-          "en": "Yes. I have a younger brother."
-        },
-        {
-          "hanzi": "你弟弟是学生吗？",
-          "fr": "Ton petit frère est étudiant ?",
-          "en": "Is your younger brother a student?"
-        },
-        {
-          "hanzi": "是。他是中学生。",
-          "fr": "Oui. Il est au collège.",
-          "en": "Yes. He's a middle school student."
+          "hanzi": "有。我有一个弟弟。他是中学生。",
+          "fr": "Oui. J'ai un petit frère. Il est au collège.",
+          "en": "Yes. I have a younger brother. He's in middle school."
         },
         {
           "hanzi": "你男朋友也是学生吗？",
-          "fr": "Ton copain est aussi étudiant ?",
+          "fr": "Ton petit ami est aussi étudiant ?",
           "en": "Is your boyfriend a student too?"
         },
         {
@@ -872,16 +872,6 @@
           "en": "Yes. Everyone likes him a lot."
         },
         {
-          "hanzi": "你男朋友工作忙吗？",
-          "fr": "Ton copain est très occupé au travail ?",
-          "en": "Is your boyfriend very busy at work?"
-        },
-        {
-          "hanzi": "很忙。他晚上也工作。",
-          "fr": "Oui, très. Il travaille aussi le soir.",
-          "en": "Yes, very. He also works in the evening."
-        },
-        {
           "hanzi": "我妹妹也有男朋友。",
           "fr": "Ma petite sœur a aussi un petit ami.",
           "en": "My younger sister also has a boyfriend."
@@ -894,7 +884,7 @@
         {
           "hanzi": "是。他们是同学。",
           "fr": "Oui. Ils sont camarades de classe.",
-          "en": "Yes. They are classmates."
+          "en": "Yes. They're classmates."
         }
       ]
     },
@@ -909,19 +899,19 @@
         "房间",
         "桌子",
         "椅子",
-        "外面",
+        "外边",
         "找"
       ],
       "lines": [
         {
           "hanzi": "你房间里有什么东西？",
-          "fr": "Qu'y a-t-il dans ta chambre ?",
-          "en": "What is in your room?"
+          "fr": "Qu'est-ce qu'il y a dans ta chambre ?",
+          "en": "What is there in your room?"
         },
         {
           "hanzi": "有桌子、椅子，还有很多书。",
           "fr": "Il y a une table, une chaise et beaucoup de livres.",
-          "en": "There is a table, a chair, and lots of books."
+          "en": "There's a table, a chair, and lots of books."
         },
         {
           "hanzi": "杯子在哪儿？",
@@ -929,29 +919,14 @@
           "en": "Where is the cup?"
         },
         {
-          "hanzi": "杯子在这边。",
-          "fr": "Le verre est ici.",
-          "en": "The cup is here."
+          "hanzi": "杯子在桌子上边。",
+          "fr": "Le verre est sur la table.",
+          "en": "The cup is on the table."
         },
         {
-          "hanzi": "衣服在那边吗？",
-          "fr": "Les vêtements sont là-bas ?",
-          "en": "Are the clothes over there?"
-        },
-        {
-          "hanzi": "不在这儿，在外边。",
-          "fr": "Pas ici, dehors.",
-          "en": "Not here, outside."
-        },
-        {
-          "hanzi": "我找我的手机。",
-          "fr": "Je cherche mon téléphone.",
-          "en": "I'm looking for my phone."
-        },
-        {
-          "hanzi": "你看见了吗？",
-          "fr": "Tu l'as vu ?",
-          "en": "Did you see it?"
+          "hanzi": "我找我的手机。你看见了吗？",
+          "fr": "Je cherche mon téléphone. Tu l'as vu ?",
+          "en": "I'm looking for my phone. Have you seen it?"
         },
         {
           "hanzi": "没有。我看不见。",
@@ -959,24 +934,39 @@
           "en": "No. I can't see it."
         },
         {
-          "hanzi": "在桌子上边。",
-          "fr": "Il est sur la table.",
-          "en": "It's on the table."
+          "hanzi": "手机在椅子上吗？",
+          "fr": "Il est sur la chaise ?",
+          "en": "Is it on the chair?"
         },
         {
-          "hanzi": "谢谢！我去开电视。",
-          "fr": "Merci ! Je vais allumer la télévision.",
-          "en": "Thanks! I'm going to turn on the TV."
+          "hanzi": "是！手机在椅子上。",
+          "fr": "Oui ! Il est sur la chaise.",
+          "en": "Yes! It's on the chair."
         },
         {
-          "hanzi": "好。回来坐吧。",
-          "fr": "D'accord. Reviens t'asseoir.",
-          "en": "Okay. Come back and sit down."
+          "hanzi": "谢谢！",
+          "fr": "Merci !",
+          "en": "Thanks!"
         },
         {
-          "hanzi": "我坐在这儿看电视。",
-          "fr": "Je m'assieds ici pour regarder la télévision.",
-          "en": "I sit here to watch TV."
+          "hanzi": "外边天气很好。我们坐在这儿看书吧。",
+          "fr": "Il fait très beau dehors. Asseyons-nous ici pour lire.",
+          "en": "It's very nice outside. Let's sit here and read."
+        },
+        {
+          "hanzi": "好。你家有电视吗？",
+          "fr": "Bien. Tu as une télévision chez toi ?",
+          "en": "Okay. Do you have a TV at home?"
+        },
+        {
+          "hanzi": "有。你看电视吧。",
+          "fr": "Oui. Regarde la télévision si tu veux.",
+          "en": "Yes. You can watch TV."
+        },
+        {
+          "hanzi": "好。我去开电视。",
+          "fr": "D'accord. Je vais allumer la télévision.",
+          "en": "Okay. I'll turn on the TV."
         }
       ]
     },
@@ -997,62 +987,62 @@
         {
           "hanzi": "喂，你好！",
           "fr": "Allô, bonjour !",
-          "en": "Hello!"
+          "en": "Hello?"
         },
         {
-          "hanzi": "你好！你找谁？",
-          "fr": "Bonjour ! Qui cherches-tu ?",
-          "en": "Hello! Who are you looking for?"
+          "hanzi": "你好！我给老师打电话。他在吗？",
+          "fr": "Bonjour ! J'appelle le professeur. Il est là ?",
+          "en": "Hello! I'm calling the teacher. Is he there?"
         },
         {
-          "hanzi": "我给老师打电话。他在吗？",
-          "fr": "J'appelle le professeur. Il est là ?",
-          "en": "I'm calling the teacher. Is he there?"
-        },
-        {
-          "hanzi": "不在。他现在在上课。",
+          "hanzi": "他不在。他现在在上课。",
           "fr": "Non. Il est en cours en ce moment.",
-          "en": "No. He's in class right now."
+          "en": "He's not here. He's in class right now."
         },
         {
           "hanzi": "那我能晚一点儿打电话吗？",
-          "fr": "Alors je peux appeler un peu plus tard ?",
+          "fr": "Alors je peux rappeler un peu plus tard ?",
           "en": "Then can I call a little later?"
         },
         {
           "hanzi": "能。你下午打电话吧。",
           "fr": "Oui. Rappelle dans l'après-midi.",
-          "en": "Yes. Call in the afternoon."
+          "en": "Yes. Call back in the afternoon."
         },
         {
           "hanzi": "好。我想问老师电脑的事。",
-          "fr": "Bien. Je veux poser une question au professeur à propos de l'ordinateur.",
+          "fr": "D'accord. Je veux demander au professeur pour l'ordinateur.",
           "en": "Okay. I want to ask the teacher about the computer."
         },
         {
           "hanzi": "好。你下午来吧。",
-          "fr": "D'accord. Viens dans l'après-midi.",
+          "fr": "Bien. Viens dans l'après-midi.",
           "en": "Okay. Come in the afternoon."
         },
         {
-          "hanzi": "下午老师在电脑那边吗？",
-          "fr": "L'après-midi, le professeur est près de l'ordinateur ?",
-          "en": "In the afternoon, is the teacher over by the computer?"
+          "hanzi": "老师下午在吗？",
+          "fr": "Le professeur est là cet après-midi ?",
+          "en": "Is the teacher there this afternoon?"
         },
         {
-          "hanzi": "是。他在写东西。",
+          "hanzi": "在。他在写东西。",
           "fr": "Oui. Il est en train d'écrire.",
           "en": "Yes. He's writing something."
         },
         {
           "hanzi": "好。我下午去。谢谢你！",
-          "fr": "D'accord. J'irai dans l'après-midi. Merci !",
-          "en": "Okay. I'll come in the afternoon. Thank you!"
+          "fr": "D'accord. J'irai cet après-midi. Merci !",
+          "en": "Okay. I'll come this afternoon. Thank you!"
         },
         {
           "hanzi": "不客气。再见！",
           "fr": "De rien. Au revoir !",
           "en": "You're welcome. Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -1078,7 +1068,7 @@
         {
           "hanzi": "有点儿冷。",
           "fr": "Il fait un peu froid.",
-          "en": "It's a little cold."
+          "en": "It's a bit cold."
         },
         {
           "hanzi": "真的吗？",
@@ -1086,9 +1076,9 @@
           "en": "Really?"
         },
         {
-          "hanzi": "真的。今天下雨了，雨很大。",
-          "fr": "Oui. Il pleut aujourd'hui, et la pluie est forte.",
-          "en": "Yes. It's raining today, and the rain is heavy."
+          "hanzi": "对。今天下雨了，雨很大。",
+          "fr": "C'est vrai. Il pleut aujourd'hui, et il pleut très fort.",
+          "en": "That's right. It's raining today, and it's raining hard."
         },
         {
           "hanzi": "太冷了！",
@@ -1098,22 +1088,17 @@
         {
           "hanzi": "是。明天也冷。",
           "fr": "Oui. Demain aussi, il fait froid.",
-          "en": "Yes. It's cold tomorrow too."
+          "en": "Yes. Tomorrow will be cold too."
         },
         {
           "hanzi": "我觉得很冷。",
           "fr": "Je trouve qu'il fait très froid.",
-          "en": "I feel very cold."
+          "en": "I think it's very cold."
         },
         {
-          "hanzi": "我想喝热的水。",
-          "fr": "Je veux boire de l'eau chaude.",
-          "en": "I want to drink hot water."
-        },
-        {
-          "hanzi": "好。我给你水。",
-          "fr": "D'accord. Je te donne de l'eau.",
-          "en": "Okay. I'll give you water."
+          "hanzi": "我给你热的水。",
+          "fr": "Je te donne de l'eau chaude.",
+          "en": "I'll give you some hot water."
         },
         {
           "hanzi": "水很热。谢谢你！",
@@ -1129,6 +1114,11 @@
           "hanzi": "好。明天见！",
           "fr": "D'accord. À demain !",
           "en": "Okay. See you tomorrow!"
+        },
+        {
+          "hanzi": "明天见！",
+          "fr": "À demain !",
+          "en": "See you tomorrow!"
         }
       ]
     },
@@ -1148,18 +1138,18 @@
       "lines": [
         {
           "hanzi": "你喜欢读什么书？",
-          "fr": "Quel genre de livre aimes-tu lire ?",
-          "en": "What kind of book do you like to read?"
+          "fr": "Qu'est-ce que tu aimes lire ?",
+          "en": "What kind of books do you like to read?"
         },
         {
-          "hanzi": "我喜欢读中文书，也写汉字。",
-          "fr": "J'aime lire des livres en chinois, et j'écris aussi des caractères.",
-          "en": "I like reading Chinese books, and I also write Chinese characters."
+          "hanzi": "我喜欢读中文书，也喜欢写汉字。",
+          "fr": "J'aime lire des livres en chinois, et j'aime aussi écrire des caractères.",
+          "en": "I like reading books in Chinese, and I also like writing Chinese characters."
         },
         {
           "hanzi": "你会写多少个汉字？",
           "fr": "Combien de caractères sais-tu écrire ?",
-          "en": "How many Chinese characters can you write?"
+          "en": "How many characters can you write?"
         },
         {
           "hanzi": "我会写一百个汉字。",
@@ -1167,19 +1157,19 @@
           "en": "I can write a hundred."
         },
         {
-          "hanzi": "真多！我写十个。",
+          "hanzi": "真多！我会写十个。",
           "fr": "C'est beaucoup ! Moi, j'en écris dix.",
-          "en": "That's a lot! I write ten."
+          "en": "That's a lot! I can write ten."
         },
         {
-          "hanzi": "好！写汉字很好。你喜欢听歌吗？",
-          "fr": "Bien ! Écrire des caractères, c'est bien. Tu aimes écouter des chansons ?",
-          "en": "Good! Writing characters is nice. Do you like listening to songs?"
+          "hanzi": "好！你喜欢听歌吗？",
+          "fr": "Bien ! Tu aimes écouter des chansons ?",
+          "en": "Great! Do you like listening to songs?"
         },
         {
           "hanzi": "喜欢。中文歌很好听。",
           "fr": "Oui. Les chansons chinoises sont très agréables à écouter.",
-          "en": "Yes. Chinese songs sound very nice."
+          "en": "Yes. Chinese songs are very nice."
         },
         {
           "hanzi": "你会唱吗？",
@@ -1187,14 +1177,14 @@
           "en": "Can you sing?"
         },
         {
-          "hanzi": "会一点儿。歌真的很好听。",
-          "fr": "Un peu. Les chansons sont vraiment très agréables.",
-          "en": "A little. The songs are really very nice."
+          "hanzi": "会一点儿。中文歌真的很好听。",
+          "fr": "Un peu. Les chansons chinoises sont vraiment très agréables.",
+          "en": "A little. Chinese songs are really nice."
         },
         {
-          "hanzi": "好。你学唱中文歌吧。",
-          "fr": "Bien. Apprends à chanter des chansons chinoises.",
-          "en": "Good. Learn to sing Chinese songs."
+          "hanzi": "好！你学唱中文歌吧。",
+          "fr": "Bien ! Apprends à chanter des chansons chinoises.",
+          "en": "Good! Learn to sing Chinese songs."
         },
         {
           "hanzi": "好。我喜欢读中文书，也喜欢听中文歌。",
@@ -1207,9 +1197,9 @@
           "en": "Do you like writing Chinese characters?"
         },
         {
-          "hanzi": "喜欢。我想写一百个汉字。",
-          "fr": "Oui. Je veux écrire cent caractères chinois.",
-          "en": "Yes. I want to write a hundred Chinese characters."
+          "hanzi": "喜欢。我想写一百个字。",
+          "fr": "Oui. Je veux écrire cent caractères.",
+          "en": "Yes. I want to write a hundred characters."
         },
         {
           "hanzi": "好！我们学习中文吧。",
@@ -1218,7 +1208,7 @@
         },
         {
           "hanzi": "我爱中文！",
-          "fr": "J'aime le chinois !",
+          "fr": "J'adore le chinois !",
           "en": "I love Chinese!"
         }
       ]
@@ -1238,69 +1228,59 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！今天几号？",
-          "fr": "Bonjour ! On est le combien aujourd'hui ?",
-          "en": "Hello! What's the date today?"
+          "hanzi": "今天几号？",
+          "fr": "On est le combien aujourd'hui ?",
+          "en": "What's the date today?"
         },
         {
-          "hanzi": "二十号，星期日。",
-          "fr": "Le vingt, dimanche.",
-          "en": "The twentieth, Sunday."
+          "hanzi": "今天六月二十日，星期日。",
+          "fr": "On est le vingt juin, dimanche.",
+          "en": "It's June 20th, Sunday."
         },
         {
-          "hanzi": "今天是我第一天上课。",
-          "fr": "Aujourd'hui, c'est mon premier jour de cours.",
-          "en": "Today is my first day of class."
+          "hanzi": "星期日你也上班吗？",
+          "fr": "Tu travailles aussi le dimanche ?",
+          "en": "Do you work on Sunday too?"
         },
         {
-          "hanzi": "星期日也上课吗？",
-          "fr": "Tu as aussi cours le dimanche ?",
-          "en": "Do you have class on Sunday too?"
+          "hanzi": "是。星期日买水果的人很多。",
+          "fr": "Oui. Le dimanche, il y a beaucoup de monde pour acheter des fruits.",
+          "en": "Yes. On Sundays, many people come to buy fruit."
         },
         {
-          "hanzi": "上。我买一些水果。",
-          "fr": "Oui. J'achète des fruits.",
-          "en": "Yes. I'll buy some fruit."
+          "hanzi": "好。我买一些水果。",
+          "fr": "Très bien. Je vais acheter des fruits.",
+          "en": "Okay. I'll buy some fruit."
         },
         {
-          "hanzi": "好。我们这儿的水果很便宜。",
-          "fr": "Bien. Nos fruits ici sont très bon marché.",
-          "en": "Good. Our fruit here is very cheap."
+          "hanzi": "好。苹果很便宜。两个十块。",
+          "fr": "Bien. Les pommes sont très bon marché. Dix yuans les deux.",
+          "en": "Good. The apples are very cheap. Ten yuan for two."
         },
         {
-          "hanzi": "好。苹果多少钱？",
-          "fr": "D'accord. Combien coûtent les pommes ?",
-          "en": "Okay. How much are the apples?"
-        },
-        {
-          "hanzi": "两个一百块。",
-          "fr": "Cent yuans les deux.",
-          "en": "Two for a hundred yuan."
-        },
-        {
-          "hanzi": "好。我买两个。",
+          "hanzi": "好。我要两个。",
           "fr": "D'accord. J'en prends deux.",
           "en": "Okay. I'll take two."
         },
         {
-          "hanzi": "好。还要什么？",
-          "fr": "Bien. Autre chose ?",
-          "en": "Okay. Anything else?"
-        },
-        {
-          "hanzi": "不要了。给你一百块。",
-          "fr": "Non, c'est tout. Voici cent yuans.",
-          "en": "No, that's all. Here's a hundred yuan."
-        },
-        {
           "hanzi": "好。这是你的苹果。",
-          "fr": "Parfait. Voici tes pommes.",
+          "fr": "Très bien. Voici tes pommes.",
           "en": "Here are your apples."
         },
         {
-          "hanzi": "谢谢！再见！",
-          "fr": "Merci ! Au revoir !",
-          "en": "Thank you! Goodbye!"
+          "hanzi": "谢谢！给你十块。",
+          "fr": "Merci ! Voici dix yuans.",
+          "en": "Thank you! Here's ten yuan."
+        },
+        {
+          "hanzi": "好。还要什么？",
+          "fr": "Bien. Et avec ça ?",
+          "en": "Anything else?"
+        },
+        {
+          "hanzi": "不要了。谢谢你！再见！",
+          "fr": "Non, c'est tout. Merci ! Au revoir !",
+          "en": "No, that's all. Thank you! Goodbye!"
         },
         {
           "hanzi": "再见！",
@@ -1329,49 +1309,19 @@
           "en": "Excuse me, where is the train?"
         },
         {
-          "hanzi": "火车在那边。",
-          "fr": "Le train est là-bas.",
-          "en": "The train is over there."
+          "hanzi": "在那边。",
+          "fr": "Là-bas.",
+          "en": "Over there."
         },
         {
-          "hanzi": "那儿有很多车吗？",
-          "fr": "Y a-t-il beaucoup de voitures là-bas ?",
-          "en": "Are there many cars over there?"
+          "hanzi": "火车几点到？",
+          "fr": "À quelle heure arrive le train ?",
+          "en": "What time does the train arrive?"
         },
         {
-          "hanzi": "是。那儿有很多车。",
-          "fr": "Oui. Il y a beaucoup de voitures là-bas.",
-          "en": "Yes. There are many cars over there."
-        },
-        {
-          "hanzi": "飞机也在那儿吗？",
-          "fr": "L'avion est aussi là-bas ?",
-          "en": "Is the plane over there too?"
-        },
-        {
-          "hanzi": "是。飞机也在那边。",
-          "fr": "Oui. L'avion est aussi là-bas.",
-          "en": "Yes. The plane is over there too."
-        },
-        {
-          "hanzi": "现在几点？",
-          "fr": "Quelle heure est-il maintenant ?",
-          "en": "What time is it now?"
-        },
-        {
-          "hanzi": "两点十分。",
-          "fr": "Deux heures dix.",
-          "en": "Two ten."
-        },
-        {
-          "hanzi": "火车三点前到吗？",
-          "fr": "Le train arrive avant trois heures ?",
-          "en": "Does the train arrive before three?"
-        },
-        {
-          "hanzi": "不是。三点后到。",
-          "fr": "Non. Il arrive après trois heures.",
-          "en": "No. It arrives after three o'clock."
+          "hanzi": "三点前到。",
+          "fr": "Avant trois heures.",
+          "en": "Before three o'clock."
         },
         {
           "hanzi": "坐火车要多少分钟？",
@@ -1384,19 +1334,29 @@
           "en": "Twenty minutes."
         },
         {
-          "hanzi": "我坐出租车去，可以吗？",
-          "fr": "Je prends un taxi pour y aller, ça va ?",
-          "en": "I'll take a taxi, is that okay?"
+          "hanzi": "飞机也在那边吗？",
+          "fr": "L'avion est aussi là-bas ?",
+          "en": "Is the plane over there too?"
         },
         {
-          "hanzi": "可以。出租车在外边。",
-          "fr": "Ça va. Le taxi est dehors.",
-          "en": "Okay. The taxi is outside."
+          "hanzi": "是。飞机也在那边。你坐什么车去？",
+          "fr": "Oui. L'avion est aussi là-bas. Tu prends quoi pour y aller ?",
+          "en": "Yes. The plane is over there too. What do you take to get there?"
+        },
+        {
+          "hanzi": "我坐飞机去，可以吗？",
+          "fr": "Je prends l'avion, ça va ?",
+          "en": "I'll take the plane, is that okay?"
+        },
+        {
+          "hanzi": "可以。",
+          "fr": "Ça va.",
+          "en": "That's fine."
         },
         {
           "hanzi": "好。我给朋友打电话。",
           "fr": "D'accord. J'appelle un ami.",
-          "en": "Okay. I'm calling a friend."
+          "en": "Okay. I'll call my friend."
         },
         {
           "hanzi": "哪个朋友？",
@@ -1412,6 +1372,11 @@
           "hanzi": "不客气。再见！",
           "fr": "De rien. Au revoir !",
           "en": "You're welcome. Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -1432,13 +1397,13 @@
       "lines": [
         {
           "hanzi": "你是小学生吗？",
-          "fr": "Tu es élève de primaire ?",
-          "en": "Are you a primary school student?"
+          "fr": "Tu es à l'école primaire ?",
+          "en": "Are you in primary school?"
         },
         {
           "hanzi": "不。我是中学生。",
           "fr": "Non. Je suis au collège.",
-          "en": "No. I'm a middle school student."
+          "en": "No. I'm in middle school."
         },
         {
           "hanzi": "你在哪里上学？",
@@ -1446,19 +1411,19 @@
           "en": "Where do you go to school?"
         },
         {
-          "hanzi": "我在中学上学。",
-          "fr": "Je vais au collège.",
-          "en": "I go to middle school."
+          "hanzi": "我在中学上学。这里的老师很好。",
+          "fr": "Je vais au collège. Les professeurs ici sont très bien.",
+          "en": "I go to middle school. The teachers here are very nice."
         },
         {
           "hanzi": "你家的小朋友上小学吗？",
-          "fr": "Le petit de ta famille est à l'école primaire ?",
-          "en": "Is the little one in your family in primary school?"
+          "fr": "Le petit de ta famille va à l'école primaire ?",
+          "en": "Does the little one in your family go to primary school?"
         },
         {
-          "hanzi": "是。他是小学生。我姐姐是大学生。",
-          "fr": "Oui. Il est à l'école primaire. Ma sœur aînée est étudiante à l'université.",
-          "en": "Yes. He's in primary school. My older sister is a university student."
+          "hanzi": "是。我弟弟是小学生。我姐姐是大学生。",
+          "fr": "Oui. Mon petit frère est à l'école primaire. Ma sœur aînée est à l'université.",
+          "en": "Yes. My younger brother is in primary school. My older sister is at university."
         },
         {
           "hanzi": "你姐姐在哪儿上学？",
@@ -1468,21 +1433,21 @@
         {
           "hanzi": "她在大学上学。",
           "fr": "Elle fait ses études à l'université.",
-          "en": "She studies at university."
+          "en": "She goes to university."
         },
         {
-          "hanzi": "你和姐姐在一个学校吗？",
-          "fr": "Tu es dans la même école que ta sœur aînée ?",
-          "en": "Are you and your older sister in the same school?"
+          "hanzi": "你们在一个学校吗？",
+          "fr": "Tu es dans la même école que ta sœur ?",
+          "en": "Are you and your sister in the same school?"
         },
         {
           "hanzi": "不。她不在我们学校。",
           "fr": "Non. Elle n'est pas dans notre école.",
-          "en": "No. She's not at our school."
+          "en": "No. She's not in our school."
         },
         {
-          "hanzi": "下课你做什么？",
-          "fr": "Que fais-tu après les cours ?",
+          "hanzi": "下课后你做什么？",
+          "fr": "Qu'est-ce que tu fais après les cours ?",
           "en": "What do you do after class?"
         },
         {
@@ -1501,19 +1466,19 @@
           "en": "Yes. I like asking questions."
         },
         {
-          "hanzi": "老师说话，你能听见吗？",
+          "hanzi": "老师说话，你听见了吗？",
           "fr": "Tu entends le professeur quand il parle ?",
-          "en": "When the teacher speaks, can you hear him?"
+          "en": "Can you hear the teacher when he speaks?"
         },
         {
-          "hanzi": "能听见。我会说一点中文。",
-          "fr": "Oui, je l'entends. Je sais dire un peu de chinois.",
-          "en": "Yes, I can hear him. I can speak a little Chinese."
+          "hanzi": "听见了。",
+          "fr": "Oui, je l'entends.",
+          "en": "Yes, I hear him."
         },
         {
-          "hanzi": "很好！明天见！",
+          "hanzi": "好。明天见！",
           "fr": "Très bien ! À demain !",
-          "en": "Very good! See you tomorrow!"
+          "en": "Great! See you tomorrow!"
         },
         {
           "hanzi": "明天见！",
@@ -1548,94 +1513,79 @@
           "en": "No. I have a dog."
         },
         {
-          "hanzi": "你的衣服真好看！",
-          "fr": "Tes vêtements sont très beaux !",
-          "en": "Your clothes look really nice!"
+          "hanzi": "你的狗真好看！你穿的衣服也很好看！",
+          "fr": "Ton chien est vraiment beau ! Et tes vêtements sont très beaux aussi !",
+          "en": "Your dog is really cute! And your clothes are very nice too!"
         },
         {
-          "hanzi": "谢谢！我穿了一件新衣服。",
-          "fr": "Merci ! Je porte un vêtement neuf.",
-          "en": "Thanks! I'm wearing something new."
+          "hanzi": "谢谢！这是新衣服。",
+          "fr": "Merci ! C'est un vêtement neuf.",
+          "en": "Thanks! It's new."
         },
         {
-          "hanzi": "商店在哪儿？我也想买一件。",
-          "fr": "Où est le magasin ? Je veux en acheter un aussi.",
-          "en": "Where is the shop? I want to buy one too."
+          "hanzi": "我想去商店。你要买衣服吗？",
+          "fr": "Je veux aller au magasin. Tu veux acheter des vêtements ?",
+          "en": "I want to go to the shop. Do you want to buy clothes?"
         },
         {
-          "hanzi": "在那边。我也去。",
-          "fr": "C'est là-bas. J'y vais aussi.",
-          "en": "Over there. I'm going too."
+          "hanzi": "要。我想买一件新衣服。",
+          "fr": "Oui. Je veux acheter un vêtement neuf.",
+          "en": "Yes. I want to buy a new piece of clothing."
         },
         {
-          "hanzi": "好。我想买一些面包。",
-          "fr": "Bien. Je veux acheter du pain.",
-          "en": "Okay. I want to buy some bread."
+          "hanzi": "好。我也想要一些菜。",
+          "fr": "Bien. Je voudrais aussi des légumes.",
+          "en": "Okay. I'd also like some vegetables."
         },
         {
-          "hanzi": "我也想要一些菜。",
-          "fr": "Je veux aussi des légumes.",
-          "en": "I want some vegetables too."
+          "hanzi": "那家店卖菜吗？",
+          "fr": "Cette boutique vend des légumes ?",
+          "en": "Does that shop sell vegetables?"
         },
         {
-          "hanzi": "好。我们现在去商店。",
-          "fr": "Bien. Allons au magasin maintenant.",
-          "en": "Okay. Let's go to the shop now."
+          "hanzi": "卖。商店也卖面包和水果。",
+          "fr": "Oui. Il vend aussi du pain et des fruits.",
+          "en": "Yes. It also sells bread and fruit."
         },
         {
           "hanzi": "好。我们去吧。",
-          "fr": "D'accord. Allons-y.",
+          "fr": "Bien. Allons-y.",
           "en": "Okay. Let's go."
         },
         {
-          "hanzi": "这个店卖什么？",
-          "fr": "Que vend ce magasin ?",
-          "en": "What does this shop sell?"
-        },
-        {
-          "hanzi": "卖衣服，也卖面包和水果。",
-          "fr": "Il vend des vêtements, ainsi que du pain et des fruits.",
-          "en": "It sells clothes, and also bread and fruit."
-        },
-        {
-          "hanzi": "这件衣服很漂亮。多少钱？",
-          "fr": "Ce vêtement est très beau. Combien coûte-t-il ?",
-          "en": "This piece of clothing is very pretty. How much is it?"
-        },
-        {
-          "hanzi": "十块。很便宜。",
-          "fr": "Dix yuans. C'est très bon marché.",
-          "en": "Ten yuan. It's very cheap."
+          "hanzi": "这件衣服很漂亮。十块，很便宜！",
+          "fr": "Ce vêtement est très beau. Dix yuans, c'est très bon marché !",
+          "en": "This piece of clothing is very pretty. Ten yuan, that's cheap!"
         },
         {
           "hanzi": "好。我买这一件。",
-          "fr": "Bien. J'achète celui-ci.",
-          "en": "Okay. I'll buy this one."
+          "fr": "D'accord. Je prends celui-ci.",
+          "en": "Okay. I'll take this one."
         },
         {
-          "hanzi": "好。面包呢？有的面包很贵，有些便宜。",
-          "fr": "Bien. Et le pain ? Il y en a de très chers et d'autres moins chers.",
-          "en": "Okay. What about bread? Some bread is expensive, some is cheap."
+          "hanzi": "面包呢？有的面包很贵，有些很便宜。",
+          "fr": "Et le pain ? Certains pains sont très chers, d'autres sont bon marché.",
+          "en": "What about the bread? Some breads are very expensive, some are cheap."
         },
         {
           "hanzi": "这个面包很大，也不贵。",
           "fr": "Ce pain est grand, et pas cher non plus.",
-          "en": "This bread is big, and not expensive either."
+          "en": "This bread is big and not expensive."
         },
         {
           "hanzi": "好。我们买一个，回家吃一半。",
           "fr": "Bien. On en prend un et on en mange la moitié à la maison.",
-          "en": "Okay. Let's buy one and eat half at home."
+          "en": "Okay. We'll take one and eat half of it at home."
         },
         {
-          "hanzi": "好。我们回家吧。",
-          "fr": "Bien. Rentrons à la maison.",
+          "hanzi": "好。回家吧。",
+          "fr": "Bien. Rentrons.",
           "en": "Okay. Let's go home."
         },
         {
-          "hanzi": "好。我们回去吧。",
-          "fr": "D'accord. Rentrons.",
-          "en": "Okay. Let's go back."
+          "hanzi": "好。",
+          "fr": "D'accord.",
+          "en": "Okay."
         }
       ]
     },
@@ -1655,19 +1605,19 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！我和同学要买书。",
-          "fr": "Bonjour ! Mes camarades et moi voulons acheter des livres.",
-          "en": "Hello! My classmates and I want to buy books."
+          "hanzi": "你好！我想买书。",
+          "fr": "Bonjour ! Je voudrais acheter un livre.",
+          "en": "Hello! I'd like to buy a book."
         },
         {
           "hanzi": "好。这本书六元。",
           "fr": "Bien. Ce livre coûte six yuans.",
-          "en": "Okay. This book is six yuan."
+          "en": "Good. This book is six yuan."
         },
         {
           "hanzi": "我只有零钱。",
           "fr": "Je n'ai que de la monnaie.",
-          "en": "I only have small change."
+          "en": "I only have change."
         },
         {
           "hanzi": "好。你有多少？",
@@ -1677,12 +1627,12 @@
         {
           "hanzi": "我有六元。给你。",
           "fr": "J'ai six yuans. Tiens.",
-          "en": "I have six yuan. Here you are."
+          "en": "I have six yuan. Here you go."
         },
         {
           "hanzi": "好。这是你的。",
           "fr": "Bien. Voici le tien.",
-          "en": "Okay. This is yours."
+          "en": "Here you are."
         },
         {
           "hanzi": "谢谢！那些书是他们的吗？",
@@ -1695,39 +1645,44 @@
           "en": "Yes. Those are theirs."
         },
         {
-          "hanzi": "好。这本书是我的第十本书。",
-          "fr": "Bien. Ce livre est mon dixième livre.",
-          "en": "Good. This book is my tenth book."
+          "hanzi": "这些呢？",
+          "fr": "Et ceux-ci ?",
+          "en": "What about these?"
         },
         {
-          "hanzi": "你家有多少本书？",
-          "fr": "Tu as combien de livres chez toi ?",
-          "en": "How many books do you have at home?"
+          "hanzi": "这些也是他们的。",
+          "fr": "Ceux-ci aussi sont à eux.",
+          "en": "These are theirs too."
         },
         {
-          "hanzi": "我家有一千本书。",
-          "fr": "J'ai mille livres chez moi.",
-          "en": "I have a thousand books at home."
+          "hanzi": "我家有一千本书。这本书是我家的第一千零一本。",
+          "fr": "J'ai mille livres chez moi. Celui-ci est le mille et unième de la famille.",
+          "en": "I have a thousand books at home. This one is the thousand-and-first in our family."
         },
         {
-          "hanzi": "真多！",
-          "fr": "C'est beaucoup !",
-          "en": "That's a lot!"
+          "hanzi": "真多！你想再买一些吗？",
+          "fr": "C'est beaucoup ! Tu veux en racheter ?",
+          "en": "That's a lot! Do you want to buy some more?"
         },
         {
-          "hanzi": "我想再买一些。",
-          "fr": "Je veux en acheter encore.",
-          "en": "I want to buy some more."
+          "hanzi": "想。我想再买一些。",
+          "fr": "Oui. Je veux en acheter d'autres.",
+          "en": "Yes. I want to buy some more."
         },
         {
           "hanzi": "好。下星期再来买吧。",
           "fr": "Bien. Reviens en acheter la semaine prochaine.",
-          "en": "Okay. Come back next week to buy more."
+          "en": "Okay. Come back next week to buy some more."
         },
         {
           "hanzi": "好。谢谢你！再见！",
           "fr": "D'accord. Merci ! Au revoir !",
           "en": "Okay. Thank you! Goodbye!"
+        },
+        {
+          "hanzi": "再见！",
+          "fr": "Au revoir !",
+          "en": "Goodbye!"
         }
       ]
     },
@@ -1747,24 +1702,24 @@
       ],
       "lines": [
         {
-          "hanzi": "先生，您好。",
-          "fr": "Monsieur, bonjour.",
-          "en": "Hello, sir."
+          "hanzi": "先生，你好！",
+          "fr": "Bonjour, monsieur !",
+          "en": "Hello, sir!"
         },
         {
-          "hanzi": "你好，女士。",
-          "fr": "Bonjour, madame.",
-          "en": "Hello, madam."
+          "hanzi": "你好，女士！",
+          "fr": "Bonjour, madame !",
+          "en": "Hello, madam!"
         },
         {
-          "hanzi": "今天六月一日，天气很好。",
-          "fr": "Aujourd'hui, c'est le premier juin, il fait très beau.",
-          "en": "Today is June 1st; the weather is very nice."
+          "hanzi": "今天天气很好。",
+          "fr": "Il fait très beau aujourd'hui.",
+          "en": "The weather is very nice today."
         },
         {
-          "hanzi": "是。今天很热，孩子很高兴。",
-          "fr": "Oui. Il fait très chaud aujourd'hui, et les enfants sont très contents.",
-          "en": "Yes. It's very hot today, and the children are very happy."
+          "hanzi": "是。今天很热。孩子很高兴。",
+          "fr": "Oui. Il fait très chaud aujourd'hui. Les enfants sont très contents.",
+          "en": "Yes. It's very hot today. The children are very happy."
         },
         {
           "hanzi": "这是你的儿子和女儿吗？",
@@ -1774,7 +1729,7 @@
         {
           "hanzi": "是。这是我儿子，这是我女儿。",
           "fr": "Oui. Voici mon fils, voici ma fille.",
-          "en": "Yes. This is my son, and this is my daughter."
+          "en": "Yes. This is my son, this is my daughter."
         },
         {
           "hanzi": "那边那个男的是谁？",
@@ -1782,24 +1737,34 @@
           "en": "Who is that man over there?"
         },
         {
-          "hanzi": "他是我朋友。他是外国人。",
-          "fr": "C'est mon ami. Il est étranger.",
-          "en": "He's my friend. He's a foreigner."
+          "hanzi": "他是我朋友。",
+          "fr": "C'est mon ami.",
+          "en": "He's my friend."
         },
         {
           "hanzi": "那个女的是谁？",
           "fr": "Et cette femme, qui est-ce ?",
-          "en": "Who is that woman?"
+          "en": "And who is that woman?"
         },
         {
-          "hanzi": "她是我女朋友。你看那边，它在那儿。",
-          "fr": "C'est ma copine. Regarde là-bas, il est juste là.",
-          "en": "She's my girlfriend. Look over there, it's right there."
+          "hanzi": "她是我女朋友。",
+          "fr": "C'est ma copine.",
+          "en": "She's my girlfriend."
         },
         {
-          "hanzi": "它是什么？",
-          "fr": "Qu'est-ce que c'est ?",
-          "en": "What is it?"
+          "hanzi": "她是哪国人？",
+          "fr": "De quel pays est-elle ?",
+          "en": "Which country is she from?"
+        },
+        {
+          "hanzi": "她是外国人。",
+          "fr": "Elle est étrangère.",
+          "en": "She's a foreigner."
+        },
+        {
+          "hanzi": "你看，它是什么？",
+          "fr": "Regarde, qu'est-ce que c'est ?",
+          "en": "Look, what is it?"
         },
         {
           "hanzi": "它是猫。",
@@ -1809,12 +1774,12 @@
         {
           "hanzi": "它们是她的猫吗？",
           "fr": "Ce sont ses chats ?",
-          "en": "Are they her cats?"
+          "en": "Are those her cats?"
         },
         {
-          "hanzi": "是。它们是她的猫。她也是中国人。",
-          "fr": "Oui. Ce sont ses chats. Elle est aussi chinoise.",
-          "en": "Yes. They're her cats. She's Chinese too."
+          "hanzi": "是。它们是她的猫。",
+          "fr": "Oui. Ce sont ses chats.",
+          "en": "Yes. Those are her cats."
         },
         {
           "hanzi": "你是哪国人？",
@@ -1829,32 +1794,22 @@
         {
           "hanzi": "你家哪些人会说汉语？",
           "fr": "Quelles personnes dans ta famille savent parler chinois ?",
-          "en": "Which people in your family speak Chinese?"
+          "en": "Which people in your family can speak Chinese?"
         },
         {
-          "hanzi": "我爸爸、妈妈和女儿会说。我儿子还小，不会说。",
+          "hanzi": "我爸爸、我妈妈和我女儿会说。我儿子还小，不会说。",
           "fr": "Mon père, ma mère et ma fille savent. Mon fils est encore petit, il ne sait pas.",
           "en": "My father, my mother and my daughter can. My son is still little, he can't."
         },
         {
-          "hanzi": "她们住在哪儿？",
-          "fr": "Où habitent-elles ?",
-          "en": "Where do they live?"
+          "hanzi": "她们在哪儿？",
+          "fr": "Où sont-elles ?",
+          "en": "Where are they?"
         },
         {
-          "hanzi": "她们和我住在学校那边。",
-          "fr": "Elles habitent avec moi de l'autre côté de l'école.",
-          "en": "They live with me over by the school."
-        },
-        {
-          "hanzi": "你们那儿下雪吗？",
-          "fr": "Il neige chez toi ?",
-          "en": "Does it snow where you live?"
-        },
-        {
-          "hanzi": "我们那儿下雪，也下雨。",
-          "fr": "Chez moi, il neige, et il pleut aussi.",
-          "en": "Where I live, it snows, and it rains too."
+          "hanzi": "她们在家。",
+          "fr": "Elles sont à la maison.",
+          "en": "They're at home."
         },
         {
           "hanzi": "中午你做饭吗？",
@@ -1869,17 +1824,17 @@
         {
           "hanzi": "你的孩子喜欢吃饺子吗？",
           "fr": "Tes enfants aiment les raviolis ?",
-          "en": "Do your children like eating dumplings?"
+          "en": "Do your children like dumplings?"
         },
         {
-          "hanzi": "喜欢。他们都说这些饺子很好吃。",
+          "hanzi": "喜欢。他们都说很好吃。",
           "fr": "Oui. Ils disent tous que ces raviolis sont très bons.",
-          "en": "Yes. They all say these dumplings are very good."
+          "en": "Yes. They all say these dumplings are delicious."
         },
         {
           "hanzi": "好。我也想吃饺子。",
           "fr": "Bien. Moi aussi, j'ai envie de manger des raviolis.",
-          "en": "Great. I'd like to eat dumplings too."
+          "en": "Good. I'd like to eat dumplings too."
         },
         {
           "hanzi": "好。你中午来我家吧。",
@@ -1890,6 +1845,11 @@
           "hanzi": "好。谢谢你！中午见！",
           "fr": "D'accord. Merci ! À midi !",
           "en": "Okay. Thank you! See you at noon!"
+        },
+        {
+          "hanzi": "中午见！",
+          "fr": "À midi !",
+          "en": "See you at noon!"
         }
       ]
     },
@@ -1909,29 +1869,29 @@
       ],
       "lines": [
         {
-          "hanzi": "你知道时间吗？",
+          "hanzi": "你知道现在几点吗？",
           "fr": "Tu as l'heure ?",
-          "en": "Do you know the time?"
+          "en": "Do you know what time it is?"
         },
         {
-          "hanzi": "知道。现在八点。",
-          "fr": "Oui. Il est huit heures.",
-          "en": "Yes. It's eight o'clock."
+          "hanzi": "知道。现在八点十分。",
+          "fr": "Oui. Il est huit heures dix.",
+          "en": "Yes. It's ten past eight."
         },
         {
-          "hanzi": "你星期日有时间吗？",
+          "hanzi": "星期日你有时间吗？",
           "fr": "Tu as du temps dimanche ?",
           "en": "Do you have time on Sunday?"
         },
         {
           "hanzi": "有。星期日我休息。",
-          "fr": "Oui. Je me repose dimanche.",
+          "fr": "Oui. Je me repose le dimanche.",
           "en": "Yes. I rest on Sunday."
         },
         {
           "hanzi": "星期日我们去书店，好吗？",
           "fr": "On va à la librairie dimanche, d'accord ?",
-          "en": "Shall we go to the bookstore on Sunday?"
+          "en": "Let's go to the bookshop on Sunday, okay?"
         },
         {
           "hanzi": "好。我们几点去？",
@@ -1944,14 +1904,14 @@
           "en": "Nine in the morning."
         },
         {
-          "hanzi": "好。我星期日很早起床。",
+          "hanzi": "好。星期日我很早起床。",
           "fr": "D'accord. Dimanche, je me lève très tôt.",
-          "en": "Okay. On Sunday I'll get up very early."
+          "en": "Okay. On Sunday, I'll get up very early."
         },
         {
           "hanzi": "你明天几点起床？",
-          "fr": "À quelle heure te lèves-tu demain ?",
-          "en": "What time do you get up tomorrow?"
+          "fr": "À quelle heure tu te lèves demain ?",
+          "en": "What time will you get up tomorrow?"
         },
         {
           "hanzi": "明天七点。昨天我八点起床。",
@@ -1964,9 +1924,9 @@
           "en": "Where did you go yesterday?"
         },
         {
-          "hanzi": "我去书店看书了。",
-          "fr": "Je suis allé à la librairie pour lire.",
-          "en": "I went to the bookstore to read."
+          "hanzi": "我去书店了。",
+          "fr": "Je suis allé à la librairie.",
+          "en": "I went to the bookshop."
         },
         {
           "hanzi": "你买书了吗？",
@@ -1976,7 +1936,7 @@
         {
           "hanzi": "没有买。星期日去买。",
           "fr": "Non. J'irai en acheter dimanche.",
-          "en": "No. I'll go buy some on Sunday."
+          "en": "I didn't. I'll buy some on Sunday."
         },
         {
           "hanzi": "好。星期日见！",
@@ -1984,9 +1944,9 @@
           "en": "Great. See you Sunday!"
         },
         {
-          "hanzi": "好。星期日见！",
-          "fr": "D'accord. À dimanche !",
-          "en": "Okay. See you Sunday!"
+          "hanzi": "星期日见！",
+          "fr": "À dimanche !",
+          "en": "See you Sunday!"
         }
       ]
     },
@@ -2005,14 +1965,14 @@
       ],
       "lines": [
         {
-          "hanzi": "你好！我买了些苹果。",
-          "fr": "Bonjour ! J'ai acheté quelques pommes.",
-          "en": "Hello! I bought some apples."
+          "hanzi": "你好！",
+          "fr": "Bonjour !",
+          "en": "Hello!"
         },
         {
-          "hanzi": "谢谢！请坐。",
-          "fr": "Merci ! Assieds-toi, je t'en prie.",
-          "en": "Thank you! Please sit down."
+          "hanzi": "你好！请坐。",
+          "fr": "Bonjour ! Assieds-toi, je t'en prie.",
+          "en": "Hello! Please sit down."
         },
         {
           "hanzi": "你家真漂亮！",
@@ -2022,7 +1982,7 @@
         {
           "hanzi": "谢谢！我女儿也在家。",
           "fr": "Merci ! Ma fille est là aussi.",
-          "en": "Thank you! My daughter is at home too."
+          "en": "Thanks! My daughter is home too."
         },
         {
           "hanzi": "你女儿几岁？",
@@ -2032,7 +1992,7 @@
         {
           "hanzi": "她六岁。你吃苹果吗？",
           "fr": "Elle a six ans. Tu veux une pomme ?",
-          "en": "She is six. Do you want an apple?"
+          "en": "She's six. Would you like an apple?"
         },
         {
           "hanzi": "吃。请给我一个苹果。",
@@ -2052,12 +2012,12 @@
         {
           "hanzi": "能。你打电话吧。",
           "fr": "Oui. Appelle-le.",
-          "en": "Yes. Go ahead."
+          "en": "Yes. Go ahead and call him."
         },
         {
-          "hanzi": "喂，你好！我现在在朋友家。你也来吗？",
-          "fr": "Allô, bonjour ! Je suis chez un ami en ce moment. Tu viens aussi ?",
-          "en": "Hello! I'm at a friend's home right now. Are you coming too?"
+          "hanzi": "喂，你好！我现在在朋友家。你下午来吗？",
+          "fr": "Allô, bonjour ! Je suis chez un ami en ce moment. Tu viens cet après-midi ?",
+          "en": "Hello! I'm at a friend's place right now. Are you coming this afternoon?"
         },
         {
           "hanzi": "你的朋友来吗？",
@@ -2065,24 +2025,24 @@
           "en": "Is your friend coming?"
         },
         {
-          "hanzi": "他说下午来我家。",
-          "fr": "Il dit qu'il vient chez moi cet après-midi.",
-          "en": "He says he's coming to my home this afternoon."
+          "hanzi": "他说下午来。你下午上班吗？",
+          "fr": "Il dit qu'il vient cet après-midi. Tu travailles cet après-midi ?",
+          "en": "He says he's coming this afternoon. Are you working this afternoon?"
         },
         {
-          "hanzi": "好。我在书店上班，下午我开车上班。",
-          "fr": "Bien. Je travaille dans une librairie, et cet après-midi je vais au travail en voiture.",
-          "en": "Good. I work at a bookstore, and this afternoon I'll drive to work."
+          "hanzi": "是。我在书店上班，下午我开车上班。",
+          "fr": "Oui. Je travaille dans une librairie ; cet après-midi, je vais travailler en voiture.",
+          "en": "Yes. I work at a bookshop; this afternoon I'm driving to work."
         },
         {
-          "hanzi": "好。你工作忙吗？",
-          "fr": "D'accord. Tu es très occupé au travail ?",
-          "en": "Okay. Are you very busy at work?"
+          "hanzi": "你工作忙吗？",
+          "fr": "Ton travail est-il prenant ?",
+          "en": "Is your work busy?"
         },
         {
           "hanzi": "忙。现在十二点半。你吃午饭吗？",
-          "fr": "Oui, très. Il est douze heures et demie. Tu déjeunes ?",
-          "en": "Yes, very. It's half past twelve. Are you having lunch?"
+          "fr": "Très. Il est douze heures et demie. Tu déjeunes ?",
+          "en": "Very. It's half past twelve. Are you having lunch?"
         },
         {
           "hanzi": "吃。谢谢！",
@@ -2092,12 +2052,12 @@
         {
           "hanzi": "我做饭。你想吃什么？",
           "fr": "Je cuisine. Qu'est-ce que tu veux manger ?",
-          "en": "I'll cook. What do you want to eat?"
+          "en": "I'm cooking. What do you want to eat?"
         },
         {
           "hanzi": "我想吃些菜。",
           "fr": "J'ai envie de manger des légumes.",
-          "en": "I'd like to eat some vegetables."
+          "en": "I'd like some vegetables."
         },
         {
           "hanzi": "好。你吃米饭吗？",
@@ -2115,9 +2075,9 @@
           "en": "Okay. The meal is ready."
         },
         {
-          "hanzi": "谢谢！很好吃。我家有事，现在回去。",
-          "fr": "Merci ! C'est très bon. J'ai quelque chose à faire chez moi, je rentre maintenant.",
-          "en": "Thank you! It's delicious. I have something to do at home, I'm going back now."
+          "hanzi": "谢谢！很好吃。我要回家了。再见！",
+          "fr": "Merci ! C'est très bon. Je vais rentrer à la maison. Au revoir !",
+          "en": "Thank you! It's delicious. I'm going home now. Goodbye!"
         },
         {
           "hanzi": "好。再见！",
@@ -2161,49 +2121,64 @@
           "en": "At half past two in the afternoon."
         },
         {
-          "hanzi": "好。你的电话是几号？",
-          "fr": "Bien. Quel est ton numéro de téléphone ?",
+          "hanzi": "好。你的电话是多少？",
+          "fr": "D'accord. Quel est ton numéro de téléphone ?",
           "en": "Okay. What's your phone number?"
         },
         {
-          "hanzi": "八一二。我住在学校那边。",
-          "fr": "8-1-2. J'habite de l'autre côté de l'école.",
-          "en": "8-1-2. I live over by the school."
+          "hanzi": "我的电话是六三零八。",
+          "fr": "Mon numéro est le six-trois-zéro-huit.",
+          "en": "My number is six-three-zero-eight."
+        },
+        {
+          "hanzi": "好。我住在学校那边。",
+          "fr": "Bien. J'habite de l'autre côté de l'école.",
+          "en": "Okay. I live over by the school."
         },
         {
           "hanzi": "你住在那里？",
           "fr": "Tu habites là-bas ?",
-          "en": "Do you live over there?"
+          "en": "You live over there?"
         },
         {
           "hanzi": "是。我住那里。",
           "fr": "Oui. J'habite là-bas.",
-          "en": "Yes. I live over there."
+          "en": "Yes. I live there."
         },
         {
-          "hanzi": "好。明天我们在学校学习吧。",
-          "fr": "Bien. Demain, on étudie à l'école.",
-          "en": "Okay. Let's study at school tomorrow."
-        },
-        {
-          "hanzi": "好。明年你还来吗？",
-          "fr": "D'accord. Tu reviendras l'année prochaine ?",
-          "en": "Okay. Will you come again next year?"
-        },
-        {
-          "hanzi": "来。我明年还来。",
-          "fr": "Oui. Je reviendrai l'année prochaine.",
-          "en": "Yes. I'll come again next year."
+          "hanzi": "你学中文几年了？",
+          "fr": "Depuis combien d'années tu étudies le chinois ?",
+          "en": "How many years have you studied Chinese?"
         },
         {
           "hanzi": "我学了半年中文。",
           "fr": "J'ai étudié le chinois pendant six mois.",
-          "en": "I studied Chinese for half a year."
+          "en": "I studied Chinese for six months."
         },
         {
-          "hanzi": "我学了一年中文。今天学生少，明天呢？",
-          "fr": "J'ai étudié le chinois pendant un an. Il y a peu d'étudiants aujourd'hui ; et demain ?",
-          "en": "I studied Chinese for a year. There are few students today; what about tomorrow?"
+          "hanzi": "我学了一年中文。",
+          "fr": "J'ai étudié le chinois pendant un an.",
+          "en": "I studied Chinese for a year."
+        },
+        {
+          "hanzi": "明年你还来吗？",
+          "fr": "Tu reviendras l'année prochaine ?",
+          "en": "Will you come back next year?"
+        },
+        {
+          "hanzi": "来。我明年还来。",
+          "fr": "Oui. Je reviendrai l'année prochaine.",
+          "en": "Yes. I'll come back next year."
+        },
+        {
+          "hanzi": "好。明天我们在学校学习吧。",
+          "fr": "Bien. Demain, on étudie à l'école.",
+          "en": "Okay. Tomorrow we'll study at school."
+        },
+        {
+          "hanzi": "好。今天学生少，明天呢？",
+          "fr": "D'accord. Il y a peu d'élèves aujourd'hui ; et demain ?",
+          "en": "Okay. There are few students today; what about tomorrow?"
         },
         {
           "hanzi": "明天学生多。",
@@ -2212,7 +2187,7 @@
         },
         {
           "hanzi": "好。明天见！",
-          "fr": "Bien. À demain !",
+          "fr": "D'accord. À demain !",
           "en": "Okay. See you tomorrow!"
         },
         {
