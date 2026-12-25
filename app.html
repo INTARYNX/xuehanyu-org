@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>xuehanyu.org — Apprendre le chinois, un caractère à la fois</title>
+<title>Dictionnaire chinois HSK 1 à 6 : tracé, pinyin, traduction | xuehanyu</title>
 <meta name="description" content="Apprenez le chinois mandarin avec le vocabulaire HSK 1 à 6 : tracé des caractères, pinyin, traductions français et anglais, radicaux et classificateurs.">
 <meta name="keywords" content="apprendre chinois, HSK, caractères chinois, pinyin, mandarin, vocabulaire chinois, tracé hanzi">
 <meta name="author" content="xuehanyu.org">
@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://www.xuehanyu.org/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.xuehanyu.org/">
-<meta property="og:title" content="xuehanyu.org — Apprendre le chinois, un caractère à la fois">
+<meta property="og:title" content="Dictionnaire chinois HSK 1 à 6 : tracé, pinyin, traduction | xuehanyu">
 <meta property="og:description" content="Vocabulaire HSK 1-6 avec tracé des caractères, pinyin, traductions français/anglais, radicaux et classificateurs.">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="xuehanyu.org — Apprendre le chinois">
+<meta name="twitter:title" content="Dictionnaire chinois HSK 1 à 6 | xuehanyu">
 <meta name="twitter:description" content="Vocabulaire HSK 1-6 avec tracé des caractères, pinyin, traductions français/anglais.">
 <meta name="twitter:image" content="https://www.xuehanyu.org/xuehanyu.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -30,9 +30,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="xuehanyu">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="fonts/manrope.css?v=20261107w">
-<link rel="stylesheet" href="style.css?v=20261107w">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261225b">
+<link rel="stylesheet" href="fonts/manrope.css?v=20261225b">
+<link rel="stylesheet" href="style.css?v=20261225b">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
 
 <div class="app">
   <header class="topbar">
-    <a class="brand" href="index.html" aria-label="xuehanyu.org"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
+    <a class="brand" href="index.html"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
     <div class="header-right">
       <div class="lang-switch" role="group" aria-label="Language">
         <button data-lang="fr" class="active">FR</button>
@@ -64,7 +64,7 @@
       <div class="search">
         <div class="search-field">
           <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-          <input type="search" id="search" placeholder="Rechercher…" aria-label="Rechercher" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <input type="search" id="search" placeholder="Sens, pinyin ou caractère…" aria-label="Rechercher" data-en-label="Search" autocomplete="off" autocapitalize="off" spellcheck="false">
         </div>
         <div class="filters" id="filters">
           <button class="filter-chip active" data-filter="all">tout</button>
@@ -79,42 +79,52 @@
 
     <section class="detail" id="detail">
       <div class="detail-empty" id="detailEmpty">
-        <span data-i18n="empty">Sélectionnez un caractère pour voir son tracé</span>
+        <span data-i18n="empty">Choisis un mot pour voir son tracé</span>
       </div>
     </section>
   </main>
 
   <!-- POPUP (mobile) -->
   <div class="popup-overlay" id="popupOverlay">
-    <div class="popup" id="popup" role="dialog" aria-modal="true">
+    <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
       <div class="popup-header">
-        <span class="popup-title" id="popupTitle"></span>
-        <button class="btn icon" id="popupClose" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+        <span class="popup-title" id="popupTitle" lang="zh-Hans"></span>
+        <button class="btn icon" id="popupClose" aria-label="Fermer" data-en-label="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div class="popup-body" id="popupBody"></div>
     </div>
   </div>
 
   <footer>
-    <nav aria-label="Vocabulaire par niveau">
-      Listes : <a href="vocabulaire-hsk-1.html">HSK 1</a> · <a href="vocabulaire-hsk-2.html">HSK 2</a> ·
+    <span class="promise" data-en="Completely free · no ads · no tracking">Entièrement gratuit · sans publicité · sans traçage</span>
+    <nav aria-label="Vocabulaire par niveau" data-en-label="Vocabulary by level">
+      <span data-en="Lists:">Listes :</span> <a href="vocabulaire-hsk-1.html">HSK 1</a> · <a href="vocabulaire-hsk-2.html">HSK 2</a> ·
       <a href="vocabulaire-hsk-3.html">HSK 3</a> · <a href="vocabulaire-hsk-4.html">HSK 4</a> ·
       <a href="vocabulaire-hsk-5.html">HSK 5</a> · <a href="vocabulaire-hsk-6.html">HSK 6</a>
     </nav>
-    propulsé par <a href="https://hanziwriter.org" target="_blank" rel="noopener">Hanzi Writer</a> (MIT) ·
+    <span data-en="powered by">propulsé par</span> <a href="https://hanziwriter.org" target="_blank" rel="noopener">Hanzi Writer</a> (MIT) ·
     <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" target="_blank" rel="noopener">CC-CEDICT</a>
     (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>) ·
-    données <a href="https://github.com/drkameleon/complete-hsk-vocabulary" target="_blank" rel="noopener">complete-hsk-vocabulary</a> (MIT) ·
-    dictionnaire <a href="https://chine.in/mandarin/open/CFDICT/" target="_blank" rel="noopener">CFDICT</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>) ·
-    tracés <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a> (GPL)
+    <span data-en="data">données</span> <a href="https://github.com/drkameleon/complete-hsk-vocabulary" target="_blank" rel="noopener">complete-hsk-vocabulary</a> (MIT) ·
+    <span data-en="dictionary">dictionnaire</span> <a href="https://chine.in/mandarin/open/CFDICT/" target="_blank" rel="noopener">CFDICT</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>) ·
+    <span data-en="strokes">tracés</span> <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a> (GPL)
   </footer>
 </div>
 
-<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js" integrity="sha384-p2WzfM2NW1JYnm3bFTXjUZyzgPx3NMnP4qIJN5M+PqItIAWRvwKyM7f/ZdFLFUad" crossorigin="anonymous"></script>
-<script src="speech.js?v=20261110a"></script>
-<script src="tone-dsp.js?v=20261107w"></script>
-<script src="word-detail.js?v=20261107w"></script>
-<script src="app.js?v=20261107w"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261107w'));</script>
+<script src="vendor/hanzi-writer.min.js?v=20261225b"></script>
+<script src="speech.js?v=20261225b"></script>
+<script src="tone-dsp.js?v=20261225b"></script>
+<script src="lang.js?v=20261225b"></script>
+<script src="lessons-pinyin.js?v=20261225b"></script>
+<script src="examples.js?v=20261225b"></script>
+<script src="dict-search.js?v=20261225b"></script>
+<script src="word-fixes.js?v=20261225b"></script>
+<script src="word-readings.js?v=20261225b"></script>
+<script src="fr-typos.js?v=20261225b"></script>
+<script src="scenes-kit.js?v=20261225b"></script>
+<script src="scenes.js?v=20261225b"></script>
+<script src="word-detail.js?v=20261225b"></script>
+<script src="app.js?v=20261225b"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261225b'));</script>
 </body>
 </html>

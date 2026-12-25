@@ -1,5 +1,5 @@
 /**
- * tests/grammar.test.mjs — Points de grammaire des leçons HSK 1
+ * tests/grammar.test.mjs — Points de grammaire des leçons HSK 1 et HSK 2
  * ------------------------------------------------------------------------
  * Chaque point cite une phrase du dialogue : on vérifie qu'elle existe vraiment, que la partie
  * mise en évidence s'y trouve, et que le repère (rx) qui sert à l'étiquette « Nouveau » /
@@ -15,8 +15,9 @@ import path from 'node:path';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = f => JSON.parse(readFileSync(path.join(ROOT, 'lessons', f), 'utf8').replace(/^﻿/, ''));
-const lessons = read('hsk1.json').lessons;
-const { points } = read('hsk1-grammar.json');
+// dans l'ordre d'apprentissage : tout le HSK 1, puis le HSK 2
+const lessons = [...read('hsk1.json').lessons, ...read('hsk2.json').lessons];
+const points = [...read('hsk1-grammar.json').points, ...read('hsk2-grammar.json').points];
 const byId = new Map(lessons.map((l, i) => [l.id, { l, i }]));
 
 test('every lesson has between 2 and 7 grammar points', () => {
@@ -67,8 +68,8 @@ test('“Nouveau” is honest: a point tagged new never appears in an earlier le
     seen ? reused++ : fresh++;
   }
   // most points are genuinely new where they are taught; the few reuses are different senses of a known word
-  assert.ok(fresh >= 70, `only ${fresh} points are new in their lesson`);
-  assert.ok(reused <= 12, `${reused} points are reuses`);
+  assert.ok(fresh >= 110, `only ${fresh} points are new in their lesson`);
+  assert.ok(reused <= 25, `${reused} points are reuses`);
 });
 
 test('the first lesson introduces the basics: 是, 很, 吗, 也', () => {

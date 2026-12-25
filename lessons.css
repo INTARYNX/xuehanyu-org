@@ -31,10 +31,10 @@
 
 .path-head { display: flex; flex-direction: column; gap: 0.6rem; }
 .path-title { display: flex; align-items: center; gap: 0.6rem; font-size: 1rem; }
-.lesson-level {
-  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em;
-  color: #fff; background: var(--accent); padding: 0.2rem 0.55rem; border-radius: var(--r-pill);
-}
+.path-title { justify-content: space-between; flex-wrap: wrap; }
+.lesson-levels button { padding: 0 0.8rem; }
+.lesson-levels button.active { color: var(--accent); }
+.vocab-item.own { border-color: var(--accent); }
 .mastery { display: flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; color: var(--ink-soft); }
 .mastery-bar { flex: 1; height: 8px; background: var(--surface-3); border-radius: 8px; overflow: hidden; }
 .mastery-bar i { display: block; height: 100%; width: 0; background: var(--good); border-radius: 8px; transition: width 0.4s ease; }
@@ -119,9 +119,10 @@
   gap: 1.25rem;
   min-width: 0;
 }
-.lesson-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.lesson-head { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .lesson-title { margin: 0; font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 .lesson-sub { margin: 0.25rem 0 0; font-size: 0.88rem; color: var(--ink-soft); }
+.lesson-scene { flex: 1 0 100%; margin: 0; font-size: 1rem; line-height: 1.5; }
 
 .lesson-tools { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .tool-btn {
@@ -143,11 +144,11 @@
 .exchange { display: flex; align-items: flex-end; gap: 0.6rem; max-width: 92%; }
 .exchange.b { align-self: flex-end; flex-direction: row-reverse; }
 .exchange-who {
-  flex: none; width: 32px; height: 32px; border-radius: 50%;
-  display: grid; place-items: center; font-size: 0.78rem; font-weight: 800;
-  background: var(--ink); color: var(--surface);
+  flex: none; width: 44px; height: 44px; border-radius: 50%; overflow: hidden;
+  background: #cfe6f7; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--line-strong);
 }
-.exchange.b .exchange-who { background: var(--accent); }
+.exchange-who svg { display: block; width: 100%; height: 100%; }
+.exchange.b .exchange-who { background: #ffe0c2; }
 .exchange-bubble {
   position: relative;
   display: flex; align-items: flex-start; gap: 0.6rem;
@@ -178,7 +179,11 @@
   border-radius: 50%; border: 1px solid var(--line-strong); background: var(--surface); cursor: pointer; color: var(--accent);
 }
 .exchange .speak-btn:hover { background: var(--accent); color: #fff; }
-@media (max-width: 560px) { .exchange { max-width: 100%; } .exchange-who { display: none; } }
+@media (max-width: 560px) { .exchange { max-width: 100%; } .exchange { position: relative; }
+  .lesson-dialogue { gap: 1.35rem; }
+  .exchange-who { position: absolute; z-index: 1; top: -15px; left: -7px; width: 30px; height: 30px; }
+  .exchange.b .exchange-who { left: auto; right: -7px; }
+}
 
 .word-pop {
   position: fixed; z-index: 200; max-width: 260px;
@@ -190,7 +195,7 @@
 
 /* ----------------------------------------------------------------- VOCAB */
 .lesson-vocab { border-top: 1px solid var(--line); padding-top: 1.1rem; }
-.lesson-vocab-title { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.7rem; }
+.lesson-vocab-title { margin-top: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.7rem; }
 .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.5rem; }
 .vocab-item {
   display: grid; grid-template-columns: auto 1fr; grid-template-areas: "c p" "c m";
@@ -199,7 +204,7 @@
 }
 .vocab-char { grid-area: c; font-family: var(--hanzi); font-size: 1.45rem; line-height: 1; }
 .vocab-pinyin { grid-area: p; font-size: 0.82rem; font-weight: 650; color: var(--accent); }
-.vocab-fr { grid-area: m; font-size: 0.78rem; color: var(--ink-soft); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vocab-fr { grid-area: m; font-size: 0.78rem; color: var(--ink-soft); line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
 
 /* ------------------------------------------------------------ ACTION DOCK */
 .lesson-dock {
@@ -219,7 +224,20 @@
 @media (max-width: 800px) {
   .lesson-dock { bottom: calc(var(--tabbar-h) + 0.6rem); }
   .lesson-dock .btn { flex: 1 1 0; white-space: nowrap; padding: 0 0.6rem; font-size: 0.9rem; }
+  /* une seule rangée : « revu » se réduit à sa coche, le libellé reste lu par les lecteurs d'écran */
+  .lesson-dock { flex-wrap: nowrap; gap: 0.5rem; }
   .lesson-dock #btnPlay { flex: 0 0 auto; }
+  .lesson-dock #btnReview, .lesson-dock:has(#btnNext:not([hidden])) #btnPlay { flex: 0 0 48px; padding: 0; }
+  .lesson-dock #btnReview span, .lesson-dock:has(#btnNext:not([hidden])) #btnPlay span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .lesson-tools { flex-wrap: nowrap; }
+  .tool-btn { padding: 0 0.7rem 0 0.5rem; gap: 0.4rem; font-size: 0.8rem; }
+  @media (max-width: 430px) {
+    .lesson-tools { flex-wrap: wrap; gap: 0.35rem; }
+    .tool-btn { padding: 0 0.5rem 0 0.35rem; gap: 0.3rem; font-size: 0.75rem; }
+    .lesson-dock #btnPractice i, .lesson-dock #btnNext i { display: none; }
+    .lesson-dock .btn { padding: 0 0.4rem; font-size: 0.85rem; gap: 0.35rem; min-width: 0; }
+    .lesson-dock #btnReview, .lesson-dock:has(#btnNext:not([hidden])) #btnPlay { flex-basis: 42px; }
+  }
 }
 
 .loading { text-align: center; color: var(--ink-soft); padding: 2rem 0; }
@@ -227,7 +245,7 @@
 /* ------------------------------------------------------------- GRAMMAIRE */
 .lesson-grammar { border-top: 1px solid var(--line); padding-top: 1.1rem; }
 .lesson-grammar[hidden] { display: none; }
-.lesson-grammar-title { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.7rem; display: flex; align-items: center; gap: 0.5rem; }
+.lesson-grammar-title { margin-top: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.7rem; display: flex; align-items: center; gap: 0.5rem; }
 .lesson-grammar-title .count { background: var(--accent-soft); color: var(--accent); border-radius: var(--r-pill); padding: 0.05rem 0.5rem; font-size: 0.75rem; }
 .grammar-list { display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
 .gp { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 0.9rem 1rem; display: flex; flex-direction: column; gap: 0.4rem; box-shadow: var(--lift); }
@@ -257,3 +275,106 @@ button.vocab-item:focus-visible { outline-offset: 0; }
   .word-sheet { inset: auto; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(520px, 92vw); height: auto; max-height: 92dvh; border-radius: var(--r-lg); box-shadow: 0 24px 64px -16px rgba(30, 20, 10, 0.5); }
   .word-sheet .popup-header { border-radius: var(--r-lg) var(--r-lg) 0 0; }
 }
+
+/* ------------------------------------------------ exercices d’une leçon (practice.js) */
+.practice {
+  position: fixed; inset: 0; z-index: 10001; display: flex; flex-direction: column; overflow-y: auto;
+  background: var(--paper-mid); overscroll-behavior: contain;
+}
+body.practising { overflow: hidden; }
+.pr-top { display: flex; align-items: center; gap: 1rem; width: min(100%, 680px); margin: 0 auto; padding: 0.75rem; }
+.pr-count { font-size: 0.82rem; font-weight: 700; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.pr-stage { flex: 1; width: min(100%, 680px); margin: 0 auto; padding: 0.5rem 0.75rem 1.5rem; }
+.pr-prompt { margin: 0.25rem 0 0.9rem; font-size: 1.2rem; outline: none; }
+.pr-card { padding: 1.25rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.pr-audio { display: flex; justify-content: center; gap: 0.6rem; }
+.pr-line { margin: 0; font-family: var(--hanzi); font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.6; text-align: center; }
+.pr-gap { display: inline-block; border-bottom: 3px solid var(--accent); margin: 0 0.15em; }
+.pr-gap.filled { color: var(--accent); font-weight: 700; }
+.pr-tr { margin: 0; text-align: center; color: var(--ink-soft); }
+.pr-tr.big { font-size: 1.15rem; color: var(--ink); font-weight: 600; }
+.pr-choices { display: grid; gap: 0.6rem; }
+.pr-choices.two { grid-template-columns: 1fr 1fr; }
+.pr-choice {
+  display: flex; align-items: center; gap: 0.75rem; min-height: 56px; padding: 0.6rem 0.9rem; text-align: left; font: inherit; color: var(--ink);
+  background: var(--surface); border: 2px solid var(--line-strong); border-bottom-width: 4px; border-radius: var(--r-md); cursor: pointer;
+}
+@media (hover: hover) { .pr-choice:hover:not(:disabled) { background: var(--surface-2); } }
+.pr-choice.right { background: var(--good-bg); border-color: var(--good); }
+.pr-choice.wrong { background: var(--bad-bg); border-color: var(--accent); }
+.pr-choice:disabled { cursor: default; color: var(--ink); }
+.pr-choice:disabled:not(.right):not(.wrong) { opacity: 0.55; }
+.pr-key { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border: 1px solid var(--line-strong); border-radius: 6px; font-size: 0.75rem; font-weight: 700; color: var(--ink-soft); }
+.pr-word { display: flex; flex-direction: column; }
+.pr-word .pr-py { white-space: nowrap; }
+.pr-hz { font-family: var(--hanzi); font-size: 1.45rem; line-height: 1.3; }
+.pr-py { font-size: 0.9rem; color: var(--accent); }
+.pr-answer { min-height: 118px; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0.5rem; padding: 0.6rem; border: 2px dashed var(--line-strong); border-radius: var(--r-md); }
+.pr-answer.right { border-style: solid; border-color: var(--good); background: var(--good-bg); }
+.pr-answer.wrong { border-style: solid; border-color: var(--accent); }
+.pr-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; min-height: 50px; }
+.pr-tile {
+  min-width: 48px; min-height: 48px; padding: 0.3rem 0.8rem; font-family: var(--hanzi); font-size: 1.4rem; line-height: 1.2; color: var(--ink);
+  background: var(--surface); border: 2px solid var(--line-strong); border-bottom-width: 4px; border-radius: var(--r-md); cursor: pointer;
+}
+.pr-tile.ghost { color: transparent; background: var(--surface-3); border-color: transparent; cursor: default; }
+.pr-dock { position: sticky; bottom: 0; padding: 0.9rem 0.75rem; background: var(--surface); border-top: 1px solid var(--line); }
+.pr-dock:empty { display: none; }
+.pr-dock > * { width: min(100%, 656px); margin: 0 auto; display: flex; justify-content: center; }
+.pr-dock.two { display: grid; grid-template-columns: minmax(0, 325px) minmax(0, 325px); justify-content: center; gap: 0.6rem; }
+.pr-dock.ok { background: var(--good-bg); }
+.pr-dock.ko { background: var(--bad-bg); }
+.pr-dock .pr-fb { flex-direction: column; gap: 0.15rem; margin-bottom: 0.75rem; justify-content: flex-start; }
+.pr-fb b { font-size: 1.05rem; }
+.pr-dock.ok b { color: var(--good); }
+.pr-dock.ko b { color: var(--accent); }
+.pr-missed { width: 100%; text-align: left; display: flex; flex-direction: column; gap: 0.4rem; }
+.pr-missed h3 { margin: 0.5rem 0 0.1rem; font-size: 0.85rem; font-weight: 700; color: var(--ink-soft); }
+.pr-missed-line { display: flex; gap: 0.75rem; align-items: center; width: 100%; padding: 0.6rem 0.8rem; text-align: left; border: 0; border-radius: var(--r-md); background: var(--bad-bg); color: var(--ink); font: inherit; cursor: pointer; }
+.pr-missed-line > i { color: var(--accent); }
+.pr-missed-line > span { display: flex; flex-direction: column; gap: 0.1rem; font-size: 0.9rem; }
+.pr-end { align-items: center; text-align: center; gap: 0.75rem; padding: 2.5rem 1.25rem; }
+.pr-cup { width: 88px; height: 88px; border-radius: 50%; display: grid; place-items: center; font-size: 2.2rem; color: #c8860d; background: var(--surface-3); }
+.pr-cup.low { color: var(--accent); }
+.pr-score { font-size: 2.6rem; font-weight: 800; color: var(--good); line-height: 1; }
+.pr-score.low { color: var(--accent); }
+.link-btn { align-self: center; background: none; border: 0; color: var(--ink-soft); font: inherit; font-size: 0.88rem; text-decoration: underline; min-height: 40px; cursor: pointer; }
+@media (max-height: 480px) {              /* téléphone couché : la correction ne recouvre pas toute la question */
+  .pr-dock { position: static; }
+  .pr-prompt { margin: 0 0 0.5rem; }
+}
+
+.lesson-note { margin: 0; font-size: 0.82rem; line-height: 1.45; color: var(--ink-soft); }
+.lesson-note[hidden] { display: none; }
+.vocab-item.name { cursor: default; background: transparent; border: 1px dashed var(--line-strong); }
+@media (pointer: coarse) { .chip { min-height: 40px; padding: 0 0.8rem; font-size: 0.95rem; } }
+
+/* l'image de la leçon */
+.lesson-head-text { flex: 1; min-width: 0; }
+.lesson-cover { flex: none; width: 92px; }
+.lesson-cover .word-picture { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0; }
+@media (max-width: 560px) { .lesson-cover { width: 76px; } .lesson-tools { width: 100%; } }
+
+/* exercice d'écoute : le son est la question, donc le plus gros bouton */
+.pr-audio.big { flex-direction: column; align-items: center; gap: 0.8rem; }
+.pr-big-play { width: 88px; height: 88px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; font-size: 2rem; cursor: pointer; box-shadow: 0 4px 0 var(--accent-press); }
+.pr-big-play:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--accent-press); }
+.pr-choice.right { animation: pr-right 0.42s cubic-bezier(0.2, 1.5, 0.4, 1); }
+@keyframes pr-right { 40% { transform: scale(1.03); } }
+
+/* pendant le chargement : la place est déjà prise, rien ne saute à l'arrivée du dialogue */
+.lesson-panel { min-height: 100dvh; }
+.lesson-dialogue:empty { min-height: 70dvh; }
+
+.lesson-vocab-head { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.7rem; }
+.lesson-vocab-head .lesson-vocab-title { margin: 0; }
+.lesson-vocab-head .btn { min-height: 42px; font-size: 0.9rem; text-decoration: none; }
+.lesson-vocab-head .btn i { color: var(--accent); }
+
+/* ---- À lire : textes et films ---- */
+.read-more { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.read-card { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); color: var(--ink); text-decoration: none; box-shadow: var(--lift); }
+.read-card strong, .read-card strong + span { display: block; }
+.read-card strong + span { margin-top: .15rem; font-size: .9rem; color: var(--ink-soft); }
+.read-hz { flex: none; font-family: var(--hanzi); font-size: 1.9rem; color: var(--accent); }
+@media (hover: hover) { .read-card:hover { border-color: var(--accent); } }

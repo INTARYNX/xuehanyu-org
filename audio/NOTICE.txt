@@ -1,6 +1,6 @@
 Audio of xuehanyu.org
 
-Lesson lines (audio/l/*.mp3)
+Lesson lines (audio/l/*.mp3) and graded texts (audio/t/*.mp3)
   Generated with Kokoro v1.1-zh (hexgrad), https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh
     - model weights: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
     - Chinese training data: freely and permissively granted by LongMaoData (see the model card)
@@ -10,3 +10,5 @@ Words (audio/w/*.mp3)
   Generated with the Microsoft neural voice zh-TW-HsiaoYuNeural (+10 % rate) through the edge-tts package
   (https://github.com/rany2/edge-tts, LGPLv3), run locally at build time by scripts/build_audio_words.py.
   The files are static MP3s. Volume is normalised to the level of the lesson lines.
+  Words whose Taiwanese reading differs from the mainland standard used by the HSK (星期, 学生, words ending in 儿…)
+  use zh-CN-XiaoxiaoNeural instead; the list is in the script.

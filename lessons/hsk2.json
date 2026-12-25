@@ -1,0 +1,4037 @@
+{
+ "version": 1,
+ "level": 2,
+ "lessons": [
+  {
+   "id": "h2-birthday",
+   "title": {
+    "fr": "Un anniversaire",
+    "en": "A birthday"
+   },
+   "scene": {
+    "fr": "C'est l'anniversaire de Xiaoyu. Une amie lui apporte un cadeau, et il y a aussi des fleurs.",
+    "en": "It's Xiaoyu's birthday. A friend brings him a present, and there are flowers too."
+   },
+   "level": 2,
+   "focus": [
+    "生日",
+    "快乐",
+    "送",
+    "打开"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "小雨，生日快乐！这是我送你的。",
+     "pinyin": "xiǎo yǔ, shēng rì kuài lè! zhè shì wǒ sòng nǐ de.",
+     "fr": "Xiaoyu, joyeux anniversaire ! C'est pour toi, de ma part.",
+     "en": "Happy birthday, Xiaoyu! This is from me.",
+     "words": [
+      "小",
+      "雨",
+      "生日",
+      "快乐",
+      "这",
+      "是",
+      "我",
+      "送",
+      "你",
+      "的"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "谢谢！里面是什么？我可以打开吗？",
+     "pinyin": "xiè xie! lǐ miàn shì shén me? wǒ kě yǐ dǎ kāi ma?",
+     "fr": "Merci ! Qu'est-ce qu'il y a dedans ? Je peux ouvrir ?",
+     "en": "Thank you! What's inside? Can I open it?",
+     "words": [
+      "谢谢",
+      "里面",
+      "是",
+      "什么",
+      "我",
+      "可以",
+      "打开",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "可以，打开看看吧！",
+     "pinyin": "kě yǐ, dǎ kāi kàn kan ba!",
+     "fr": "Oui, ouvre et regarde !",
+     "en": "Yes, open it and have a look!",
+     "words": [
+      "可以",
+      "打开",
+      "看",
+      "看",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "啊，是一个红色的本子！真漂亮！",
+     "pinyin": "ā, shì yī ge hóng sè de běn zi! zhēn piào liang!",
+     "fr": "Ah, c'est un cahier rouge ! Qu'il est beau !",
+     "en": "Ah, it's a red notebook! It's really pretty!",
+     "words": [
+      "啊",
+      "是",
+      "一",
+      "个",
+      "红色",
+      "的",
+      "本子",
+      "真",
+      "漂亮"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我知道你最喜欢这个颜色！",
+     "pinyin": "wǒ zhī dào nǐ zuì xǐ huan zhè ge yán sè!",
+     "fr": "Je sais que c'est ta couleur préférée !",
+     "en": "I know it's your favourite colour!",
+     "words": [
+      "我",
+      "知道",
+      "你",
+      "最",
+      "喜欢",
+      "这",
+      "个",
+      "颜色"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "谢谢你还记得！这些花是谁送的？",
+     "pinyin": "xiè xie nǐ hái jì de! zhè xiē huā shì shéi sòng de?",
+     "fr": "C'est gentil de t'en souvenir ! Et ces fleurs, qui les a offertes ?",
+     "en": "How nice of you to remember! Who are these flowers from?",
+     "words": [
+      "谢谢",
+      "你",
+      "还",
+      "记得",
+      "这些",
+      "花",
+      "是",
+      "谁",
+      "送",
+      "的"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "花是你妻子送的。她在里面做饭呢。",
+     "pinyin": "huā shì nǐ qī zi sòng de. tā zài lǐ miàn zuò fàn ne.",
+     "fr": "Les fleurs viennent de ta femme. Elle est à l'intérieur, elle prépare le repas.",
+     "en": "The flowers are from your wife. She's inside, cooking.",
+     "words": [
+      "花",
+      "是",
+      "你",
+      "妻子",
+      "送",
+      "的",
+      "她",
+      "在",
+      "里面",
+      "做饭",
+      "呢"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "太好了！我们一起吃饭吧。",
+     "pinyin": "tài hǎo le! wǒ men yī qǐ chī fàn ba.",
+     "fr": "Super ! Mangeons tous ensemble.",
+     "en": "Great! Let's all eat together.",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "我们",
+      "一起",
+      "吃",
+      "饭",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好。我去拿水果和茶。",
+     "pinyin": "hǎo. wǒ qù ná shuǐ guǒ hé chá.",
+     "fr": "D'accord. Je vais chercher les fruits et le thé.",
+     "en": "OK. I'll go and get the fruit and the tea.",
+     "words": [
+      "好",
+      "我",
+      "去",
+      "拿",
+      "水果",
+      "和",
+      "茶"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "今天我真高兴！",
+     "pinyin": "jīn tiān wǒ zhēn gāo xìng!",
+     "fr": "Je suis vraiment heureux aujourd'hui !",
+     "en": "I'm really happy today!",
+     "words": [
+      "今天",
+      "我",
+      "真",
+      "高兴"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-cafe",
+   "title": {
+    "fr": "Au café",
+    "en": "At the café"
+   },
+   "scene": {
+    "fr": "Deux amis au café. Il tient à payer cette fois, mais rapporte-t-il la bonne boisson ?",
+    "en": "Two friends at a café. He insists on paying this time, but does he bring back the right drink?"
+   },
+   "level": 2,
+   "focus": [
+    "咖啡",
+    "还是",
+    "一会儿",
+    "奶茶"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你想喝咖啡还是喝茶？",
+     "pinyin": "nǐ xiǎng hē kā fēi hái shi hē chá?",
+     "fr": "Tu veux boire un café ou un thé ?",
+     "en": "Would you like coffee or tea?",
+     "words": [
+      "你",
+      "想",
+      "喝",
+      "咖啡",
+      "还是",
+      "喝",
+      "茶"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我想喝茶。这里有红茶和绿茶吗？",
+     "pinyin": "wǒ xiǎng hē chá. zhè lǐ yǒu hóng chá hé lǜ chá ma?",
+     "fr": "Je voudrais un thé. Il y a du thé noir et du thé vert, ici ?",
+     "en": "I'd like tea. Do they have black tea and green tea here?",
+     "words": [
+      "我",
+      "想",
+      "喝",
+      "茶",
+      "这里",
+      "有",
+      "红茶",
+      "和",
+      "绿茶",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "有，还有奶茶。这儿的奶茶很不错。",
+     "pinyin": "yǒu, hái yǒu nǎi chá. zhèr de nǎi chá hěn bù cuò.",
+     "fr": "Oui, et aussi du thé au lait. Il est vraiment pas mal, ici.",
+     "en": "Yes, and milk tea too. The milk tea here is pretty good.",
+     "words": [
+      "有",
+      "还",
+      "有",
+      "奶茶",
+      "这儿",
+      "的",
+      "奶茶",
+      "很",
+      "不错"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，我喝奶茶。你呢？",
+     "pinyin": "hǎo, wǒ hē nǎi chá. nǐ ne?",
+     "fr": "D'accord, je prends un thé au lait. Et toi ?",
+     "en": "OK, I'll have milk tea. And you?",
+     "words": [
+      "好",
+      "我",
+      "喝",
+      "奶茶",
+      "你",
+      "呢"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我喝咖啡，我每天都喝。你等一会儿，我去买。",
+     "pinyin": "wǒ hē kā fēi, wǒ měi tiān dōu hē. nǐ děng yī huìr, wǒ qù mǎi.",
+     "fr": "Un café, j'en bois tous les jours. Attends un instant, je vais les acheter.",
+     "en": "Coffee, I drink it every day. Wait a moment, I'll go and buy them.",
+     "words": [
+      "我",
+      "喝",
+      "咖啡",
+      "我",
+      "每",
+      "天",
+      "都",
+      "喝",
+      "你",
+      "等",
+      "一会儿",
+      "我",
+      "去",
+      "买"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不，这次我来买！",
+     "pinyin": "bù, zhè cì wǒ lái mǎi!",
+     "fr": "Non, cette fois c'est moi qui paie !",
+     "en": "No, this time I'm buying!",
+     "words": [
+      "不",
+      "这",
+      "次",
+      "我",
+      "来",
+      "买"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好吧，下次我请你。",
+     "pinyin": "hǎo ba, xià cì wǒ qǐng nǐ.",
+     "fr": "Bon, la prochaine fois je t'invite.",
+     "en": "All right, next time it's on me.",
+     "words": [
+      "好",
+      "吧",
+      "下",
+      "次",
+      "我",
+      "请",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我回来了。这是你的咖啡，慢慢地喝吧。",
+     "pinyin": "wǒ huí lái le. zhè shì nǐ de kā fēi, màn màn de hē ba.",
+     "fr": "Me revoilà. Voici ton café, bois-le tranquillement.",
+     "en": "I'm back. Here's your coffee, take your time.",
+     "words": [
+      "我",
+      "回来",
+      "了",
+      "这",
+      "是",
+      "你",
+      "的",
+      "咖啡",
+      "慢",
+      "慢",
+      "地",
+      "喝",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "啊，这不是咖啡，是红茶！你拿错了。",
+     "pinyin": "ā, zhè bù shì kā fēi, shì hóng chá! nǐ ná cuò le.",
+     "fr": "Ah, ce n'est pas du café, c'est du thé noir ! Tu t'es trompé.",
+     "en": "Ah, this isn't coffee, it's black tea! You got the wrong one.",
+     "words": [
+      "啊",
+      "这",
+      "不",
+      "是",
+      "咖啡",
+      "是",
+      "红茶",
+      "你",
+      "拿",
+      "错",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不好意思！我再去买。",
+     "pinyin": "bù hǎo yì si! wǒ zài qù mǎi.",
+     "fr": "Désolé ! Je retourne en acheter un.",
+     "en": "Sorry! I'll go and buy another.",
+     "words": [
+      "不好意思",
+      "我",
+      "再",
+      "去",
+      "买"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "没关系，红茶也不错。下次还是我来买吧！",
+     "pinyin": "méi guān xi, hóng chá yě bù cuò. xià cì hái shi wǒ lái mǎi ba!",
+     "fr": "Ce n'est pas grave, le thé noir, c'est bien aussi. La prochaine fois, mieux vaut que ce soit moi qui achète !",
+     "en": "Never mind, black tea is fine too. Next time I'd better do the buying!",
+     "words": [
+      "没关系",
+      "红茶",
+      "也",
+      "不错",
+      "下",
+      "次",
+      "还是",
+      "我",
+      "来",
+      "买",
+      "吧"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-directions",
+   "title": {
+    "fr": "Trouver son chemin",
+    "en": "Finding the way"
+   },
+   "scene": {
+    "fr": "Une passante demande la station de métro à un inconnu. Mais en a-t-elle vraiment besoin ?",
+    "en": "A woman asks a stranger the way to the underground station. But does she really need it?"
+   },
+   "level": 2,
+   "focus": [
+    "地铁",
+    "往",
+    "离",
+    "旁边"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "请问，地铁站怎么走？",
+     "pinyin": "qǐng wèn, dì tiě zhàn zěn me zǒu?",
+     "fr": "Excusez-moi, comment va-t-on à la station de métro ?",
+     "en": "Excuse me, how do I get to the underground station?",
+     "words": [
+      "请问",
+      "地铁",
+      "站",
+      "怎么",
+      "走"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "往前走，再往左走，就到了。",
+     "pinyin": "wǎng qián zǒu, zài wǎng zuǒ zǒu, jiù dào le.",
+     "fr": "Allez tout droit, puis à gauche, et vous y êtes.",
+     "en": "Go straight ahead, then left, and you're there.",
+     "words": [
+      "往",
+      "前",
+      "走",
+      "再",
+      "往",
+      "左",
+      "走",
+      "就",
+      "到",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "地铁站离这儿远吗？",
+     "pinyin": "dì tiě zhàn lí zhèr yuǎn ma?",
+     "fr": "La station est loin d'ici ?",
+     "en": "Is the station far from here?",
+     "words": [
+      "地铁",
+      "站",
+      "离",
+      "这儿",
+      "远",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不远，很近，走路五分钟。您要去哪儿？",
+     "pinyin": "bù yuǎn, hěn jìn, zǒu lù wǔ fēn zhōng. nín yào qù nǎr?",
+     "fr": "Non, c'est tout près, cinq minutes à pied. Où allez-vous ?",
+     "en": "Not far, it's close, five minutes on foot. Where are you going?",
+     "words": [
+      "不",
+      "远",
+      "很",
+      "近",
+      "走路",
+      "五",
+      "分钟",
+      "您",
+      "要",
+      "去",
+      "哪儿"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我要去商场。从地铁站到商场要坐几站？",
+     "pinyin": "wǒ yào qù shāng chǎng. cóng dì tiě zhàn dào shāng chǎng yào zuò jǐ zhàn?",
+     "fr": "Au centre commercial. De la station de métro au centre commercial, il y a combien d'arrêts ?",
+     "en": "To the shopping centre. How many stops is it from the underground station to the shopping centre?",
+     "words": [
+      "我",
+      "要",
+      "去",
+      "商场",
+      "从",
+      "地铁",
+      "站",
+      "到",
+      "商场",
+      "要",
+      "坐",
+      "几",
+      "站"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "去商场？那您别坐地铁了！",
+     "pinyin": "qù shāng chǎng? nà nín bié zuò dì tiě le!",
+     "fr": "Au centre commercial ? Alors ne prenez pas le métro !",
+     "en": "To the shopping centre? Then don't take the underground!",
+     "words": [
+      "去",
+      "商场",
+      "那",
+      "您",
+      "别",
+      "坐",
+      "地铁",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "为什么？坐公交车快吗？",
+     "pinyin": "wèi shén me? zuò gōng jiāo chē kuài ma?",
+     "fr": "Pourquoi ? C'est plus rapide en bus ?",
+     "en": "Why? Is the bus quicker?",
+     "words": [
+      "为什么",
+      "坐",
+      "公交车",
+      "快",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "公交车也别坐了。您看，前面是什么？",
+     "pinyin": "gōng jiāo chē yě bié zuò le. nín kàn, qián miàn shì shén me?",
+     "fr": "Pas le bus non plus. Regardez, qu'est-ce qu'il y a devant vous ?",
+     "en": "Don't take the bus either. Look, what's that up ahead?",
+     "words": [
+      "公交车",
+      "也",
+      "别",
+      "坐",
+      "了",
+      "您",
+      "看",
+      "前面",
+      "是",
+      "什么"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "啊，是商场！就在公交车站旁边！",
+     "pinyin": "ā, shì shāng chǎng! jiù zài gōng jiāo chē zhàn páng biān!",
+     "fr": "Ah, le centre commercial ! Juste à côté de l'arrêt de bus !",
+     "en": "Ah, the shopping centre! Right next to the bus stop!",
+     "words": [
+      "啊",
+      "是",
+      "商场",
+      "就",
+      "在",
+      "公交车",
+      "站",
+      "旁边"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "对，走路一分钟就到了。",
+     "pinyin": "duì, zǒu lù yī fēn zhōng jiù dào le.",
+     "fr": "Oui, vous y êtes en une minute à pied.",
+     "en": "Yes, it's just a minute's walk.",
+     "words": [
+      "对",
+      "走路",
+      "一",
+      "分钟",
+      "就",
+      "到",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "太好了！谢谢您！",
+     "pinyin": "tài hǎo le! xiè xie nín!",
+     "fr": "Parfait ! Merci beaucoup !",
+     "en": "Great! Thank you!",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "谢谢",
+      "您"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-doctor",
+   "title": {
+    "fr": "Chez le médecin",
+    "en": "At the doctor's"
+   },
+   "scene": {
+    "fr": "Un homme a mal à la tête depuis hier soir. Une médecin le reçoit à l'hôpital.",
+    "en": "A man has had a headache since last night. A doctor sees him at the hospital."
+   },
+   "level": 2,
+   "focus": [
+    "头",
+    "疼",
+    "药",
+    "舒服"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你怎么了？",
+     "pinyin": "nǐ zěn me le?",
+     "fr": "Qu'est-ce qui vous arrive ?",
+     "en": "What's the matter?",
+     "words": [
+      "你",
+      "怎么",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "医生，我头疼，眼睛也不舒服。",
+     "pinyin": "yī shēng, wǒ tóu téng, yǎn jing yě bù shū fu.",
+     "fr": "Docteur, j'ai mal à la tête, et mes yeux me gênent aussi.",
+     "en": "Doctor, my head hurts, and my eyes are uncomfortable too.",
+     "words": [
+      "医生",
+      "我",
+      "头",
+      "疼",
+      "眼睛",
+      "也",
+      "不",
+      "舒服"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "什么时候开始疼的？",
+     "pinyin": "shén me shí hou kāi shǐ téng de?",
+     "fr": "Quand est-ce que ça a commencé ?",
+     "en": "When did the pain start?",
+     "words": [
+      "什么",
+      "时候",
+      "开始",
+      "疼",
+      "的"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "昨天晚上。今天头疼得很。",
+     "pinyin": "zuó tiān wǎn shang. jīn tiān tóu téng de hěn.",
+     "fr": "Hier soir. Aujourd'hui, j'ai très mal à la tête.",
+     "en": "Last night. Today my head hurts a lot.",
+     "words": [
+      "昨天",
+      "晚上",
+      "今天",
+      "头",
+      "疼",
+      "得",
+      "很"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你每天看电脑的时间很长吧？",
+     "pinyin": "nǐ měi tiān kàn diàn nǎo de shí jiān hěn cháng ba?",
+     "fr": "Vous passez beaucoup de temps devant l'ordinateur, chaque jour, non ?",
+     "en": "You spend a long time at the computer every day, don't you?",
+     "words": [
+      "你",
+      "每",
+      "天",
+      "看",
+      "电脑",
+      "的",
+      "时间",
+      "很",
+      "长",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "是，工作十个小时，太累了。",
+     "pinyin": "shì, gōng zuò shí ge xiǎo shí, tài lèi le.",
+     "fr": "Oui, dix heures de travail, c'est épuisant.",
+     "en": "Yes, ten hours of work, it's exhausting.",
+     "words": [
+      "是",
+      "工作",
+      "十",
+      "个",
+      "小时",
+      "太",
+      "累",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "身体没有大问题。你要多休息，别看手机了。",
+     "pinyin": "shēn tǐ méi yǒu dà wèn tí. nǐ yào duō xiū xi, bié kàn shǒu jī le.",
+     "fr": "Rien de grave. Il faut vous reposer davantage, et laissez votre téléphone.",
+     "en": "It's nothing serious. You need more rest, and stop looking at your phone.",
+     "words": [
+      "身体",
+      "没有",
+      "大",
+      "问题",
+      "你",
+      "要",
+      "多",
+      "休息",
+      "别",
+      "看",
+      "手机",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我要吃药吗？",
+     "pinyin": "wǒ yào chī yào ma?",
+     "fr": "Je dois prendre des médicaments ?",
+     "en": "Do I need to take medicine?",
+     "words": [
+      "我",
+      "要",
+      "吃",
+      "药",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "要。这个药一天吃两次。",
+     "pinyin": "yào. zhè ge yào yī tiān chī liǎng cì.",
+     "fr": "Oui. Ce médicament se prend deux fois par jour.",
+     "en": "Yes. Take this medicine twice a day.",
+     "words": [
+      "要",
+      "这",
+      "个",
+      "药",
+      "一",
+      "天",
+      "吃",
+      "两",
+      "次"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "药店在哪儿？我看看手机。",
+     "pinyin": "yào diàn zài nǎr? wǒ kàn kan shǒu jī.",
+     "fr": "Où est la pharmacie ? Je regarde sur mon téléphone.",
+     "en": "Where is the pharmacy? Let me check my phone.",
+     "words": [
+      "药店",
+      "在",
+      "哪儿",
+      "我",
+      "看",
+      "看",
+      "手机"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "别看手机了！医院门口就有一个药店。",
+     "pinyin": "bié kàn shǒu jī le! yī yuàn mén kǒu jiù yǒu yī ge yào diàn.",
+     "fr": "Laissez ce téléphone ! Il y a une pharmacie juste à l'entrée de l'hôpital.",
+     "en": "Stop looking at your phone! There's a pharmacy right at the hospital entrance.",
+     "words": [
+      "别",
+      "看",
+      "手机",
+      "了",
+      "医院",
+      "门口",
+      "就",
+      "有",
+      "一",
+      "个",
+      "药店"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-sport",
+   "title": {
+    "fr": "Le sport",
+    "en": "Sport"
+   },
+   "scene": {
+    "fr": "Un grand sportif se vante un peu, jusqu'à ce qu'une amie lui propose la piscine.",
+    "en": "A keen sportsman is showing off a little, until a friend suggests going swimming."
+   },
+   "level": 2,
+   "focus": [
+    "运动",
+    "爱好",
+    "经常",
+    "游泳"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你经常运动吗？",
+     "pinyin": "nǐ jīng cháng yùn dòng ma?",
+     "fr": "Tu fais souvent du sport ?",
+     "en": "Do you often do sport?",
+     "words": [
+      "你",
+      "经常",
+      "运动",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "对，我的爱好就是运动。我经常踢足球，有时也打篮球。",
+     "pinyin": "duì, wǒ de ài hào jiù shì yùn dòng. wǒ jīng cháng tī zú qiú, yǒu shí yě dǎ lán qiú.",
+     "fr": "Oui, le sport, c'est ma passion. Je joue souvent au football, et parfois au basket.",
+     "en": "Yes, sport is my hobby. I often play football, and sometimes basketball.",
+     "words": [
+      "对",
+      "我",
+      "的",
+      "爱好",
+      "就",
+      "是",
+      "运动",
+      "我",
+      "经常",
+      "踢",
+      "足球",
+      "有时",
+      "也",
+      "打",
+      "篮球"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我不会打球，但是我会游泳。",
+     "pinyin": "wǒ bù huì dǎ qiú, dàn shì wǒ huì yóu yǒng.",
+     "fr": "Les jeux de ballon, je ne sais pas, mais je sais nager.",
+     "en": "I can't play ball games, but I can swim.",
+     "words": [
+      "我",
+      "不",
+      "会",
+      "打",
+      "球",
+      "但是",
+      "我",
+      "会",
+      "游泳"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你游得快吗？",
+     "pinyin": "nǐ yóu de kuài ma?",
+     "fr": "Tu nages vite ?",
+     "en": "Do you swim fast?",
+     "words": [
+      "你",
+      "游",
+      "得",
+      "快",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "不快，我游得很慢。你跑步吗？",
+     "pinyin": "bù kuài, wǒ yóu de hěn màn. nǐ pǎo bù ma?",
+     "fr": "Non, je nage très lentement. Et toi, tu cours ?",
+     "en": "No, I swim very slowly. Do you run?",
+     "words": [
+      "不",
+      "快",
+      "我",
+      "游",
+      "得",
+      "很",
+      "慢",
+      "你",
+      "跑步",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "每周跑两次，我跑得很快！",
+     "pinyin": "měi zhōu pǎo liǎng cì, wǒ pǎo de hěn kuài!",
+     "fr": "Deux fois par semaine, et je cours très vite !",
+     "en": "Twice a week, and I run very fast!",
+     "words": [
+      "每",
+      "周",
+      "跑",
+      "两",
+      "次",
+      "我",
+      "跑",
+      "得",
+      "很",
+      "快"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那我们周六一起去游泳吧！",
+     "pinyin": "nà wǒ men zhōu liù yī qǐ qù yóu yǒng ba!",
+     "fr": "Alors, allons nager ensemble samedi !",
+     "en": "Then let's go swimming together on Saturday!",
+     "words": [
+      "那",
+      "我们",
+      "周",
+      "六",
+      "一起",
+      "去",
+      "游泳",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好啊，我正想去！但是…我不会游泳。",
+     "pinyin": "hǎo a, wǒ zhèng xiǎng qù! dàn shì… wǒ bù huì yóu yǒng.",
+     "fr": "Bonne idée, j'en avais justement envie ! Mais… je ne sais pas nager.",
+     "en": "Good idea, I was just thinking of going! But… I can't swim.",
+     "words": [
+      "好",
+      "啊",
+      "我",
+      "正",
+      "想",
+      "去",
+      "但是",
+      "我",
+      "不",
+      "会",
+      "游泳"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你什么运动都会，不会游泳？",
+     "pinyin": "nǐ shén me yùn dòng dōu huì, bù huì yóu yǒng?",
+     "fr": "Tu fais tous les sports, et tu ne sais pas nager ?",
+     "en": "You can do every sport, and you can't swim?",
+     "words": [
+      "你",
+      "什么",
+      "运动",
+      "都",
+      "会",
+      "不",
+      "会",
+      "游泳"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不会。你能教我吗？",
+     "pinyin": "bù huì. nǐ néng jiāo wǒ ma?",
+     "fr": "Non. Tu peux m'apprendre ?",
+     "en": "No. Can you teach me?",
+     "words": [
+      "不",
+      "会",
+      "你",
+      "能",
+      "教",
+      "我",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "能！你慢慢游，我等你！",
+     "pinyin": "néng! nǐ màn màn yóu, wǒ děng nǐ!",
+     "fr": "Oui ! Nage à ton rythme, je t'attendrai !",
+     "en": "Yes! Swim at your own pace, I'll wait for you!",
+     "words": [
+      "能",
+      "你",
+      "慢",
+      "慢",
+      "游",
+      "我",
+      "等",
+      "你"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-exam",
+   "title": {
+    "fr": "Avant l'examen",
+    "en": "Before the exam"
+   },
+   "scene": {
+    "fr": "La veille de l'examen, une amie aide un étudiant à réviser.",
+    "en": "The day before the exam, a friend helps a student revise."
+   },
+   "level": 2,
+   "focus": [
+    "考试",
+    "准备",
+    "懂",
+    "意思"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "明天就要考试了，你准备好了吗？",
+     "pinyin": "míng tiān jiù yào kǎo shì le, nǐ zhǔn bèi hǎo le ma?",
+     "fr": "L'examen est déjà demain. Tu as tout préparé ?",
+     "en": "The exam is tomorrow already. Have you prepared?",
+     "words": [
+      "明天",
+      "就",
+      "要",
+      "考试",
+      "了",
+      "你",
+      "准备",
+      "好",
+      "了",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "还没有。有几个词我不懂。",
+     "pinyin": "hái méi yǒu. yǒu jǐ ge cí wǒ bù dǒng.",
+     "fr": "Pas encore. Il y a quelques mots que je ne comprends pas.",
+     "en": "Not yet. There are a few words I don't understand.",
+     "words": [
+      "还",
+      "没有",
+      "有",
+      "几",
+      "个",
+      "词",
+      "我",
+      "不",
+      "懂"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "哪个词？我帮你。",
+     "pinyin": "nǎ ge cí? wǒ bāng nǐ.",
+     "fr": "Quel mot ? Je vais t'aider.",
+     "en": "Which word? I'll help you.",
+     "words": [
+      "哪",
+      "个",
+      "词",
+      "我",
+      "帮",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "错是什么意思？",
+     "pinyin": "cuò shì shén me yì si?",
+     "fr": "Que veut dire « 错 » ?",
+     "en": "What does \"错\" mean?",
+     "words": [
+      "错",
+      "是",
+      "什么",
+      "意思"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "就是不对的意思。",
+     "pinyin": "jiù shì bù duì de yì si.",
+     "fr": "Ça veut dire « pas juste ».",
+     "en": "It means \"not right\".",
+     "words": [
+      "就",
+      "是",
+      "不",
+      "对",
+      "的",
+      "意思"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我懂了。这个题呢？",
+     "pinyin": "wǒ dǒng le. zhè ge tí ne?",
+     "fr": "J'ai compris. Et cette question ?",
+     "en": "I see. And this question?",
+     "words": [
+      "我",
+      "懂",
+      "了",
+      "这",
+      "个",
+      "题",
+      "呢"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "这个题你做错了。你再看看。",
+     "pinyin": "zhè ge tí nǐ zuò cuò le. nǐ zài kàn kan.",
+     "fr": "Celle-là, tu l'as ratée. Regarde encore.",
+     "en": "You got this one wrong. Look again.",
+     "words": [
+      "这",
+      "个",
+      "题",
+      "你",
+      "做",
+      "错",
+      "了",
+      "你",
+      "再",
+      "看",
+      "看"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "啊，做错了！这个词我现在懂了，谢谢你告诉我。",
+     "pinyin": "ā, zuò cuò le! zhè ge cí wǒ xiàn zài dǒng le, xiè xie nǐ gào su wǒ.",
+     "fr": "Ah, « raté » ! Ce mot-là, maintenant, je le comprends. Merci de me l'avoir dit.",
+     "en": "Ah, \"wrong\"! Now I understand that word. Thanks for telling me.",
+     "words": [
+      "啊",
+      "做",
+      "错",
+      "了",
+      "这",
+      "个",
+      "词",
+      "我",
+      "现在",
+      "懂",
+      "了",
+      "谢谢",
+      "你",
+      "告诉",
+      "我"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "不客气。考试在哪个教室？",
+     "pinyin": "bù kè qi. kǎo shì zài nǎ ge jiào shì?",
+     "fr": "De rien. L'examen est dans quelle salle ?",
+     "en": "You're welcome. Which classroom is the exam in?",
+     "words": [
+      "不客气",
+      "考试",
+      "在",
+      "哪",
+      "个",
+      "教室"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "在二楼的大教室。别忘了拿笔！",
+     "pinyin": "zài èr lóu de dà jiào shì. bié wàng le ná bǐ!",
+     "fr": "Dans la grande salle du premier étage. N'oublie pas de prendre un stylo !",
+     "en": "In the big classroom on the first floor. Don't forget your pen!",
+     "words": [
+      "在",
+      "二",
+      "楼",
+      "的",
+      "大",
+      "教室",
+      "别",
+      "忘",
+      "了",
+      "拿",
+      "笔"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好，希望我们都考得好！",
+     "pinyin": "hǎo, xī wàng wǒ men dōu kǎo de hǎo!",
+     "fr": "D'accord, j'espère qu'on réussira tous les deux !",
+     "en": "OK, I hope we both do well!",
+     "words": [
+      "好",
+      "希望",
+      "我们",
+      "都",
+      "考",
+      "得",
+      "好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-clothes",
+   "title": {
+    "fr": "Acheter des vêtements",
+    "en": "Buying clothes"
+   },
+   "scene": {
+    "fr": "Dans un magasin, un couple hésite devant un pantalon… et devant son prix.",
+    "en": "In a shop, a couple can't decide about a pair of trousers… or its price."
+   },
+   "level": 2,
+   "focus": [
+    "裤子",
+    "条",
+    "比",
+    "颜色"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你看，这条白色的裤子怎么样？",
+     "pinyin": "nǐ kàn, zhè tiáo bái sè de kù zi zěn me yàng?",
+     "fr": "Regarde, comment tu trouves ce pantalon blanc ?",
+     "en": "Look, what do you think of these white trousers?",
+     "words": [
+      "你",
+      "看",
+      "这",
+      "条",
+      "白色",
+      "的",
+      "裤子",
+      "怎么样"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "颜色不错，但是有点儿长。",
+     "pinyin": "yán sè bù cuò, dàn shì yǒu diǎnr cháng.",
+     "fr": "La couleur est pas mal, mais il est un peu long.",
+     "en": "The colour's not bad, but they're a bit long.",
+     "words": [
+      "颜色",
+      "不错",
+      "但是",
+      "有点儿",
+      "长"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那条黑色的呢？",
+     "pinyin": "nà tiáo hēi sè de ne?",
+     "fr": "Et le noir, là-bas ?",
+     "en": "What about the black ones over there?",
+     "words": [
+      "那",
+      "条",
+      "黑色",
+      "的",
+      "呢"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "黑色的比白色的好看。",
+     "pinyin": "hēi sè de bǐ bái sè de hǎo kàn.",
+     "fr": "Le noir est plus joli que le blanc.",
+     "en": "The black ones look better than the white ones.",
+     "words": [
+      "黑色",
+      "的",
+      "比",
+      "白色",
+      "的",
+      "好看"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我也觉得。你看看，多少钱？",
+     "pinyin": "wǒ yě jué de. nǐ kàn kan, duō shǎo qián?",
+     "fr": "Je trouve aussi. Regarde, il coûte combien ?",
+     "en": "I think so too. Have a look, how much are they?",
+     "words": [
+      "我",
+      "也",
+      "觉得",
+      "你",
+      "看",
+      "看",
+      "多少",
+      "钱"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "三百块。",
+     "pinyin": "sān bǎi kuài.",
+     "fr": "Trois cents yuans.",
+     "en": "Three hundred yuan.",
+     "words": [
+      "三",
+      "百",
+      "块"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "这么贵！网上比这儿便宜。",
+     "pinyin": "zhè me guì! wǎng shàng bǐ zhèr pián yi.",
+     "fr": "Si cher ! Sur Internet, c'est moins cher qu'ici.",
+     "en": "So expensive! It's cheaper online than here.",
+     "words": [
+      "这么",
+      "贵",
+      "网上",
+      "比",
+      "这儿",
+      "便宜"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "那么，我们回家上网买吧。",
+     "pinyin": "nà me, wǒ men huí jiā shàng wǎng mǎi ba.",
+     "fr": "Alors rentrons et achetons-le en ligne.",
+     "en": "Then let's go home and buy them online.",
+     "words": [
+      "那么",
+      "我们",
+      "回",
+      "家",
+      "上网",
+      "买",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好。你看，那件绿色的衣服也很漂亮！",
+     "pinyin": "hǎo. nǐ kàn, nà jiàn lǜ sè de yī fu yě hěn piào liang!",
+     "fr": "D'accord. Regarde, ce haut vert aussi est très joli !",
+     "en": "OK. Look, that green top is very pretty too!",
+     "words": [
+      "好",
+      "你",
+      "看",
+      "那",
+      "件",
+      "绿色",
+      "的",
+      "衣服",
+      "也",
+      "很",
+      "漂亮"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你的衣服已经太多了！",
+     "pinyin": "nǐ de yī fu yǐ jīng tài duō le!",
+     "fr": "Tu as déjà beaucoup trop de vêtements !",
+     "en": "You already have far too many clothes!",
+     "words": [
+      "你",
+      "的",
+      "衣服",
+      "已经",
+      "太",
+      "多",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "没关系，我自己买。",
+     "pinyin": "méi guān xi, wǒ zì jǐ mǎi.",
+     "fr": "Ce n'est pas grave, je me l'achète moi-même.",
+     "en": "Never mind, I'll buy it myself.",
+     "words": [
+      "没关系",
+      "我",
+      "自己",
+      "买"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-travel",
+   "title": {
+    "fr": "Partir en voyage",
+    "en": "Going travelling"
+   },
+   "scene": {
+    "fr": "Deux amis rêvent de vacances. L'une d'eux est très pressée de partir.",
+    "en": "Two friends dream of a holiday. One of them is in a great hurry to leave."
+   },
+   "level": 2,
+   "focus": [
+    "旅游",
+    "机票",
+    "过",
+    "飞"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你今年想去哪儿旅游？",
+     "pinyin": "nǐ jīn nián xiǎng qù nǎr lǚ yóu?",
+     "fr": "Où veux-tu voyager cette année ?",
+     "en": "Where do you want to travel this year?",
+     "words": [
+      "你",
+      "今年",
+      "想",
+      "去",
+      "哪儿",
+      "旅游"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我想出国看看。你去过中国吗？",
+     "pinyin": "wǒ xiǎng chū guó kàn kan. nǐ qù guo zhōng guó ma?",
+     "fr": "J'aimerais voir l'étranger. Tu es déjà allée en Chine ?",
+     "en": "I'd like to see another country. Have you ever been to China?",
+     "words": [
+      "我",
+      "想",
+      "出国",
+      "看",
+      "看",
+      "你",
+      "去",
+      "过",
+      "中国",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "去过一次。中国很大，也很有意思。",
+     "pinyin": "qù guo yī cì. zhōng guó hěn dà, yě hěn yǒu yì si.",
+     "fr": "Une fois. La Chine est grande, et très intéressante.",
+     "en": "Once. China is big, and very interesting.",
+     "words": [
+      "去",
+      "过",
+      "一",
+      "次",
+      "中国",
+      "很",
+      "大",
+      "也",
+      "很",
+      "有意思"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我还没有去过外国。机票贵吗？",
+     "pinyin": "wǒ hái méi yǒu qù guo wài guó. jī piào guì ma?",
+     "fr": "Je ne suis encore jamais allé à l'étranger. Le billet d'avion est cher ?",
+     "en": "I've never been abroad. Are plane tickets expensive?",
+     "words": [
+      "我",
+      "还",
+      "没有",
+      "去",
+      "过",
+      "外国",
+      "机票",
+      "贵",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "不太贵。飞十个小时就到了。",
+     "pinyin": "bù tài guì. fēi shí ge xiǎo shí jiù dào le.",
+     "fr": "Pas trop. On y est en dix heures de vol.",
+     "en": "Not too expensive. It's only a ten-hour flight.",
+     "words": [
+      "不",
+      "太",
+      "贵",
+      "飞",
+      "十",
+      "个",
+      "小时",
+      "就",
+      "到",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "酒店呢？",
+     "pinyin": "jiǔ diàn ne?",
+     "fr": "Et l'hôtel ?",
+     "en": "What about the hotel?",
+     "words": [
+      "酒店",
+      "呢"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "网上有很多酒店，很便宜。",
+     "pinyin": "wǎng shàng yǒu hěn duō jiǔ diàn, hěn pián yi.",
+     "fr": "Sur Internet, on trouve beaucoup d'hôtels, très bon marché.",
+     "en": "You can find lots of hotels online, very cheap.",
+     "words": [
+      "网上",
+      "有",
+      "很",
+      "多",
+      "酒店",
+      "很",
+      "便宜"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，我们一起去吧！",
+     "pinyin": "hǎo, wǒ men yī qǐ qù ba!",
+     "fr": "Bon, allons-y ensemble !",
+     "en": "OK, let's go together!",
+     "words": [
+      "好",
+      "我们",
+      "一起",
+      "去",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "太好了！我现在就买机票，我们明天就去机场！",
+     "pinyin": "tài hǎo le! wǒ xiàn zài jiù mǎi jī piào, wǒ men míng tiān jiù qù jī chǎng!",
+     "fr": "Génial ! J'achète les billets tout de suite, et demain on file à l'aéroport !",
+     "en": "Great! I'll buy the tickets right now, and tomorrow we're off to the airport!",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "我",
+      "现在",
+      "就",
+      "买",
+      "机票",
+      "我们",
+      "明天",
+      "就",
+      "去",
+      "机场"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "明天？我还没有准备好呢！",
+     "pinyin": "míng tiān? wǒ hái méi yǒu zhǔn bèi hǎo ne!",
+     "fr": "Demain ? Mais je ne suis pas encore prêt !",
+     "en": "Tomorrow? But I'm not ready yet!",
+     "words": [
+      "明天",
+      "我",
+      "还",
+      "没有",
+      "准备",
+      "好",
+      "呢"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-visit",
+   "title": {
+    "fr": "Une visite à la maison",
+    "en": "Visiting a friend"
+   },
+   "scene": {
+    "fr": "Xiaoyu arrive en bas de chez une amie, qui lui fait visiter son appartement.",
+    "en": "Xiaoyu arrives downstairs at a friend's place, and she shows him round her flat."
+   },
+   "level": 2,
+   "focus": [
+    "进来",
+    "上来",
+    "洗手间",
+    "门口"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "小雨，你到了吗？",
+     "pinyin": "xiǎo yǔ, nǐ dào le ma?",
+     "fr": "Xiaoyu, tu es arrivé ?",
+     "en": "Xiaoyu, are you here yet?",
+     "words": [
+      "小",
+      "雨",
+      "你",
+      "到",
+      "了",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "到了，我在楼下，站在门口。",
+     "pinyin": "dào le, wǒ zài lóu xià, zhàn zài mén kǒu.",
+     "fr": "Oui, je suis en bas, debout devant l'entrée.",
+     "en": "Yes, I'm downstairs, standing at the entrance.",
+     "words": [
+      "到",
+      "了",
+      "我",
+      "在",
+      "楼",
+      "下",
+      "站",
+      "在",
+      "门口"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "门开着，你上来吧！我在三楼。",
+     "pinyin": "mén kāi zhe, nǐ shàng lái ba! wǒ zài sān lóu.",
+     "fr": "La porte est ouverte, monte ! Je suis au deuxième étage.",
+     "en": "The door's open, come up! I'm on the second floor.",
+     "words": [
+      "门",
+      "开",
+      "着",
+      "你",
+      "上来",
+      "吧",
+      "我",
+      "在",
+      "三",
+      "楼"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，我现在就上去。",
+     "pinyin": "hǎo, wǒ xiàn zài jiù shàng qù.",
+     "fr": "D'accord, je monte tout de suite.",
+     "en": "OK, I'm coming up now.",
+     "words": [
+      "好",
+      "我",
+      "现在",
+      "就",
+      "上去"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "请进！快进来坐。",
+     "pinyin": "qǐng jìn! kuài jìn lái zuò.",
+     "fr": "Entre ! Viens vite t'asseoir.",
+     "en": "Come in! Come and sit down.",
+     "words": [
+      "请",
+      "进",
+      "快",
+      "进来",
+      "坐"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你家真大！有几个房间？",
+     "pinyin": "nǐ jiā zhēn dà! yǒu jǐ ge fáng jiān?",
+     "fr": "C'est vraiment grand chez toi ! Il y a combien de pièces ?",
+     "en": "Your home is really big! How many rooms are there?",
+     "words": [
+      "你",
+      "家",
+      "真",
+      "大",
+      "有",
+      "几",
+      "个",
+      "房间"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "三间。左边那间是我的，里面有床和桌子。",
+     "pinyin": "sān jiān. zuǒ bian nà jiān shì wǒ de, lǐ miàn yǒu chuáng hé zhuō zi.",
+     "fr": "Trois. Celle de gauche est la mienne, avec un lit et une table.",
+     "en": "Three. The one on the left is mine, with a bed and a table.",
+     "words": [
+      "三",
+      "间",
+      "左边",
+      "那",
+      "间",
+      "是",
+      "我",
+      "的",
+      "里面",
+      "有",
+      "床",
+      "和",
+      "桌子"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "桌子上面的画真漂亮！是谁画的？",
+     "pinyin": "zhuō zi shàng miàn de huà zhēn piào liang! shì shéi huà de?",
+     "fr": "Le tableau au-dessus de la table est superbe ! Qui l'a peint ?",
+     "en": "The picture above the table is lovely! Who painted it?",
+     "words": [
+      "桌子",
+      "上面",
+      "的",
+      "画",
+      "真",
+      "漂亮",
+      "是",
+      "谁",
+      "画",
+      "的"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "是我奶奶画的。",
+     "pinyin": "shì wǒ nǎi nai huà de.",
+     "fr": "C'est ma grand-mère.",
+     "en": "My grandma did.",
+     "words": [
+      "是",
+      "我",
+      "奶奶",
+      "画",
+      "的"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我想洗手，洗手间在哪儿？",
+     "pinyin": "wǒ xiǎng xǐ shǒu, xǐ shǒu jiān zài nǎr?",
+     "fr": "Je voudrais me laver les mains, où sont les toilettes ?",
+     "en": "I'd like to wash my hands, where's the bathroom?",
+     "words": [
+      "我",
+      "想",
+      "洗",
+      "手",
+      "洗手间",
+      "在",
+      "哪儿"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "出去往右走。快一点儿，饺子好了！",
+     "pinyin": "chū qù wǎng yòu zǒu. kuài yī diǎnr, jiǎo zi hǎo le!",
+     "fr": "En sortant, à droite. Dépêche-toi, les raviolis sont prêts !",
+     "en": "Go out and turn right. Be quick, the dumplings are ready!",
+     "words": [
+      "出去",
+      "往",
+      "右",
+      "走",
+      "快",
+      "一点儿",
+      "饺子",
+      "好",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "太好了！我洗完手就来！",
+     "pinyin": "tài hǎo le! wǒ xǐ wán shǒu jiù lái!",
+     "fr": "Super ! Je me lave les mains et j'arrive !",
+     "en": "Great! I'll wash my hands and come right away!",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "我",
+      "洗",
+      "完",
+      "手",
+      "就",
+      "来"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-outside",
+   "title": {
+    "fr": "Une promenade",
+    "en": "A walk outside"
+   },
+   "scene": {
+    "fr": "Le ciel se dégage : deux amis sortent se promener.",
+    "en": "The sky is clearing, and two friends go out for a walk."
+   },
+   "level": 2,
+   "focus": [
+    "外面",
+    "晴",
+    "虽然",
+    "因为"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "外面天气怎么样？",
+     "pinyin": "wài miàn tiān qì zěn me yàng?",
+     "fr": "Quel temps fait-il dehors ?",
+     "en": "What's the weather like outside?",
+     "words": [
+      "外面",
+      "天气",
+      "怎么样"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "早上是阴天，现在晴了。",
+     "pinyin": "zǎo shang shì yīn tiān, xiàn zài qíng le.",
+     "fr": "Ce matin c'était couvert, maintenant il fait beau.",
+     "en": "It was cloudy this morning, now it's cleared up.",
+     "words": [
+      "早上",
+      "是",
+      "阴",
+      "天",
+      "现在",
+      "晴",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "太好了！我们出去走走吧。",
+     "pinyin": "tài hǎo le! wǒ men chū qù zǒu zou ba.",
+     "fr": "Super ! Sortons marcher un peu.",
+     "en": "Great! Let's go out for a walk.",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "我们",
+      "出去",
+      "走",
+      "走",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好。虽然有点儿冷，但是天很晴。",
+     "pinyin": "hǎo. suī rán yǒu diǎnr lěng, dàn shì tiān hěn qíng.",
+     "fr": "D'accord. Il fait un peu froid, mais le ciel est bien dégagé.",
+     "en": "OK. It's a bit cold, but the sky is clear.",
+     "words": [
+      "好",
+      "虽然",
+      "有点儿",
+      "冷",
+      "但是",
+      "天",
+      "很",
+      "晴"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你看，那边有很多鸟！",
+     "pinyin": "nǐ kàn, nà biān yǒu hěn duō niǎo!",
+     "fr": "Regarde, il y a plein d'oiseaux là-bas !",
+     "en": "Look, there are lots of birds over there!",
+     "words": [
+      "你",
+      "看",
+      "那边",
+      "有",
+      "很",
+      "多",
+      "鸟"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "它们飞得真高！",
+     "pinyin": "tā men fēi de zhēn gāo!",
+     "fr": "Ils volent vraiment haut !",
+     "en": "They're flying really high!",
+     "words": [
+      "它们",
+      "飞",
+      "得",
+      "真",
+      "高"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "路边的花也开了。",
+     "pinyin": "lù biān de huā yě kāi le.",
+     "fr": "Les fleurs du bord du chemin se sont ouvertes aussi.",
+     "en": "The flowers beside the road are out too.",
+     "words": [
+      "路",
+      "边",
+      "的",
+      "花",
+      "也",
+      "开",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "为什么这里的花这么多？",
+     "pinyin": "wèi shén me zhè lǐ de huā zhè me duō?",
+     "fr": "Pourquoi y a-t-il autant de fleurs ici ?",
+     "en": "Why are there so many flowers here?",
+     "words": [
+      "为什么",
+      "这里",
+      "的",
+      "花",
+      "这么",
+      "多"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "因为这个月下了很多雨。",
+     "pinyin": "yīn wèi zhè ge yuè xià le hěn duō yǔ.",
+     "fr": "Parce qu'il a beaucoup plu ce mois-ci.",
+     "en": "Because it rained a lot this month.",
+     "words": [
+      "因为",
+      "这",
+      "个",
+      "月",
+      "下",
+      "了",
+      "很",
+      "多",
+      "雨"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "所以它们开得这么好！",
+     "pinyin": "suǒ yǐ tā men kāi de zhè me hǎo!",
+     "fr": "C'est pour ça qu'elles sont si belles !",
+     "en": "So that's why they've bloomed so well!",
+     "words": [
+      "所以",
+      "它们",
+      "开",
+      "得",
+      "这么",
+      "好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-eating",
+   "title": {
+    "fr": "Au petit restaurant",
+    "en": "At the little restaurant"
+   },
+   "scene": {
+    "fr": "Deux amis attendent une table dans un petit restaurant plein à craquer.",
+    "en": "Two friends wait for a table in a small, packed restaurant."
+   },
+   "level": 2,
+   "focus": [
+    "饭馆",
+    "鱼",
+    "肉",
+    "让"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "这个饭馆人真多！",
+     "pinyin": "zhè ge fàn guǎn rén zhēn duō!",
+     "fr": "Il y a un monde fou dans ce restaurant !",
+     "en": "This restaurant is so crowded!",
+     "words": [
+      "这",
+      "个",
+      "饭馆",
+      "人",
+      "真",
+      "多"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "因为他们的菜很好吃。我们等一会儿吧。",
+     "pinyin": "yīn wèi tā men de cài hěn hǎo chī. wǒ men děng yī huìr ba.",
+     "fr": "C'est que leurs plats sont très bons. Attendons un moment.",
+     "en": "That's because their food is so good. Let's wait a bit.",
+     "words": [
+      "因为",
+      "他们",
+      "的",
+      "菜",
+      "很",
+      "好吃",
+      "我们",
+      "等",
+      "一会儿",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那边两位走了，我们过去坐吧！",
+     "pinyin": "nà biān liǎng wèi zǒu le, wǒ men guò qù zuò ba!",
+     "fr": "Les deux personnes là-bas sont parties, allons nous asseoir !",
+     "en": "Those two people have left, let's go over and sit down!",
+     "words": [
+      "那边",
+      "两",
+      "位",
+      "走",
+      "了",
+      "我们",
+      "过去",
+      "坐",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好。你想吃鱼还是吃肉？",
+     "pinyin": "hǎo. nǐ xiǎng chī yú hái shi chī ròu?",
+     "fr": "D'accord. Tu veux manger du poisson ou de la viande ?",
+     "en": "OK. Do you want fish or meat?",
+     "words": [
+      "好",
+      "你",
+      "想",
+      "吃",
+      "鱼",
+      "还是",
+      "吃",
+      "肉"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我想吃鱼。上次的鱼很好吃。",
+     "pinyin": "wǒ xiǎng chī yú. shàng cì de yú hěn hǎo chī.",
+     "fr": "Du poisson. Celui de la dernière fois était très bon.",
+     "en": "Fish. The fish last time was delicious.",
+     "words": [
+      "我",
+      "想",
+      "吃",
+      "鱼",
+      "上",
+      "次",
+      "的",
+      "鱼",
+      "很",
+      "好吃"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "那我吃面，再要一个菜。",
+     "pinyin": "nà wǒ chī miàn, zài yào yī ge cài.",
+     "fr": "Alors moi je prends des nouilles, et un plat de plus.",
+     "en": "Then I'll have noodles, and one more dish.",
+     "words": [
+      "那",
+      "我",
+      "吃",
+      "面",
+      "再",
+      "要",
+      "一",
+      "个",
+      "菜"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你不想吃肉吗？",
+     "pinyin": "nǐ bù xiǎng chī ròu ma?",
+     "fr": "Tu n'as pas envie de viande ?",
+     "en": "Don't you want any meat?",
+     "words": [
+      "你",
+      "不",
+      "想",
+      "吃",
+      "肉",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "医生让我少吃肉。",
+     "pinyin": "yī shēng ràng wǒ shǎo chī ròu.",
+     "fr": "Le médecin m'a dit de manger moins de viande.",
+     "en": "The doctor told me to eat less meat.",
+     "words": [
+      "医生",
+      "让",
+      "我",
+      "少",
+      "吃",
+      "肉"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那你也吃鱼吧，我们要一条大的。",
+     "pinyin": "nà nǐ yě chī yú ba, wǒ men yào yī tiáo dà de.",
+     "fr": "Alors prends du poisson aussi, on en commande un gros.",
+     "en": "Then have fish too, let's order a big one.",
+     "words": [
+      "那",
+      "你",
+      "也",
+      "吃",
+      "鱼",
+      "吧",
+      "我们",
+      "要",
+      "一",
+      "条",
+      "大",
+      "的"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好！医生没有让我少吃鱼！",
+     "pinyin": "hǎo! yī shēng méi yǒu ràng wǒ shǎo chī yú!",
+     "fr": "D'accord ! Le médecin ne m'a pas dit de manger moins de poisson !",
+     "en": "OK! The doctor didn't tell me to eat less fish!",
+     "words": [
+      "好",
+      "医生",
+      "没有",
+      "让",
+      "我",
+      "少",
+      "吃",
+      "鱼"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-family",
+   "title": {
+    "fr": "Une photo de famille",
+    "en": "A family picture"
+   },
+   "scene": {
+    "fr": "Une femme montre une photo de sa famille à un collègue.",
+    "en": "A woman shows a colleague a photo of her family."
+   },
+   "level": 2,
+   "focus": [
+    "介绍",
+    "丈夫",
+    "个子",
+    "小孩儿"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "我来介绍一下我的家人。",
+     "pinyin": "wǒ lái jiè shào yī xià wǒ de jiā rén.",
+     "fr": "Je vais te présenter ma famille.",
+     "en": "Let me introduce my family.",
+     "words": [
+      "我",
+      "来",
+      "介绍",
+      "一",
+      "下",
+      "我",
+      "的",
+      "家人"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好啊！这位是你丈夫吗？",
+     "pinyin": "hǎo a! zhè wèi shì nǐ zhàng fu ma?",
+     "fr": "Avec plaisir ! C'est ton mari ?",
+     "en": "Great! Is this your husband?",
+     "words": [
+      "好",
+      "啊",
+      "这",
+      "位",
+      "是",
+      "你",
+      "丈夫",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "是。他个子很高，很爱笑。",
+     "pinyin": "shì. tā gè zi hěn gāo, hěn ài xiào.",
+     "fr": "Oui. Il est grand et il aime beaucoup rire.",
+     "en": "Yes. He's tall and he loves to laugh.",
+     "words": [
+      "是",
+      "他",
+      "个子",
+      "很",
+      "高",
+      "很",
+      "爱",
+      "笑"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "旁边两位是谁？",
+     "pinyin": "páng biān liǎng wèi shì shéi?",
+     "fr": "Et les deux personnes à côté ?",
+     "en": "Who are the two people next to him?",
+     "words": [
+      "旁边",
+      "两",
+      "位",
+      "是",
+      "谁"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "是我爷爷和奶奶。",
+     "pinyin": "shì wǒ yé ye hé nǎi nai.",
+     "fr": "Mon grand-père et ma grand-mère.",
+     "en": "My grandpa and grandma.",
+     "words": [
+      "是",
+      "我",
+      "爷爷",
+      "和",
+      "奶奶"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "前面的小孩儿真好看！是男孩儿还是女孩儿？",
+     "pinyin": "qián miàn de xiǎo háir zhēn hǎo kàn! shì nán háir hái shi nǚ háir?",
+     "fr": "Qu'il est beau, l'enfant de devant ! C'est un garçon ou une fille ?",
+     "en": "The little child in front is lovely! Is it a boy or a girl?",
+     "words": [
+      "前面",
+      "的",
+      "小孩儿",
+      "真",
+      "好看",
+      "是",
+      "男孩儿",
+      "还是",
+      "女孩儿"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "是女孩儿。后面那个男孩儿是我儿子。",
+     "pinyin": "shì nǚ háir. hòu miàn nà ge nán háir shì wǒ ér zi.",
+     "fr": "Une fille. Le garçon derrière, c'est mon fils.",
+     "en": "A girl. The boy at the back is my son.",
+     "words": [
+      "是",
+      "女孩儿",
+      "后面",
+      "那",
+      "个",
+      "男孩儿",
+      "是",
+      "我",
+      "儿子"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "他们几岁了？",
+     "pinyin": "tā men jǐ suì le?",
+     "fr": "Quel âge ont-ils ?",
+     "en": "How old are they?",
+     "words": [
+      "他们",
+      "几",
+      "岁",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "女儿三岁，儿子比她大两岁。",
+     "pinyin": "nǚ ér sān suì, ér zi bǐ tā dà liǎng suì.",
+     "fr": "Ma fille a trois ans, mon fils a deux ans de plus.",
+     "en": "My daughter is three, my son is two years older.",
+     "words": [
+      "女儿",
+      "三",
+      "岁",
+      "儿子",
+      "比",
+      "她",
+      "大",
+      "两",
+      "岁"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你们一家人都爱笑！",
+     "pinyin": "nǐ men yī jiā rén dōu ài xiào!",
+     "fr": "Dans ta famille, tout le monde aime rire !",
+     "en": "Everyone in your family loves to laugh!",
+     "words": [
+      "你们",
+      "一",
+      "家人",
+      "都",
+      "爱",
+      "笑"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-memories",
+   "title": {
+    "fr": "Souvenirs d'école",
+    "en": "School memories"
+   },
+   "scene": {
+    "fr": "Xiaoxue, future professeure de chinois, interroge un ami sur ses années de lycée.",
+    "en": "Xiaoxue, who is going to teach Chinese, asks a friend about his school years."
+   },
+   "level": 2,
+   "focus": [
+    "高中",
+    "小时候",
+    "记得",
+    "教"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你高中的时候在哪个班？",
+     "pinyin": "nǐ gāo zhōng de shí hou zài nǎ ge bān?",
+     "fr": "Tu étais dans quelle classe au lycée ?",
+     "en": "Which class were you in at high school?",
+     "words": [
+      "你",
+      "高中",
+      "的",
+      "时候",
+      "在",
+      "哪",
+      "个",
+      "班"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "在三班。我们班有四十个人。",
+     "pinyin": "zài sān bān. wǒ men bān yǒu sì shí ge rén.",
+     "fr": "En classe 3. On était quarante.",
+     "en": "In class 3. There were forty of us.",
+     "words": [
+      "在",
+      "三",
+      "班",
+      "我们",
+      "班",
+      "有",
+      "四",
+      "十",
+      "个",
+      "人"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你还记得老师姓什么吗？",
+     "pinyin": "nǐ hái jì de lǎo shī xìng shén me ma?",
+     "fr": "Tu te souviens encore du nom de famille du professeur ?",
+     "en": "Do you still remember the teacher's surname?",
+     "words": [
+      "你",
+      "还",
+      "记得",
+      "老师",
+      "姓",
+      "什么",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不记得了。他教我们中文。",
+     "pinyin": "bù jì de le. tā jiāo wǒ men zhōng wén.",
+     "fr": "Non, plus maintenant. Il nous enseignait le chinois.",
+     "en": "Not any more. He taught us Chinese.",
+     "words": [
+      "不",
+      "记得",
+      "了",
+      "他",
+      "教",
+      "我们",
+      "中文"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你从小就喜欢中文吗？",
+     "pinyin": "nǐ cóng xiǎo jiù xǐ huan zhōng wén ma?",
+     "fr": "Tu aimes le chinois depuis tout petit ?",
+     "en": "Have you liked Chinese since you were little?",
+     "words": [
+      "你",
+      "从小",
+      "就",
+      "喜欢",
+      "中文",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不是。小时候我觉得学中文没意思。",
+     "pinyin": "bù shì. xiǎo shí hou wǒ jué de xué zhōng wén méi yì si.",
+     "fr": "Non. Enfant, je trouvais ça ennuyeux.",
+     "en": "No. As a child I found learning Chinese boring.",
+     "words": [
+      "不",
+      "是",
+      "小时候",
+      "我",
+      "觉得",
+      "学",
+      "中文",
+      "没意思"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "现在呢？",
+     "pinyin": "xiàn zài ne?",
+     "fr": "Et maintenant ?",
+     "en": "And now?",
+     "words": [
+      "现在",
+      "呢"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "现在我很喜欢，上课时不睡觉了！还想跟你学。",
+     "pinyin": "xiàn zài wǒ hěn xǐ huan, shàng kè shí bù shuì jiào le! hái xiǎng gēn nǐ xué.",
+     "fr": "Maintenant j'adore ça, je ne dors plus en cours ! J'aimerais même apprendre avec toi.",
+     "en": "Now I love it, I don't sleep in class any more! I'd even like to learn from you.",
+     "words": [
+      "现在",
+      "我",
+      "很",
+      "喜欢",
+      "上课",
+      "时",
+      "不",
+      "睡觉",
+      "了",
+      "还",
+      "想",
+      "跟",
+      "你",
+      "学"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好啊，开学了我教你！",
+     "pinyin": "hǎo a, kāi xué le wǒ jiāo nǐ!",
+     "fr": "D'accord, à la rentrée je t'apprendrai !",
+     "en": "OK, when school starts I'll teach you!",
+     "words": [
+      "好",
+      "啊",
+      "开学",
+      "了",
+      "我",
+      "教",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "谢谢小雪老师！",
+     "pinyin": "xiè xie xiǎo xuě lǎo shī!",
+     "fr": "Merci, professeure Xiaoxue !",
+     "en": "Thank you, Teacher Xiaoxue!",
+     "words": [
+      "谢谢",
+      "小",
+      "雪",
+      "老师"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "不客气，但是上我的课别睡觉！",
+     "pinyin": "bù kè qi, dàn shì shàng wǒ de kè bié shuì jiào!",
+     "fr": "De rien, mais dans mon cours, on ne dort pas !",
+     "en": "You're welcome, but no sleeping in my class!",
+     "words": [
+      "不客气",
+      "但是",
+      "上",
+      "我",
+      "的",
+      "课",
+      "别",
+      "睡觉"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-lost",
+   "title": {
+    "fr": "Le sac perdu",
+    "en": "The lost bag"
+   },
+   "scene": {
+    "fr": "Un homme a perdu son sac. Une amie l'aide à le retrouver.",
+    "en": "A man has lost his bag. A friend helps him find it."
+   },
+   "level": 2,
+   "focus": [
+    "书包",
+    "忘",
+    "可能",
+    "找"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你怎么了？有什么事情吗？",
+     "pinyin": "nǐ zěn me le? yǒu shén me shì qing ma?",
+     "fr": "Qu'est-ce que tu as ? Il se passe quelque chose ?",
+     "en": "What's wrong? Has something happened?",
+     "words": [
+      "你",
+      "怎么",
+      "了",
+      "有",
+      "什么",
+      "事情",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我的书包不见了！",
+     "pinyin": "wǒ de shū bāo bù jiàn le!",
+     "fr": "Mon sac a disparu !",
+     "en": "My bag is gone!",
+     "words": [
+      "我",
+      "的",
+      "书包",
+      "不",
+      "见",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你想一想，书包是什么颜色的？",
+     "pinyin": "nǐ xiǎng yī xiǎng, shū bāo shì shén me yán sè de?",
+     "fr": "Réfléchis un peu. Il est de quelle couleur, ton sac ?",
+     "en": "Think for a moment. What colour is your bag?",
+     "words": [
+      "你",
+      "想",
+      "一",
+      "想",
+      "书包",
+      "是",
+      "什么",
+      "颜色",
+      "的"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "是黑色的，里面有我的手表和钱。",
+     "pinyin": "shì hēi sè de, lǐ miàn yǒu wǒ de shǒu biǎo hé qián.",
+     "fr": "Il est noir, avec ma montre et mon argent dedans.",
+     "en": "It's black, with my watch and money inside.",
+     "words": [
+      "是",
+      "黑色",
+      "的",
+      "里面",
+      "有",
+      "我",
+      "的",
+      "手表",
+      "和",
+      "钱"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你是不是忘在公交车上了？",
+     "pinyin": "nǐ shì bù shì wàng zài gōng jiāo chē shàng le?",
+     "fr": "Tu ne l'aurais pas oublié dans le bus ?",
+     "en": "Did you leave it on the bus?",
+     "words": [
+      "你",
+      "是",
+      "不",
+      "是",
+      "忘",
+      "在",
+      "公交车",
+      "上",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不是，我是打车来的。",
+     "pinyin": "bù shì, wǒ shì dǎ chē lái de.",
+     "fr": "Non, je suis venu en taxi.",
+     "en": "No, I came by taxi.",
+     "words": [
+      "不",
+      "是",
+      "我",
+      "是",
+      "打车",
+      "来",
+      "的"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那可能在出租车上。你给出租车公司打电话，告诉他们你的姓名。",
+     "pinyin": "nà kě néng zài chū zū chē shàng. nǐ gěi chū zū chē gōng sī dǎ diàn huà, gào su tā men nǐ de xìng míng.",
+     "fr": "Alors il est peut-être dans le taxi. Appelle la compagnie de taxis et donne-leur ton nom.",
+     "en": "Then it may be in the taxi. Call the taxi company and give them your name.",
+     "words": [
+      "那",
+      "可能",
+      "在",
+      "出租车",
+      "上",
+      "你",
+      "给",
+      "出租车",
+      "公司",
+      "打电话",
+      "告诉",
+      "他们",
+      "你",
+      "的",
+      "姓名"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，我现在就打。",
+     "pinyin": "hǎo, wǒ xiàn zài jiù dǎ.",
+     "fr": "Oui, j'appelle tout de suite.",
+     "en": "OK, I'll call right now.",
+     "words": [
+      "好",
+      "我",
+      "现在",
+      "就",
+      "打"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "他们怎么说？",
+     "pinyin": "tā men zěn me shuō?",
+     "fr": "Qu'est-ce qu'ils disent ?",
+     "en": "What do they say?",
+     "words": [
+      "他们",
+      "怎么",
+      "说"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "书包找到了！他们会送过来。",
+     "pinyin": "shū bāo zhǎo dào le! tā men huì sòng guò lái.",
+     "fr": "Ils ont trouvé le sac ! Ils vont l'apporter ici.",
+     "en": "They've found the bag! They'll bring it over.",
+     "words": [
+      "书包",
+      "找",
+      "到",
+      "了",
+      "他们",
+      "会",
+      "送",
+      "过来"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "太好了！希望手表没有坏。",
+     "pinyin": "tài hǎo le! xī wàng shǒu biǎo méi yǒu huài.",
+     "fr": "Super ! J'espère que la montre n'est pas cassée.",
+     "en": "Great! I hope the watch isn't broken.",
+     "words": [
+      "太",
+      "好",
+      "了",
+      "希望",
+      "手表",
+      "没有",
+      "坏"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-newyear",
+   "title": {
+    "fr": "Rentrer pour le Nouvel An",
+    "en": "Home for New Year"
+   },
+   "scene": {
+    "fr": "Le Nouvel An chinois approche : un étudiant raconte à une amie comment on le fête chez lui.",
+    "en": "Chinese New Year is coming: a student tells a friend how his family celebrates it."
+   },
+   "level": 2,
+   "focus": [
+    "过年",
+    "快要",
+    "回来",
+    "路上"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "快要过年了，你回家吗？",
+     "pinyin": "kuài yào guò nián le, nǐ huí jiā ma?",
+     "fr": "C'est bientôt le Nouvel An, tu rentres chez toi ?",
+     "en": "It's nearly New Year, are you going home?",
+     "words": [
+      "快要",
+      "过年",
+      "了",
+      "你",
+      "回",
+      "家",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "回去。我已经买好火车票了。",
+     "pinyin": "huí qù. wǒ yǐ jīng mǎi hǎo huǒ chē piào le.",
+     "fr": "Oui. J'ai déjà acheté mon billet de train.",
+     "en": "Yes. I've already bought my train ticket.",
+     "words": [
+      "回去",
+      "我",
+      "已经",
+      "买",
+      "好",
+      "火车",
+      "票",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "路上要多长时间？",
+     "pinyin": "lù shang yào duō cháng shí jiān?",
+     "fr": "Combien de temps dure le trajet ?",
+     "en": "How long is the journey?",
+     "words": [
+      "路上",
+      "要",
+      "多",
+      "长",
+      "时间"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "要八个小时，有点儿累。",
+     "pinyin": "yào bā ge xiǎo shí, yǒu diǎnr lèi.",
+     "fr": "Huit heures, c'est un peu fatigant.",
+     "en": "Eight hours, it's a bit tiring.",
+     "words": [
+      "要",
+      "八",
+      "个",
+      "小时",
+      "有点儿",
+      "累"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "过年的时候你们做什么？",
+     "pinyin": "guò nián de shí hou nǐ men zuò shén me?",
+     "fr": "On fait quoi pour le Nouvel An, dans ta famille ?",
+     "en": "What does your family do at New Year?",
+     "words": [
+      "过年",
+      "的",
+      "时候",
+      "你们",
+      "做",
+      "什么"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "一起包饺子，吃鱼，晚上还跳舞。",
+     "pinyin": "yī qǐ bāo jiǎo zi, chī yú, wǎn shang hái tiào wǔ.",
+     "fr": "On prépare des raviolis ensemble, on mange du poisson, et le soir on danse même.",
+     "en": "We make dumplings together, eat fish, and in the evening we even dance.",
+     "words": [
+      "一起",
+      "包",
+      "饺子",
+      "吃",
+      "鱼",
+      "晚上",
+      "还",
+      "跳舞"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "真有意思！你什么时候回来？",
+     "pinyin": "zhēn yǒu yì si! nǐ shén me shí hou huí lái?",
+     "fr": "C'est chouette ! Tu reviens quand ?",
+     "en": "How fun! When are you coming back?",
+     "words": [
+      "真",
+      "有意思",
+      "你",
+      "什么",
+      "时候",
+      "回来"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "过完年就回来，下个月三号。",
+     "pinyin": "guò wán nián jiù huí lái, xià ge yuè sān hào.",
+     "fr": "Juste après les fêtes, le trois du mois prochain.",
+     "en": "Right after New Year, on the third of next month.",
+     "words": [
+      "过",
+      "完",
+      "年",
+      "就",
+      "回来",
+      "下",
+      "个",
+      "月",
+      "三",
+      "号"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "好，我去车站等你。",
+     "pinyin": "hǎo, wǒ qù chē zhàn děng nǐ.",
+     "fr": "D'accord, j'irai t'attendre à la gare.",
+     "en": "OK, I'll wait for you at the station.",
+     "words": [
+      "好",
+      "我",
+      "去",
+      "车站",
+      "等",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "谢谢！你想吃什么？我从家里拿回来。",
+     "pinyin": "xiè xie! nǐ xiǎng chī shén me? wǒ cóng jiā lǐ ná huí lái.",
+     "fr": "Merci ! Qu'est-ce que tu veux manger ? Je te le rapporte de la maison.",
+     "en": "Thank you! What would you like to eat? I'll bring it back from home.",
+     "words": [
+      "谢谢",
+      "你",
+      "想",
+      "吃",
+      "什么",
+      "我",
+      "从",
+      "家",
+      "里",
+      "拿",
+      "回来"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你妈妈包的饺子！过年好！",
+     "pinyin": "nǐ mā ma bāo de jiǎo zi! guò nián hǎo!",
+     "fr": "Les raviolis de ta mère ! Bonne année !",
+     "en": "Your mum's dumplings! Happy New Year!",
+     "words": [
+      "你",
+      "妈妈",
+      "包",
+      "的",
+      "饺子",
+      "过年",
+      "好"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-late",
+   "title": {
+    "fr": "En retard au cinéma",
+    "en": "Late for the cinema"
+   },
+   "scene": {
+    "fr": "Le film commence bientôt. Elle attend en bas, au téléphone ; lui s'habille encore.",
+    "en": "The film is about to start. She is waiting downstairs, on the phone; he is still getting dressed."
+   },
+   "level": 2,
+   "focus": [
+    "不好意思",
+    "下来",
+    "开始",
+    "票"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "喂，你下来了吗？我在楼下等你。",
+     "pinyin": "wèi, nǐ xià lái le ma? wǒ zài lóu xià děng nǐ.",
+     "fr": "Allô, tu es descendu ? Je t'attends en bas.",
+     "en": "Hello, have you come down? I'm waiting downstairs.",
+     "words": [
+      "喂",
+      "你",
+      "下来",
+      "了",
+      "吗",
+      "我",
+      "在",
+      "楼",
+      "下",
+      "等",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不好意思，我还没有准备好。",
+     "pinyin": "bù hǎo yì si, wǒ hái méi yǒu zhǔn bèi hǎo.",
+     "fr": "Désolé, je n'ai pas fini de me préparer.",
+     "en": "Sorry, I'm not ready yet.",
+     "words": [
+      "不好意思",
+      "我",
+      "还",
+      "没有",
+      "准备",
+      "好"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "快一点儿！电影快要开始了。",
+     "pinyin": "kuài yī diǎnr! diàn yǐng kuài yào kāi shǐ le.",
+     "fr": "Dépêche-toi un peu ! Le film va commencer.",
+     "en": "Hurry up! The film is about to start.",
+     "words": [
+      "快",
+      "一点儿",
+      "电影",
+      "快要",
+      "开始",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我知道，我正在穿衣服。",
+     "pinyin": "wǒ zhī dào, wǒ zhèng zài chuān yī fu.",
+     "fr": "Je sais, je suis en train de m'habiller.",
+     "en": "I know, I'm getting dressed.",
+     "words": [
+      "我",
+      "知道",
+      "我",
+      "正在",
+      "穿",
+      "衣服"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你的票呢？",
+     "pinyin": "nǐ de piào ne?",
+     "fr": "Et ton billet ?",
+     "en": "Where's your ticket?",
+     "words": [
+      "你",
+      "的",
+      "票",
+      "呢"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "在手机里。好了，我下去了！",
+     "pinyin": "zài shǒu jī lǐ. hǎo le, wǒ xià qù le!",
+     "fr": "Dans mon téléphone. Ça y est, je descends !",
+     "en": "On my phone. Right, I'm coming down!",
+     "words": [
+      "在",
+      "手机",
+      "里",
+      "好",
+      "了",
+      "我",
+      "下去",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你跑着来吧，我们要坐地铁。",
+     "pinyin": "nǐ pǎo zhe lái ba, wǒ men yào zuò dì tiě.",
+     "fr": "Viens en courant, on doit prendre le métro.",
+     "en": "Come running, we have to take the underground.",
+     "words": [
+      "你",
+      "跑",
+      "着",
+      "来",
+      "吧",
+      "我们",
+      "要",
+      "坐",
+      "地铁"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "我出来了！你在左边吗？",
+     "pinyin": "wǒ chū lái le! nǐ zài zuǒ bian ma?",
+     "fr": "Je suis sorti ! Tu es à gauche ?",
+     "en": "I'm out! Are you on the left?",
+     "words": [
+      "我",
+      "出来",
+      "了",
+      "你",
+      "在",
+      "左边",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "不，我在右边。你看，我在这儿！",
+     "pinyin": "bù, wǒ zài yòu bian. nǐ kàn, wǒ zài zhèr!",
+     "fr": "Non, à droite. Regarde, je suis là !",
+     "en": "No, on the right. Look, I'm here!",
+     "words": [
+      "不",
+      "我",
+      "在",
+      "右边",
+      "你",
+      "看",
+      "我",
+      "在",
+      "这儿"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "看见了！人这么多，你别动，我走过去。",
+     "pinyin": "kàn jiàn le! rén zhè me duō, nǐ bié dòng, wǒ zǒu guò qù.",
+     "fr": "Je te vois ! Il y a tellement de monde, ne bouge pas, j'arrive.",
+     "en": "I see you! There are so many people, stay there, I'll walk over.",
+     "words": [
+      "看见",
+      "了",
+      "人",
+      "这么",
+      "多",
+      "你",
+      "别",
+      "动",
+      "我",
+      "走",
+      "过去"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-museum",
+   "title": {
+    "fr": "Voir des tableaux",
+    "en": "Looking at paintings"
+   },
+   "scene": {
+    "fr": "Deux amis visitent un musée et s'arrêtent devant un tableau.",
+    "en": "Two friends visit a museum and stop in front of a painting."
+   },
+   "level": 2,
+   "focus": [
+    "门票",
+    "画",
+    "进去",
+    "那样"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "门票多少钱一位？",
+     "pinyin": "mén piào duō shǎo qián yī wèi?",
+     "fr": "Combien coûte l'entrée par personne ?",
+     "en": "How much is a ticket per person?",
+     "words": [
+      "门票",
+      "多少",
+      "钱",
+      "一",
+      "位"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "每位五十块。我们一起买吧。",
+     "pinyin": "měi wèi wǔ shí kuài. wǒ men yī qǐ mǎi ba.",
+     "fr": "Cinquante yuans chacun. Achetons-les ensemble.",
+     "en": "Fifty yuan each. Let's buy them together.",
+     "words": [
+      "每",
+      "位",
+      "五",
+      "十",
+      "块",
+      "我们",
+      "一起",
+      "买",
+      "吧"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我们从哪儿进去？",
+     "pinyin": "wǒ men cóng nǎr jìn qù?",
+     "fr": "Par où est-ce qu'on entre ?",
+     "en": "Where do we go in?",
+     "words": [
+      "我们",
+      "从",
+      "哪儿",
+      "进去"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "从右边的门进，从左边的门出。",
+     "pinyin": "cóng yòu bian de mén jìn, cóng zuǒ bian de mén chū.",
+     "fr": "Par la porte de droite, et on sort par celle de gauche.",
+     "en": "In through the door on the right, and out through the one on the left.",
+     "words": [
+      "从",
+      "右边",
+      "的",
+      "门",
+      "进",
+      "从",
+      "左边",
+      "的",
+      "门",
+      "出"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "听说里面有一万多件东西！",
+     "pinyin": "tīng shuō lǐ miàn yǒu yī wàn duō jiàn dōng xi!",
+     "fr": "Il paraît qu'il y a plus de dix mille objets, là-dedans !",
+     "en": "I hear there are more than ten thousand things inside!",
+     "words": [
+      "听",
+      "说",
+      "里面",
+      "有",
+      "一",
+      "万",
+      "多",
+      "件",
+      "东西"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "是啊，所以要看很长时间。",
+     "pinyin": "shì a, suǒ yǐ yào kàn hěn cháng shí jiān.",
+     "fr": "Eh oui, alors il faut du temps pour tout voir.",
+     "en": "Yes, so it takes a long time to see.",
+     "words": [
+      "是",
+      "啊",
+      "所以",
+      "要",
+      "看",
+      "很",
+      "长",
+      "时间"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你看，这个画里的人在笑。",
+     "pinyin": "nǐ kàn, zhè ge huà lǐ de rén zài xiào.",
+     "fr": "Regarde, le personnage de ce tableau sourit.",
+     "en": "Look, the person in this painting is smiling.",
+     "words": [
+      "你",
+      "看",
+      "这",
+      "个",
+      "画",
+      "里",
+      "的",
+      "人",
+      "在",
+      "笑"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "他为什么那样看着我们？",
+     "pinyin": "tā wèi shén me nà yàng kàn zhe wǒ men?",
+     "fr": "Pourquoi nous regarde-t-il comme ça ?",
+     "en": "Why is he looking at us like that?",
+     "words": [
+      "他",
+      "为什么",
+      "那样",
+      "看",
+      "着",
+      "我们"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "可能他觉得我们很有意思！",
+     "pinyin": "kě néng tā jué de wǒ men hěn yǒu yì si!",
+     "fr": "Il nous trouve peut-être très intéressants !",
+     "en": "Maybe he finds us very interesting!",
+     "words": [
+      "可能",
+      "他",
+      "觉得",
+      "我们",
+      "很",
+      "有意思"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "那我们也这样看着他吧！",
+     "pinyin": "nà wǒ men yě zhè yàng kàn zhe tā ba!",
+     "fr": "Alors regardons-le comme ça, nous aussi !",
+     "en": "Then let's look at him like that too!",
+     "words": [
+      "那",
+      "我们",
+      "也",
+      "这样",
+      "看",
+      "着",
+      "他",
+      "吧"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-job",
+   "title": {
+    "fr": "Parler de son travail",
+    "en": "Talking about work"
+   },
+   "scene": {
+    "fr": "Dans le métro du matin, une jeune professeure aborde un voyageur qu'elle voit lire tous les jours.",
+    "en": "On the morning underground, a young teacher speaks to a passenger she sees reading every day."
+   },
+   "level": 2,
+   "focus": [
+    "名",
+    "事情",
+    "希望",
+    "自己"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你好！我每天早上都在地铁上看见你。",
+     "pinyin": "nǐ hǎo! wǒ měi tiān zǎo shang dōu zài dì tiě shàng kàn jiàn nǐ.",
+     "fr": "Salut ! Je te vois tous les matins dans le métro.",
+     "en": "Hi! I see you on the underground every morning.",
+     "words": [
+      "你",
+      "好",
+      "我",
+      "每",
+      "天",
+      "早上",
+      "都",
+      "在",
+      "地铁",
+      "上",
+      "看见",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你好！是啊，我七点就出门，我们医院离家很远。",
+     "pinyin": "nǐ hǎo! shì a, wǒ qī diǎn jiù chū mén, wǒ men yī yuàn lí jiā hěn yuǎn.",
+     "fr": "Salut ! Eh oui, je pars dès sept heures, mon hôpital est loin de chez moi.",
+     "en": "Hi! Yes, I leave as early as seven, my hospital is far from home.",
+     "words": [
+      "你",
+      "好",
+      "是",
+      "啊",
+      "我",
+      "七",
+      "点",
+      "就",
+      "出门",
+      "我们",
+      "医院",
+      "离",
+      "家",
+      "很",
+      "远"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你们医院？你是医生吗？",
+     "pinyin": "nǐ men yī yuàn? nǐ shì yī shēng ma?",
+     "fr": "Ton hôpital ? Tu es médecin ?",
+     "en": "Your hospital? Are you a doctor?",
+     "words": [
+      "你们",
+      "医院",
+      "你",
+      "是",
+      "医生",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "对，我是一名医生。你呢？",
+     "pinyin": "duì, wǒ shì yī míng yī shēng. nǐ ne?",
+     "fr": "Oui, je suis médecin. Et toi ?",
+     "en": "Yes, I'm a doctor. And you?",
+     "words": [
+      "对",
+      "我",
+      "是",
+      "一",
+      "名",
+      "医生",
+      "你",
+      "呢"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我是一名老师。医生的工作很累吧？",
+     "pinyin": "wǒ shì yī míng lǎo shī. yī shēng de gōng zuò hěn lèi ba?",
+     "fr": "Je suis professeure. Médecin, c'est un travail fatigant, non ?",
+     "en": "I'm a teacher. A doctor's work is tiring, isn't it?",
+     "words": [
+      "我",
+      "是",
+      "一",
+      "名",
+      "老师",
+      "医生",
+      "的",
+      "工作",
+      "很",
+      "累",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "有时很累，但我很喜欢。",
+     "pinyin": "yǒu shí hěn lèi, dàn wǒ hěn xǐ huan.",
+     "fr": "Parfois oui, mais ça me plaît beaucoup.",
+     "en": "Sometimes it is, but I like it a lot.",
+     "words": [
+      "有时",
+      "很",
+      "累",
+      "但",
+      "我",
+      "很",
+      "喜欢"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你每天都在车上看书。这是什么书？",
+     "pinyin": "nǐ měi tiān dōu zài chē shàng kàn shū. zhè shì shén me shū?",
+     "fr": "Tu lis tous les jours pendant le trajet. C'est quoi, ce livre ?",
+     "en": "You read on the train every day. What book is this?",
+     "words": [
+      "你",
+      "每",
+      "天",
+      "都",
+      "在",
+      "车",
+      "上",
+      "看",
+      "书",
+      "这",
+      "是",
+      "什么",
+      "书"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "是介绍外国的书。我最想做的事情就是去旅游。",
+     "pinyin": "shì jiè shào wài guó de shū. wǒ zuì xiǎng zuò de shì qing jiù shì qù lǚ yóu.",
+     "fr": "Un livre sur les pays étrangers. Ce que j'ai le plus envie de faire, c'est voyager.",
+     "en": "A book about foreign countries. What I most want to do is travel.",
+     "words": [
+      "是",
+      "介绍",
+      "外国",
+      "的",
+      "书",
+      "我",
+      "最",
+      "想",
+      "做",
+      "的",
+      "事情",
+      "就",
+      "是",
+      "去",
+      "旅游"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那你为什么不去呢？",
+     "pinyin": "nà nǐ wèi shén me bù qù ne?",
+     "fr": "Alors pourquoi tu n'y vas pas ?",
+     "en": "Then why don't you go?",
+     "words": [
+      "那",
+      "你",
+      "为什么",
+      "不",
+      "去",
+      "呢"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "没有时间啊！我希望自己明年能去。",
+     "pinyin": "méi yǒu shí jiān a! wǒ xī wàng zì jǐ míng nián néng qù.",
+     "fr": "Je n'ai pas le temps ! J'espère pouvoir y aller l'année prochaine.",
+     "en": "I don't have time! I hope I can go next year.",
+     "words": [
+      "没有",
+      "时间",
+      "啊",
+      "我",
+      "希望",
+      "自己",
+      "明年",
+      "能",
+      "去"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那你快从外国回来吧，你们医院到了！",
+     "pinyin": "nà nǐ kuài cóng wài guó huí lái ba, nǐ men yī yuàn dào le!",
+     "fr": "Alors reviens vite de l'étranger : on arrive à ton hôpital !",
+     "en": "Then hurry back from abroad: we're at your hospital!",
+     "words": [
+      "那",
+      "你",
+      "快",
+      "从",
+      "外国",
+      "回来",
+      "吧",
+      "你们",
+      "医院",
+      "到",
+      "了"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-sunday",
+   "title": {
+    "fr": "Dimanche matin",
+    "en": "Sunday morning"
+   },
+   "scene": {
+    "fr": "Dimanche, huit heures : elle veut aller courir, lui veut dormir.",
+    "en": "Sunday, eight o'clock: she wants to go running, he wants to sleep."
+   },
+   "level": 2,
+   "focus": [
+    "起来",
+    "一会儿",
+    "洗",
+    "运动"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "已经八点了，快起来！",
+     "pinyin": "yǐ jīng bā diǎn le, kuài qǐ lái!",
+     "fr": "Il est déjà huit heures, lève-toi vite !",
+     "en": "It's already eight, get up!",
+     "words": [
+      "已经",
+      "八",
+      "点",
+      "了",
+      "快",
+      "起来"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "今天是周日，让我再睡一会儿。",
+     "pinyin": "jīn tiān shì zhōu rì, ràng wǒ zài shuì yī huìr.",
+     "fr": "C'est dimanche, laisse-moi dormir encore un peu.",
+     "en": "It's Sunday, let me sleep a little longer.",
+     "words": [
+      "今天",
+      "是",
+      "周",
+      "日",
+      "让",
+      "我",
+      "再",
+      "睡",
+      "一会儿"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "你忘了吗？我们要去跑步。",
+     "pinyin": "nǐ wàng le ma? wǒ men yào qù pǎo bù.",
+     "fr": "Tu as oublié ? On doit aller courir.",
+     "en": "Have you forgotten? We're going running.",
+     "words": [
+      "你",
+      "忘",
+      "了",
+      "吗",
+      "我们",
+      "要",
+      "去",
+      "跑步"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "外面在下雨，别去了。",
+     "pinyin": "wài miàn zài xià yǔ, bié qù le.",
+     "fr": "Il pleut dehors, n'y allons pas.",
+     "en": "It's raining outside, let's not go.",
+     "words": [
+      "外面",
+      "在",
+      "下雨",
+      "别",
+      "去",
+      "了"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "现在不下了。你看，天晴了。",
+     "pinyin": "xiàn zài bù xià le. nǐ kàn, tiān qíng le.",
+     "fr": "Il ne pleut plus. Regarde, le ciel s'est dégagé.",
+     "en": "It's stopped. Look, it's cleared up.",
+     "words": [
+      "现在",
+      "不",
+      "下",
+      "了",
+      "你",
+      "看",
+      "天",
+      "晴",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好吧，我起来了。我去洗一洗。",
+     "pinyin": "hǎo ba, wǒ qǐ lái le. wǒ qù xǐ yī xǐ.",
+     "fr": "Bon, je me lève. Je vais me laver.",
+     "en": "All right, I'm up. I'll go and wash.",
+     "words": [
+      "好",
+      "吧",
+      "我",
+      "起来",
+      "了",
+      "我",
+      "去",
+      "洗",
+      "一",
+      "洗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "我做了面，下面还有鸡蛋。",
+     "pinyin": "wǒ zuò le miàn, xià miàn hái yǒu jī dàn.",
+     "fr": "J'ai fait des nouilles, il y a aussi un œuf dessous.",
+     "en": "I've made noodles, and there's an egg underneath.",
+     "words": [
+      "我",
+      "做",
+      "了",
+      "面",
+      "下面",
+      "还",
+      "有",
+      "鸡蛋"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "你真好！吃完我们就走。",
+     "pinyin": "nǐ zhēn hǎo! chī wán wǒ men jiù zǒu.",
+     "fr": "Que tu es gentille ! On mange, et on y va.",
+     "en": "You're so kind! We'll go as soon as we've eaten.",
+     "words": [
+      "你",
+      "真",
+      "好",
+      "吃",
+      "完",
+      "我们",
+      "就",
+      "走"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "运动完，我们去买花，好吗？",
+     "pinyin": "yùn dòng wán, wǒ men qù mǎi huā, hǎo ma?",
+     "fr": "Après le sport, on va acheter des fleurs, d'accord ?",
+     "en": "After exercising, let's go and buy flowers, OK?",
+     "words": [
+      "运动",
+      "完",
+      "我们",
+      "去",
+      "买",
+      "花",
+      "好",
+      "吗"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，但是别跑得太快，我还想睡觉呢！",
+     "pinyin": "hǎo, dàn shì bié pǎo de tài kuài, wǒ hái xiǎng shuì jiào ne!",
+     "fr": "D'accord, mais ne cours pas trop vite, j'ai encore sommeil !",
+     "en": "OK, but don't run too fast, I'm still sleepy!",
+     "words": [
+      "好",
+      "但是",
+      "别",
+      "跑",
+      "得",
+      "太",
+      "快",
+      "我",
+      "还",
+      "想",
+      "睡觉",
+      "呢"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h2-park",
+   "title": {
+    "fr": "Les enfants jouent",
+    "en": "Children playing"
+   },
+   "scene": {
+    "fr": "Au parc, deux amis regardent jouer des enfants. L'un d'eux a très envie de jouer aussi.",
+    "en": "In the park, two friends watch some children playing. One of them would love to join in."
+   },
+   "level": 2,
+   "focus": [
+    "小孩儿",
+    "球",
+    "帮忙",
+    "站"
+   ],
+   "exchanges": [
+    {
+     "who": "A",
+     "hanzi": "你看那个小孩儿，他站在桌子上！",
+     "pinyin": "nǐ kàn nà ge xiǎo háir, tā zhàn zài zhuō zi shàng!",
+     "fr": "Regarde cet enfant, il est debout sur la table !",
+     "en": "Look at that child, he's standing on the table!",
+     "words": [
+      "你",
+      "看",
+      "那",
+      "个",
+      "小孩儿",
+      "他",
+      "站",
+      "在",
+      "桌子",
+      "上"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "啊！快下来，别站那么高！",
+     "pinyin": "ā! kuài xià lái, bié zhàn nà me gāo!",
+     "fr": "Ah ! Descends vite, ne reste pas si haut !",
+     "en": "Ah! Come down, don't stand so high up!",
+     "words": [
+      "啊",
+      "快",
+      "下来",
+      "别",
+      "站",
+      "那么",
+      "高"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "他想拿上面的球。你去帮帮忙吧。",
+     "pinyin": "tā xiǎng ná shàng miàn de qiú. nǐ qù bāng bang máng ba.",
+     "fr": "Il veut prendre le ballon là-haut. Va donner un coup de main.",
+     "en": "He wants to get the ball up there. Go and give him a hand.",
+     "words": [
+      "他",
+      "想",
+      "拿",
+      "上面",
+      "的",
+      "球",
+      "你",
+      "去",
+      "帮",
+      "帮忙",
+      "吧"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好，给你！这个球是你的吗？",
+     "pinyin": "hǎo, gěi nǐ! zhè ge qiú shì nǐ de ma?",
+     "fr": "Tiens, voilà ! Ce ballon est à toi ?",
+     "en": "OK, here you are! Is this ball yours?",
+     "words": [
+      "好",
+      "给",
+      "你",
+      "这",
+      "个",
+      "球",
+      "是",
+      "你",
+      "的",
+      "吗"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "球是那个女孩儿的。你看，她笑了！",
+     "pinyin": "qiú shì nà ge nǚ háir de. nǐ kàn, tā xiào le!",
+     "fr": "Il est à la fille là-bas. Regarde, elle sourit !",
+     "en": "It's that girl's. Look, she's smiling!",
+     "words": [
+      "球",
+      "是",
+      "那",
+      "个",
+      "女孩儿",
+      "的",
+      "你",
+      "看",
+      "她",
+      "笑",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "孩子们玩得真高兴！我也想跟他们一起踢球。",
+     "pinyin": "hái zi men wán de zhēn gāo xìng! wǒ yě xiǎng gēn tā men yī qǐ tī qiú.",
+     "fr": "Les enfants s'amusent vraiment bien ! Moi aussi, j'ai envie de jouer au ballon avec eux.",
+     "en": "The children are having such fun! I want to play football with them too.",
+     "words": [
+      "孩子",
+      "们",
+      "玩",
+      "得",
+      "真",
+      "高兴",
+      "我",
+      "也",
+      "想",
+      "跟",
+      "他们",
+      "一起",
+      "踢",
+      "球"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "那你去吧，我在这儿等你。",
+     "pinyin": "nà nǐ qù ba, wǒ zài zhèr děng nǐ.",
+     "fr": "Alors vas-y, je t'attends ici.",
+     "en": "Then go, I'll wait for you here.",
+     "words": [
+      "那",
+      "你",
+      "去",
+      "吧",
+      "我",
+      "在",
+      "这儿",
+      "等",
+      "你"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "好！你看，我踢得怎么样？",
+     "pinyin": "hǎo! nǐ kàn, wǒ tī de zěn me yàng?",
+     "fr": "D'accord ! Regarde, je joue comment ?",
+     "en": "OK! Look, how am I playing?",
+     "words": [
+      "好",
+      "你",
+      "看",
+      "我",
+      "踢",
+      "得",
+      "怎么样"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "啊，球踢到水里了！",
+     "pinyin": "ā, qiú tī dào shuǐ lǐ le!",
+     "fr": "Ah, le ballon est parti dans l'eau !",
+     "en": "Ah, the ball's gone into the water!",
+     "words": [
+      "啊",
+      "球",
+      "踢",
+      "到",
+      "水",
+      "里",
+      "了"
+     ]
+    },
+    {
+     "who": "B",
+     "hanzi": "不好意思！你看，水里有很多小鱼，在球旁边游来游去。",
+     "pinyin": "bù hǎo yì si! nǐ kàn, shuǐ lǐ yǒu hěn duō xiǎo yú, zài qiú páng biān yóu lái yóu qù.",
+     "fr": "Désolé ! Regarde, il y a plein de petits poissons dans l'eau, ils nagent çà et là autour du ballon.",
+     "en": "Sorry! Look, there are lots of little fish in the water, swimming to and fro by the ball.",
+     "words": [
+      "不好意思",
+      "你",
+      "看",
+      "水",
+      "里",
+      "有",
+      "很",
+      "多",
+      "小",
+      "鱼",
+      "在",
+      "球",
+      "旁边",
+      "游",
+      "来",
+      "游",
+      "去"
+     ]
+    },
+    {
+     "who": "A",
+     "hanzi": "别看鱼了！孩子们在等球呢！",
+     "pinyin": "bié kàn yú le! hái zi men zài děng qiú ne!",
+     "fr": "Arrête de regarder les poissons ! Les enfants attendent le ballon !",
+     "en": "Stop looking at the fish! The children are waiting for the ball!",
+     "words": [
+      "别",
+      "看",
+      "鱼",
+      "了",
+      "孩子",
+      "们",
+      "在",
+      "等",
+      "球",
+      "呢"
+     ]
+    }
+   ]
+  }
+ ]
+}

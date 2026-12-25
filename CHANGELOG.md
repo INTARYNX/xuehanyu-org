@@ -1,5 +1,33 @@
 # Changelog
 
+## Unreleased — complete HSK 1 and HSK 2
+
+- Every HSK 1–2 word (491) can now be practised: the 353 words without an illustration have a small canvas animation in the same style (`scenes-kit.js`, `scenes.js`).
+- *Learn*: a guided session that introduces 5 new words with picture, sound and example sentence, then asks them back three ways, mixed with due reviews. *I already know it* skips a word and brings in the next.
+- New listening exercise, a slow playback everywhere, a map of the learner's words, example sentences taken from the lessons.
+- 20 HSK 2 lessons that only use HSK 1–2 words, with 213 recorded lines and 60 grammar points.
+- Lesson exercises (`practice.js`): understand by ear, fill the gap, put in order.
+- Dictionary search covers the six levels, ranks exact matches first and accepts pinyin with, without or with partial tones; the interface language is remembered from page to page.
+- Readings and first meanings corrected for 2,655 HSK 3–6 words (`word-readings.js`): surnames, variants, rare readings, and a misleading first meaning (早餐 was “déjeuner”). All four levels were reviewed in full.
+- Pinyin of the lessons: 一 and 不 change tone by character, no longer by syllable (医院 was shown with the wrong tone).
+- Audio: 32 words re-recorded with a mainland voice (星期, 儿 words, neutral tones, 长, 教, 着); `audio/index.json` lists all 491 words again (it had shrunk to 273, leaving single-character words to the system voice).
+- Offline: lesson and quiz data are cached at install, recordings of the open lesson and session are fetched ahead.
+- Illustrations reviewed one by one: grey residues and crop marks removed, four images rebuilt from their originals (ears, breath cloud cut off), unnatural skin tones corrected (`scripts/polish_images.py`); seven ambiguous ones (头, 眼睛, 笑, 丈夫, 妻子, 儿子, 女儿) replaced by an animation.
+- Look: lighter paper, tabs in the top bar on desktop, a preview of the next new words, a picture for each lesson, faces for the two speakers, animated feedback and confetti at the end of a good session.
+- Dictionary: 你好 or “nihao”, which are not entries, list the words they are made of. *Trace* now says what to do and how it went.
+- Reviews fall due from 4 a.m. on their day, not at the exact time the word was learned.
+- Lesson exercises: a time phrase is accepted before or after the subject, no gap question has two right answers, the summary lists the lines to review.
+- First names in dialogues (小雪, 小雨) are one word, not “small” + “snow”; a note explains why nǐ hǎo is written ní hǎo.
+- Two open tabs no longer overwrite each other's progress; a lesson counts once a day toward the goal; `?lang=en` in a link is honoured.
+- Offline: the HSK 1 and 2 dictionary is available after the first visit; an update is always fetched past the HTTP cache.
+- Reading: 40 graded texts (`/textes/`, 20 per level) and a series of 22 well-known films retold with HSK 1–2 words (`/films/`), each with pinyin, translation, recorded audio and questions; the dialogues and the grammar points also have their own pages (`/dialogues/`, `/grammaire/`). `scripts/build_texts.py` refuses any word outside the lists.
+- No third party: Font Awesome, Hanzi Writer and the stroke data are served by the site (`vendor/`, `strokes/`), so the strokes also work offline. New name, “xuehanyu, apprendre le chinois librement”; every page says that it is free, without ads and without tracking.
+- The HSK 1 dialogues are rewritten: each one is a small scene, introduced by one sentence, with lines that answer each other and an ending, strangers say 您 (and “vous” in French). Dialogues, grammar notes, texts and translations were reread by simulated critics (native teacher, learner, inspector, translator) and corrected.
+- *Learn these words* on a lesson opens a session on its vocabulary.
+- Meanings: slang and vulgar senses are filtered out of the dictionary data; 55 meanings corrected, and no quiz question offers two right answers.
+- 19 recordings with a wrong tone or a cut-off syllable redone; recordings carry a version, so returning visitors get the new ones.
+- Accessibility: names, headings, landmarks and contrast fixed until axe-core reports nothing on any screen; full English for labels, parts of speech and credits.
+
 ## Unreleased — interface redesign
 
 - New design system in `style.css`: solid surfaces on the paper backdrop, sans-serif UI, serif hanzi, tokens for colour, radius and spacing, visible keyboard focus, `prefers-reduced-motion`.

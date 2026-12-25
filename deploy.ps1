@@ -1,6 +1,6 @@
 # Deploy the entire repository root to $REMOTE_DIR
 # Excludes ONLY patterns defined in .webignore (ignores .gitignore for deployment)
-# Also commits + pushes to Git before deploy
+# Never touches Git: commit and push are done separately, by hand
 
 param([switch]$Full)   # -Full : renvoie tout (par défaut, seuls les fichiers modifiés sont envoyés)
 
@@ -38,42 +38,9 @@ if (-not (Get-Variable -Name 'REMOTE_DIR' -ValueOnly -ErrorAction SilentlyContin
 
 $base = $PSScriptRoot
 
-# ── Validate git repo ─────────────────────────────────────────────────────────
-
 Push-Location $base
 
 try {
-    & git rev-parse --is-inside-work-tree *> $null
-    if ($LASTEXITCODE -ne 0) {
-        throw "This script must run inside a git repository."
-    }
-
-    # ── Publish to GitHub first ───────────────────────────────────────────────
-
-    Write-Host ""
-    Write-Host "Publishing to GitHub..." -ForegroundColor Cyan
-
-    & git add -A
-    if ($LASTEXITCODE -ne 0) { throw "git add failed" }
-
-    & git diff --cached --quiet
-    $hasChanges = ($LASTEXITCODE -ne 0)
-
-    if ($hasChanges) {
-        $msg = "deploy $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
-
-        & git commit -m $msg
-        if ($LASTEXITCODE -ne 0) { throw "git commit failed" }
-
-        & git push origin main
-        if ($LASTEXITCODE -ne 0) { throw "git push failed" }
-
-        Write-Host "Git publish complete: $msg" -ForegroundColor Green
-    }
-    else {
-        Write-Host "No git changes to publish." -ForegroundColor Yellow
-    }
-
     # ── Generate the static SEO pages (mot/, vocabulaire-hsk-N.html, sitemap-mots.xml) ──────────
     # Gitignored: rebuilt from data/ at every deploy.
     Write-Host ""

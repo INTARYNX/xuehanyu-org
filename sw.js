@@ -1,17 +1,22 @@
 // Service worker: makes the app usable offline once visited.
 // - same-origin pages, scripts, styles and data: network first, cache as fallback
 // - images and pinned CDN assets: cache first (they never change in place)
-// Bump VERSION to drop every cached file.
-const VERSION = 'v27';
+// Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
+const VERSION = 'v30';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
-  'style.css', 'quiz.css', 'lessons.css',
-  'app.js', 'word-detail.js', 'quiz.js', 'lessons.js', 'lessons-pinyin.js', 'srs.js', 'progress.js', 'pwa.js', 'speech.js', 'tone-dsp.js'
+  'index.css', 'index.js', 'style.css', 'quiz.css', 'lessons.css',
+  'app.js', 'word-detail.js', 'word-fixes.js', 'word-readings.js', 'fr-typos.js', 'lang.js', 'examples.js', 'practice.js', 'dict-search.js', 'scenes-kit.js', 'scenes.js', 'quiz.js', 'lessons.js', 'lessons-pinyin.js', 'srs.js', 'progress.js', 'pwa.js', 'speech.js', 'confetti.js', 'tone-dsp.js',
+  'vendor/fontawesome/all.min.css', 'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'vendor/fontawesome/webfonts/fa-regular-400.woff2', 'vendor/hanzi-writer.min.js',
+  'fonts/manrope.css', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/brand-zh.woff2',
+  'data/hsk1.json', 'data/hsk2.json',
+  'lessons/hsk1.json', 'lessons/hsk1-vocab.json', 'lessons/hsk1-grammar.json', 'lessons/hsk2.json', 'lessons/hsk2-vocab.json', 'lessons/hsk2-grammar.json',
+  'assets/img/index.json', 'assets/img/hsk1/manifest.json', 'assets/img/hsk2/manifest.json', 'audio/index.json'
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
@@ -35,13 +40,14 @@ self.addEventListener('fetch', e => {
   if (sameOrigin && url.pathname.startsWith('/api/')) return;   // backend des rappels : jamais en cache
   if (url.hostname === 'analytics.mintaka.cc') return;          // mesure d'audience : toujours la version du serveur
 
-  const audioFile = sameOrigin && /^\/audio\/[lw]\//.test(url.pathname);
-  if (!sameOrigin || req.destination === 'image' || audioFile) {
-    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => store(req, res))));
+  const fixed = sameOrigin && /^\/(audio\/[ltw]|strokes|fonts|vendor\/fontawesome\/webfonts)\//.test(url.pathname);     // ne changent pas sous le même nom
+  if (!sameOrigin || req.destination === 'image' || fixed) {
+    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => store(req, res))
+      .catch(async () => (await caches.match(req, { ignoreSearch: true })) || Response.error())));     // hors ligne : mieux vaut l'ancien enregistrement que rien
     return;
   }
   e.respondWith(
-    fetch(req).then(res => store(req, res)).catch(() => caches.match(req, { ignoreSearch: true }))
+    fetch(req).then(res => store(req, res)).catch(async () => (await caches.match(req)) || caches.match(req, { ignoreSearch: true }))
   );
 });
 

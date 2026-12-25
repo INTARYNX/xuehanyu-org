@@ -5,7 +5,11 @@
     python3 scripts/build_images.py manifest    # (re)génère les manifestes
     python3 scripts/build_images.py check       # vérifie manifestes ↔ fichiers
 
-Un manifeste par niveau HSK, plus assets/img/index.json qui les liste.
+Un manifeste par niveau HSK, plus assets/img/index.json qui les liste. Chaque mot y figure :
+  - soit avec une illustration (scripts/image_words.py) ;
+  - soit avec une mini-animation (scripts/scene_words.tsv, dessinée par scenes.js).
+Le script écrit aussi word-fixes.js : pinyin et sens relus des mots HSK 1-2, car les données
+amont donnent parfois une lecture rare (离 chī, 鸟 diǎo) ou un sens hors sujet (水 « surname Shui »).
 Les illustrations sont produites par scripts/generate_images.py (CLI
 `mcode-tools`), puis normalisées par normalize_images.py / clean_images.py.
 """
@@ -18,7 +22,34 @@ from image_words import WORDS, CONFUSABLE
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "assets", "img")
+SCENES = os.path.join(ROOT, "scripts", "scene_words.tsv")
+FIXES = os.path.join(ROOT, "word-fixes.js")
 LEVELS = (1, 2)
+# Fin de word-fixes.js, partagée par la fiche (word-detail.js) et les pages statiques (build-seo.mjs).
+# La même règle existe en Python dans build_lessons.py (senses, JUNK).
+FIXES_CODE = r"""
+// Sens amont à ne pas montrer : noms de famille, variantes, abréviations, argot.
+const JUNK_SENSE = /^(surname |abbr\. for |erhua variant|used in |\(Tw\)|Taiwan \(abb)|variant of|nom de famille|\((argot|(Internet )?slang|vulgar|vulgaire|euphemism)\)|\d+e radical|屌|penis|nichon|doudounes|lolos|nénés|nénets|boobies|^breasts$|masturbation|illicit sexual|^sexuality$/i;
+/** Le sens relu d'abord, puis les autres sens amont (une chaîne « a; b » ou une liste), sans doublon. */
+function reviewedSenses(reviewed, upstream) {
+  const out = reviewed ? reviewed.split(';').map(s => s.trim()) : [];
+  const seen = new Set(out.map(s => s.toLowerCase()));
+  const more = (Array.isArray(upstream) ? upstream : [upstream || '']).flatMap(s => s.split(';'));
+  for (const s of more.map(s => s.trim())) {
+    if (!s || seen.has(s.toLowerCase()) || JUNK_SENSE.test(s)) continue;
+    seen.add(s.toLowerCase());
+    out.push(s);
+  }
+  return out;
+}
+if (typeof module !== 'undefined' && module.exports) module.exports = { WORD_FIXES, reviewedSenses };
+"""
+# Catégories dont le sens ne se devine pas à l'image seule : le quiz affiche la traduction sous l'animation.
+HINT_CATS = {"gram", "adverb", "measure"}
+
+for _stream in (sys.stdout, sys.stderr):       # console Windows (cp1252) : « ↔ » faisait échouer check
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8")
 
 TONE_MAP = {
     "ā": 1, "á": 2, "ǎ": 3, "à": 4,
@@ -105,9 +136,53 @@ def near_duplicates(entries):
     return sorted(found)
 
 
+def load_upstream(lvl):
+    """Entrées amont d'un niveau (l'ordre des mots) : la copie versionnée des tests, toujours disponible."""
+    path = os.path.join(ROOT, "tests", "fixtures", f"hsk{lvl}-upstream.json")
+    return json.load(open(path, encoding="utf-8-sig"))
+
+
+def load_scenes():
+    """scene_words.tsv -> ({hanzi: (pinyin, fr, en, cat)}, [groupes de mots indiscernables])."""
+    words, groups = {}, []
+    for n, line in enumerate(open(SCENES, encoding="utf-8"), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("~"):
+            groups.append(line[1:].split())
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        if len(parts) != 5 or not all(parts):
+            raise SystemExit(f"scene_words.tsv:{n} : 5 champs attendus — {line}")
+        if parts[0] in words:
+            raise SystemExit(f"scene_words.tsv:{n} : {parts[0]} en double")
+        words[parts[0]] = tuple(parts[1:])
+    return words, groups
+
+
+def all_confusables(scenes, groups):
+    """CONFUSABLE (illustrations) + groupes du TSV, par slug, toujours symétrique."""
+    slug = {w[0]: w[1] for w in WORDS}
+    slug.update({h: h for h in scenes})
+    conf = {k: list(v) for k, v in CONFUSABLE.items()}
+    for g in groups:
+        unknown = [h for h in g if h not in slug]
+        if unknown:
+            raise SystemExit(f"scene_words.tsv : groupe avec un mot inconnu {unknown}")
+        for a in g:
+            for b in g:
+                if a != b and slug[b] not in conf.setdefault(slug[a], []):
+                    conf[slug[a]].append(slug[b])
+    return conf
+
+
 def build() -> int:
     index = {"version": 2, "levels": []}
     missing = []
+    scenes, groups = load_scenes()
+    conf = all_confusables(scenes, groups)
+    fixes = {}
 
     for lvl in LEVELS:
         dest = os.path.join(OUT_DIR, f"hsk{lvl}")
@@ -128,8 +203,24 @@ def build() -> int:
                 "fr":        fr,
                 "cat":       cat,
                 "image":     f"{slug}.webp",
-                "confusable": CONFUSABLE.get(slug, []),
+                "confusable": conf.get(slug, []),
             })
+
+        drawn = {w["char"] for w in words}
+        upstream = load_upstream(lvl)
+        for e in upstream:
+            hanzi = e["simplified"]
+            if hanzi in drawn:
+                continue
+            if hanzi not in scenes:
+                missing.append(f"HSK{lvl} {hanzi} : ni illustration ni animation")
+                continue
+            pinyin, fr, en, cat = scenes[hanzi]
+            w = {"char": hanzi, "slug": hanzi, "pinyin": pinyin, "tone": tone_of(pinyin), "en": en, "fr": fr, "cat": cat, "scene": True, "confusable": conf.get(hanzi, [])}
+            if cat in HINT_CATS:
+                w["hint"] = True
+            words.append(w)
+        fixes.update({w["char"]: [w["pinyin"], w["fr"], w["en"]] + ([] if w.get("scene") else [f"hsk{lvl}/{w['image']}"]) for w in words})
 
         os.makedirs(dest, exist_ok=True)
         path = os.path.join(dest, "manifest.json")
@@ -147,6 +238,14 @@ def build() -> int:
     with open(os.path.join(OUT_DIR, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
     print(f"index   : {len(index['levels'])} niveaux -> {OUT_DIR}/index.json")
+
+    with open(FIXES, "w", encoding="utf-8", newline="\n") as f:
+        f.write("// Généré par scripts/build_images.py — ne pas modifier à la main.\n"
+                "// Pinyin et sens relus des mots HSK 1-2 : [pinyin, français, anglais, illustration s'il y en a une].\n"
+                "const WORD_FIXES = {\n")
+        f.write("".join(f"  {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)},\n" for k, v in fixes.items()))
+        f.write("};\n" + FIXES_CODE)
+    print(f"relus   : {len(fixes)} mots -> {FIXES}")
 
     for x in missing:
         print("  !", x)
@@ -174,12 +273,12 @@ def check() -> int:
         if len(set(slugs)) != len(slugs):
             problems.append(f"HSK{lvl['id']} : slugs dupliqués")
         for w in m["words"]:
-            if not os.path.exists(os.path.join(OUT_DIR, f"hsk{lvl['id']}", w["image"])):
+            if not w.get("scene") and not os.path.exists(os.path.join(OUT_DIR, f"hsk{lvl['id']}", w["image"])):
                 problems.append(f"image manquante : hsk{lvl['id']}/{w['image']}")
-            for f in ("char", "pinyin", "en", "fr", "cat", "image"):
+            for f in ("char", "pinyin", "en", "fr", "cat"):
                 if not w.get(f):
                     problems.append(f"{w['slug']} : champ « {f} » vide")
-            if w.get("tone") not in (1, 2, 3, 4):
+            if w.get("tone") not in (0, 1, 2, 3, 4):        # 0 : ton neutre (吗, 的…)
                 problems.append(f"{w['slug']} : ton invalide ({w.get('tone')})")
         total += len(m["words"])
 
@@ -190,6 +289,8 @@ def check() -> int:
         m = json.load(open(os.path.join(OUT_DIR, lvl["manifest"]), encoding="utf-8"))
         all_slugs += [w["slug"] for w in m["words"]]
         for w in m["words"]:
+            if w.get("scene"):
+                continue
             p = os.path.join(OUT_DIR, f"hsk{lvl['id']}", w["image"])
             if os.path.exists(p):
                 entries.append((w["slug"], p, w.get("confusable") or []))

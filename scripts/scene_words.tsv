@@ -1,0 +1,513 @@
+# Mots HSK 1-2 montrés par une mini-animation (scenes.js) au lieu d'une illustration.
+# hanzi | pinyin | français | anglais | catégorie   (le niveau vient de data/ ; le « slug » est le mot lui-même)
+零|líng|zéro|zero|num
+一|yī|un|one|num
+二|èr|deux|two|num
+三|sān|trois|three|num
+四|sì|quatre|four|num
+五|wǔ|cinq|five|num
+六|liù|six|six|num
+七|qī|sept|seven|num
+八|bā|huit|eight|num
+九|jiǔ|neuf|nine|num
+十|shí|dix|ten|num
+两|liǎng|deux (devant un classificateur)|two (before a measure word)|num
+百|bǎi|cent|hundred|num
+千|qiān|mille|thousand|num
+万|wàn|dix mille|ten thousand|num
+半|bàn|demi ; moitié|half|num
+一半|yī bàn|la moitié|one half|num
+第|dì|(préfixe ordinal) -ième|(ordinal prefix) -th|num
+几|jǐ|combien (petit nombre) ; quelques|how many (small number); a few|question
+多少|duō shǎo|combien|how much; how many|question
+多|duō|beaucoup ; nombreux|many; much|quantity
+少|shǎo|peu|few; little|quantity
+些|xiē|quelques (indéfini)|some; a few|quantity
+一些|yī xiē|quelques ; un peu de|some; a few|quantity
+一点儿|yī diǎnr|un peu (de)|a little; a bit|quantity
+有点儿|yǒu diǎnr|un peu (devant un adjectif)|a bit; somewhat|adverb
+个|gè|(classificateur général)|(general measure word)|measure
+本|běn|(classificateur des livres)|(measure word for books)|measure
+件|jiàn|(classificateur des vêtements, des affaires)|(measure word for clothes, matters)|measure
+条|tiáo|(classificateur des choses longues)|(measure word for long thin things)|measure
+次|cì|fois|time; occurrence|measure
+位|wèi|(classificateur poli des personnes)|(polite measure word for people)|measure
+名|míng|(classificateur des personnes, d'un métier)|(measure word for people by role)|measure
+间|jiān|(classificateur des pièces)|(measure word for rooms)|measure
+题|tí|question (d'exercice) ; sujet|question (in an exercise); topic|school
+元|yuán|yuan (monnaie)|yuan (currency)|money
+块|kuài|yuan (à l'oral) ; morceau|yuan (spoken); piece|money
+我|wǒ|je ; moi|I; me|pron
+你|nǐ|tu ; toi|you|pron
+您|nín|vous (politesse)|you (polite)|pron
+他|tā|il ; lui|he; him|pron
+她|tā|elle|she; her|pron
+它|tā|il ; elle (animal, chose)|it|pron
+我们|wǒ men|nous|we; us|pron
+你们|nǐ men|vous (pluriel)|you (plural)|pron
+他们|tā men|ils ; eux|they; them|pron
+她们|tā men|elles|they; them (women)|pron
+它们|tā men|ils ; elles (animaux, choses)|they; them (animals, things)|pron
+们|men|(marque du pluriel des personnes)|(plural marker for people)|gram
+自己|zì jǐ|soi-même|oneself|pron
+谁|shéi|qui|who|question
+这|zhè|ceci ; ce|this|dem
+那|nà|cela ; ce…-là|that|dem
+这儿|zhèr|ici|here|dem
+那儿|nàr|là-bas|there|dem
+这里|zhè lǐ|ici|here|dem
+那里|nà lǐ|là-bas|there|dem
+这些|zhè xiē|ces ; ceux-ci|these|dem
+那些|nà xiē|ces…-là ; ceux-là|those|dem
+这边|zhè biān|de ce côté-ci|this side; over here|dem
+那边|nà biān|de ce côté-là|that side; over there|dem
+这样|zhè yàng|comme ceci|like this|dem
+那样|nà yàng|comme cela|like that|dem
+这么|zhè me|si ; à ce point ; comme ceci|so; this much|dem
+那么|nà me|si ; à ce point-là ; alors|so; that much; then|dem
+哪|nǎ|quel ; lequel|which|question
+哪些|nǎ xiē|lesquels ; quels|which ones|question
+哪儿|nǎr|où|where|question
+哪里|nǎ lǐ|où|where|question
+里|lǐ|dans ; à l'intérieur|in; inside|position
+里面|lǐ miàn|à l'intérieur|inside|position
+外|wài|dehors ; extérieur|outside; outer|position
+外面|wài miàn|dehors ; à l'extérieur|outside|position
+外边|wài bian|dehors|outside|position
+上面|shàng miàn|au-dessus ; dessus|above; on top|position
+下面|xià miàn|en dessous ; dessous|below; under|position
+前面|qián miàn|devant|in front|position
+后面|hòu miàn|derrière|behind|position
+旁边|páng biān|à côté|beside; next to|position
+左|zuǒ|gauche|left|position
+右|yòu|droite|right|position
+左边|zuǒ bian|à gauche ; côté gauche|the left side|position
+右边|yòu bian|à droite ; côté droit|the right side|position
+前|qián|devant ; avant|front; before|position
+后|hòu|derrière ; après|back; after|position
+边|biān|bord ; côté|side; edge|position
+门口|mén kǒu|l'entrée ; devant la porte|doorway; entrance|place
+路上|lù shang|en chemin ; sur la route|on the way; on the road|place
+网上|wǎng shàng|en ligne ; sur Internet|online|place
+什么|shén me|quoi ; quel|what|question
+怎么|zěn me|comment (faire)|how|question
+怎么样|zěn me yàng|comment est-ce ? ; ça va ?|how is it?; how about it?|question
+为什么|wèi shén me|pourquoi|why|question
+吗|ma|(particule de question oui/non)|(yes/no question particle)|gram
+呢|ne|(particule) et toi ? ; et… ?|(particle) and you?; what about…?|gram
+吧|ba|(particule de suggestion)|(particle for suggestions)|gram
+啊|a|(particule d'exclamation) ah !|(exclamation particle) ah!|gram
+问|wèn|demander ; poser une question|to ask|speech
+请问|qǐng wèn|excusez-moi, puis-je demander…|excuse me, may I ask…|social
+问题|wèn tí|question ; problème|question; problem|thing
+告诉|gào su|dire à quelqu'un ; informer|to tell; to let know|speech
+的|de|(particule de possession) de|(possessive particle) 's; of|gram
+了|le|(particule) action accomplie|(particle) completed action|gram
+着|zhe|(particule) état qui dure|(particle) ongoing state|gram
+过|guo|(particule) expérience vécue ; traverser|(particle) past experience; to cross|gram
+地|de|(particule) -ment : manière d'agir|(particle) -ly: manner of doing|gram
+得|de|(particule) appréciation : courir « bien »|(particle) how well something is done|gram
+都|dōu|tous ; tout|all; both|adverb
+也|yě|aussi|also; too|adverb
+和|hé|et ; avec|and; with|gram
+一起|yī qǐ|ensemble|together|adverb
+跟|gēn|avec ; suivre|with; to follow|gram
+还|hái|encore ; en plus|still; also; in addition|adverb
+还是|hái shi|ou bien (dans une question)|or (in a question)|gram
+但|dàn|mais|but|gram
+但是|dàn shì|mais ; cependant|but; however|gram
+虽然|suī rán|bien que|although|gram
+因为|yīn wèi|parce que|because|gram
+所以|suǒ yǐ|donc ; c'est pourquoi|so; therefore|gram
+就|jiù|aussitôt ; justement|right away; then|adverb
+太|tài|trop|too (much)|adverb
+很|hěn|très|very|adverb
+非常|fēi cháng|extrêmement|extremely|adverb
+真|zhēn|vraiment ; vrai|really; true|adverb
+最|zuì|le plus|most; -est|adverb
+不|bù|non ; ne… pas|no; not|adverb
+不要|bù yào|ne pas vouloir ; ne pas (faire)|to not want; don't|modal
+别|bié|ne… pas ! (interdiction)|don't!|adverb
+没有|méi yǒu|ne pas avoir ; il n'y a pas|to not have; there is not|modal
+有|yǒu|avoir ; il y a|to have; there is|modal
+有的|yǒu de|certains|some (of them)|quantity
+有些|yǒu xiē|certains ; quelques-uns|some; a number of|quantity
+只|zhǐ|seulement|only|adverb
+再|zài|de nouveau ; encore une fois|again; once more|adverb
+已经|yǐ jīng|déjà|already|adverb
+快要|kuài yào|être sur le point de|to be about to|adverb
+正在|zhèng zài|être en train de|in the middle of (doing)|adverb
+正|zhèng|droit ; juste en train de|straight; just now|adverb
+经常|jīng cháng|souvent|often|adverb
+有时|yǒu shí|parfois|sometimes|adverb
+可能|kě néng|peut-être ; possible|maybe; possible|modal
+可以|kě yǐ|pouvoir (avoir la permission)|may; to be allowed to|modal
+能|néng|pouvoir ; être capable de|can; to be able to|modal
+会|huì|savoir (faire)|to know how to; can|modal
+想|xiǎng|avoir envie de ; penser|to feel like; to think|modal
+要|yào|vouloir ; devoir|to want; must|modal
+觉得|jué de|trouver que ; penser|to feel that; to think|mind
+知道|zhī dào|savoir|to know|mind
+懂|dǒng|comprendre|to understand|mind
+记得|jì de|se souvenir|to remember|mind
+忘|wàng|oublier|to forget|mind
+希望|xī wàng|espérer ; espoir|to hope; hope|mind
+来|lái|venir|to come|move
+去|qù|aller|to go|move
+到|dào|arriver ; jusqu'à|to arrive; to|move
+往|wǎng|vers ; en direction de|toward|move
+从|cóng|depuis ; à partir de|from|move
+离|lí|être à (telle distance) de|away from; distant from|move
+进|jìn|entrer|to enter|move
+出|chū|sortir|to go out|move
+进来|jìn lái|entrer (vers moi)|to come in|move
+进去|jìn qù|entrer (en s'éloignant)|to go in|move
+出来|chū lái|sortir (vers moi)|to come out|move
+出去|chū qù|sortir (en s'éloignant)|to go out|move
+上来|shàng lái|monter (vers moi)|to come up|move
+上去|shàng qù|monter (en s'éloignant)|to go up|move
+下来|xià lái|descendre (vers moi)|to come down|move
+下去|xià qù|descendre (en s'éloignant)|to go down|move
+过来|guò lái|traverser, venir par ici|to come over here|move
+过去|guò qù|traverser, aller là-bas|to go over there|move
+回|huí|retourner ; rentrer|to return; to go back|move
+回来|huí lái|revenir (vers moi)|to come back|move
+回去|huí qù|repartir, retourner là-bas|to go back|move
+起来|qǐ lái|se lever ; se mettre debout|to get up; to stand up|move
+出门|chū mén|sortir de chez soi|to go out; to leave home|move
+出国|chū guó|partir à l'étranger|to go abroad|travel
+开学|kāi xué|faire sa rentrée ; la rentrée|school starts; to start the term|school
+外国|wài guó|pays étranger|foreign country|travel
+旅游|lǚ yóu|voyager ; tourisme|to travel; tourism|travel
+打车|dǎ chē|prendre un taxi|to take a taxi|travel
+走|zǒu|marcher ; partir|to walk; to leave|action
+跑|pǎo|courir|to run|action
+动|dòng|bouger|to move|action
+运动|yùn dòng|faire du sport ; sport|to exercise; sport|leisure
+游|yóu|nager|to swim|action
+是|shì|être|to be|modal
+在|zài|se trouver à ; à|to be at; at|modal
+叫|jiào|s'appeler ; appeler|to be called; to call|speech
+开|kāi|ouvrir ; conduire|to open; to drive|action
+打开|dǎ kāi|ouvrir ; allumer|to open; to turn on|action
+看见|kàn jiàn|voir ; apercevoir|to see; to catch sight of|sense
+见|jiàn|voir ; rencontrer|to see; to meet|social
+再见|zài jiàn|au revoir|goodbye|social
+听见|tīng jiàn|entendre|to hear|sense
+说话|shuō huà|parler|to talk; to speak|speech
+买|mǎi|acheter|to buy|money
+卖|mài|vendre|to sell|money
+给|gěi|donner ; à, pour|to give; to, for|action
+送|sòng|offrir ; raccompagner|to give (a gift); to see off|action
+拿|ná|prendre (dans la main)|to take; to hold|action
+找|zhǎo|chercher|to look for|action
+做|zuò|faire ; fabriquer|to do; to make|action
+工作|gōng zuò|travailler ; travail|to work; job|work
+上班|shàng bān|aller au travail ; travailler|to go to work; to be at work|work
+下班|xià bān|quitter le travail|to finish work|work
+上课|shàng kè|aller en cours ; avoir cours|to attend class; to have class|school
+下课|xià kè|finir le cours|to finish class|school
+上学|shàng xué|aller à l'école|to go to school|school
+学|xué|apprendre|to learn|school
+学习|xué xí|étudier|to study|school
+读书|dú shū|lire ; faire des études|to read; to study|school
+教|jiāo|enseigner|to teach|school
+考|kǎo|passer (un examen)|to take (a test)|school
+考试|kǎo shì|examen ; passer un examen|exam; to sit an exam|school
+玩|wán|jouer ; s'amuser|to play; to have fun|leisure
+住|zhù|habiter ; loger|to live (somewhere); to stay|action
+起床|qǐ chuáng|se lever (du lit)|to get out of bed|daily
+睡|shuì|dormir|to sleep|daily
+休息|xiū xi|se reposer|to rest|daily
+生病|shēng bìng|tomber malade|to fall ill|health
+病|bìng|maladie ; malade|illness; ill|health
+看病|kàn bìng|consulter un médecin|to see a doctor|health
+打|dǎ|frapper ; jouer (à un sport)|to hit; to play (a sport)|action
+帮|bāng|aider|to help|social
+帮忙|bāng máng|donner un coup de main|to lend a hand|social
+认识|rèn shi|connaître ; faire connaissance|to know (someone); to meet|social
+介绍|jiè shào|présenter|to introduce|social
+谢谢|xiè xie|merci|thank you|social
+不客气|bù kè qi|de rien|you're welcome|social
+对不起|duì bu qǐ|pardon ; désolé|sorry|social
+没关系|méi guān xi|ce n'est pas grave|it's all right; never mind|social
+不好意思|bù hǎo yì si|gêné ; excusez-moi|embarrassed; excuse me|social
+喂|wèi|allô|hello (on the phone)|social
+请|qǐng|s'il vous plaît ; inviter|please; to invite|social
+让|ràng|laisser ; céder le passage|to let; to give way|social
+等|děng|attendre|to wait|action
+完|wán|finir ; terminé|to finish; to be over|action
+开始|kāi shǐ|commencer|to begin; to start|action
+准备|zhǔn bèi|préparer|to prepare; to get ready|action
+坏|huài|cassé ; mauvais|broken; bad|adj
+错|cuò|faux ; se tromper|wrong; mistaken|adj
+对|duì|juste ; correct|right; correct|adj
+做饭|zuò fàn|faire la cuisine|to cook|daily
+包|bāo|envelopper ; sac|to wrap; bag|action
+上网|shàng wǎng|aller sur Internet|to go online|leisure
+下雨|xià yǔ|pleuvoir|to rain|nature
+大|dà|grand|big|adj
+小|xiǎo|petit|small|adj
+新|xīn|neuf ; nouveau|new|adj
+好|hǎo|bon ; bien|good; well|adj
+不错|bù cuò|pas mal ; plutôt bien|not bad; pretty good|adj
+好吃|hǎo chī|bon (à manger) ; délicieux|tasty; delicious|adj
+好看|hǎo kàn|beau ; agréable à regarder|good-looking; nice to watch|adj
+好听|hǎo tīng|agréable à écouter|pleasant to hear|adj
+好玩儿|hǎo wánr|amusant|fun|adj
+漂亮|piào liang|joli ; beau|pretty; beautiful|adj
+高兴|gāo xìng|content ; heureux|glad; happy|feeling
+快乐|kuài lè|joyeux ; bonheur|joyful; happy|feeling
+忙|máng|occupé|busy|adj
+贵|guì|cher|expensive|money
+便宜|pián yi|bon marché ; pas cher|cheap; inexpensive|money
+近|jìn|proche|near; close|adj
+远|yuǎn|loin|far|adj
+长|cháng|long|long|adj
+早|zǎo|tôt ; bonjour (le matin)|early; good morning|time
+晚|wǎn|tard|late|time
+有意思|yǒu yì si|intéressant|interesting|feeling
+没意思|méi yì si|ennuyeux|boring|feeling
+意思|yì si|sens ; signification|meaning|lang
+爱好|ài hào|loisir ; passion|hobby; interest|leisure
+点|diǎn|heure (à l'horloge)|o'clock|time
+分|fēn|minute (à l'horloge)|minute (on the clock)|time
+分钟|fēn zhōng|minute (durée)|minute (duration)|time
+小时|xiǎo shí|heure (durée)|hour (duration)|time
+时间|shí jiān|le temps ; durée|time|time
+时候|shí hou|moment ; quand|moment; when|time
+时|shí|heure ; moment|hour; time|time
+现在|xiàn zài|maintenant|now|time
+今天|jīn tiān|aujourd'hui|today|day
+昨天|zuó tiān|hier|yesterday|day
+明天|míng tiān|demain|tomorrow|day
+去年|qù nián|l'année dernière|last year|day
+今年|jīn nián|cette année|this year|day
+明年|míng nián|l'année prochaine|next year|day
+年|nián|an ; année|year|day
+日|rì|jour (du mois) ; soleil|day (of the month); sun|day
+号|hào|numéro ; le… (date)|number; date (day of the month)|day
+星期|xīng qī|semaine|week|day
+周|zhōu|semaine|week|day
+星期日|xīng qī rì|dimanche|Sunday|day
+星期天|xīng qī tiān|dimanche|Sunday|day
+上午|shàng wǔ|le matin (avant midi)|morning (before noon)|day
+中午|zhōng wǔ|midi|noon|day
+下午|xià wǔ|l'après-midi|afternoon|day
+早饭|zǎo fàn|petit déjeuner|breakfast|food
+午饭|wǔ fàn|déjeuner|lunch|food
+晚饭|wǎn fàn|dîner|dinner|food
+小时候|xiǎo shí hou|dans l'enfance ; quand on était petit|in one's childhood|time
+从小|cóng xiǎo|depuis l'enfance|since childhood|time
+一会儿|yī huìr|un petit moment|a little while|time
+岁|suì|an(s) (âge)|year (of age)|time
+过年|guò nián|fêter le Nouvel An chinois|to celebrate Chinese New Year|leisure
+家人|jiā rén|la famille ; les proches|family members|people
+男|nán|homme ; masculin|male; man|people
+女|nǚ|femme ; féminin|female; woman|people
+男朋友|nán péng you|petit ami|boyfriend|people
+女朋友|nǚ péng you|petite amie|girlfriend|people
+先生|xiān sheng|monsieur|Mr.; sir|people
+女士|nǚ shì|madame|Ms.; lady|people
+同学|tóng xué|camarade de classe|classmate|people
+小朋友|xiǎo péng yǒu|enfant ; petit camarade|child; kids|people
+小孩儿|xiǎo háir|petit enfant|little child|people
+大学生|dà xué shēng|étudiant|university student|people
+小学生|xiǎo xué shēng|écolier|primary school pupil|people
+中学生|zhōng xué shēng|collégien ; lycéen|secondary school student|people
+小学|xiǎo xué|école primaire|primary school|school
+中学|zhōng xué|collège ; lycée|secondary school|school
+高中|gāo zhōng|lycée|senior high school|school
+班|bān|classe (groupe d'élèves)|class (group of students)|school
+个子|gè zi|taille (d'une personne)|height; stature|body
+店|diàn|magasin ; boutique|shop; store|place
+东西|dōng xi|chose ; affaires|thing; stuff|thing
+国|guó|pays|country|travel
+中国|zhōng guó|la Chine|China|travel
+中文|zhōng wén|le chinois (langue)|Chinese (language)|lang
+汉语|hàn yǔ|le chinois (parlé) ; mandarin|Chinese; Mandarin|lang
+汉字|hàn zì|caractère chinois|Chinese character|lang
+字|zì|caractère ; mot écrit|character; written word|lang
+词|cí|mot|word|lang
+名字|míng zi|nom ; prénom|name|lang
+姓|xìng|nom de famille ; s'appeler (nom)|surname; to be surnamed|lang
+姓名|xìng míng|nom et prénom|full name|lang
+课|kè|cours ; leçon|class; lesson|school
+事|shì|affaire ; chose à faire|matter; thing to do|thing
+事情|shì qing|affaire ; chose|matter; affair|thing
+天气|tiān qì|le temps (météo)|weather|nature
+颜色|yán sè|couleur|colour|color
+球|qiú|balle ; ballon|ball|leisure
+米饭|mǐ fàn|riz (cuit)|(cooked) rice|food
+面条儿|miàn tiáor|nouilles|noodles|food
+红茶|hóng chá|thé noir|black tea|food
+绿茶|lǜ chá|thé vert|green tea|food
+机票|jī piào|billet d'avion|plane ticket|travel
+门票|mén piào|billet d'entrée|admission ticket|leisure
+比|bǐ|comparer ; plus… que|to compare; than|gram
+每|měi|chaque|each; every|quantity
+# Groupes de mots que l'image ne départage pas : jamais proposés ensemble dans un choix multiple.
+~ 二 两
+~ 半 一半
+~ 几 多少
+~ 些 一些 有些 有的
+~ 一点儿 有点儿 少
+~ 元 块 钱 贵
+~ 个 名 位
+~ 你 您
+~ 我 自己
+~ 们 我们 你们 他们
+~ 谁 人
+~ 这 这儿 这里 这边
+~ 那 那儿 那里 那边
+~ 这么 这样
+~ 那么 那样
+~ 哪 哪些 还是
+~ 哪儿 哪里
+~ 里 里面
+~ 外 外面 外边 右 右边 旁边
+~ 左 左边 旁边
+~ 上 上面
+~ 下 下面
+~ 前 前面
+~ 后 后面
+~ 怎么 怎么样
+~ 吗 呢 问 请问 问题
+~ 什么 问题
+~ 过 过去
+~ 得 跑 跑步 快
+~ 地 走 走路 慢
+~ 和 跟 一起
+~ 还 再
+~ 但 但是
+~ 虽然 雨 下雨 阴
+~ 因为 所以 虽然
+~ 很 非常
+~ 真 对 好 不错
+~ 最 第
+~ 不 不要 别 错 坏
+~ 可以 能 会
+~ 想 要 觉得 记得
+~ 知道 懂 告诉
+~ 来 过来
+~ 去 过去 往
+~ 进 进来
+~ 进 进去
+~ 出 出来
+~ 出 出去
+~ 出 出门 走
+~ 回 回来
+~ 回 回去 家
+~ 起来 起床
+~ 出国 外国 旅游 飞机 飞 机票
+~ 国 中国 外国 出国
+~ 开学 上学 学校 小学 中学 高中 大学
+~ 打车 出租车 车 开车
+~ 走 走路 往 跟
+~ 跑 跑步 开始 快要
+~ 动 运动 跳舞
+~ 游 游泳
+~ 开 门 门口 请 进 出
+~ 开 打开
+~ 看见 看 猫
+~ 听见 听 好听 歌
+~ 说话 说 叫 喂
+~ 告诉 说 说话
+~ 喂 打电话 电话 手机
+~ 买 钱
+~ 卖 钱
+~ 给 送 打开
+~ 工作 正在 上班 做
+~ 上班 公司
+~ 下班 公司
+~ 上课 课 教 教室 老师
+~ 上课 学生
+~ 同学 朋友 学生
+~ 学 学习 读书 读 书 有意思
+~ 考 考试 题
+~ 睡 睡觉 床 晚上 晚 累
+~ 起床 床 早上 早
+~ 休息 坐 舒服 椅子 累
+~ 生病 病 看病 医生 疼
+~ 帮 帮忙
+~ 认识 朋友 见 名字
+~ 谢谢 不客气
+~ 没关系 不好意思 对不起
+~ 完 了 已经
+~ 做饭 饭 菜
+~ 包 饺子 包子
+~ 上网 网上 电脑 工作 正在
+~ 下雨 雨 阴 天气
+~ 大 高
+~ 比 高 个子
+~ 个子 身体
+~ 好吃 吃 面 面条儿
+~ 好看 画 看
+~ 漂亮 女 姐姐 女孩儿 女士
+~ 高兴 快乐 笑
+~ 生日 快乐 岁 记得
+~ 近 离
+~ 没意思 累 睡 睡觉
+~ 爱好 有意思 喜欢
+~ 点 小时 分 分钟 现在 时 时候 时间 手表
+~ 日 号
+~ 星期 周
+~ 星期日 星期天
+~ 上午 早上 晴 天 白天 中午 下午
+~ 早饭 鸡蛋
+~ 午饭 饭 菜 米饭
+~ 晚饭 饭 菜 鱼
+~ 小时候 从小 小孩儿
+~ 家人 家 大家
+~ 男 人 男孩儿
+~ 女 人 女孩儿
+~ 男朋友 朋友
+~ 女朋友 朋友
+~ 男朋友 丈夫
+~ 女朋友 妻子
+~ 先生 丈夫
+~ 女士 妻子
+~ 小朋友 小孩儿 孩子 小学生 儿子 弟弟 男孩儿
+~ 小朋友 小孩儿 孩子 小学生 女儿 妹妹 女孩儿
+~ 大学生 小学生 中学生 学生
+~ 大学生 大学
+~ 班 大家 教室
+~ 店 商店 药店 超市 商场
+~ 中文 汉语 汉字 字 词 写
+~ 名字 姓 姓名
+~ 事 事情 忙
+~ 天气 晴
+~ 天气 阴
+~ 天气 雪
+~ 天气 天
+~ 颜色 红色
+~ 颜色 绿色
+~ 颜色 白色
+~ 颜色 黑色
+~ 颜色 画
+~ 球 足球
+~ 球 篮球
+~ 球 运动
+~ 米饭 饭
+~ 面条儿 面
+~ 茶 红茶
+~ 茶 绿茶
+~ 票 机票
+~ 票 门票
+~ 住 家 房间 间
+~ 位 椅子 坐 请
+~ 本 书
+~ 件 衣服
+~ 条 鱼
+~ 介绍 大家
+~ 玩 好玩儿
+~ 拿 杯子
+~ 年 天气
+~ 等 车站
+丈夫|zhàng fu|mari|husband|people
+妻子|qī zi|épouse ; femme|wife|people
+眼睛|yǎn jing|œil ; yeux|eye; eyes|body
+儿子|ér zi|fils|son|people
+女儿|nǚ ér|fille (de ses parents)|daughter|people
+头|tóu|tête|head|body
+笑|xiào|rire ; sourire|to laugh; to smile|people

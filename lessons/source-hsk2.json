@@ -1,0 +1,1451 @@
+{
+  "version": 1,
+  "level": 2,
+  "lessons": [
+    {
+      "id": "h2-birthday",
+      "title": {
+        "fr": "Un anniversaire",
+        "en": "A birthday"
+      },
+      "scene": {
+        "fr": "C'est l'anniversaire de Xiaoyu. Une amie lui apporte un cadeau, et il y a aussi des fleurs.",
+        "en": "It's Xiaoyu's birthday. A friend brings him a present, and there are flowers too."
+      },
+      "focus": [
+        "生日",
+        "快乐",
+        "送",
+        "打开"
+      ],
+      "lines": [
+        {
+          "hanzi": "小雨，生日快乐！这是我送你的。",
+          "fr": "Xiaoyu, joyeux anniversaire ! C'est pour toi, de ma part.",
+          "en": "Happy birthday, Xiaoyu! This is from me."
+        },
+        {
+          "hanzi": "谢谢！里面是什么？我可以打开吗？",
+          "fr": "Merci ! Qu'est-ce qu'il y a dedans ? Je peux ouvrir ?",
+          "en": "Thank you! What's inside? Can I open it?"
+        },
+        {
+          "hanzi": "可以，打开看看吧！",
+          "fr": "Oui, ouvre et regarde !",
+          "en": "Yes, open it and have a look!"
+        },
+        {
+          "hanzi": "啊，是一个红色的本子！真漂亮！",
+          "fr": "Ah, c'est un cahier rouge ! Qu'il est beau !",
+          "en": "Ah, it's a red notebook! It's really pretty!"
+        },
+        {
+          "hanzi": "我知道你最喜欢这个颜色！",
+          "fr": "Je sais que c'est ta couleur préférée !",
+          "en": "I know it's your favourite colour!"
+        },
+        {
+          "hanzi": "谢谢你还记得！这些花是谁送的？",
+          "fr": "C'est gentil de t'en souvenir ! Et ces fleurs, qui les a offertes ?",
+          "en": "How nice of you to remember! Who are these flowers from?"
+        },
+        {
+          "hanzi": "花是你妻子送的。她在里面做饭呢。",
+          "fr": "Les fleurs viennent de ta femme. Elle est à l'intérieur, elle prépare le repas.",
+          "en": "The flowers are from your wife. She's inside, cooking."
+        },
+        {
+          "hanzi": "太好了！我们一起吃饭吧。",
+          "fr": "Super ! Mangeons tous ensemble.",
+          "en": "Great! Let's all eat together."
+        },
+        {
+          "hanzi": "好。我去拿水果和茶。",
+          "fr": "D'accord. Je vais chercher les fruits et le thé.",
+          "en": "OK. I'll go and get the fruit and the tea."
+        },
+        {
+          "hanzi": "今天我真高兴！",
+          "fr": "Je suis vraiment heureux aujourd'hui !",
+          "en": "I'm really happy today!"
+        }
+      ]
+    },
+    {
+      "id": "h2-cafe",
+      "title": {
+        "fr": "Au café",
+        "en": "At the café"
+      },
+      "scene": {
+        "fr": "Deux amis au café. Il tient à payer cette fois, mais rapporte-t-il la bonne boisson ?",
+        "en": "Two friends at a café. He insists on paying this time, but does he bring back the right drink?"
+      },
+      "focus": [
+        "咖啡",
+        "还是",
+        "一会儿",
+        "奶茶"
+      ],
+      "lines": [
+        {
+          "hanzi": "你想喝咖啡还是喝茶？",
+          "fr": "Tu veux boire un café ou un thé ?",
+          "en": "Would you like coffee or tea?"
+        },
+        {
+          "hanzi": "我想喝茶。这里有红茶和绿茶吗？",
+          "fr": "Je voudrais un thé. Il y a du thé noir et du thé vert, ici ?",
+          "en": "I'd like tea. Do they have black tea and green tea here?"
+        },
+        {
+          "hanzi": "有，还有奶茶。这儿的奶茶很不错。",
+          "fr": "Oui, et aussi du thé au lait. Il est vraiment pas mal, ici.",
+          "en": "Yes, and milk tea too. The milk tea here is pretty good."
+        },
+        {
+          "hanzi": "好，我喝奶茶。你呢？",
+          "fr": "D'accord, je prends un thé au lait. Et toi ?",
+          "en": "OK, I'll have milk tea. And you?"
+        },
+        {
+          "hanzi": "我喝咖啡，我每天都喝。你等一会儿，我去买。",
+          "fr": "Un café, j'en bois tous les jours. Attends un instant, je vais les acheter.",
+          "en": "Coffee, I drink it every day. Wait a moment, I'll go and buy them."
+        },
+        {
+          "hanzi": "不，这次我来买！",
+          "fr": "Non, cette fois c'est moi qui paie !",
+          "en": "No, this time I'm buying!"
+        },
+        {
+          "hanzi": "好吧，下次我请你。",
+          "fr": "Bon, la prochaine fois je t'invite.",
+          "en": "All right, next time it's on me."
+        },
+        {
+          "hanzi": "我回来了。这是你的咖啡，慢慢地喝吧。",
+          "fr": "Me revoilà. Voici ton café, bois-le tranquillement.",
+          "en": "I'm back. Here's your coffee, take your time."
+        },
+        {
+          "hanzi": "啊，这不是咖啡，是红茶！你拿错了。",
+          "fr": "Ah, ce n'est pas du café, c'est du thé noir ! Tu t'es trompé.",
+          "en": "Ah, this isn't coffee, it's black tea! You got the wrong one."
+        },
+        {
+          "hanzi": "不好意思！我再去买。",
+          "fr": "Désolé ! Je retourne en acheter un.",
+          "en": "Sorry! I'll go and buy another."
+        },
+        {
+          "hanzi": "没关系，红茶也不错。下次还是我来买吧！",
+          "fr": "Ce n'est pas grave, le thé noir, c'est bien aussi. La prochaine fois, mieux vaut que ce soit moi qui achète !",
+          "en": "Never mind, black tea is fine too. Next time I'd better do the buying!"
+        }
+      ]
+    },
+    {
+      "id": "h2-directions",
+      "title": {
+        "fr": "Trouver son chemin",
+        "en": "Finding the way"
+      },
+      "scene": {
+        "fr": "Une passante demande la station de métro à un inconnu. Mais en a-t-elle vraiment besoin ?",
+        "en": "A woman asks a stranger the way to the underground station. But does she really need it?"
+      },
+      "focus": [
+        "地铁",
+        "往",
+        "离",
+        "旁边"
+      ],
+      "lines": [
+        {
+          "hanzi": "请问，地铁站怎么走？",
+          "fr": "Excusez-moi, comment va-t-on à la station de métro ?",
+          "en": "Excuse me, how do I get to the underground station?"
+        },
+        {
+          "hanzi": "往前走，再往左走，就到了。",
+          "fr": "Allez tout droit, puis à gauche, et vous y êtes.",
+          "en": "Go straight ahead, then left, and you're there."
+        },
+        {
+          "hanzi": "地铁站离这儿远吗？",
+          "fr": "La station est loin d'ici ?",
+          "en": "Is the station far from here?"
+        },
+        {
+          "hanzi": "不远，很近，走路五分钟。您要去哪儿？",
+          "fr": "Non, c'est tout près, cinq minutes à pied. Où allez-vous ?",
+          "en": "Not far, it's close, five minutes on foot. Where are you going?"
+        },
+        {
+          "hanzi": "我要去商场。从地铁站到商场要坐几站？",
+          "fr": "Au centre commercial. De la station de métro au centre commercial, il y a combien d'arrêts ?",
+          "en": "To the shopping centre. How many stops is it from the underground station to the shopping centre?"
+        },
+        {
+          "hanzi": "去商场？那您别坐地铁了！",
+          "fr": "Au centre commercial ? Alors ne prenez pas le métro !",
+          "en": "To the shopping centre? Then don't take the underground!"
+        },
+        {
+          "hanzi": "为什么？坐公交车快吗？",
+          "fr": "Pourquoi ? C'est plus rapide en bus ?",
+          "en": "Why? Is the bus quicker?"
+        },
+        {
+          "hanzi": "公交车也别坐了。您看，前面是什么？",
+          "fr": "Pas le bus non plus. Regardez, qu'est-ce qu'il y a devant vous ?",
+          "en": "Don't take the bus either. Look, what's that up ahead?"
+        },
+        {
+          "hanzi": "啊，是商场！就在公交车站旁边！",
+          "fr": "Ah, le centre commercial ! Juste à côté de l'arrêt de bus !",
+          "en": "Ah, the shopping centre! Right next to the bus stop!"
+        },
+        {
+          "hanzi": "对，走路一分钟就到了。",
+          "fr": "Oui, vous y êtes en une minute à pied.",
+          "en": "Yes, it's just a minute's walk."
+        },
+        {
+          "hanzi": "太好了！谢谢您！",
+          "fr": "Parfait ! Merci beaucoup !",
+          "en": "Great! Thank you!"
+        }
+      ]
+    },
+    {
+      "id": "h2-doctor",
+      "title": {
+        "fr": "Chez le médecin",
+        "en": "At the doctor's"
+      },
+      "scene": {
+        "fr": "Un homme a mal à la tête depuis hier soir. Une médecin le reçoit à l'hôpital.",
+        "en": "A man has had a headache since last night. A doctor sees him at the hospital."
+      },
+      "focus": [
+        "头",
+        "疼",
+        "药",
+        "舒服"
+      ],
+      "lines": [
+        {
+          "hanzi": "你怎么了？",
+          "fr": "Qu'est-ce qui vous arrive ?",
+          "en": "What's the matter?"
+        },
+        {
+          "hanzi": "医生，我头疼，眼睛也不舒服。",
+          "fr": "Docteur, j'ai mal à la tête, et mes yeux me gênent aussi.",
+          "en": "Doctor, my head hurts, and my eyes are uncomfortable too."
+        },
+        {
+          "hanzi": "什么时候开始疼的？",
+          "fr": "Quand est-ce que ça a commencé ?",
+          "en": "When did the pain start?"
+        },
+        {
+          "hanzi": "昨天晚上。今天头疼得很。",
+          "fr": "Hier soir. Aujourd'hui, j'ai très mal à la tête.",
+          "en": "Last night. Today my head hurts a lot."
+        },
+        {
+          "hanzi": "你每天看电脑的时间很长吧？",
+          "fr": "Vous passez beaucoup de temps devant l'ordinateur, chaque jour, non ?",
+          "en": "You spend a long time at the computer every day, don't you?"
+        },
+        {
+          "hanzi": "是，工作十个小时，太累了。",
+          "fr": "Oui, dix heures de travail, c'est épuisant.",
+          "en": "Yes, ten hours of work, it's exhausting."
+        },
+        {
+          "hanzi": "身体没有大问题。你要多休息，别看手机了。",
+          "fr": "Rien de grave. Il faut vous reposer davantage, et laissez votre téléphone.",
+          "en": "It's nothing serious. You need more rest, and stop looking at your phone."
+        },
+        {
+          "hanzi": "我要吃药吗？",
+          "fr": "Je dois prendre des médicaments ?",
+          "en": "Do I need to take medicine?"
+        },
+        {
+          "hanzi": "要。这个药一天吃两次。",
+          "fr": "Oui. Ce médicament se prend deux fois par jour.",
+          "en": "Yes. Take this medicine twice a day."
+        },
+        {
+          "hanzi": "药店在哪儿？我看看手机。",
+          "fr": "Où est la pharmacie ? Je regarde sur mon téléphone.",
+          "en": "Where is the pharmacy? Let me check my phone."
+        },
+        {
+          "hanzi": "别看手机了！医院门口就有一个药店。",
+          "fr": "Laissez ce téléphone ! Il y a une pharmacie juste à l'entrée de l'hôpital.",
+          "en": "Stop looking at your phone! There's a pharmacy right at the hospital entrance."
+        }
+      ]
+    },
+    {
+      "id": "h2-sport",
+      "title": {
+        "fr": "Le sport",
+        "en": "Sport"
+      },
+      "scene": {
+        "fr": "Un grand sportif se vante un peu, jusqu'à ce qu'une amie lui propose la piscine.",
+        "en": "A keen sportsman is showing off a little, until a friend suggests going swimming."
+      },
+      "focus": [
+        "运动",
+        "爱好",
+        "经常",
+        "游泳"
+      ],
+      "lines": [
+        {
+          "hanzi": "你经常运动吗？",
+          "fr": "Tu fais souvent du sport ?",
+          "en": "Do you often do sport?"
+        },
+        {
+          "hanzi": "对，我的爱好就是运动。我经常踢足球，有时也打篮球。",
+          "fr": "Oui, le sport, c'est ma passion. Je joue souvent au football, et parfois au basket.",
+          "en": "Yes, sport is my hobby. I often play football, and sometimes basketball."
+        },
+        {
+          "hanzi": "我不会打球，但是我会游泳。",
+          "fr": "Les jeux de ballon, je ne sais pas, mais je sais nager.",
+          "en": "I can't play ball games, but I can swim."
+        },
+        {
+          "hanzi": "你游得快吗？",
+          "fr": "Tu nages vite ?",
+          "en": "Do you swim fast?"
+        },
+        {
+          "hanzi": "不快，我游得很慢。你跑步吗？",
+          "fr": "Non, je nage très lentement. Et toi, tu cours ?",
+          "en": "No, I swim very slowly. Do you run?"
+        },
+        {
+          "hanzi": "每周跑两次，我跑得很快！",
+          "fr": "Deux fois par semaine, et je cours très vite !",
+          "en": "Twice a week, and I run very fast!"
+        },
+        {
+          "hanzi": "那我们周六一起去游泳吧！",
+          "fr": "Alors, allons nager ensemble samedi !",
+          "en": "Then let's go swimming together on Saturday!"
+        },
+        {
+          "hanzi": "好啊，我正想去！但是…我不会游泳。",
+          "fr": "Bonne idée, j'en avais justement envie ! Mais… je ne sais pas nager.",
+          "en": "Good idea, I was just thinking of going! But… I can't swim."
+        },
+        {
+          "hanzi": "你什么运动都会，不会游泳？",
+          "fr": "Tu fais tous les sports, et tu ne sais pas nager ?",
+          "en": "You can do every sport, and you can't swim?"
+        },
+        {
+          "hanzi": "不会。你能教我吗？",
+          "fr": "Non. Tu peux m'apprendre ?",
+          "en": "No. Can you teach me?"
+        },
+        {
+          "hanzi": "能！你慢慢游，我等你！",
+          "fr": "Oui ! Nage à ton rythme, je t'attendrai !",
+          "en": "Yes! Swim at your own pace, I'll wait for you!"
+        }
+      ]
+    },
+    {
+      "id": "h2-exam",
+      "title": {
+        "fr": "Avant l'examen",
+        "en": "Before the exam"
+      },
+      "scene": {
+        "fr": "La veille de l'examen, une amie aide un étudiant à réviser.",
+        "en": "The day before the exam, a friend helps a student revise."
+      },
+      "focus": [
+        "考试",
+        "准备",
+        "懂",
+        "意思"
+      ],
+      "lines": [
+        {
+          "hanzi": "明天就要考试了，你准备好了吗？",
+          "fr": "L'examen est déjà demain. Tu as tout préparé ?",
+          "en": "The exam is tomorrow already. Have you prepared?"
+        },
+        {
+          "hanzi": "还没有。有几个词我不懂。",
+          "fr": "Pas encore. Il y a quelques mots que je ne comprends pas.",
+          "en": "Not yet. There are a few words I don't understand."
+        },
+        {
+          "hanzi": "哪个词？我帮你。",
+          "fr": "Quel mot ? Je vais t'aider.",
+          "en": "Which word? I'll help you."
+        },
+        {
+          "hanzi": "错是什么意思？",
+          "fr": "Que veut dire « 错 » ?",
+          "en": "What does \"错\" mean?"
+        },
+        {
+          "hanzi": "就是不对的意思。",
+          "fr": "Ça veut dire « pas juste ».",
+          "en": "It means \"not right\"."
+        },
+        {
+          "hanzi": "我懂了。这个题呢？",
+          "fr": "J'ai compris. Et cette question ?",
+          "en": "I see. And this question?"
+        },
+        {
+          "hanzi": "这个题你做错了。你再看看。",
+          "fr": "Celle-là, tu l'as ratée. Regarde encore.",
+          "en": "You got this one wrong. Look again."
+        },
+        {
+          "hanzi": "啊，做错了！这个词我现在懂了，谢谢你告诉我。",
+          "fr": "Ah, « raté » ! Ce mot-là, maintenant, je le comprends. Merci de me l'avoir dit.",
+          "en": "Ah, \"wrong\"! Now I understand that word. Thanks for telling me."
+        },
+        {
+          "hanzi": "不客气。考试在哪个教室？",
+          "fr": "De rien. L'examen est dans quelle salle ?",
+          "en": "You're welcome. Which classroom is the exam in?"
+        },
+        {
+          "hanzi": "在二楼的大教室。别忘了拿笔！",
+          "fr": "Dans la grande salle du premier étage. N'oublie pas de prendre un stylo !",
+          "en": "In the big classroom on the first floor. Don't forget your pen!"
+        },
+        {
+          "hanzi": "好，希望我们都考得好！",
+          "fr": "D'accord, j'espère qu'on réussira tous les deux !",
+          "en": "OK, I hope we both do well!"
+        }
+      ]
+    },
+    {
+      "id": "h2-clothes",
+      "title": {
+        "fr": "Acheter des vêtements",
+        "en": "Buying clothes"
+      },
+      "scene": {
+        "fr": "Dans un magasin, un couple hésite devant un pantalon… et devant son prix.",
+        "en": "In a shop, a couple can't decide about a pair of trousers… or its price."
+      },
+      "focus": [
+        "裤子",
+        "条",
+        "比",
+        "颜色"
+      ],
+      "lines": [
+        {
+          "hanzi": "你看，这条白色的裤子怎么样？",
+          "fr": "Regarde, comment tu trouves ce pantalon blanc ?",
+          "en": "Look, what do you think of these white trousers?"
+        },
+        {
+          "hanzi": "颜色不错，但是有点儿长。",
+          "fr": "La couleur est pas mal, mais il est un peu long.",
+          "en": "The colour's not bad, but they're a bit long."
+        },
+        {
+          "hanzi": "那条黑色的呢？",
+          "fr": "Et le noir, là-bas ?",
+          "en": "What about the black ones over there?"
+        },
+        {
+          "hanzi": "黑色的比白色的好看。",
+          "fr": "Le noir est plus joli que le blanc.",
+          "en": "The black ones look better than the white ones."
+        },
+        {
+          "hanzi": "我也觉得。你看看，多少钱？",
+          "fr": "Je trouve aussi. Regarde, il coûte combien ?",
+          "en": "I think so too. Have a look, how much are they?"
+        },
+        {
+          "hanzi": "三百块。",
+          "fr": "Trois cents yuans.",
+          "en": "Three hundred yuan."
+        },
+        {
+          "hanzi": "这么贵！网上比这儿便宜。",
+          "fr": "Si cher ! Sur Internet, c'est moins cher qu'ici.",
+          "en": "So expensive! It's cheaper online than here."
+        },
+        {
+          "hanzi": "那么，我们回家上网买吧。",
+          "fr": "Alors rentrons et achetons-le en ligne.",
+          "en": "Then let's go home and buy them online."
+        },
+        {
+          "hanzi": "好。你看，那件绿色的衣服也很漂亮！",
+          "fr": "D'accord. Regarde, ce haut vert aussi est très joli !",
+          "en": "OK. Look, that green top is very pretty too!"
+        },
+        {
+          "hanzi": "你的衣服已经太多了！",
+          "fr": "Tu as déjà beaucoup trop de vêtements !",
+          "en": "You already have far too many clothes!"
+        },
+        {
+          "hanzi": "没关系，我自己买。",
+          "fr": "Ce n'est pas grave, je me l'achète moi-même.",
+          "en": "Never mind, I'll buy it myself."
+        }
+      ]
+    },
+    {
+      "id": "h2-travel",
+      "title": {
+        "fr": "Partir en voyage",
+        "en": "Going travelling"
+      },
+      "scene": {
+        "fr": "Deux amis rêvent de vacances. L'une d'eux est très pressée de partir.",
+        "en": "Two friends dream of a holiday. One of them is in a great hurry to leave."
+      },
+      "focus": [
+        "旅游",
+        "机票",
+        "过",
+        "飞"
+      ],
+      "lines": [
+        {
+          "hanzi": "你今年想去哪儿旅游？",
+          "fr": "Où veux-tu voyager cette année ?",
+          "en": "Where do you want to travel this year?"
+        },
+        {
+          "hanzi": "我想出国看看。你去过中国吗？",
+          "fr": "J'aimerais voir l'étranger. Tu es déjà allée en Chine ?",
+          "en": "I'd like to see another country. Have you ever been to China?"
+        },
+        {
+          "hanzi": "去过一次。中国很大，也很有意思。",
+          "fr": "Une fois. La Chine est grande, et très intéressante.",
+          "en": "Once. China is big, and very interesting."
+        },
+        {
+          "hanzi": "我还没有去过外国。机票贵吗？",
+          "fr": "Je ne suis encore jamais allé à l'étranger. Le billet d'avion est cher ?",
+          "en": "I've never been abroad. Are plane tickets expensive?"
+        },
+        {
+          "hanzi": "不太贵。飞十个小时就到了。",
+          "fr": "Pas trop. On y est en dix heures de vol.",
+          "en": "Not too expensive. It's only a ten-hour flight."
+        },
+        {
+          "hanzi": "酒店呢？",
+          "fr": "Et l'hôtel ?",
+          "en": "What about the hotel?"
+        },
+        {
+          "hanzi": "网上有很多酒店，很便宜。",
+          "fr": "Sur Internet, on trouve beaucoup d'hôtels, très bon marché.",
+          "en": "You can find lots of hotels online, very cheap."
+        },
+        {
+          "hanzi": "好，我们一起去吧！",
+          "fr": "Bon, allons-y ensemble !",
+          "en": "OK, let's go together!"
+        },
+        {
+          "hanzi": "太好了！我现在就买机票，我们明天就去机场！",
+          "fr": "Génial ! J'achète les billets tout de suite, et demain on file à l'aéroport !",
+          "en": "Great! I'll buy the tickets right now, and tomorrow we're off to the airport!"
+        },
+        {
+          "hanzi": "明天？我还没有准备好呢！",
+          "fr": "Demain ? Mais je ne suis pas encore prêt !",
+          "en": "Tomorrow? But I'm not ready yet!"
+        }
+      ]
+    },
+    {
+      "id": "h2-visit",
+      "title": {
+        "fr": "Une visite à la maison",
+        "en": "Visiting a friend"
+      },
+      "scene": {
+        "fr": "Xiaoyu arrive en bas de chez une amie, qui lui fait visiter son appartement.",
+        "en": "Xiaoyu arrives downstairs at a friend's place, and she shows him round her flat."
+      },
+      "focus": [
+        "进来",
+        "上来",
+        "洗手间",
+        "门口"
+      ],
+      "lines": [
+        {
+          "hanzi": "小雨，你到了吗？",
+          "fr": "Xiaoyu, tu es arrivé ?",
+          "en": "Xiaoyu, are you here yet?"
+        },
+        {
+          "hanzi": "到了，我在楼下，站在门口。",
+          "fr": "Oui, je suis en bas, debout devant l'entrée.",
+          "en": "Yes, I'm downstairs, standing at the entrance."
+        },
+        {
+          "hanzi": "门开着，你上来吧！我在三楼。",
+          "fr": "La porte est ouverte, monte ! Je suis au deuxième étage.",
+          "en": "The door's open, come up! I'm on the second floor."
+        },
+        {
+          "hanzi": "好，我现在就上去。",
+          "fr": "D'accord, je monte tout de suite.",
+          "en": "OK, I'm coming up now."
+        },
+        {
+          "hanzi": "请进！快进来坐。",
+          "fr": "Entre ! Viens vite t'asseoir.",
+          "en": "Come in! Come and sit down."
+        },
+        {
+          "hanzi": "你家真大！有几个房间？",
+          "fr": "C'est vraiment grand chez toi ! Il y a combien de pièces ?",
+          "en": "Your home is really big! How many rooms are there?"
+        },
+        {
+          "hanzi": "三间。左边那间是我的，里面有床和桌子。",
+          "fr": "Trois. Celle de gauche est la mienne, avec un lit et une table.",
+          "en": "Three. The one on the left is mine, with a bed and a table."
+        },
+        {
+          "hanzi": "桌子上面的画真漂亮！是谁画的？",
+          "fr": "Le tableau au-dessus de la table est superbe ! Qui l'a peint ?",
+          "en": "The picture above the table is lovely! Who painted it?"
+        },
+        {
+          "hanzi": "是我奶奶画的。",
+          "fr": "C'est ma grand-mère.",
+          "en": "My grandma did."
+        },
+        {
+          "hanzi": "我想洗手，洗手间在哪儿？",
+          "fr": "Je voudrais me laver les mains, où sont les toilettes ?",
+          "en": "I'd like to wash my hands, where's the bathroom?"
+        },
+        {
+          "hanzi": "出去往右走。快一点儿，饺子好了！",
+          "fr": "En sortant, à droite. Dépêche-toi, les raviolis sont prêts !",
+          "en": "Go out and turn right. Be quick, the dumplings are ready!"
+        },
+        {
+          "hanzi": "太好了！我洗完手就来！",
+          "fr": "Super ! Je me lave les mains et j'arrive !",
+          "en": "Great! I'll wash my hands and come right away!"
+        }
+      ]
+    },
+    {
+      "id": "h2-outside",
+      "title": {
+        "fr": "Une promenade",
+        "en": "A walk outside"
+      },
+      "scene": {
+        "fr": "Le ciel se dégage : deux amis sortent se promener.",
+        "en": "The sky is clearing, and two friends go out for a walk."
+      },
+      "focus": [
+        "外面",
+        "晴",
+        "虽然",
+        "因为"
+      ],
+      "lines": [
+        {
+          "hanzi": "外面天气怎么样？",
+          "fr": "Quel temps fait-il dehors ?",
+          "en": "What's the weather like outside?"
+        },
+        {
+          "hanzi": "早上是阴天，现在晴了。",
+          "fr": "Ce matin c'était couvert, maintenant il fait beau.",
+          "en": "It was cloudy this morning, now it's cleared up."
+        },
+        {
+          "hanzi": "太好了！我们出去走走吧。",
+          "fr": "Super ! Sortons marcher un peu.",
+          "en": "Great! Let's go out for a walk."
+        },
+        {
+          "hanzi": "好。虽然有点儿冷，但是天很晴。",
+          "fr": "D'accord. Il fait un peu froid, mais le ciel est bien dégagé.",
+          "en": "OK. It's a bit cold, but the sky is clear."
+        },
+        {
+          "hanzi": "你看，那边有很多鸟！",
+          "fr": "Regarde, il y a plein d'oiseaux là-bas !",
+          "en": "Look, there are lots of birds over there!"
+        },
+        {
+          "hanzi": "它们飞得真高！",
+          "fr": "Ils volent vraiment haut !",
+          "en": "They're flying really high!"
+        },
+        {
+          "hanzi": "路边的花也开了。",
+          "fr": "Les fleurs du bord du chemin se sont ouvertes aussi.",
+          "en": "The flowers beside the road are out too."
+        },
+        {
+          "hanzi": "为什么这里的花这么多？",
+          "fr": "Pourquoi y a-t-il autant de fleurs ici ?",
+          "en": "Why are there so many flowers here?"
+        },
+        {
+          "hanzi": "因为这个月下了很多雨。",
+          "fr": "Parce qu'il a beaucoup plu ce mois-ci.",
+          "en": "Because it rained a lot this month."
+        },
+        {
+          "hanzi": "所以它们开得这么好！",
+          "fr": "C'est pour ça qu'elles sont si belles !",
+          "en": "So that's why they've bloomed so well!"
+        }
+      ]
+    },
+    {
+      "id": "h2-eating",
+      "title": {
+        "fr": "Au petit restaurant",
+        "en": "At the little restaurant"
+      },
+      "scene": {
+        "fr": "Deux amis attendent une table dans un petit restaurant plein à craquer.",
+        "en": "Two friends wait for a table in a small, packed restaurant."
+      },
+      "focus": [
+        "饭馆",
+        "鱼",
+        "肉",
+        "让"
+      ],
+      "lines": [
+        {
+          "hanzi": "这个饭馆人真多！",
+          "fr": "Il y a un monde fou dans ce restaurant !",
+          "en": "This restaurant is so crowded!"
+        },
+        {
+          "hanzi": "因为他们的菜很好吃。我们等一会儿吧。",
+          "fr": "C'est que leurs plats sont très bons. Attendons un moment.",
+          "en": "That's because their food is so good. Let's wait a bit."
+        },
+        {
+          "hanzi": "那边两位走了，我们过去坐吧！",
+          "fr": "Les deux personnes là-bas sont parties, allons nous asseoir !",
+          "en": "Those two people have left, let's go over and sit down!"
+        },
+        {
+          "hanzi": "好。你想吃鱼还是吃肉？",
+          "fr": "D'accord. Tu veux manger du poisson ou de la viande ?",
+          "en": "OK. Do you want fish or meat?"
+        },
+        {
+          "hanzi": "我想吃鱼。上次的鱼很好吃。",
+          "fr": "Du poisson. Celui de la dernière fois était très bon.",
+          "en": "Fish. The fish last time was delicious."
+        },
+        {
+          "hanzi": "那我吃面，再要一个菜。",
+          "fr": "Alors moi je prends des nouilles, et un plat de plus.",
+          "en": "Then I'll have noodles, and one more dish."
+        },
+        {
+          "hanzi": "你不想吃肉吗？",
+          "fr": "Tu n'as pas envie de viande ?",
+          "en": "Don't you want any meat?"
+        },
+        {
+          "hanzi": "医生让我少吃肉。",
+          "fr": "Le médecin m'a dit de manger moins de viande.",
+          "en": "The doctor told me to eat less meat."
+        },
+        {
+          "hanzi": "那你也吃鱼吧，我们要一条大的。",
+          "fr": "Alors prends du poisson aussi, on en commande un gros.",
+          "en": "Then have fish too, let's order a big one."
+        },
+        {
+          "hanzi": "好！医生没有让我少吃鱼！",
+          "fr": "D'accord ! Le médecin ne m'a pas dit de manger moins de poisson !",
+          "en": "OK! The doctor didn't tell me to eat less fish!"
+        }
+      ]
+    },
+    {
+      "id": "h2-family",
+      "title": {
+        "fr": "Une photo de famille",
+        "en": "A family picture"
+      },
+      "scene": {
+        "fr": "Une femme montre une photo de sa famille à un collègue.",
+        "en": "A woman shows a colleague a photo of her family."
+      },
+      "focus": [
+        "介绍",
+        "丈夫",
+        "个子",
+        "小孩儿"
+      ],
+      "lines": [
+        {
+          "hanzi": "我来介绍一下我的家人。",
+          "fr": "Je vais te présenter ma famille.",
+          "en": "Let me introduce my family."
+        },
+        {
+          "hanzi": "好啊！这位是你丈夫吗？",
+          "fr": "Avec plaisir ! C'est ton mari ?",
+          "en": "Great! Is this your husband?"
+        },
+        {
+          "hanzi": "是。他个子很高，很爱笑。",
+          "fr": "Oui. Il est grand et il aime beaucoup rire.",
+          "en": "Yes. He's tall and he loves to laugh."
+        },
+        {
+          "hanzi": "旁边两位是谁？",
+          "fr": "Et les deux personnes à côté ?",
+          "en": "Who are the two people next to him?"
+        },
+        {
+          "hanzi": "是我爷爷和奶奶。",
+          "fr": "Mon grand-père et ma grand-mère.",
+          "en": "My grandpa and grandma."
+        },
+        {
+          "hanzi": "前面的小孩儿真好看！是男孩儿还是女孩儿？",
+          "fr": "Qu'il est beau, l'enfant de devant ! C'est un garçon ou une fille ?",
+          "en": "The little child in front is lovely! Is it a boy or a girl?"
+        },
+        {
+          "hanzi": "是女孩儿。后面那个男孩儿是我儿子。",
+          "fr": "Une fille. Le garçon derrière, c'est mon fils.",
+          "en": "A girl. The boy at the back is my son."
+        },
+        {
+          "hanzi": "他们几岁了？",
+          "fr": "Quel âge ont-ils ?",
+          "en": "How old are they?"
+        },
+        {
+          "hanzi": "女儿三岁，儿子比她大两岁。",
+          "fr": "Ma fille a trois ans, mon fils a deux ans de plus.",
+          "en": "My daughter is three, my son is two years older."
+        },
+        {
+          "hanzi": "你们一家人都爱笑！",
+          "fr": "Dans ta famille, tout le monde aime rire !",
+          "en": "Everyone in your family loves to laugh!"
+        }
+      ]
+    },
+    {
+      "id": "h2-memories",
+      "title": {
+        "fr": "Souvenirs d'école",
+        "en": "School memories"
+      },
+      "scene": {
+        "fr": "Xiaoxue, future professeure de chinois, interroge un ami sur ses années de lycée.",
+        "en": "Xiaoxue, who is going to teach Chinese, asks a friend about his school years."
+      },
+      "focus": [
+        "高中",
+        "小时候",
+        "记得",
+        "教"
+      ],
+      "lines": [
+        {
+          "hanzi": "你高中的时候在哪个班？",
+          "fr": "Tu étais dans quelle classe au lycée ?",
+          "en": "Which class were you in at high school?"
+        },
+        {
+          "hanzi": "在三班。我们班有四十个人。",
+          "fr": "En classe 3. On était quarante.",
+          "en": "In class 3. There were forty of us."
+        },
+        {
+          "hanzi": "你还记得老师姓什么吗？",
+          "fr": "Tu te souviens encore du nom de famille du professeur ?",
+          "en": "Do you still remember the teacher's surname?"
+        },
+        {
+          "hanzi": "不记得了。他教我们中文。",
+          "fr": "Non, plus maintenant. Il nous enseignait le chinois.",
+          "en": "Not any more. He taught us Chinese."
+        },
+        {
+          "hanzi": "你从小就喜欢中文吗？",
+          "fr": "Tu aimes le chinois depuis tout petit ?",
+          "en": "Have you liked Chinese since you were little?"
+        },
+        {
+          "hanzi": "不是。小时候我觉得学中文没意思。",
+          "fr": "Non. Enfant, je trouvais ça ennuyeux.",
+          "en": "No. As a child I found learning Chinese boring."
+        },
+        {
+          "hanzi": "现在呢？",
+          "fr": "Et maintenant ?",
+          "en": "And now?"
+        },
+        {
+          "hanzi": "现在我很喜欢，上课时不睡觉了！还想跟你学。",
+          "fr": "Maintenant j'adore ça, je ne dors plus en cours ! J'aimerais même apprendre avec toi.",
+          "en": "Now I love it, I don't sleep in class any more! I'd even like to learn from you."
+        },
+        {
+          "hanzi": "好啊，开学了我教你！",
+          "fr": "D'accord, à la rentrée je t'apprendrai !",
+          "en": "OK, when school starts I'll teach you!"
+        },
+        {
+          "hanzi": "谢谢小雪老师！",
+          "fr": "Merci, professeure Xiaoxue !",
+          "en": "Thank you, Teacher Xiaoxue!"
+        },
+        {
+          "hanzi": "不客气，但是上我的课别睡觉！",
+          "fr": "De rien, mais dans mon cours, on ne dort pas !",
+          "en": "You're welcome, but no sleeping in my class!"
+        }
+      ]
+    },
+    {
+      "id": "h2-lost",
+      "title": {
+        "fr": "Le sac perdu",
+        "en": "The lost bag"
+      },
+      "scene": {
+        "fr": "Un homme a perdu son sac. Une amie l'aide à le retrouver.",
+        "en": "A man has lost his bag. A friend helps him find it."
+      },
+      "focus": [
+        "书包",
+        "忘",
+        "可能",
+        "找"
+      ],
+      "lines": [
+        {
+          "hanzi": "你怎么了？有什么事情吗？",
+          "fr": "Qu'est-ce que tu as ? Il se passe quelque chose ?",
+          "en": "What's wrong? Has something happened?"
+        },
+        {
+          "hanzi": "我的书包不见了！",
+          "fr": "Mon sac a disparu !",
+          "en": "My bag is gone!"
+        },
+        {
+          "hanzi": "你想一想，书包是什么颜色的？",
+          "fr": "Réfléchis un peu. Il est de quelle couleur, ton sac ?",
+          "en": "Think for a moment. What colour is your bag?"
+        },
+        {
+          "hanzi": "是黑色的，里面有我的手表和钱。",
+          "fr": "Il est noir, avec ma montre et mon argent dedans.",
+          "en": "It's black, with my watch and money inside."
+        },
+        {
+          "hanzi": "你是不是忘在公交车上了？",
+          "fr": "Tu ne l'aurais pas oublié dans le bus ?",
+          "en": "Did you leave it on the bus?"
+        },
+        {
+          "hanzi": "不是，我是打车来的。",
+          "fr": "Non, je suis venu en taxi.",
+          "en": "No, I came by taxi."
+        },
+        {
+          "hanzi": "那可能在出租车上。你给出租车公司打电话，告诉他们你的姓名。",
+          "fr": "Alors il est peut-être dans le taxi. Appelle la compagnie de taxis et donne-leur ton nom.",
+          "en": "Then it may be in the taxi. Call the taxi company and give them your name."
+        },
+        {
+          "hanzi": "好，我现在就打。",
+          "fr": "Oui, j'appelle tout de suite.",
+          "en": "OK, I'll call right now."
+        },
+        {
+          "hanzi": "他们怎么说？",
+          "fr": "Qu'est-ce qu'ils disent ?",
+          "en": "What do they say?"
+        },
+        {
+          "hanzi": "书包找到了！他们会送过来。",
+          "fr": "Ils ont trouvé le sac ! Ils vont l'apporter ici.",
+          "en": "They've found the bag! They'll bring it over."
+        },
+        {
+          "hanzi": "太好了！希望手表没有坏。",
+          "fr": "Super ! J'espère que la montre n'est pas cassée.",
+          "en": "Great! I hope the watch isn't broken."
+        }
+      ]
+    },
+    {
+      "id": "h2-newyear",
+      "title": {
+        "fr": "Rentrer pour le Nouvel An",
+        "en": "Home for New Year"
+      },
+      "scene": {
+        "fr": "Le Nouvel An chinois approche : un étudiant raconte à une amie comment on le fête chez lui.",
+        "en": "Chinese New Year is coming: a student tells a friend how his family celebrates it."
+      },
+      "focus": [
+        "过年",
+        "快要",
+        "回来",
+        "路上"
+      ],
+      "lines": [
+        {
+          "hanzi": "快要过年了，你回家吗？",
+          "fr": "C'est bientôt le Nouvel An, tu rentres chez toi ?",
+          "en": "It's nearly New Year, are you going home?"
+        },
+        {
+          "hanzi": "回去。我已经买好火车票了。",
+          "fr": "Oui. J'ai déjà acheté mon billet de train.",
+          "en": "Yes. I've already bought my train ticket."
+        },
+        {
+          "hanzi": "路上要多长时间？",
+          "fr": "Combien de temps dure le trajet ?",
+          "en": "How long is the journey?"
+        },
+        {
+          "hanzi": "要八个小时，有点儿累。",
+          "fr": "Huit heures, c'est un peu fatigant.",
+          "en": "Eight hours, it's a bit tiring."
+        },
+        {
+          "hanzi": "过年的时候你们做什么？",
+          "fr": "On fait quoi pour le Nouvel An, dans ta famille ?",
+          "en": "What does your family do at New Year?"
+        },
+        {
+          "hanzi": "一起包饺子，吃鱼，晚上还跳舞。",
+          "fr": "On prépare des raviolis ensemble, on mange du poisson, et le soir on danse même.",
+          "en": "We make dumplings together, eat fish, and in the evening we even dance."
+        },
+        {
+          "hanzi": "真有意思！你什么时候回来？",
+          "fr": "C'est chouette ! Tu reviens quand ?",
+          "en": "How fun! When are you coming back?"
+        },
+        {
+          "hanzi": "过完年就回来，下个月三号。",
+          "fr": "Juste après les fêtes, le trois du mois prochain.",
+          "en": "Right after New Year, on the third of next month."
+        },
+        {
+          "hanzi": "好，我去车站等你。",
+          "fr": "D'accord, j'irai t'attendre à la gare.",
+          "en": "OK, I'll wait for you at the station."
+        },
+        {
+          "hanzi": "谢谢！你想吃什么？我从家里拿回来。",
+          "fr": "Merci ! Qu'est-ce que tu veux manger ? Je te le rapporte de la maison.",
+          "en": "Thank you! What would you like to eat? I'll bring it back from home."
+        },
+        {
+          "hanzi": "你妈妈包的饺子！过年好！",
+          "fr": "Les raviolis de ta mère ! Bonne année !",
+          "en": "Your mum's dumplings! Happy New Year!"
+        }
+      ]
+    },
+    {
+      "id": "h2-late",
+      "title": {
+        "fr": "En retard au cinéma",
+        "en": "Late for the cinema"
+      },
+      "scene": {
+        "fr": "Le film commence bientôt. Elle attend en bas, au téléphone ; lui s'habille encore.",
+        "en": "The film is about to start. She is waiting downstairs, on the phone; he is still getting dressed."
+      },
+      "focus": [
+        "不好意思",
+        "下来",
+        "开始",
+        "票"
+      ],
+      "lines": [
+        {
+          "hanzi": "喂，你下来了吗？我在楼下等你。",
+          "fr": "Allô, tu es descendu ? Je t'attends en bas.",
+          "en": "Hello, have you come down? I'm waiting downstairs."
+        },
+        {
+          "hanzi": "不好意思，我还没有准备好。",
+          "fr": "Désolé, je n'ai pas fini de me préparer.",
+          "en": "Sorry, I'm not ready yet."
+        },
+        {
+          "hanzi": "快一点儿！电影快要开始了。",
+          "fr": "Dépêche-toi un peu ! Le film va commencer.",
+          "en": "Hurry up! The film is about to start."
+        },
+        {
+          "hanzi": "我知道，我正在穿衣服。",
+          "fr": "Je sais, je suis en train de m'habiller.",
+          "en": "I know, I'm getting dressed."
+        },
+        {
+          "hanzi": "你的票呢？",
+          "fr": "Et ton billet ?",
+          "en": "Where's your ticket?"
+        },
+        {
+          "hanzi": "在手机里。好了，我下去了！",
+          "fr": "Dans mon téléphone. Ça y est, je descends !",
+          "en": "On my phone. Right, I'm coming down!"
+        },
+        {
+          "hanzi": "你跑着来吧，我们要坐地铁。",
+          "fr": "Viens en courant, on doit prendre le métro.",
+          "en": "Come running, we have to take the underground."
+        },
+        {
+          "hanzi": "我出来了！你在左边吗？",
+          "fr": "Je suis sorti ! Tu es à gauche ?",
+          "en": "I'm out! Are you on the left?"
+        },
+        {
+          "hanzi": "不，我在右边。你看，我在这儿！",
+          "fr": "Non, à droite. Regarde, je suis là !",
+          "en": "No, on the right. Look, I'm here!"
+        },
+        {
+          "hanzi": "看见了！人这么多，你别动，我走过去。",
+          "fr": "Je te vois ! Il y a tellement de monde, ne bouge pas, j'arrive.",
+          "en": "I see you! There are so many people, stay there, I'll walk over."
+        }
+      ]
+    },
+    {
+      "id": "h2-museum",
+      "title": {
+        "fr": "Voir des tableaux",
+        "en": "Looking at paintings"
+      },
+      "scene": {
+        "fr": "Deux amis visitent un musée et s'arrêtent devant un tableau.",
+        "en": "Two friends visit a museum and stop in front of a painting."
+      },
+      "focus": [
+        "门票",
+        "画",
+        "进去",
+        "那样"
+      ],
+      "lines": [
+        {
+          "hanzi": "门票多少钱一位？",
+          "fr": "Combien coûte l'entrée par personne ?",
+          "en": "How much is a ticket per person?"
+        },
+        {
+          "hanzi": "每位五十块。我们一起买吧。",
+          "fr": "Cinquante yuans chacun. Achetons-les ensemble.",
+          "en": "Fifty yuan each. Let's buy them together."
+        },
+        {
+          "hanzi": "我们从哪儿进去？",
+          "fr": "Par où est-ce qu'on entre ?",
+          "en": "Where do we go in?"
+        },
+        {
+          "hanzi": "从右边的门进，从左边的门出。",
+          "fr": "Par la porte de droite, et on sort par celle de gauche.",
+          "en": "In through the door on the right, and out through the one on the left."
+        },
+        {
+          "hanzi": "听说里面有一万多件东西！",
+          "fr": "Il paraît qu'il y a plus de dix mille objets, là-dedans !",
+          "en": "I hear there are more than ten thousand things inside!"
+        },
+        {
+          "hanzi": "是啊，所以要看很长时间。",
+          "fr": "Eh oui, alors il faut du temps pour tout voir.",
+          "en": "Yes, so it takes a long time to see."
+        },
+        {
+          "hanzi": "你看，这个画里的人在笑。",
+          "fr": "Regarde, le personnage de ce tableau sourit.",
+          "en": "Look, the person in this painting is smiling."
+        },
+        {
+          "hanzi": "他为什么那样看着我们？",
+          "fr": "Pourquoi nous regarde-t-il comme ça ?",
+          "en": "Why is he looking at us like that?"
+        },
+        {
+          "hanzi": "可能他觉得我们很有意思！",
+          "fr": "Il nous trouve peut-être très intéressants !",
+          "en": "Maybe he finds us very interesting!"
+        },
+        {
+          "hanzi": "那我们也这样看着他吧！",
+          "fr": "Alors regardons-le comme ça, nous aussi !",
+          "en": "Then let's look at him like that too!"
+        }
+      ]
+    },
+    {
+      "id": "h2-job",
+      "title": {
+        "fr": "Parler de son travail",
+        "en": "Talking about work"
+      },
+      "scene": {
+        "fr": "Dans le métro du matin, une jeune professeure aborde un voyageur qu'elle voit lire tous les jours.",
+        "en": "On the morning underground, a young teacher speaks to a passenger she sees reading every day."
+      },
+      "focus": [
+        "名",
+        "事情",
+        "希望",
+        "自己"
+      ],
+      "lines": [
+        {
+          "hanzi": "你好！我每天早上都在地铁上看见你。",
+          "fr": "Salut ! Je te vois tous les matins dans le métro.",
+          "en": "Hi! I see you on the underground every morning."
+        },
+        {
+          "hanzi": "你好！是啊，我七点就出门，我们医院离家很远。",
+          "fr": "Salut ! Eh oui, je pars dès sept heures, mon hôpital est loin de chez moi.",
+          "en": "Hi! Yes, I leave as early as seven, my hospital is far from home."
+        },
+        {
+          "hanzi": "你们医院？你是医生吗？",
+          "fr": "Ton hôpital ? Tu es médecin ?",
+          "en": "Your hospital? Are you a doctor?"
+        },
+        {
+          "hanzi": "对，我是一名医生。你呢？",
+          "fr": "Oui, je suis médecin. Et toi ?",
+          "en": "Yes, I'm a doctor. And you?"
+        },
+        {
+          "hanzi": "我是一名老师。医生的工作很累吧？",
+          "fr": "Je suis professeure. Médecin, c'est un travail fatigant, non ?",
+          "en": "I'm a teacher. A doctor's work is tiring, isn't it?"
+        },
+        {
+          "hanzi": "有时很累，但我很喜欢。",
+          "fr": "Parfois oui, mais ça me plaît beaucoup.",
+          "en": "Sometimes it is, but I like it a lot."
+        },
+        {
+          "hanzi": "你每天都在车上看书。这是什么书？",
+          "fr": "Tu lis tous les jours pendant le trajet. C'est quoi, ce livre ?",
+          "en": "You read on the train every day. What book is this?"
+        },
+        {
+          "hanzi": "是介绍外国的书。我最想做的事情就是去旅游。",
+          "fr": "Un livre sur les pays étrangers. Ce que j'ai le plus envie de faire, c'est voyager.",
+          "en": "A book about foreign countries. What I most want to do is travel."
+        },
+        {
+          "hanzi": "那你为什么不去呢？",
+          "fr": "Alors pourquoi tu n'y vas pas ?",
+          "en": "Then why don't you go?"
+        },
+        {
+          "hanzi": "没有时间啊！我希望自己明年能去。",
+          "fr": "Je n'ai pas le temps ! J'espère pouvoir y aller l'année prochaine.",
+          "en": "I don't have time! I hope I can go next year."
+        },
+        {
+          "hanzi": "那你快从外国回来吧，你们医院到了！",
+          "fr": "Alors reviens vite de l'étranger : on arrive à ton hôpital !",
+          "en": "Then hurry back from abroad: we're at your hospital!"
+        }
+      ]
+    },
+    {
+      "id": "h2-sunday",
+      "title": {
+        "fr": "Dimanche matin",
+        "en": "Sunday morning"
+      },
+      "scene": {
+        "fr": "Dimanche, huit heures : elle veut aller courir, lui veut dormir.",
+        "en": "Sunday, eight o'clock: she wants to go running, he wants to sleep."
+      },
+      "focus": [
+        "起来",
+        "一会儿",
+        "洗",
+        "运动"
+      ],
+      "lines": [
+        {
+          "hanzi": "已经八点了，快起来！",
+          "fr": "Il est déjà huit heures, lève-toi vite !",
+          "en": "It's already eight, get up!"
+        },
+        {
+          "hanzi": "今天是周日，让我再睡一会儿。",
+          "fr": "C'est dimanche, laisse-moi dormir encore un peu.",
+          "en": "It's Sunday, let me sleep a little longer."
+        },
+        {
+          "hanzi": "你忘了吗？我们要去跑步。",
+          "fr": "Tu as oublié ? On doit aller courir.",
+          "en": "Have you forgotten? We're going running."
+        },
+        {
+          "hanzi": "外面在下雨，别去了。",
+          "fr": "Il pleut dehors, n'y allons pas.",
+          "en": "It's raining outside, let's not go."
+        },
+        {
+          "hanzi": "现在不下了。你看，天晴了。",
+          "fr": "Il ne pleut plus. Regarde, le ciel s'est dégagé.",
+          "en": "It's stopped. Look, it's cleared up."
+        },
+        {
+          "hanzi": "好吧，我起来了。我去洗一洗。",
+          "fr": "Bon, je me lève. Je vais me laver.",
+          "en": "All right, I'm up. I'll go and wash."
+        },
+        {
+          "hanzi": "我做了面，下面还有鸡蛋。",
+          "fr": "J'ai fait des nouilles, il y a aussi un œuf dessous.",
+          "en": "I've made noodles, and there's an egg underneath."
+        },
+        {
+          "hanzi": "你真好！吃完我们就走。",
+          "fr": "Que tu es gentille ! On mange, et on y va.",
+          "en": "You're so kind! We'll go as soon as we've eaten."
+        },
+        {
+          "hanzi": "运动完，我们去买花，好吗？",
+          "fr": "Après le sport, on va acheter des fleurs, d'accord ?",
+          "en": "After exercising, let's go and buy flowers, OK?"
+        },
+        {
+          "hanzi": "好，但是别跑得太快，我还想睡觉呢！",
+          "fr": "D'accord, mais ne cours pas trop vite, j'ai encore sommeil !",
+          "en": "OK, but don't run too fast, I'm still sleepy!"
+        }
+      ]
+    },
+    {
+      "id": "h2-park",
+      "title": {
+        "fr": "Les enfants jouent",
+        "en": "Children playing"
+      },
+      "scene": {
+        "fr": "Au parc, deux amis regardent jouer des enfants. L'un d'eux a très envie de jouer aussi.",
+        "en": "In the park, two friends watch some children playing. One of them would love to join in."
+      },
+      "focus": [
+        "小孩儿",
+        "球",
+        "帮忙",
+        "站"
+      ],
+      "lines": [
+        {
+          "hanzi": "你看那个小孩儿，他站在桌子上！",
+          "fr": "Regarde cet enfant, il est debout sur la table !",
+          "en": "Look at that child, he's standing on the table!"
+        },
+        {
+          "hanzi": "啊！快下来，别站那么高！",
+          "fr": "Ah ! Descends vite, ne reste pas si haut !",
+          "en": "Ah! Come down, don't stand so high up!"
+        },
+        {
+          "hanzi": "他想拿上面的球。你去帮帮忙吧。",
+          "fr": "Il veut prendre le ballon là-haut. Va donner un coup de main.",
+          "en": "He wants to get the ball up there. Go and give him a hand."
+        },
+        {
+          "hanzi": "好，给你！这个球是你的吗？",
+          "fr": "Tiens, voilà ! Ce ballon est à toi ?",
+          "en": "OK, here you are! Is this ball yours?"
+        },
+        {
+          "hanzi": "球是那个女孩儿的。你看，她笑了！",
+          "fr": "Il est à la fille là-bas. Regarde, elle sourit !",
+          "en": "It's that girl's. Look, she's smiling!"
+        },
+        {
+          "hanzi": "孩子们玩得真高兴！我也想跟他们一起踢球。",
+          "fr": "Les enfants s'amusent vraiment bien ! Moi aussi, j'ai envie de jouer au ballon avec eux.",
+          "en": "The children are having such fun! I want to play football with them too."
+        },
+        {
+          "hanzi": "那你去吧，我在这儿等你。",
+          "fr": "Alors vas-y, je t'attends ici.",
+          "en": "Then go, I'll wait for you here."
+        },
+        {
+          "hanzi": "好！你看，我踢得怎么样？",
+          "fr": "D'accord ! Regarde, je joue comment ?",
+          "en": "OK! Look, how am I playing?"
+        },
+        {
+          "hanzi": "啊，球踢到水里了！",
+          "fr": "Ah, le ballon est parti dans l'eau !",
+          "en": "Ah, the ball's gone into the water!"
+        },
+        {
+          "hanzi": "不好意思！你看，水里有很多小鱼，在球旁边游来游去。",
+          "fr": "Désolé ! Regarde, il y a plein de petits poissons dans l'eau, ils nagent çà et là autour du ballon.",
+          "en": "Sorry! Look, there are lots of little fish in the water, swimming to and fro by the ball."
+        },
+        {
+          "hanzi": "别看鱼了！孩子们在等球呢！",
+          "fr": "Arrête de regarder les poissons ! Les enfants attendent le ballon !",
+          "en": "Stop looking at the fish! The children are waiting for the ball!"
+        }
+      ]
+    }
+  ]
+}

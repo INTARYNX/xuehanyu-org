@@ -4,7 +4,7 @@
 //
 // Partagée par le dictionnaire (app.js) ET par les leçons (lessons.js) : une seule implémentation,
 // la même fiche partout. Scripts classiques : les variables ci-dessous sont communes à la page.
-//   requis : HanziWriter (CDN), ToneDSP (tone-dsp.js), Speech (speech.js), les classes de style.css
+//   requis : HanziWriter (vendor/), ToneDSP (tone-dsp.js), Speech (speech.js), les classes de style.css
 //   usage  : showWordDetail(conteneur, item, { lang, level })   puis   hideWordDetail()
 // `item` = { char, traditional, radical, frequency, pos, pinyin, classifiers, en, fr } (voir toWordItem).
 // =========================================================================
@@ -15,11 +15,10 @@ function esc(v) {
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
-// CFDICT contient quelques coquilles : « frêre aîné » (au lieu de
-// « frère aîné »). On les corrige à l'affichage.
-const FR_TYPOS = { 'frêre aîné': 'frère aîné' };
+// Coquilles des définitions françaises (FR_TYPOS, fr-typos.js), corrigées à l'affichage.
 function fixFrench(fr) {
   let out = fr;
+  if (typeof FR_TYPOS === 'undefined') return out;
   for (const [bad, good] of Object.entries(FR_TYPOS)) out = out.split(bad).join(good);
   return out;
 }
@@ -31,12 +30,18 @@ const DETAIL_I18N = {
     radical:      'radical',
     frequency:    'fréquence',
     classifiers:  'classificateurs',
+    examples:     'Dans les leçons',
     redraw:       'Rejouer',
     quiz:         'Tracer',
+    traceStart:   'À toi : trace le premier trait',
+    traceNext:    n => `Bien ! Encore ${n} trait${n > 1 ? 's' : ''}`,
+    traceMiss:    'Pas tout à fait, réessaie',
+    traceHint:    'Suis le trait qui s’affiche',
+    traceDone:    n => (n ? `Bravo ! ${n} erreur${n > 1 ? 's' : ''} en route` : 'Bravo, tracé parfait !'),
     speak:        'Écouter',
     tone:         'Ton',
     recording:    'Enregistrement…',
-    sayWord:      'Prononcez',
+    sayWord:      'Prononce',
     analyzing:    'Analyse…',
     toneStart:    'début',
     toneEnd:      'fin',
@@ -50,8 +55,14 @@ const DETAIL_I18N = {
     radical:      'radical',
     frequency:    'frequency',
     classifiers:  'classifiers',
+    examples:     'In the lessons',
     redraw:       'Replay',
     quiz:         'Trace',
+    traceStart:   'Your turn: draw the first stroke',
+    traceNext:    n => `Good! ${n} more stroke${n > 1 ? 's' : ''}`,
+    traceMiss:    'Not quite, try again',
+    traceHint:    'Follow the stroke that appears',
+    traceDone:    n => (n ? `Well done, with ${n} mistake${n > 1 ? 's' : ''}!` : 'Well done, perfect strokes!'),
     speak:        'Listen',
     tone:         'Tone',
     recording:    'Recording…',
@@ -72,18 +83,30 @@ let currentChar   = null;
 let currentWriter = null;
 let currentCharIndex = 0;
 
+/** Lecture et sens relus d'un mot : word-fixes.js (HSK 1-2, avec l'illustration) ou word-readings.js (HSK 3-6). */
+function fixOf(char) {
+  if (typeof WORD_FIXES !== 'undefined' && Object.hasOwn(WORD_FIXES, char)) return WORD_FIXES[char];
+  if (typeof WORD_READINGS !== 'undefined' && Object.hasOwn(WORD_READINGS, char)) return WORD_READINGS[char];
+  return null;
+}
+
 /** Une entrée de data/hsk<n>.json -> l'objet que la fiche sait afficher. */
 function toWordItem(e) {
+  const fix = fixOf(e.simplified);
+  const text = (reviewed, v) => {
+    const raw = Array.isArray(v) ? v.join('; ') : (v || '');
+    return typeof reviewedSenses === 'undefined' ? raw : reviewedSenses(reviewed || '', v).join('; ') || raw;
+  };
   return {
     char:        e.simplified,
     traditional: e.traditional,
     radical:     e.radical,
     frequency:   e.frequency,
     pos:         e.pos || [],
-    pinyin:      e.pinyin,
+    pinyin:      fix ? fix[0] : String(e.pinyin || '').replace(/ r(?= |$)/g, 'r'),   // 儿 accolé : nǎr
     classifiers: e.classifiers || [],
-    en:          Array.isArray(e.english) ? e.english.join('; ') : (e.english || ''),
-    fr:          fixFrench(Array.isArray(e.french) ? e.french.join('; ') : (e.french || ''))
+    en:          text(fix && fix[2], e.english),
+    fr:          fixFrench(text(fix && fix[1], e.french))
   };
 }
 
@@ -91,28 +114,41 @@ function toWordItem(e) {
 // SHARED RENDER
 // =========================================================================
 const POS_LABELS = {
-  v:'verbe', n:'nom', vn:'nom verbal', m:'mesure', t:'temps', b:'attribut',
+  v:'verbe', n:'nom', vn:'nom verbal', m:'nombre', t:'temps', b:'attribut',
   r:'pronom', a:'adjectif', d:'adverbe', p:'préposition', c:'conjonction',
   u:'particule', e:'exclamation', q:'classificateur', s:'lieu', f:'direction', o:'onomatopée',
   y:'particule modale', k:'suffixe', an:'adjectif nominal', g:'morphème', qt:'classificateur de durée',
   nr:'nom de personne', ad:'adverbe adjectival', nz:'nom propre', cc:'conjonction', qv:'classificateur verbal', tg:'morphème de temps', mq:'numéral-classificateur', ns:'nom de lieu', l:'expression figée', z:'verbe d’état', h:'préfixe', Mg:'morphème numérique', nt:'nom d’organisation'
 };
+const POS_LABELS_EN = {
+  v:'verb', n:'noun', vn:'verbal noun', m:'number', t:'time', b:'attributive', r:'pronoun', a:'adjective', d:'adverb', p:'preposition', c:'conjunction', u:'particle', e:'interjection', q:'measure word', s:'place', f:'direction', o:'onomatopoeia', y:'modal particle', k:'suffix', an:'nominal adjective', g:'morpheme', qt:'duration measure word', nr:'personal name', ad:'adverbial adjective', nz:'proper noun', cc:'conjunction', qv:'verbal measure word', tg:'time morpheme', mq:'numeral + measure word', ns:'place name', l:'set phrase', z:'stative verb', h:'prefix', Mg:'numeral morpheme', nt:'organisation name'
+};
+
+/** L'illustration du mot (HSK 1-2), sinon sa mini-animation, sinon rien. */
+function wordPicture(char) {
+  const fix = fixOf(char);
+  if (fix && fix[3]) return `<img class="word-picture" src="assets/img/${esc(fix[3])}?v=20261225b" alt="">`;
+  if (typeof Scenes !== 'undefined' && Scenes.has(char)) return Scenes.html(char, 'word-picture');
+  return '';
+}
 
 function getChars() { return currentChar ? [...currentChar.char] : []; }
 
 function buildControls(container) {
   const t = DETAIL_I18N[currentLang];
   const t0 = DETAIL_I18N[currentLang];
-  const heroBadges = [`<span class="level-badge">HSK ${currentLevel}</span>`]
-    .concat((currentChar.pos || []).map(p => `<span class="pos-badge">${esc(POS_LABELS[p] || p)}</span>`)).join('');
+  const heroBadges = [`<span class="level-badge">HSK ${currentChar.level || currentLevel}</span>`]
+    .concat((currentChar.pos || []).map(p => `<span class="pos-badge">${esc((currentLang === 'en' ? POS_LABELS_EN : POS_LABELS)[p] || p)}</span>`)).join('');
   container.innerHTML = `
     <div class="word-hero">
+      ${wordPicture(currentChar.char)}
       <div class="word-pinyin"><span class="pinyin">${esc(currentChar.pinyin)}</span></div>
       <div class="word-meaning">${esc(currentLang === 'fr' ? currentChar.fr : (currentChar.en || '—'))}</div>
       <div class="word-badges">${heroBadges}</div>
     </div>
     <div class="char-display">
       <div id="writer-host" role="img" aria-label="${esc(currentChar.char)}"></div>
+      <p class="trace-status" id="traceStatus" role="status"></p>
       <div class="char-nav" id="charNav">
         <button class="btn icon" id="charNavPrev" aria-label="‹"><i class="fa-solid fa-chevron-left"></i></button>
         <div class="char-nav-dots" id="charNavDots"></div>
@@ -154,6 +190,7 @@ function buildControls(container) {
     facts.push(`<div class="fact"><span class="fact-label">${t0.frequency}</span><span class="fact-value">#${esc(currentChar.frequency)}</span></div>`);
   }
   if (facts.length) container.insertAdjacentHTML('beforeend', `<div class="info">${facts.join('')}</div>`);
+  showExamples(container);
 
   document.getElementById('btnReplay').addEventListener('click', animateChar);
   document.getElementById('btnQuiz').addEventListener('click', quizChar);
@@ -166,8 +203,24 @@ function buildControls(container) {
     if (currentCharIndex < getChars().length - 1) { currentCharIndex++; buildCharNav(); animateChar(); }
   });
 
+  if (typeof Scenes !== 'undefined') Scenes.mount(container);
   buildCharNav();
   animateChar();
+}
+
+/** Les phrases des leçons qui emploient le mot (HSK 1-2). Elles arrivent après la fiche, qui n'attend pas. */
+async function showExamples(container) {
+  if (typeof Examples === 'undefined') return;
+  const item = currentChar, lang = currentLang;
+  const box = document.createElement('div');
+  box.className = 'word-examples';
+  container.appendChild(box);
+  await Examples.load();
+  if (!box.isConnected) return;                      // fiche refermée ou remplacée entre-temps
+  const list = Examples.list(item.char, 3);
+  if (!list.length) { box.remove(); return; }
+  box.innerHTML = `<h2 class="word-examples-title">${DETAIL_I18N[lang].examples}</h2>` + list.map(ex => Examples.html(ex, item.char, lang)).join('');
+  Examples.bind(box);
 }
 
 function buildCharNav() {
@@ -193,22 +246,41 @@ function buildCharNav() {
 // =========================================================================
 // HANZI WRITER
 // =========================================================================
+/** Les traits d'un caractère, servis par le site lui-même (strokes/<code>.json, tirés de hanzi-writer-data) : aucun appel à un tiers. */
+const strokeLoader = (char, done, fail) => {
+  fetch(`/strokes/${char.codePointAt(0).toString(16)}.json`).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(done, fail);
+};
+
+/** Le caractère en grand, quand ses traits manquent. */
+function plainChar(host, ch) {
+  const size = host.clientWidth;
+  host.innerHTML = `<div style="font-size:${size * .65}px;font-family:'STKaiti','Kaiti SC',serif;color:#1a1310;text-align:center;line-height:${size}px">${esc(ch)}</div>`;
+}
+
+/** Ce qui se passe pendant le tracé, sous le caractère ; `null` quand on ne trace pas. */
+function traceStatus(text, cls = '') {
+  const el = document.getElementById('traceStatus');
+  if (el) { el.textContent = text || ''; el.className = 'trace-status' + (cls ? ' ' + cls : ''); }
+  document.getElementById('btnQuiz')?.classList.toggle('active', text !== null);
+}
+
 function animateChar() {
   const host = document.getElementById('writer-host');
   if (!host || !currentChar) return;
+  traceStatus(null);
   host.innerHTML = '';
   const ch   = getChars()[currentCharIndex] || currentChar.char;
   const size = host.clientWidth;
   try {
     currentWriter = HanziWriter.create(host, ch, {
-      width: size, height: size, padding: 8,
+      width: size, height: size, padding: 8, charDataLoader: strokeLoader, onLoadCharDataError: () => plainChar(host, ch),
       strokeColor: '#1a1310', radicalColor: '#b8211f',
       strokeAnimationSpeed: 1.0, delayBetweenStrokes: 200,
       showOutline: true, outlineColor: 'rgba(60,35,15,0.15)', showCharacter: false
     });
     currentWriter.animateCharacter();
   } catch {
-    host.innerHTML = `<div style="font-size:${size*.65}px;font-family:'STKaiti','Kaiti SC',serif;color:#1a1310;text-align:center;line-height:${size}px">${esc(ch)}</div>`;
+    plainChar(host, ch);
   }
 }
 
@@ -220,13 +292,20 @@ function quizChar() {
   const size = host.clientWidth;
   try {
     currentWriter = HanziWriter.create(host, ch, {
-      width: size, height: size, padding: 8,
+      width: size, height: size, padding: 8, charDataLoader: strokeLoader, onLoadCharDataError: () => plainChar(host, ch),
       strokeColor: '#1a1310', radicalColor: '#b8211f',
       strokeAnimationSpeed: 1.0, delayBetweenStrokes: 200,
       showOutline: true, outlineColor: 'rgba(60,35,15,0.2)',
       showCharacter: false, drawingColor: '#b8211f', highlightColor: '#b8211f'
     });
-    currentWriter.quiz({ onMistake:()=>{}, onCorrectStroke:()=>{}, onComplete:()=>{} });
+    const t = DETAIL_I18N[currentLang];
+    traceStatus(t.traceStart);
+    currentWriter.quiz({
+      showHintAfterMisses: 3,
+      onMistake: d => traceStatus(d.mistakesOnStroke >= 3 ? t.traceHint : t.traceMiss, 'ko'),
+      onCorrectStroke: d => { if (d.strokesRemaining > 0) traceStatus(t.traceNext(d.strokesRemaining), 'ok'); },
+      onComplete: d => traceStatus(t.traceDone(d.totalMistakes), 'ok'),
+    });
   } catch {}
 }
 
@@ -239,11 +318,11 @@ function speakChar() { Speech.speak(currentChar.char); }
 // TONE DETECTION — sequential, syllable by syllable, real-time feedback
 // =========================================================================
 const TONE_FEEDBACK = {
-  novoice:  { fr: 'Aucune voix détectée — parlez plus fort', en: 'No voice detected — speak louder' },
+  novoice:  { fr: 'Aucune voix détectée — parle plus fort', en: 'No voice detected — speak louder' },
   noperm:   { fr: 'Microphone non autorisé',               en: 'Microphone not allowed' },
   nomic:    { fr: 'Micro indisponible sur ce navigateur',  en: 'Microphone unavailable in this browser' },
-  nosignal: { fr: 'Aucun signal — parlez plus près du micro', en: 'No signal — get closer to the mic' },
-  unclear:  { fr: 'Ton incertain — la forme n’est pas nette, réessayez', en: 'Unclear tone — the shape is not distinct, try again' }
+  nosignal: { fr: 'Aucun signal — parle plus près du micro', en: 'No signal — get closer to the mic' },
+  unclear:  { fr: 'Ton incertain — la forme n’est pas nette, réessaie', en: 'Unclear tone — the shape is not distinct, try again' }
 };
 
 /** En dessous de cette confiance, le résultat est « incertain » et non « faux ». */
@@ -272,8 +351,9 @@ function splitPinyin(pinyin) {
   return pinyin.split(/\s+/).filter(Boolean);
 }
 
-function getExpectedTones(pinyin) {
-  return splitPinyin(pinyin).map(s => ({ syllable: s, tone: extractToneNumber(s) }));
+/** `chars` (facultatif) : le mot, pour ne pas prendre 医 (yī) pour 一 dans le sandhi. */
+function getExpectedTones(pinyin, chars = '') {
+  return splitPinyin(pinyin).map((s, i) => ({ syllable: s, tone: extractToneNumber(s), char: [...chars][i] }));
 }
 
 // Tone sandhi
@@ -287,11 +367,11 @@ function applySandhi(expected) {
   }
   for (let i = 0; i < result.length - 1; i++) {
     const syl = syllables[i].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    if (syl === 'bu' && result[i] === 4 && result[i + 1] === 4) result[i] = 2;
+    if (syl === 'bu' && (expected[i].char || '不') === '不' && result[i] === 4 && result[i + 1] === 4) result[i] = 2;
   }
   for (let i = 0; i < result.length - 1; i++) {
     const syl = syllables[i].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    if (syl === 'yi' && tones[i] === 1) {
+    if (syl === 'yi' && tones[i] === 1 && (expected[i].char || '一') === '一') {
       result[i] = result[i + 1] === 4 ? 2 : 4;
     }
   }
@@ -451,7 +531,7 @@ async function startToneDetection(pinyin, opts = {}) {
   // Ton de RÉFÉRENCE = forme CITÉE : la syllabe est pratiquée isolément.
   // Le sandhi du mot entier reste calculé, mais uniquement à titre informatif
   // (l'attendu doit rester atteignable par l'apprenant).
-  const cited = getExpectedTones(pinyin);
+  const cited = getExpectedTones(pinyin, currentChar ? currentChar.char : '');
   if (cited.length === 0) return;
   const sandhi = applySandhi(cited);
   const expected = cited.map((e, i) => ({ ...e, sandhi: sandhi[i]?.tone ?? e.tone }));

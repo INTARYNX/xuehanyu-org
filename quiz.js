@@ -1,6 +1,7 @@
 // =========================================================================
-// QUIZ D'IMAGES — vocabulaire HSK 1
+// QUIZ D'IMAGES — tout le vocabulaire HSK 1 et HSK 2
 // Trois modes : flashcards, image → mot, mot → image.
+// Un mot a une illustration (.webp) ou, s'il ne se dessine pas en une image fixe, une mini-animation (scenes.js).
 // Aucune dépendance, aucun build step. Données : assets/img/index.json + assets/img/hsk<n>/manifest.json
 // =========================================================================
 
@@ -19,18 +20,39 @@ const I18N = {
     navDict:      'Dictionnaire',
     navQuiz:      'Quiz d\'images',
     navLessons:   'Leçons',
-    tagline:       'apprendre le chinois, un caractère à la fois',
+    tagline:       'apprendre le chinois librement',
     back:          '← Retour à l’app',
     lessonsLink:   'Leçons',
     home:          'Accueil',
-    footerNote:    'Illustrations générées pour ce projet · vocabulaire HSK 1',
+    footerNote:    'Illustrations et animations créées pour ce projet',
+    learn:         'Apprendre',
+    learnSub:      (fresh, due) => [fresh ? `${fresh} ${fresh > 1 ? 'nouveaux mots' : 'nouveau mot'}` : '', due ? `${due} à revoir` : ''].filter(Boolean).join(' · ') || 'Tout est à jour : reviens plus tard',
+    lessonWords:   (title, seen, total) => `Mots de la leçon <b>${title}</b> · ${seen} / ${total} vus`,
+    textWords:     (title, seen, total) => `Mots du texte <b>${title}</b> · ${seen} / ${total} vus`,
+    lessonLeave:   'Revenir à tous les mots',
+    learnHint:     'Découvre chaque mot, puis retrouve-le en image, à l’oreille et à l’écrit.',
+    freeTitle:     'Exercices libres',
+    newWord:       'Nouveau mot',
+    gotIt:         'J’ai compris',
+    knowIt:        'Je le connais déjà',
+    example:       'Exemple',
+    modeListen:    'Écoute',
+    modeListenHint: 'Quel mot entends-tu ?',
+    pickHeard:     'Quel mot entends-tu ?',
+    slow:          'Lentement',
+    cantListen:    'Je ne peux pas écouter maintenant',
+    myWords:       'Mes mots',
+    legendNew:     'à découvrir',
+    legendSeen:    'en cours',
+    legendSolid:   'bien connus',
+    solidCount:    (n) => n ? `, dont ${n} bien ${n > 1 ? 'ancrés' : 'ancré'}` : '',
     modeCards:     'Cartes',
     modeImg2Word:  'Image → Mot',
     modeWord2Img:  'Mot → Image',
     loading:       'Chargement…',
     error:         'Erreur de chargement',
     listen:        'Écouter',
-    correct:       'Correct !',
+    correct:       'Correct !',
     wrong:         'Pas tout à fait',
     next:          'Continuer',
     again:         'Recommencer',
@@ -39,59 +61,80 @@ const I18N = {
     review:        'À revoir',
     known:         'connu',
     toReview:      'à revoir',
-    cardsHint:     'Faites défiler pour voir la traduction',
     score:         'Score',
     done:          'Terminé',
     summaryTitle:  'Session terminée',
     summaryScore:  (n, t) => `${n} / ${t}`,
-    summaryGood:   'Très bien !',
-    summaryMid:    'Bien joué, continuez.',
-    summaryLow:    'Recommencez les cartes à revoir.',
+    summaryGood:   'Très bien !',
+    summaryMid:    'Bien joué, continue.',
+    summaryLow:    'Reprends les mots à revoir, ils reviendront vite.',
     onlyReview:    'À revoir seulement',
     allWords:      'Tous les mots',
     wordCount:     (n) => `${n} mots`,
-    tapToHear:     'Touchez pour entendre',
+    tapToHear:     'Touche pour entendre',
     correctIs:     (w) => `${w.char} — ${w.fr}`,
     tryAgain:      'Réessayer',
     noWords:       'Aucun mot à réviser pour l’instant.',
     due:           'Révisions',
     noDue:         'Rien à réviser pour le moment — reviens plus tard.',
-    pickImage:     'Choisissez l’image qui correspond',
-    pickWord:      'Choisissez le mot qui correspond',
+    pickImage:     'Choisis l’image qui correspond',
+    pickWord:      'Choisis le mot qui correspond',
     hubTitle:      'Pratique du jour',
     hubHint:       'Objectif : pratiquer 10 mots par jour. Chaque carte ou question répondue compte pour 1 mot ; une leçon revue compte pour tous ses mots. Pratique chaque jour pour garder ta série.',
     statStreak:    'jours de suite',
+    statStreak1:   'jour de suite',
     statGoal:      'mots pratiqués aujourd’hui',
     statDue:       'mots à réviser',
     setupLevel:    'Niveau',
     setupMode:     'Exercice',
     modeCardsHint: 'Retrouve le mot, puis note-toi',
-    modeImg2WordHint: 'Quel mot va avec l’image ?',
-    modeWord2ImgHint: 'Quelle image va avec le mot ?',
+    modeImg2WordHint: 'Quel mot va avec l’image ?',
+    modeWord2ImgHint: 'Quelle image va avec le mot ?',
     start:         'Commencer',
     dueTitle:      'Réviser maintenant',
     dueSub:        (n, total) => total > n ? `${n} mots sur ${total} en retard` : `${n} mots à revoir`,
     reveal:        'Afficher la réponse',
     keySpace:      'Espace',
-    cardsPrompt:   'Tu reconnais ce mot ?',
+    cardsPrompt:   'Tu reconnais ce mot ?',
     continue:      'Continuer',
     finish:        'Terminer',
     newSession:    'Nouvelle session',
     missedTitle:   'À retravailler',
     goalSub:       (n, g) => `${n} / ${g} mots aujourd’hui`,
     streakDays:    (n) => n === 1 ? '1 jour de suite' : `${n} jours de suite`,
-    masteryText:   (n, total) => `${n} / ${total} connus`,
+    masteryText:   (n, total) => `${n} / ${total} appris`,
   },
   en: {
     navHome:      'Home',
     navDict:      'Dictionary',
     navQuiz:      'Image quiz',
     navLessons:   'Lessons',
-    tagline:       'learn Chinese, one character at a time',
+    tagline:       'learn Chinese freely',
     back:          '← Back to the app',
     lessonsLink:   'Lessons',
     home:          'Home',
-    footerNote:    'Illustrations generated for this project · HSK 1 vocabulary',
+    footerNote:    'Pictures and animations made for this project',
+    learn:         'Learn',
+    learnSub:      (fresh, due) => [fresh ? `${fresh} new ${fresh > 1 ? 'words' : 'word'}` : '', due ? `${due} to review` : ''].filter(Boolean).join(' · ') || 'All caught up: come back later',
+    lessonWords:   (title, seen, total) => `Words of the lesson <b>${title}</b> · ${seen} / ${total} seen`,
+    textWords:     (title, seen, total) => `Words of the text <b>${title}</b> · ${seen} / ${total} seen`,
+    lessonLeave:   'Back to all the words',
+    learnHint:     'Meet each word, then find it again from a picture, by ear and in writing.',
+    freeTitle:     'Free practice',
+    newWord:       'New word',
+    gotIt:         'Got it',
+    knowIt:        'I already know it',
+    example:       'Example',
+    modeListen:    'Listening',
+    modeListenHint: 'Which word do you hear?',
+    pickHeard:     'Which word do you hear?',
+    slow:          'Slowly',
+    cantListen:    'I can’t listen right now',
+    myWords:       'My words',
+    legendNew:     'to discover',
+    legendSeen:    'in progress',
+    legendSolid:   'well known',
+    solidCount:    (n) => n ? `, ${n} of them firmly` : '',
     modeCards:     'Cards',
     modeImg2Word:  'Image → Word',
     modeWord2Img:  'Word → Image',
@@ -107,7 +150,6 @@ const I18N = {
     review:        'Review',
     known:         'known',
     toReview:      'to review',
-    cardsHint:     'Scroll down to see the translation',
     score:         'Score',
     done:          'Done',
     summaryTitle:  'Session complete',
@@ -129,6 +171,7 @@ const I18N = {
     hubTitle:      'Today’s practice',
     hubHint:       'Goal: practise 10 words a day. Each card or question answered counts as 1 word; a reviewed lesson counts all its words. Practise every day to keep your streak.',
     statStreak:    'day streak',
+    statStreak1:   'day streak',
     statGoal:      'words practised today',
     statDue:       'words due',
     setupLevel:    'Level',
@@ -148,7 +191,7 @@ const I18N = {
     missedTitle:   'To work on',
     goalSub:       (n, g) => `${n} / ${g} words today`,
     streakDays:    (n) => n === 1 ? '1 day streak' : `${n} day streak`,
-    masteryText:   (n, total) => `${n} / ${total} known`,
+    masteryText:   (n, total) => `${n} / ${total} learned`,
   }
 };
 
@@ -156,7 +199,7 @@ let lang = 'fr';
 const t = () => I18N[lang];
 
 /** Version du quiz — affichée dans le pied de page (repère de déploiement). */
-const QUIZ_VERSION = '1.2';
+const QUIZ_VERSION = '1.3';
 
 function setVersion() {
   document.documentElement.dataset.quizVersion = QUIZ_VERSION;
@@ -165,8 +208,8 @@ function setVersion() {
   const n = document.getElementById('footerNote');
   if (n) {
     n.textContent = lang === 'fr'
-      ? `Illustrations générées pour ce projet · vocabulaire HSK ${currentLevel}`
-      : `Illustrations generated for this project · HSK ${currentLevel} vocabulary`;
+      ? `Illustrations et animations créées pour ce projet · vocabulaire HSK ${currentLevel}`
+      : `Pictures and animations made for this project · HSK ${currentLevel} vocabulary`;
   }
 }
 
@@ -177,8 +220,16 @@ function setVersion() {
 // -------------------------------------------------------------------------
 const INDEX_URL   = 'assets/img/index.json';
 /** À changer quand les illustrations sont refaites : Cloudflare et le service worker les gardent sous leur nom. */
-const IMG_VERSION = '20261107e';
+const IMG_VERSION = '20261225b';
 const imgUrl = w => `assets/img/hsk${w.level}/${w.image}?v=${IMG_VERSION}`;
+/** L'image d'un mot : son illustration, sinon sa mini-animation (à lancer avec playScenes). */
+function picture(w, cls = '', attrs = '') {
+  if (w.scene) return typeof Scenes !== 'undefined' ? Scenes.html(w.char, cls) : '';
+  return `<img src="${esc(imgUrl(w))}" alt=""${cls ? ` class="${cls}"` : ''}${attrs}>`;
+}
+function playScenes(root) { if (typeof Scenes !== 'undefined') Scenes.mount(root); }
+const meaningOf = w => (lang === 'fr' ? w.fr : w.en);
+
 const STORE_KEY   = 'xuehanyu.quiz.v1';
 const SRS_KEY     = 'xuehanyu.srs.v1';
 
@@ -192,6 +243,7 @@ let mode  = 'cards';
 let currentLevel = 1;
 let answered = false;
 let onlyReview = false;
+let kinds = null;         // parcours « Apprendre » : le type de chaque étape (sinon : `mode` pour toutes)
 let onlyDue = false;      // deck = every word whose review is due
 let known = new Set();   // slugs que l'apprenant maîtrise
 let cards = {};          // slug -> carte de répétition espacée (srs.js)
@@ -237,8 +289,9 @@ function isConfusable(a, b) {
 }
 
 /** Distracteurs : même catégorie d'abord (plus discriminant), jamais de paire indiscernable. */
-function pickDistractors(word, n = 3) {
-  const others  = pool().filter(w => w.slug !== word.slug && !isConfusable(word, w));
+function pickDistractors(word, n = 3, byEar = false) {
+  // à l'oreille, 他 / 她 / 它 sont le même mot : jamais deux homophones ensemble
+  const others  = pool().filter(w => w.slug !== word.slug && !isConfusable(word, w) && !(byEar && w.pinyin === word.pinyin));
   const sameCat = others.filter(w => w.cat === word.cat);
   const rest    = others.filter(w => w.cat !== word.cat);
   // file prioritaire : la même catégorie d'abord, le reste complète si besoin
@@ -247,7 +300,7 @@ function pickDistractors(word, n = 3) {
   const picked = [];
   for (const w of poolOrdered) {
     // jamais deux options indiscernables l'une de l'autre dans le même jeu
-    if (picked.some(p => isConfusable(p, w))) continue;
+    if (picked.some(p => isConfusable(p, w) || (byEar && p.pinyin === w.pinyin))) continue;
     picked.push(w);
     if (picked.length === n) break;
   }
@@ -274,7 +327,8 @@ function loadStore() {
   } catch {}
   try {
     const raw = localStorage.getItem(SRS_KEY);
-    if (raw) cards = JSON.parse(raw) || {};
+    const saved = raw ? JSON.parse(raw) : null;
+    if (raw) cards = saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};     // contenu abîmé : on repart de zéro plutôt que de ne plus rien retenir
     // first run with the scheduler: words already marked as known join it
     else if (known.size) cards = SRS.seedFromKnown(known);
   } catch {}
@@ -289,6 +343,7 @@ function saveStore() {
 /** Records one review of a word in the scheduler. */
 function gradeWord(word, ok) {
   cards[word.slug] = SRS.grade(cards[word.slug], ok);
+  if (ok) known.add(word.slug); else known.delete(word.slug);      // quel que soit l'exercice
   saveStore();
   if (typeof updateHub === 'function') updateHub();
 }
@@ -308,7 +363,7 @@ function noteActivity(n = 1) {
 let view = 'hub';          // 'hub' | 'session'
 let revealed = false;      // flashcard : réponse affichée ?
 let sessionTotal = 0;      // taille initiale du deck (sans les mots remis en jeu)
-let sessionDue = false;    // la session a été lancée depuis « Réviser maintenant »
+let sessionKind = 'free';  // comment la session a été lancée (voir startSession)
 let attempted = new Set(); // mots déjà répondus au moins une fois
 let requeued = new Set();  // mots déjà remis en fin de session
 let missed = [];           // mots ratés à la première tentative
@@ -319,6 +374,9 @@ const dockEl    = document.getElementById('dock');
 const progTrack = document.getElementById('progressTrack');
 const hubNote   = document.getElementById('hubNote');
 
+/** L'exercice affiché : celui de l'étape dans « Apprendre », sinon le mode choisi. */
+const kindNow = () => (kinds ? kinds[idx] : mode);
+
 function speakButton() {
   return `<button class="speak-btn" id="speakBtn" type="button">
             <i class="fa-solid fa-volume-high"></i><span>${t().listen}</span>
@@ -326,6 +384,16 @@ function speakButton() {
 }
 
 /** Remplit le bandeau du bas (révéler / noter / retour / continuer). */
+/**
+ * Double tape : le second appui tombait sur le bouton de l'écran suivant (carte notée sans avoir été lue,
+ * mot suivant marqué « connu », bilan sauté). On l'ignore juste après un appui sur le bandeau.
+ */
+let dockClickAt = -1e9;
+sessionEl.addEventListener('click', e => {
+  if ((e.detail > 1 || e.pointerType === 'touch') && e.timeStamp - dockClickAt < 400) { e.stopPropagation(); e.preventDefault(); return; }
+  if (dockEl.contains(e.target)) dockClickAt = e.timeStamp;
+}, true);
+
 function setDock(html, cls = '') {
   dockEl.className = 'dock' + (cls ? ' ' + cls : '');
   dockEl.innerHTML = html ? `<div class="dock-inner">${html}</div>` : '';
@@ -353,6 +421,8 @@ function updateHub() {
   const due = SRS.dueCount(cards);
 
   document.getElementById('statStreak').textContent = String(streak);
+  const unit = document.querySelector('[data-i18n="statStreak"]');
+  if (unit) unit.textContent = streak < 2 ? t().statStreak1 : t().statStreak;
   document.querySelector('.stat-icon.flame')?.classList.toggle('off', streak === 0);
 
   const ring = document.getElementById('goalRing');
@@ -369,14 +439,188 @@ function updateHub() {
 
   const words = LEVEL_WORDS[currentLevel] || [];
   const mastered = words.filter(w => known.has(w.slug)).length;
-  document.getElementById('masteryFill').style.width = (words.length ? (mastered / words.length) * 100 : 0) + '%';
-  document.getElementById('masteryText').textContent = t().masteryText(mastered, words.length);
+  const solid = words.filter(isSolid).length;
+  const pct = n => (words.length ? (n / words.length) * 100 : 0) + '%';
+  document.getElementById('masteryFill').style.width = pct(mastered);
+  document.getElementById('solidFill').style.width = pct(solid);
+  document.getElementById('masteryText').textContent = t().masteryText(mastered, words.length) + t().solidCount(solid);
+
+  const plan = learnPlan();
+  document.getElementById('learnBtnTitle').textContent = t().learn;
+  document.getElementById('learnBtnSub').textContent = t().learnSub(plan.fresh.length, plan.due.length);
+  document.getElementById('learnBtn').disabled = !plan.fresh.length && !plan.due.length;
+  updateFocus();
+  updateNextWords(plan.fresh);
+  updateWordMap(words);
 
   document.getElementById('startBtnLabel').textContent = t().start;
   const lbl = document.getElementById('reviewToggleLabel');
   if (lbl) lbl.textContent = t().onlyReview;
   reviewToggle.classList.toggle('active', onlyReview);
   reviewToggle.setAttribute('aria-checked', String(onlyReview));
+}
+
+/** Bien ancré : la prochaine révision est à une semaine ou plus. */
+const isSolid = w => (cards[w.slug]?.interval || 0) >= 7;
+
+/** Aperçu des mots neufs de la prochaine séance ; redessiné seulement quand ils changent. */
+let nextShown = '';
+function updateNextWords(fresh) {
+  const box = document.getElementById('nextWords');
+  const key = lang + fresh.map(w => w.slug).join();
+  if (!box || key === nextShown) return;
+  nextShown = key;
+  box.hidden = !fresh.length;
+  box.innerHTML = fresh.map(w => `<button type="button" class="nw" aria-label="${esc(w.char)}, ${esc(w.pinyin)} : ${esc(meaningOf(w))}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${picture(w)}<b lang="zh-Hans">${esc(w.char)}</b></button>`).join('');
+  box.querySelectorAll('.nw').forEach((b, i) => b.addEventListener('click', () => speak(fresh[i].char)));
+  playScenes(box);
+}
+
+/** « Mes mots » : tout le niveau d'un coup d'œil, chaque mot mène à sa fiche du dictionnaire. */
+function updateWordMap(words) {
+  document.getElementById('wordMap').innerHTML = words.map(w => {
+    const cls = isSolid(w) ? 'solid' : cards[w.slug] || known.has(w.slug) ? 'seen' : '';
+    return `<a class="wm ${cls}" lang="zh-Hans" href="app.html?w=${encodeURIComponent(w.char)}&l=${currentLevel}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${esc(w.char)}</a>`;
+  }).join('');
+}
+
+// -------------------------------------------------------------------------
+// APPRENDRE — le parcours guidé : présenter un mot, puis le faire retrouver
+// -------------------------------------------------------------------------
+const FRESH_SIZE = 5;            // nouveaux mots par séance
+const DUE_SIZE = 6;              // révisions mêlées à la séance
+
+/** Leçon ou texte dont on apprend les mots (quiz.html?lesson=… ou ?text=…, depuis les leçons et les pages de lecture) ; null : tout le niveau. */
+let focusLesson = null;
+
+/** Un texte gradué ou un film (texts/*.json) ; null s'il n'existe pas ou hors ligne. */
+async function readingText(id) {
+  for (const file of id.startsWith('film-') ? ['films'] : ['hsk1', 'hsk2']) {
+    try {
+      const found = (await (await fetch(`texts/${file}.json`)).json()).texts.find(x => x.id === id);
+      if (found) return { title: found.film || found.title, level: found.level, isText: true, words: found.paragraphs.flat().flatMap(s => s.words) };
+    } catch { /* hors ligne : tout le niveau */ }
+  }
+  return null;
+}
+
+async function focusFromUrl() {
+  const q = new URLSearchParams(location.search);
+  const l = q.has('text') ? await readingText(q.get('text')) : Examples.lessons.get(q.get('lesson'));
+  if (!l) return;
+  focusLesson = { title: l.title, level: l.level, words: new Set(l.words), isText: l.isText };
+  if (LEVEL_WORDS[l.level]) currentLevel = l.level;
+}
+
+function leaveLesson() {
+  focusLesson = null;
+  history.replaceState(null, '', location.pathname);
+  updateHub();
+}
+
+function updateFocus() {
+  const box = document.getElementById('focusLesson');
+  if (!box) return;
+  box.hidden = !focusLesson;
+  if (!focusLesson) { box.innerHTML = ''; return; }
+  const words = WORDS.filter(w => focusLesson.words.has(w.char));
+  box.innerHTML = `<i class="fa-solid fa-comments" aria-hidden="true"></i><span>${t()[focusLesson.isText ? 'textWords' : 'lessonWords'](esc(focusLesson.title[lang]), words.filter(w => cards[w.slug]).length, words.length)}</span>
+    <button type="button" class="btn icon" aria-label="${t().lessonLeave}" title="${t().lessonLeave}"><i class="fa-solid fa-xmark"></i></button>`;
+  box.querySelector('button').addEventListener('click', () => { leaveLesson(); document.getElementById('learnBtn').focus({ preventScroll: true }); });
+}
+
+/** Mots de la prochaine séance : les révisions les plus en retard, puis les mots neufs dans l'ordre des leçons. */
+function learnPlan() {
+  const inFocus = w => !focusLesson || focusLesson.words.has(w.char);
+  const now = Date.now();
+  const due = WORDS.filter(w => inFocus(w) && SRS.isDue(cards[w.slug], now))
+    .sort((a, b) => cards[a.slug].due - cards[b.slug].due).slice(0, DUE_SIZE);
+  return { due, fresh: freshWords().slice(0, FRESH_SIZE) };
+}
+
+/** Les mots du niveau jamais vus, dans l'ordre où les leçons les emploient ; les autres à la suite. */
+function freshWords() {
+  const rank = w => Examples.order.get(w.char) ?? Infinity;
+  const pool = focusLesson ? WORDS.filter(w => focusLesson.words.has(w.char)) : LEVEL_WORDS[currentLevel] || [];
+  const own = w => (focusLesson && w.level === focusLesson.level ? 1 : 0);      // d'abord ce que la leçon apporte, pas ce que le HSK 1 a déjà vu
+  return pool.filter(w => !cards[w.slug])
+    .map((w, i) => [w, rank(w), i]).sort((a, b) => own(b[0]) - own(a[0]) || (a[1] === b[1] ? 0 : a[1] - b[1]) || a[2] - b[2]).map(x => x[0]);
+}
+
+/**
+ * « Je le connais déjà » : le mot sort de la séance, vérifié dans une semaine, et le mot neuf suivant prend
+ * sa place. Qui arrive avec des bases ne repasse pas cinq mots connus à chaque séance.
+ */
+function skipKnown() {
+  const w = deck[idx];
+  cards[w.slug] = SRS.known();
+  known.add(w.slug);
+  saveStore();
+  const steps = deck.map((x, i) => [x, kinds[i]]).filter(([x], i) => i < idx || x !== w);
+  const next = freshWords().find(x => !deck.includes(x));
+  if (next) {
+    steps.splice(idx, 0, [next, 'intro'], [next, 'img2word']);
+    steps.push([next, 'listen'], [next, 'word2img']);
+  }
+  deck = steps.map(s => s[0]);
+  kinds = steps.map(s => s[1]);
+  sessionTotal = new Set(deck.map(x => x.slug)).size;
+  stopSpeech();
+  render();
+}
+
+/**
+ * L'ordre des étapes. Un mot neuf est présenté, reconnu en image juste après, puis revient deux fois en
+ * s'espaçant (à l'oreille, puis du mot vers l'image) ; les révisions s'intercalent entre ces retours.
+ */
+function learnSteps({ due, fresh }) {
+  const steps = [];
+  const reviews = due.map((w, i) => [w, ['word2img', 'listen', 'img2word'][i % 3]]);
+  const review = () => { if (reviews.length) steps.push(reviews.shift()); };
+  fresh.forEach((w, i) => {
+    steps.push([w, 'intro'], [w, 'img2word']);
+    if (i >= 1) steps.push([fresh[i - 1], 'listen']);
+    if (i >= 2) steps.push([fresh[i - 2], 'word2img']);
+    review();
+  });
+  const n = fresh.length;
+  if (n) steps.push([fresh[n - 1], 'listen']);
+  steps.push(...reviews);
+  if (n > 1) steps.push([fresh[n - 2], 'word2img']);
+  if (n) steps.push([fresh[n - 1], 'word2img']);
+  return steps;
+}
+
+/** La phrase d'exemple d'un mot (tirée des leçons, examples.js). */
+const exampleHtml = w => { const ex = Examples.best(w.char); return ex ? Examples.html(ex, w.char, lang) : ''; };
+
+function renderIntro() {
+  const w = deck[idx];
+  stage.innerHTML = `
+    <div class="q-card intro-card">
+      <span class="new-tag">${t().newWord}</span>
+      <div class="intro-top">
+        ${picture(w, 'q-image')}
+        <div class="intro-word">
+          <div class="flash-hanzi" lang="zh-Hans">${esc(w.char)}</div>
+          <div class="flash-pinyin">${esc(w.pinyin)}</div>
+          <div class="flash-meaning">${esc(meaningOf(w))}</div>
+          ${speakButton()}
+        </div>
+      </div>
+      ${exampleHtml(w)}
+    </div>`;
+  setDock(`<div class="dock-row">
+      <button class="btn" id="btnKnown" type="button">${t().knowIt}</button>
+      <button class="btn primary" id="btnCont" type="button">${t().gotIt} <span class="kbd-hint">↵</span></button>
+    </div>`);
+  playScenes(stage);
+  document.getElementById('btnKnown').addEventListener('click', skipKnown);
+  document.getElementById('speakBtn').addEventListener('click', () => speak(w.char));
+  Examples.bind(stage);
+  document.getElementById('btnCont').addEventListener('click', () => { answered = true; updateProgress(); go(1); });
+  document.getElementById('btnCont').focus({ preventScroll: true });
+  setTimeout(() => { if (deck[idx] === w && kindNow() === 'intro') speak(w.char); }, 350);
 }
 
 // -------------------------------------------------------------------------
@@ -388,56 +632,61 @@ function renderCards() {
   stage.innerHTML = `
     <div class="q-card card-flash">
       <div class="flash-image-wrap">
-        <img src="${esc(imgUrl(w))}" alt="" class="q-image" loading="eager">
+        ${picture(w, 'q-image', ' loading="eager"')}
         ${speakButton()}
       </div>
       <div class="flash-reveal" id="flashReveal"><span class="flash-q" aria-hidden="true">?</span><span class="flash-hint">${t().cardsPrompt}</span></div>
     </div>`;
   setDock(`<button class="btn primary big" id="btnReveal" type="button">${t().reveal} <span class="kbd-hint">${t().keySpace}</span></button>`);
+  playScenes(stage);
 
   document.getElementById('speakBtn').addEventListener('click', () => speak(w.char));
   document.getElementById('btnReveal').addEventListener('click', revealCard);
 }
 
 function revealCard() {
-  if (mode !== 'cards' || revealed || view !== 'session') return;
+  if (kindNow() !== 'cards' || revealed || view !== 'session') return;
   const w = deck[idx];
   revealed = true;
   const box = document.getElementById('flashReveal');
   box.classList.add('shown');
   box.innerHTML = `
-    <div class="flash-hanzi">${esc(w.char)}</div>
+    <div class="flash-hanzi" lang="zh-Hans">${esc(w.char)}</div>
     <div class="flash-pinyin">${esc(w.pinyin)}</div>
-    <div class="flash-meaning">${esc(lang === 'fr' ? w.fr : w.en)}</div>`;
+    <div class="flash-meaning">${esc(meaningOf(w))}</div>
+    ${exampleHtml(w)}`;
+  Examples.bind(box);
   setDock(`<div class="dock-row">
       <button class="btn again" id="btnReview" type="button"><i class="fa-solid fa-rotate-left"></i> ${t().review} <span class="kbd-hint">1</span></button>
       <button class="btn know" id="btnKnew" type="button"><i class="fa-solid fa-check"></i> ${t().knew} <span class="kbd-hint">2</span></button>
     </div>`);
   document.getElementById('btnReview').addEventListener('click', () => rateCard(false));
   document.getElementById('btnKnew').addEventListener('click', () => rateCard(true));
+  box.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' });      // petit écran : la réponse était sous le bandeau
   speak(w.char);
 }
 
 function rateCard(ok) {
-  if (!revealed) return;
+  if (!revealed || !deck[idx]) return;
   const w = deck[idx];
-  if (ok) known.add(w.slug); else known.delete(w.slug);
   gradeWord(w, ok);
-  noteActivity();
   recordResult(w, ok);
   answered = true;
   updateProgress();
   go(1);
 }
 
-/** Compte le score à la première tentative ; remet un mot raté en fin de session (une fois). */
+/** Score = mots jamais ratés de la session ; remet un mot raté en fin de session (une fois). */
 function recordResult(w, ok) {
   if (!attempted.has(w.slug)) {
     attempted.add(w.slug);
-    if (ok) score++; else missed.push(w);
+    noteActivity();                                  // un mot compte une fois, même s'il revient trois fois
   }
+  if (!ok && !missed.includes(w)) missed.push(w);
+  score = attempted.size - missed.length;
   if (!ok && !requeued.has(w.slug)) {
     requeued.add(w.slug);
+    if (kinds) kinds.push(kinds[idx]);
     deck.push(w);
   }
 }
@@ -456,11 +705,39 @@ function renderImg2Word() {
     <h2 class="q-prompt">${t().pickWord}</h2>
     <div class="q-card quiz-card">
       <div class="flash-image-wrap big">
-        <img src="${esc(imgUrl(w))}" alt="" class="q-image">
-        ${speakButton()}
+        ${picture(w, 'q-image')}
+        ${w.hint ? `<p class="q-hint">${esc(meaningOf(w))}</p>` : ''}
       </div>
     </div>
     <div class="choices choices-text" id="choices"></div>`;
+  setDock('');
+  playScenes(stage);
+
+  const box = document.getElementById('choices');
+  choices.forEach((c, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'choice';
+    b.dataset.slug = c.slug;
+    b.innerHTML = `${choiceKey(i)}<span class="choice-body"><span class="choice-hanzi" lang="zh-Hans">${esc(c.char)}</span><span class="choice-pinyin">${esc(c.pinyin)}</span></span>`;
+    b.addEventListener('click', () => answer(b, c.slug === w.slug, w, box));
+    box.appendChild(b);
+  });
+
+}
+
+/** Écoute : le mot n'est que prononcé ; les choix n'ont pas de pinyin, il apparaît avec la correction. */
+function renderListen() {
+  const w = deck[idx];
+  const choices = shuffle([w, ...pickDistractors(w, 3, true)]);
+  stage.innerHTML = `
+    <h2 class="q-prompt">${t().pickHeard}</h2>
+    <div class="q-card quiz-card listen-card">
+      <button class="listen-btn" id="speakBtn" type="button" aria-label="${t().listen}"><i class="fa-solid fa-volume-high"></i></button>
+      <button class="speak-btn" id="slowBtn" type="button"><i class="fa-solid fa-gauge-simple"></i><span>${t().slow}</span></button>
+    </div>
+    <div class="choices choices-text" id="choices"></div>
+    <button class="link-btn" id="cantListen" type="button">${t().cantListen}</button>`;
   setDock('');
 
   const box = document.getElementById('choices');
@@ -469,13 +746,22 @@ function renderImg2Word() {
     b.type = 'button';
     b.className = 'choice';
     b.dataset.slug = c.slug;
-    b.innerHTML = `${choiceKey(i)}<span class="choice-body"><span class="choice-hanzi">${esc(c.char)}</span><span class="choice-pinyin">${esc(c.pinyin)}</span></span>`;
+    b.innerHTML = `${choiceKey(i)}<span class="choice-body"><span class="choice-hanzi" lang="zh-Hans">${esc(c.char)}</span><span class="choice-pinyin late">${esc(c.pinyin)}</span></span>`;
     b.addEventListener('click', () => answer(b, c.slug === w.slug, w, box));
     box.appendChild(b);
   });
-
   document.getElementById('speakBtn').addEventListener('click', () => speak(w.char));
-  setTimeout(() => speak(w.char), 350);
+  document.getElementById('slowBtn').addEventListener('click', () => Speech.speak(w.char, { slow: true }));
+  document.getElementById('cantListen').addEventListener('click', skipListening);
+  setTimeout(() => { if (deck[idx] === w && kindNow() === 'listen' && !answered) speak(w.char); }, 350);
+}
+
+/** Pas de son possible maintenant : les écoutes restantes deviennent des « image → mot ». */
+function skipListening() {
+  if (kinds) kinds = kinds.map((k, i) => (i >= idx && k === 'listen' ? 'img2word' : k));
+  else setMode('img2word');
+  stopSpeech();
+  render();
 }
 
 function renderWord2Img() {
@@ -485,7 +771,7 @@ function renderWord2Img() {
     <h2 class="q-prompt">${t().pickImage}</h2>
     <div class="q-card quiz-card">
       <div class="word-head">
-        <div class="flash-hanzi">${esc(w.char)}</div>
+        <div class="flash-hanzi" lang="zh-Hans">${esc(w.char)}</div>
         <div class="flash-pinyin">${esc(w.pinyin)}</div>
         ${speakButton()}
       </div>
@@ -500,22 +786,26 @@ function renderWord2Img() {
     b.className = 'choice choice-img';
     b.dataset.slug = c.slug;
     b.setAttribute('aria-label', String(i + 1));
-    b.innerHTML = `<img src="${esc(imgUrl(c))}" alt="">`;
+    // mot grammatical : le dessin seul ne suffit pas à le reconnaître, chaque choix porte sa traduction
+    b.innerHTML = picture(c) + (w.hint ? `<span class="choice-cap">${esc(meaningOf(c))}</span>` : '');
     b.addEventListener('click', () => answer(b, c.slug === w.slug, w, box));
     box.appendChild(b);
   });
 
+  playScenes(box);
   document.getElementById('speakBtn').addEventListener('click', () => speak(w.char));
-  setTimeout(() => speak(w.char), 350);
+  setTimeout(() => { if (deck[idx] === w && kindNow() === 'word2img' && !answered) speak(w.char); }, 350);
 }
 
 function answer(btn, ok, word, box) {
   if (answered) return;
   answered = true;
   gradeWord(word, ok);
-  noteActivity();
   recordResult(word, ok);
+  if (kindNow() === 'img2word') speak(word.char);     // l'image était la question : le son vient avec la réponse
   box.classList.add('locked');
+  const cant = document.getElementById('cantListen');
+  if (cant) cant.hidden = true;                       // la question est jouée
   box.querySelectorAll('.choice').forEach(c => { c.disabled = true; });
   btn.classList.add(ok ? 'right' : 'wrong');
   const right = box.querySelector(`.choice[data-slug="${word.slug}"]`);
@@ -528,7 +818,7 @@ function answer(btn, ok, word, box) {
       <i class="fa-solid ${ok ? 'fa-circle-check' : 'fa-circle-xmark'}"></i>
       <div class="fb-text">
         <span class="fb-title">${ok ? t().correct : t().wrong}</span>
-        <span class="fb-answer"><span class="hz">${esc(word.char)}</span> · ${esc(word.pinyin)} — ${esc(lang === 'fr' ? word.fr : word.en)}</span>
+        <span class="fb-answer"><span class="hz" lang="zh-Hans">${esc(word.char)}</span> · ${esc(word.pinyin)} — ${esc(lang === 'fr' ? word.fr : word.en)}</span>
       </div>
     </div>
     <button class="btn primary big" id="btnCont" type="button">${t().next} <span class="kbd-hint">↵</span></button>`,
@@ -558,7 +848,7 @@ function renderSummary() {
       <h3 class="missed-h">${t().missedTitle}</h3>
       <div class="missed-list">${missed.map(w => `
         <div class="missed-item">
-          <span class="hz">${esc(w.char)}</span><span class="py">${esc(w.pinyin)}</span>
+          <span class="hz" lang="zh-Hans">${esc(w.char)}</span><span class="py">${esc(w.pinyin)}</span>
           <span class="mn">${esc(lang === 'fr' ? w.fr : w.en)}</span>
         </div>`).join('')}</div>
     </div>` : '';
@@ -576,23 +866,23 @@ function renderSummary() {
       <button class="btn" id="btnFinish" type="button">${t().finish}</button>
       <button class="btn primary" id="btnAgain" type="button"><i class="fa-solid fa-rotate-right"></i> ${t().newSession}</button>
     </div>`);
+  if (ratio >= 0.8 && typeof Confetti !== 'undefined') Confetti.burst(document.querySelector('.summary-icon'));
   progFill.style.width = '100%';
   progTrack.setAttribute('aria-valuenow', '100');
   progText.textContent = t().done;
   scoreText.textContent = '';
   document.getElementById('btnFinish').addEventListener('click', showHub);
-  document.getElementById('btnAgain').addEventListener('click', () => startSession(sessionDue));
+  document.getElementById('btnAgain').addEventListener('click', () => startSession(sessionKind));
 }
 
 function render() {
   if (view !== 'session') return;
   if (!deck.length) { showHub(); return; }
+  window.scrollTo({ top: 0 });
   if (idx >= deck.length) { renderSummary(); return; }
   answered = false;
   updateProgress();
-  if (mode === 'cards')         renderCards();
-  else if (mode === 'img2word') renderImg2Word();
-  else                          renderWord2Img();
+  ({ intro: renderIntro, cards: renderCards, img2word: renderImg2Word, listen: renderListen, word2img: renderWord2Img })[kindNow()]();
 }
 
 // -------------------------------------------------------------------------
@@ -619,23 +909,32 @@ function buildDeck() {
     return;
   }
   let words = levelPool();
-  if (onlyReview) words = words.filter(w => !known.has(w.slug));
+  if (onlyReview) words = words.filter(w => cards[w.slug] && !known.has(w.slug));   // vus et pas encore sus ; les mots neufs sont dans « Apprendre »
   deck = shuffle(words);
 }
 
-function startSession(due = false) {
+/** `kind` : 'learn' (parcours guidé), 'due' (révisions), 'free' (le mode choisi). */
+function startSession(kind = 'free') {
   stopSpeech();
-  sessionDue = due;
-  onlyDue = due;
-  buildDeck();
-  onlyDue = false;
+  sessionKind = kind;
+  const due = kind === 'due';
+  kinds = null;
+  if (kind === 'learn') {
+    const steps = learnSteps(learnPlan());
+    deck = steps.map(s => s[0]);
+    kinds = steps.map(s => s[1]);
+  } else {
+    onlyDue = due;
+    buildDeck();
+    onlyDue = false;
+  }
   if (!deck.length) {
-    hubNote.textContent = due ? t().noDue : t().noWords;
+    hubNote.textContent = !WORDS.length ? (loadFailed ? t().error : t().loading) : due ? t().noDue : t().noWords;
     showHub();
     return;
   }
-  deck = prioritize(deck).slice(0, SESSION_SIZE);
-  sessionTotal = deck.length;
+  if (!kinds) deck = prioritize(deck).slice(0, SESSION_SIZE);
+  sessionTotal = new Set(deck.map(w => w.slug)).size;
   idx = 0;
   score = 0;
   attempted = new Set();
@@ -648,9 +947,19 @@ function startSession(due = false) {
   document.body.classList.add('in-session');
   window.scrollTo({ top: 0 });
   render();
+  preloadSession();
+}
+
+/** Images et sons de la séance, pris d'avance : pas d'attente entre deux questions, ni de trou si le réseau tombe. */
+function preloadSession() {
+  if (typeof Image === 'undefined' || !Speech.preload) return;
+  const words = [...new Set(deck)];
+  for (const w of words) if (w.image && !w.scene) new Image().src = imgUrl(w);
+  Speech.preload(words.flatMap(w => { const ex = Examples.best(w.char); return ex ? [{ text: w.char }, { src: ex.src }] : [{ text: w.char }]; }));
 }
 
 function showHub() {
+  const back = view === 'session';
   stopSpeech();
   view = 'hub';
   setDock('');
@@ -658,6 +967,7 @@ function showHub() {
   hubEl.hidden = false;
   document.body.classList.remove('in-session');
   updateHub();
+  if (back) document.getElementById(sessionKind === 'learn' ? 'learnBtn' : 'startBtn')?.focus?.({ preventScroll: true });
   window.scrollTo({ top: 0 });
 }
 
@@ -673,6 +983,7 @@ function setMode(m) {
 /** Change de niveau HSK : nouveau deck au prochain démarrage. */
 function setLevel(level) {
   currentLevel = level;
+  if (focusLesson) leaveLesson();                     // choisir un niveau, c'est quitter la leçon
   document.querySelectorAll('.level-tab').forEach(b =>
     b.classList.toggle('active', Number(b.dataset.level) === level));
   hubNote.textContent = '';
@@ -698,7 +1009,7 @@ function applyI18n() {
 document.querySelectorAll('.lang-switch button').forEach(btn => {
   btn.addEventListener('click', () => {
     lang = btn.dataset.lang;
-    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b === btn));
+    Lang.set(lang);
     applyI18n();
   });
 });
@@ -721,8 +1032,9 @@ reviewToggle.addEventListener('click', () => {
   updateHub();
 });
 
-document.getElementById('startBtn').addEventListener('click', () => startSession(false));
-document.getElementById('dueBtn').addEventListener('click', () => startSession(true));
+document.getElementById('startBtn').addEventListener('click', () => startSession('free'));
+document.getElementById('learnBtn').addEventListener('click', () => startSession('learn'));
+document.getElementById('dueBtn').addEventListener('click', () => startSession('due'));
 document.getElementById('sessionClose').addEventListener('click', showHub);
 
 // Clavier : espace = révéler, 1 / 2 = noter, 1–4 = choisir, entrée = continuer
@@ -730,7 +1042,11 @@ document.addEventListener('keydown', e => {
   if (view !== 'session' || e.ctrlKey || e.metaKey || e.altKey) return;
   const onButton = e.target && e.target.tagName === 'BUTTON';
   if (e.key === 'Escape') { showHub(); return; }
-  if (mode === 'cards') {
+  if (kindNow() === 'intro') {
+    if ((e.key === 'Enter' || e.key === ' ') && !onButton) { e.preventDefault(); document.getElementById('btnCont')?.click(); }
+    return;
+  }
+  if (kindNow() === 'cards') {
     if (!revealed && (e.key === ' ' || e.key === 'Enter') && !onButton) { e.preventDefault(); revealCard(); }
     else if (revealed && (e.key === '1' || e.key === 'ArrowLeft')) rateCard(false);
     else if (revealed && (e.key === '2' || e.key === 'ArrowRight')) rateCard(true);
@@ -748,6 +1064,17 @@ document.addEventListener('keydown', e => {
 // INIT
 // -------------------------------------------------------------------------
 loadStore();
+
+// une autre fenêtre a enregistré des réponses : on repart d'elles, sinon la prochaine sauvegarde les effacerait
+window.addEventListener('storage', e => {
+  if (e.key !== STORE_KEY && e.key !== SRS_KEY) return;
+  loadStore();
+  if (view === 'hub' && WORDS.length) updateHub();
+});
+// app rouverte le lendemain : les révisions du jour et la série ont changé
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && view === 'hub' && WORDS.length) updateHub();
+});
 
 /** Charge l'index des niveaux puis le manifeste de chaque niveau. */
 async function loadData() {
@@ -777,14 +1104,21 @@ function buildLevelTabs() {
     </button>`).join('');
 }
 
+let loadFailed = false;
 (async function init() {
   try {
+    lang = Lang.get();
+    Lang.set(lang);
     await loadData();
+    await Examples.load();       // ordre des mots neufs et phrases d'exemple
+    await focusFromUrl();
     buildLevelTabs();
     buildDeck();
     applyI18n();          // langue + version + hub
+    hubNote.textContent = '';
   } catch (err) {
     console.error(err);
+    loadFailed = true;
     hubNote.textContent = t().error;
     setVersion();
   }

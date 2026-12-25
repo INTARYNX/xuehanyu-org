@@ -8,8 +8,8 @@
 
 :root {
   /* colour */
-  --paper-light: #f0e4c5;
-  --paper-mid: #e3d2a8;
+  --paper-light: #faf3e2;
+  --paper-mid: #f3e8cd;
   --paper-dark: #c9b582;
   --surface: #fffbf2;
   --surface-2: #f7eed9;
@@ -18,7 +18,7 @@
   --line-strong: rgba(60, 35, 15, 0.28);
   --ink: #1d1611;
   --ink-soft: #5a4a3c;
-  --ink-faint: #7d6c5c;
+  --ink-faint: #6e5e4f;
   --accent: #b8211f;
   --accent-press: #96191a;
   --accent-soft: rgba(184, 33, 31, 0.1);
@@ -34,6 +34,8 @@
 
   /* type */
   --ui: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Manrope n'a pas ǎ ǐ ǒ ǔ : ces lettres viendraient d'une autre police au milieu de la syllabe */
+  --pinyin: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --hanzi: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
   --kai: "STKaiti", "Kaiti SC", "KaiTi", "Noto Serif CJK SC", serif;
 
@@ -86,8 +88,9 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
 
 /* Pinyin and hanzi helpers ------------------------------------------------ */
 .pinyin, .info-value.pinyin, .char-row-pinyin, .flash-pinyin, .exchange-pinyin,
-.vocab-pinyin, .choice-pinyin, .tone-syllable-pinyin, .syl-pinyin {
-  font-family: var(--ui);
+.vocab-pinyin, .choice-pinyin, .tone-syllable-pinyin, .syl-pinyin,
+.pr-py, .ex-pinyin, .gp-pinyin, .missed-item .py, .fb-answer, .lesson-note, .word-pop {
+  font-family: var(--pinyin);
   font-style: normal;
   font-feature-settings: "kern", "liga";
 }
@@ -99,10 +102,10 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
 #paper-bg {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background:
-    radial-gradient(ellipse at center, transparent 55%, rgba(60, 35, 15, 0.22) 100%),
-    url(paper.webp) 0 0 / 256px 256px repeat,
-    radial-gradient(ellipse at 45% 40%, #f0e4c5 0%, #e3d2a8 60%, #c9b582 100%);
+    radial-gradient(ellipse at center, transparent 60%, rgba(60, 35, 15, 0.07) 100%),
+    radial-gradient(ellipse at 45% 30%, #faf3e2 0%, #f3e8cd 60%, #e9dab6 100%);
 }
+#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(paper.webp) 0 0 / 256px 256px repeat; opacity: 0.4; }
 
 /* =========================================================================
    APP SHELL
@@ -191,7 +194,7 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  min-height: 38px;
+  min-height: 42px;
   padding: 0 1rem;
   border-radius: var(--r-pill);
   color: var(--ink-soft);
@@ -437,7 +440,7 @@ main {
 }
 .filter-chip:hover { background: var(--surface-2); }
 .filter-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-.results-count { font-size: 0.8rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.results-count { min-height: 1.45em; font-size: 0.8rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
 
 .char-list {
   flex: 1;
@@ -542,6 +545,10 @@ main {
 }
 
 .word-hero { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-align: center; }
+.word-picture {
+  display: block; width: min(44vw, 170px); aspect-ratio: 1; object-fit: contain;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: 0.35rem;
+}
 .word-pinyin {
   display: inline-flex;
   align-items: center;
@@ -869,3 +876,57 @@ footer a { color: var(--ink-soft); text-decoration: underline; text-underline-of
   position: absolute; top: 4px; right: 4px; width: 36px; height: 36px; border: 0; background: transparent;
   font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--ink-soft); border-radius: var(--r-sm);
 }
+
+/* ------------------------------------------------ phrases d’exemple (fiche d’un mot, quiz) */
+.q-example {
+  display: flex; gap: 0.75rem; align-items: flex-start; width: 100%; padding: 0.75rem 0.9rem; text-align: left; font: inherit;
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); cursor: pointer;
+}
+.q-example i { color: var(--accent); margin-top: 0.35rem; }
+.q-example > span { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.ex-hanzi { font-family: var(--hanzi); font-size: 1.25rem; line-height: 1.4; }
+.ex-hanzi mark { background: none; color: var(--accent); font-weight: 700; }
+.ex-pinyin { font-size: 0.86rem; color: var(--accent); }
+.ex-tr { font-size: 0.9rem; color: var(--ink-soft); }
+.word-examples { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+.word-examples:empty { display: none; }
+.word-examples-title { margin: 0 0 0.2rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); }
+.char-row-level { margin-left: 0.5rem; font-size: 0.68rem; font-weight: 700; color: var(--ink-faint); }
+.char-row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.char-more { align-self: center; margin: 0.75rem auto; }
+
+/* tracé : où l'on en est, sous le caractère */
+.trace-status { margin: 0; min-height: 1.4em; text-align: center; font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); }
+.trace-status.ok { color: var(--good); }
+.trace-status.ko { color: var(--accent); }
+.ctrl-btn.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+
+/* au doigt : des cibles d'au moins 40 px */
+@media (pointer: coarse) {
+  .filter-chip, .lang-switch button, .level-btn, .level-tab { min-height: 40px; }
+  .filter-chip { padding: 0 0.9rem; }
+}
+
+/* ordinateur : les onglets montent dans la barre du haut, entre la marque et la langue */
+@media (min-width: 801px) {
+  .topbar + .site-nav { margin-top: calc(-1 * (var(--topbar-h) + clamp(0.75rem, 2vw, 1.25rem) - 3px)); margin-bottom: 0.4rem; position: relative; z-index: 2; }
+}
+
+/* confettis (confetti.js) : partent du centre de leur hôte */
+.summary-icon, .pr-cup { position: relative; }
+.confetti { position: absolute; left: 50%; top: 50%; pointer-events: none; z-index: 5; }
+.confetti i {
+  position: absolute; width: 9px; height: 14px; margin: -7px -4px; border-radius: 2px; opacity: 0;
+  animation: confetti 1.7s cubic-bezier(0.15, 0.7, 0.4, 1) var(--d) both;
+}
+@keyframes confetti {
+  0% { transform: none; opacity: 1; }
+  45% { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 1; }
+  100% { transform: translate(calc(var(--x) * 1.2), calc(var(--y) + 260px)) rotate(calc(var(--r) * 2)); opacity: 0; }
+}
+
+/* les confettis sortent de l'écran sans élargir la page */
+.session, .pr-stage { overflow-x: clip; }
+
+/* la promesse du site, en tête du pied de page */
+.promise { display: block; margin-bottom: 0.4rem; font-weight: 700; color: var(--ink-soft); }

@@ -1,28 +1,178 @@
 /* Pages statiques indexables (mot/, vocabulaire-hsk-N.html) : mise en page lisible, sans JavaScript. */
-.seo-main { display: flex; flex-direction: column; gap: 1rem; max-width: 860px; width: 100%; margin: 0 auto; }
+.seo-main { display: flex; flex-direction: column; align-items: stretch; min-width: 0; gap: 1rem; max-width: 860px; width: 100%; margin: 0 auto; }
 .seo-main .card { padding: clamp(1rem, 3vw, 1.75rem); }
 .seo-main h1 { margin: 0 0 0.5rem; font-size: clamp(1.4rem, 4vw, 2rem); line-height: 1.2; letter-spacing: -0.01em; }
-.seo-main h2 { margin: 1.25rem 0 0.4rem; font-size: 1rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); }
+.seo-main h2 { margin: 1.25rem 0 0.4rem; font-size: 1.15rem; line-height: 1.35; color: var(--ink); }
 .seo-main ul { margin: 0; padding-left: 1.25rem; }
 .seo-main li { margin: 0.15rem 0; }
+/* Manrope n'a pas ǎ ǐ ǒ ǔ : ces lettres viendraient d'une autre police au milieu du mot */
+.seo-pinyin, .ex-py, .seo-table .py, .seo-pager { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
 .seo-hanzi { font-family: var(--hanzi); font-size: clamp(3rem, 14vw, 5rem); line-height: 1.1; }
 .seo-pinyin { font-weight: 700; color: var(--accent); font-size: clamp(1.3rem, 4vw, 1.8rem); margin-left: 0.4rem; }
 .seo-main h1 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 0.5rem; }
+.seo-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.seo-head > div { min-width: 0; }
+.seo-picture { flex: none; width: clamp(116px, 30vw, 220px); height: auto; aspect-ratio: 1; padding: 0.4rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); }
+.seo-example { margin: 0; padding: 0.9rem 1.1rem; background: var(--surface-2); border-radius: var(--r-md); }
+.seo-example p { margin: 0; }
+.seo-example .ex-zh { font-family: var(--hanzi); font-size: 1.5rem; line-height: 1.4; }
+.seo-example mark { background: none; color: var(--accent); }
+.seo-example .ex-py { color: var(--accent); font-weight: 600; }
+.seo-example [lang="en"], .seo-example figcaption { color: var(--ink-soft); }
+.seo-example figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; margin-top: 0.2rem; font-size: 0.9rem; }
+.seo-example figcaption a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-press); font-weight: 600; }
 .seo-badges { margin: 0.25rem 0 0; display: flex; gap: 0.4rem; flex-wrap: wrap; }
 .level-badge, .pos-badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: var(--r-pill); font-size: 0.8rem; font-weight: 700; background: var(--accent-soft); color: var(--accent); }
 .pos-badge { background: var(--surface-2); color: var(--ink-soft); }
 .seo-facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.3rem 1rem; margin: 1.25rem 0 0; }
 .seo-facts dt { color: var(--ink-faint); font-weight: 600; }
-.seo-facts dd { margin: 0; }
-.crumbs { font-size: 0.85rem; color: var(--ink-soft); }
+.seo-facts { align-items: center; }
+.seo-facts dd { margin: 0; font-family: var(--hanzi); font-size: 1.4rem; line-height: 1.4; }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.4rem; font-size: 0.9rem; color: var(--ink-soft); }
 .crumbs a, .seo-pager a, .seo-levels a, .seo-table a { color: var(--accent); text-decoration: none; font-weight: 600; }
-.seo-pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: 0.95rem; }
+.crumbs a, .seo-pager a { color: var(--accent-press); }                       /* posés sur le papier : le rouge clair y manque de contraste */
+.crumbs a, .seo-pager a, .seo-levels a, .seo-footer a, .seo-body .brand { display: inline-flex; align-items: center; min-height: 44px; }
+.crumbs a:hover, .seo-pager a:hover, .seo-table a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.seo-pager a { gap: 0.35rem; }
+.seo-levels { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.seo-levels a { padding: 0 0.9rem; border: 1px solid var(--line-strong); border-radius: var(--r-pill); }
+.seo-levels a:hover { border-color: var(--accent); }
+.seo-pager { display: flex; justify-content: space-between; align-items: center; gap: 0 1rem; flex-wrap: wrap; font-size: 0.95rem; }
 .seo-table-wrap { overflow-x: auto; margin-top: 1rem; }
 .seo-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .seo-table th, .seo-table td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .seo-table thead th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-faint); }
-.seo-table tbody th { font-family: var(--hanzi); font-size: 1.3rem; font-weight: 400; white-space: nowrap; }
+.seo-table tbody th { font-family: var(--hanzi); font-size: 1.4rem; font-weight: 400; white-space: nowrap; padding-block: 0; }
+.seo-table tbody a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+.seo-table tbody td { padding-top: 0.7rem; }
+.seo-table .py { white-space: nowrap; color: var(--accent); font-weight: 600; }
 .seo-footer { text-align: center; font-size: 0.8rem; color: var(--ink-soft); padding: 1rem 0; }
 .seo-footer a { color: inherit; }
 .btn.primary { text-decoration: none; }
 @media (max-width: 800px) { .seo-main { padding-bottom: 0; } }
+/* téléphone : le mot à gauche, puis pinyin, français et anglais l'un sous l'autre (quatre colonnes débordaient de l'écran) */
+@media (max-width: 640px) {
+  .seo-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .seo-table, .seo-table tbody { display: block; }
+  .seo-table tbody tr { display: grid; grid-template-columns: minmax(5.2rem, max-content) minmax(0, 1fr); column-gap: 0.75rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+  .seo-table tbody th, .seo-table tbody td { padding: 0; border: 0; }
+  .seo-table tbody th { grid-row: 1 / span 3; font-size: 1.6rem; }
+  .seo-table tbody td { grid-column: 2; min-width: 0; overflow-wrap: anywhere; }
+  .seo-table tbody td[lang="en"] { color: var(--ink-soft); font-size: 0.9rem; }
+  .seo-table .py { white-space: normal; }
+}
+
+/* ============ LECTURE : textes/, dialogues/, grammaire/ (seo.js) ============ */
+.seo-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.1rem; font-size: 0.95rem; }
+.seo-main .btn { text-decoration: none; }
+.seo-main h1 > span { display: inline-block; }
+.seo-main h1 > .read-zh, .seo-main h1 > .read-py { flex-basis: 100%; }                 /* caractères, pinyin, traduction : une ligne chacun */
+.read-zh { font-family: var(--hanzi); font-size: clamp(2rem, 7vw, 3rem); font-weight: 600; }
+.read-py { color: var(--accent); font-size: 1.2rem; font-weight: 600; }
+.py, .read-py { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.py { color: var(--accent); font-weight: 600; }
+.hz { font-family: var(--hanzi); }
+.tr-en { color: var(--ink-soft); }
+.no-py .py, .no-fr .tr-fr, .no-en .tr-en { display: none; }
+.seo-main .card > h2:first-child { margin-top: 0; }
+.read-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; padding: 0.5rem 0; background: var(--surface); }
+.read-tools .chip {
+  display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; padding: 0 0.95rem; cursor: pointer;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line-strong); border-radius: var(--r-pill); font-size: 0.95rem; font-weight: 650;
+}
+.read-tools .chip:hover { border-color: var(--accent); }
+.read-tools [aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.read-tools [aria-pressed="true"]::before { content: "✓"; }
+.read-tools [aria-pressed="false"] { color: var(--ink-soft); }
+#playAll { background: var(--accent); border-color: var(--accent); color: #fff; }
+.seo-main .phrases { margin: 0 0 1rem; padding: 0; list-style: none; }
+.phrases + .phrases { padding-top: 1rem; border-top: 1px solid var(--line); }
+.ph { display: flex; align-items: flex-start; gap: 0.7rem; padding: 0.55rem 0.5rem; border-radius: var(--r-md); }
+.seo-main .ph { margin: 0; }
+.ph.on { background: var(--accent-soft); }
+.ph > div { min-width: 0; flex: 1; }
+.ph p, .read-questions p { margin: 0; }
+.ph .hz { font-size: 1.55rem; line-height: 1.45; }
+.ph mark, .rule mark { background: none; color: var(--accent); }
+.say { flex: none; width: 44px; height: 44px; border: 1px solid var(--line-strong); border-radius: 50%; background: var(--surface); color: var(--accent); cursor: pointer; }
+.say:hover, .ph.on .say { background: var(--accent); border-color: var(--accent); color: #fff; }
+.who { flex: none; width: 1.2em; padding-top: 0.6rem; color: var(--ink-soft); }
+.talk .ph[data-who="B"] { background: var(--surface-2); }
+.talk .ph.on { background: var(--accent-soft); }
+.from { font-size: 0.9rem; color: var(--ink-soft); }
+.from a, .gram-list a, .doc-list a, .lex a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.from a { display: inline-block; padding: 0.6rem 0; }
+.from a:hover, .gram-list a:hover, .doc-list a:hover, .lex a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.seo-main .read-questions ol { padding-left: 1.4rem; }
+.read-questions li { margin: 0 0 1.1rem; }
+.read-questions .hz { font-size: 1.3rem; }
+.read-questions summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 650; color: var(--accent); }
+.read-questions details[open] { padding: 0 0.9rem 0.8rem; background: var(--surface-2); border-radius: var(--r-md); }
+.seo-main h3 { margin: 1rem 0 0.3rem; font-size: 1rem; }
+.seo-main .lex { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 0 1.5rem; padding: 0; list-style: none; }
+.lex li { display: flex; align-items: baseline; gap: 0.6rem; margin: 0; border-bottom: 1px solid var(--line); }
+.lex a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; font-family: var(--hanzi); font-size: 1.3rem; font-weight: 400; white-space: nowrap; }
+.lex .py { white-space: nowrap; }
+.seo-main .gram-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 1.5rem; padding: 0; list-style: none; }
+.gram-list li { margin: 0; border-bottom: 1px solid var(--line); }
+.gram-list a { display: inline-block; padding: 0.65rem 0; }
+.gram-list span:not([lang]) { font-size: 0.9rem; color: var(--ink-soft); }
+.seo-main .doc-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.8rem; margin-top: 0.8rem; padding: 0; list-style: none; }
+.doc-list li { margin: 0; padding: 0.7rem 1rem 0.9rem; border: 1px solid var(--line); border-radius: var(--r-md); }
+.doc-list a { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.5rem; min-height: 44px; }
+.doc-list b { font-family: var(--hanzi); font-size: 1.35rem; font-weight: 600; margin-right: 0.3rem; }
+.doc-list p { margin: 0; }
+.doc-list .meta { margin-top: 0.35rem; font-size: 0.88rem; color: var(--ink-soft); }
+.gram-point + .gram-point { margin-top: 1.5rem; border-top: 1px solid var(--line); }
+.seo-main .gram-point h2 { font-size: 1.2rem; }
+.gram-pattern { display: inline-block; margin: 0; padding: 0.35rem 0.9rem; background: var(--surface-2); border-radius: var(--r-sm); font-weight: 700; font-size: 1.1rem; }
+
+@media (min-width: 801px) { .read-tools { position: sticky; top: 0; z-index: 3; } }
+
+/* impression : le texte, son pinyin et ses traductions, sans l'habillage du site */
+/* films racontés */
+.film-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem 1.5rem; }
+.film-head > div { min-width: 0; }
+.film-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 0.15rem 0.9rem; margin: 0.4rem 0 0.8rem; }
+.film-facts dt { color: var(--ink-soft); }
+.film-facts dd { margin: 0; }
+.film-facts small { color: var(--ink-soft); font-size: 0.9rem; }
+.film-word { flex: none; order: 1; width: 170px; margin: 0; text-align: center; color: var(--ink-soft); }
+.film-word img { display: block; width: 100%; height: auto; }
+.film-word figcaption { overflow-wrap: anywhere; line-height: 1.35; }
+.film-word a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; color: var(--accent); }
+.film-note { padding: 0.7rem 1rem; background: var(--surface-2); border-radius: var(--r-md); }
+.seo-main .film-title { margin: 1.2rem 0 0.8rem; font-size: 1.15rem; }
+.film-title span { display: block; }
+.no-py .film-title .read-py, .no-fr .film-title .tr-fr { display: none; }
+.film-title .read-zh { font-size: clamp(1.7rem, 6vw, 2.3rem); }
+.film-list li { display: flex; align-items: flex-start; gap: 0.8rem; }
+.film-list li > div { min-width: 0; }
+.film-list img { flex: none; width: 76px; height: auto; }
+.film-list a span { color: var(--ink-soft); font-weight: 400; }
+.seo-main .film-list p { margin: 0; }
+@media (max-width: 560px) {
+  .film-head { display: block; }
+  .film-word { float: right; width: auto; max-width: 9rem; margin: 0 0 0.4rem 0.8rem; font-size: 0.9rem; }
+  .film-word img { width: 96px; margin: 0 auto; }
+  .film-facts { display: block; }
+  .film-facts dt { margin-top: 0.35rem; font-size: 0.9rem; }
+}
+
+@media print {
+  @page { margin: 15mm; }
+  html, body { background: #fff; color: #000; font-size: 11pt; min-height: 0; }
+  #paper-bg, .topbar, .site-nav, .crumbs, .read-tools, .say, .seo-pager, .read-next, .read-learn, .seo-footer nav, .speech-notice { display: none !important; }
+  .app { display: block; padding: 0; max-width: none; }
+  .seo-main { display: block; max-width: none; }
+  .seo-main .card { padding: 0; margin: 0 0 8mm; background: none; border: 0; box-shadow: none; }
+  .py, .read-py, .seo-pinyin, .ph mark, .lex a, .gram-list a, .doc-list a, .from a { color: #000; }
+  .py { font-weight: 400; }
+  .tr-en { color: #444; }
+  .ph { padding: 1.5mm 0; break-inside: avoid; }
+  .talk .ph[data-who="B"], .ph.on { background: none; }
+  .ph .hz { font-size: 15pt; }
+  .lex li, .gram-list li, .read-questions li { break-inside: avoid; }
+  .lex a { min-height: 0; }
+  .seo-main h2, .seo-main h3 { break-after: avoid; }
+}

@@ -19,7 +19,8 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const lessons = JSON.parse(readFileSync(path.join(ROOT, 'lessons', 'hsk1.json'), 'utf8').replace(/^﻿/, '')).lessons;
+const lessons = ['hsk1.json', 'hsk2.json'].flatMap(f =>
+  JSON.parse(readFileSync(path.join(ROOT, 'lessons', f), 'utf8').replace(/^\uFEFF/, '')).lessons);
 
 const GENDER = { A: 'f', B: 'm' };                 // la convention des voix
 const other = who => (who === 'A' ? 'B' : 'A');

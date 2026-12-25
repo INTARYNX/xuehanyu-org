@@ -1,0 +1,991 @@
+{
+ "level": 2,
+ "source": "data/hsk2.json",
+ "words": {
+  "啊": {
+   "p": "a",
+   "fr": "(particule d'exclamation) ah !; (interj.); ah!; interjection; pour exprimer le doute ou pour questionner; (interjection pour la surprise); (interjection) Ah; (une particule modale montrant l'affirmation, l'approbation, ou le consentement)",
+   "en": "(exclamation particle) ah!; interjection of surprise; Ah!; Oh!"
+  },
+  "爱好": {
+   "p": "ài hào",
+   "fr": "loisir; passion; aimer; avoir du goût pour; prédilection; préférence",
+   "en": "hobby; interest; to like; to be fond of; to take pleasure in; to be keen on"
+  },
+  "白色": {
+   "p": "bái sè",
+   "fr": "blanc; couleur blanche",
+   "en": "white; fig. reactionary; anti-communist"
+  },
+  "班": {
+   "p": "bān",
+   "fr": "classe (groupe d'élèves); classe; équipe; relais; escouade; rang; régulier",
+   "en": "class (group of students)"
+  },
+  "帮": {
+   "p": "bāng",
+   "fr": "aider; assister; un ensemble",
+   "en": "to help"
+  },
+  "帮忙": {
+   "p": "bāng máng",
+   "fr": "donner un coup de main; aider; rendre service",
+   "en": "to lend a hand; to help; to do a favor; to do a good turn"
+  },
+  "包": {
+   "p": "bāo",
+   "fr": "envelopper; sac; empaqueter; encercler; contenir; embasser; se charger de; garantir; affréter; louer; paquet; bosse; enflure",
+   "en": "to wrap; bag"
+  },
+  "本子": {
+   "p": "běn zi",
+   "fr": "cahier",
+   "en": "notebook; book; Japanese-style self-published comic (esp. an erotic one), aka \"dōjinshi\"; edition"
+  },
+  "比": {
+   "p": "bǐ",
+   "fr": "comparer; plus… que; par rapport à; en comparaison avec; que; à; rivaliser avec; considérer comme; être proche de",
+   "en": "to compare; than; Belgium; Belgian"
+  },
+  "笔": {
+   "p": "bǐ",
+   "fr": "stylo; crayon; pinceau; écrire ou composer; traits composant les caractères chinois; spécificatif des sommes d'argent et des affaires financières",
+   "en": "pen; pencil; writing brush; to write or compose; the strokes of Chinese characters; classifier for sums of money, deals"
+  },
+  "别": {
+   "p": "bié",
+   "fr": "ne… pas ! (interdiction); ne pas...; défense de; partir; autre; différence; différent; incommode",
+   "en": "don't!"
+  },
+  "不错": {
+   "p": "bù cuò",
+   "fr": "pas mal; plutôt bien; correct; assez bien",
+   "en": "not bad; pretty good; correct; right"
+  },
+  "不好意思": {
+   "p": "bù hǎo yì si",
+   "fr": "gêné; excusez-moi; se sentir gêné; être mal à l'aise; être ambarrassé; hésiter à faire qch; désolé; pardon; timide; confus",
+   "en": "embarrassed; excuse me; to feel embarrassed; to find it embarrassing; to be sorry (for inconveniencing sb)"
+  },
+  "车站": {
+   "p": "chē zhàn",
+   "fr": "gare; arrêt de bus; station; arrêt",
+   "en": "station; stop; rail station; bus stop"
+  },
+  "出": {
+   "p": "chū",
+   "fr": "sortir; dépasser; délivrer; produire; fabriquer; paraître; surgir",
+   "en": "to go out; to come out; to occur; to produce; to go beyond; to rise; to put forth; to happen; (used after a verb to indicate an outward direction or a positive result); classifier for dramas, plays, operas etc"
+  },
+  "出国": {
+   "p": "chū guó",
+   "fr": "partir à l'étranger; aller",
+   "en": "to go abroad; to leave the country"
+  },
+  "出来": {
+   "p": "chū lái",
+   "fr": "sortir (vers moi); émerger; apparaître",
+   "en": "to come out; to appear; to arise"
+  },
+  "出门": {
+   "p": "chū mén",
+   "fr": "sortir de chez soi; déplacement; déplacer (se); sortie; déplacer; bouger; dérangement",
+   "en": "to go out; to leave home; to go on a journey; away from home; (of a woman) to get married"
+  },
+  "出去": {
+   "p": "chū qù",
+   "fr": "sortir (en s'éloignant); sortir; quitter",
+   "en": "to go out"
+  },
+  "床": {
+   "p": "chuáng",
+   "fr": "lit; couche",
+   "en": "bed; couch; classifier for beds"
+  },
+  "词": {
+   "p": "cí",
+   "fr": "mot; phrase courte; paroles",
+   "en": "word"
+  },
+  "次": {
+   "p": "cì",
+   "fr": "fois; (classificateur pour les événements); ordre; second; de mauvaise qualité; inférieur",
+   "en": "time; occurrence; next in sequence; second; the second (day, time etc); secondary; vice-; sub-; infra-; inferior quality; substandard; order; sequence; hypo- (chemistry); classifier for enumerated events: time"
+  },
+  "从": {
+   "p": "cóng",
+   "fr": "depuis; à partir de; cousin au 2e degré; de; par; jamais; suivre; obéir à; s'engager dans; se joindre à; secondaire; accessoire; relâché; mou; sans hâte",
+   "en": "from"
+  },
+  "从小": {
+   "p": "cóng xiǎo",
+   "fr": "depuis l'enfance; depuis son enfance",
+   "en": "since childhood; from childhood; from a young age"
+  },
+  "错": {
+   "p": "cuò",
+   "fr": "faux; se tromper; erreur; faute; erroné; mauvais",
+   "en": "wrong; mistaken"
+  },
+  "打": {
+   "p": "dǎ",
+   "fr": "frapper; jouer (à un sport); douzaine; battre; briser; casser; mélanger; taper; donner un coup; fabriquer; depuis; à partir de",
+   "en": "to hit; to play (a sport); dozen (loanword)"
+  },
+  "打车": {
+   "p": "dǎ chē",
+   "fr": "prendre un taxi; prendre un taxi (en ville); faire du stop",
+   "en": "to take a taxi; to take a taxi (in town); to hitch a lift"
+  },
+  "打开": {
+   "p": "dǎ kāi",
+   "fr": "ouvrir; allumer; déplier",
+   "en": "to open; to turn on; to show (a ticket); to switch on"
+  },
+  "但": {
+   "p": "dàn",
+   "fr": "mais; cependant; seulement",
+   "en": "but; yet; however; still; merely; only; just"
+  },
+  "但是": {
+   "p": "dàn shì",
+   "fr": "mais; cependant; alors que",
+   "en": "but; however"
+  },
+  "地": {
+   "p": "de",
+   "fr": "(particule) -ment : manière d'agir; (particule placée devant le verbe qui transforme un adjectif en adverbe); -ment; masse; terre; terrain; lieu",
+   "en": "(particle) -ly: manner of doing; -ly; structural particle: used before a verb or adjective, linking it to preceding modifying adverbial adjunct"
+  },
+  "地铁": {
+   "p": "dì tiě",
+   "fr": "métro",
+   "en": "underground; subway; underground railway; subway train"
+  },
+  "得": {
+   "p": "de",
+   "fr": "(particule) appréciation : courir « bien »; acquérir; gagner; être prêt; (exprime un résultat, une possibilité, un degré ou un aboutissement); avoir besoin; nécessiter; devoir; falloir; être sûr de",
+   "en": "(particle) how well something is done; to obtain; to get; to gain; to catch (a disease); proper; suitable; proud; contented; to allow; to permit; ready; finished"
+  },
+  "等": {
+   "p": "děng",
+   "fr": "attendre; classe; échelon; etc.; et autres; égal",
+   "en": "to wait; class; rank; grade; equal to; same as; to wait for; to await; et cetera; and so on; et al. (and other authors); after; as soon as; once"
+  },
+  "懂": {
+   "p": "dǒng",
+   "fr": "comprendre; savoir",
+   "en": "to understand; to comprehend"
+  },
+  "动": {
+   "p": "dòng",
+   "fr": "bouger; se mouvoir; toucher à; déplacer; agir; se mettre en action",
+   "en": "to move; (of sth) to move; to set in movement; to displace; to touch; to make use of; to stir (emotions); to alter"
+  },
+  "饭馆": {
+   "p": "fàn guǎn",
+   "fr": "restaurant",
+   "en": "restaurant"
+  },
+  "飞": {
+   "p": "fēi",
+   "fr": "voler (dans les airs); voler",
+   "en": "to fly"
+  },
+  "高": {
+   "p": "gāo",
+   "fr": "grand; haut; élevé; supérieur",
+   "en": "tall; high"
+  },
+  "高中": {
+   "p": "gāo zhōng",
+   "fr": "lycée",
+   "en": "senior high school"
+  },
+  "告诉": {
+   "p": "gào su",
+   "fr": "dire à quelqu'un; informer; dire; faire savoir",
+   "en": "to tell; to let know; to press charges; to file a complaint"
+  },
+  "个子": {
+   "p": "gè zi",
+   "fr": "taille (d'une personne); taille; stature",
+   "en": "height; stature; build; size"
+  },
+  "跟": {
+   "p": "gēn",
+   "fr": "avec; suivre; talon; comme",
+   "en": "with; to follow; heel; to follow closely; to go with; (of a woman) to marry sb; compared with; to; towards; and (joining two nouns)"
+  },
+  "公交车": {
+   "p": "gōng jiāo chē",
+   "fr": "bus; véhicule de transport public",
+   "en": "bus; public transport vehicle; town bus"
+  },
+  "过": {
+   "p": "guo",
+   "fr": "(particule) expérience vécue; traverser; passer (du temps); (utilisé après le verbe pour indiquer une action passée)",
+   "en": "(particle) past experience; to cross"
+  },
+  "过来": {
+   "p": "guò lái",
+   "fr": "traverser, venir par ici; contrôler; manipuler; être capable de s'occuper de",
+   "en": "to come over here; to come over; to manage; to handle; to be able to take care of"
+  },
+  "过年": {
+   "p": "guò nián",
+   "fr": "fêter le Nouvel An chinois; passer le Nouvel An",
+   "en": "to celebrate Chinese New Year; to celebrate the Chinese New Year"
+  },
+  "过去": {
+   "p": "guò qù",
+   "fr": "traverser, aller là-bas; passé",
+   "en": "to go over there; (in the) past; former; previous; to go over; to pass by"
+  },
+  "还是": {
+   "p": "hái shi",
+   "fr": "ou bien (dans une question); encore; toujours; ou; ou bien; néanmoins; il serait mieux de...",
+   "en": "or (in a question); still (as before); had better; unexpectedly; or"
+  },
+  "黑色": {
+   "p": "hēi sè",
+   "fr": "noir",
+   "en": "black"
+  },
+  "红茶": {
+   "p": "hóng chá",
+   "fr": "thé noir",
+   "en": "black tea"
+  },
+  "红色": {
+   "p": "hóng sè",
+   "fr": "rouge; couleur rouge",
+   "en": "red; red (color); revolutionary"
+  },
+  "后面": {
+   "p": "hòu miàn",
+   "fr": "derrière; en arrière; après",
+   "en": "behind; the back; the rear; the last bit; near the end; at the back; later; afterwards"
+  },
+  "花": {
+   "p": "huā",
+   "fr": "fleur; dépenser; luxure",
+   "en": "flower"
+  },
+  "画": {
+   "p": "huà",
+   "fr": "tableau; dessiner; dessin; peinture; magazine; peindre",
+   "en": "painting; to draw; to paint; picture"
+  },
+  "坏": {
+   "p": "huài",
+   "fr": "cassé; mauvais; méchant; très; fort; s'abîmer; se détériorer; se détruire",
+   "en": "broken; bad; spoiled; to break down; (suffix) to the utmost"
+  },
+  "回来": {
+   "p": "huí lái",
+   "fr": "revenir (vers moi); revenir",
+   "en": "to come back; to return"
+  },
+  "回去": {
+   "p": "huí qù",
+   "fr": "repartir, retourner là-bas; retourner; revenir en arrière",
+   "en": "to go back; to return"
+  },
+  "机场": {
+   "p": "jī chǎng",
+   "fr": "aéroport",
+   "en": "airport; airfield"
+  },
+  "机票": {
+   "p": "jī piào",
+   "fr": "billet d'avion",
+   "en": "plane ticket; air ticket; passenger ticket"
+  },
+  "记得": {
+   "p": "jì de",
+   "fr": "se souvenir; se rappeler",
+   "en": "to remember"
+  },
+  "间": {
+   "p": "jiān",
+   "fr": "(classificateur des pièces); intervalle; travée; durant; pièce (d'une maison, etc.); chambre; (classificateur des maisons et des chambres); séparer; mettre un intervalle",
+   "en": "(measure word for rooms); between; among; within a definite time or space; room; section of a room or lateral space between two pairs of pillars; classifier for rooms"
+  },
+  "教": {
+   "p": "jiāo",
+   "fr": "enseigner; apprendre qch à qqn; religion; enseignement; faire; provoquer; dire",
+   "en": "to teach"
+  },
+  "教室": {
+   "p": "jiào shì",
+   "fr": "salle de classe",
+   "en": "classroom"
+  },
+  "介绍": {
+   "p": "jiè shào",
+   "fr": "présenter; introduire; recommander; suggérer; faire savoir; faire part de; recommandation; présentation; proposition; précepte; discipline",
+   "en": "to introduce; to introduce (sb to sb); to give a presentation; to present (sb for a job etc); introduction"
+  },
+  "近": {
+   "p": "jìn",
+   "fr": "proche; approximativement; intime",
+   "en": "near; close; close to; approximately"
+  },
+  "进": {
+   "p": "jìn",
+   "fr": "entrer; progresser; présenter; recommander",
+   "en": "to enter; to go forward; to advance; to go in; to put in; to submit; to take in; to admit; (math.) base of a number system; classifier for sections in a building or residential compound"
+  },
+  "进来": {
+   "p": "jìn lái",
+   "fr": "entrer (vers moi); entrer",
+   "en": "to come in"
+  },
+  "进去": {
+   "p": "jìn qù",
+   "fr": "entrer (en s'éloignant); entrer; insérer",
+   "en": "to go in"
+  },
+  "经常": {
+   "p": "jīng cháng",
+   "fr": "souvent; constamment; courant; quotidien",
+   "en": "often; frequently; constantly; regularly; day-to-day; everyday; daily"
+  },
+  "酒店": {
+   "p": "jiǔ diàn",
+   "fr": "hôtel; boutique de vin",
+   "en": "hotel; wine shop; pub (public house); restaurant"
+  },
+  "就": {
+   "p": "jiù",
+   "fr": "aussitôt; justement; déjà; immédiatement; alors; même si; entreprendre; accomplir; s'approcher de; en fonction de",
+   "en": "right away; then; (after a suppositional clause) in that case; (after a clause of action) as soon as; immediately after; (same as 是) merely; nothing else but; simply; just; precisely; exactly; only; as little as; as much as; as many as; to approach; to move towards; to undertake; to engage in; (often followed by 着) taking advantage of; (of food) to go with; with regard to; concerning; (pattern: 就 ... 也 ...) even if ... still ...; (pattern: 不 ... 就 ...) if not ... then must be ..."
+  },
+  "咖啡": {
+   "p": "kā fēi",
+   "fr": "café",
+   "en": "coffee; coffee (loanword)"
+  },
+  "开始": {
+   "p": "kāi shǐ",
+   "fr": "commencer; commencement; début; débuter",
+   "en": "to begin; to start; beginning; initial"
+  },
+  "开学": {
+   "p": "kāi xué",
+   "fr": "faire sa rentrée; la rentrée; rentrée des classes",
+   "en": "school starts; to start the term; foundation of a University or College; school opening; the start of a new term"
+  },
+  "考": {
+   "p": "kǎo",
+   "fr": "passer (un examen); examiner; interroger; subir un examen",
+   "en": "to take (a test); to beat; to hit; to inspect; to test; to take an exam"
+  },
+  "考试": {
+   "p": "kǎo shì",
+   "fr": "examen; passer un examen; épreuve",
+   "en": "exam; to sit an exam; to take an exam"
+  },
+  "可能": {
+   "p": "kě néng",
+   "fr": "peut-être; possible; probable; probablement",
+   "en": "maybe; possible; might (happen); probable; possibility; probability; perhaps"
+  },
+  "裤子": {
+   "p": "kù zi",
+   "fr": "pantalon; culotte",
+   "en": "trousers; pants"
+  },
+  "快": {
+   "p": "kuài",
+   "fr": "rapide; vite; se hâter; accélérer; bientôt; prompt; aigu; franc; joyeux; content",
+   "en": "fast; quick; rapid; speed; rate; soon; almost; to make haste; clever; sharp (of knives or wits); forthright; plainspoken; gratified; pleased; pleasant"
+  },
+  "快乐": {
+   "p": "kuài lè",
+   "fr": "joyeux; bonheur; heureux",
+   "en": "joyful; happy"
+  },
+  "快要": {
+   "p": "kuài yào",
+   "fr": "être sur le point de; presque; près; presque tout",
+   "en": "to be about to; nearly at the point of (doing sth); about to (do sth)"
+  },
+  "篮球": {
+   "p": "lán qiú",
+   "fr": "basket; ballon de basket; basket-ball",
+   "en": "basketball"
+  },
+  "累": {
+   "p": "lèi",
+   "fr": "fatigué; lier; grimper; souvent; superposer; accumuler; continu; progressif; fatiguer; causer; impliquer; lasser; épuisé; las",
+   "en": "tired; exhausted; to accumulate; to involve or implicate (Taiwan pr. [lèi]); continuous; repeated"
+  },
+  "离": {
+   "p": "lí",
+   "fr": "être à (telle distance) de; de; quitter; se séparer",
+   "en": "away from; distant from; mythical beast (archaic)"
+  },
+  "里面": {
+   "p": "lǐ miàn",
+   "fr": "à l'intérieur; dedans",
+   "en": "inside; interior; also pr. [lǐ mian]"
+  },
+  "楼": {
+   "p": "lóu",
+   "fr": "immeuble; étage; bâtiment; pavillon",
+   "en": "building; floor"
+  },
+  "路": {
+   "p": "lù",
+   "fr": "route; rue; chemin; trajet; distance; moyen; issue; ligne",
+   "en": "road"
+  },
+  "路上": {
+   "p": "lù shang",
+   "fr": "en chemin; sur la route; en route",
+   "en": "on the way; on the road; on a journey; road surface"
+  },
+  "旅游": {
+   "p": "lǚ yóu",
+   "fr": "voyager; tourisme; voyage",
+   "en": "to travel; tourism; trip; journey; travel; tour"
+  },
+  "绿茶": {
+   "p": "lǜ chá",
+   "fr": "thé vert",
+   "en": "green tea; a girl who has these qualities"
+  },
+  "绿色": {
+   "p": "lǜ sè",
+   "fr": "vert",
+   "en": "green"
+  },
+  "慢": {
+   "p": "màn",
+   "fr": "lent; lentement",
+   "en": "slow"
+  },
+  "没意思": {
+   "p": "méi yì si",
+   "fr": "ennuyeux; ennuyant; sans intérêt",
+   "en": "boring; of no interest"
+  },
+  "每": {
+   "p": "měi",
+   "fr": "chaque; chacun",
+   "en": "each; every"
+  },
+  "门": {
+   "p": "mén",
+   "fr": "porte; entrée; voie; moyen; famille (classification); école; classe; catégorie",
+   "en": "door"
+  },
+  "门口": {
+   "p": "mén kǒu",
+   "fr": "l'entrée; devant la porte; entrée; porte",
+   "en": "doorway; entrance; gate"
+  },
+  "门票": {
+   "p": "mén piào",
+   "fr": "billet d'entrée",
+   "en": "admission ticket; ticket (for theater, cinema etc)"
+  },
+  "面": {
+   "p": "miàn",
+   "fr": "nouilles; face; surface; aspect; farine",
+   "en": "noodles; face; side; surface; aspect; top; classifier for objects with flat surfaces such as drums, mirrors, flags etc"
+  },
+  "名": {
+   "p": "míng",
+   "fr": "(classificateur des personnes, d'un métier); nom; nomination; place; réputé; célèbre",
+   "en": "(measure word for people by role); name; noun (part of speech); place (e.g. among winners); famous; classifier for people"
+  },
+  "拿": {
+   "p": "ná",
+   "fr": "prendre (dans la main); prendre; tenir; capturer; saisir; avec",
+   "en": "to take; to hold"
+  },
+  "那么": {
+   "p": "nà me",
+   "fr": "si; à ce point-là; alors; aussi; tant",
+   "en": "so; that much; then; like that; in that way; or so; so very much; about; in that case"
+  },
+  "那样": {
+   "p": "nà yàng",
+   "fr": "comme cela; ainsi; tel",
+   "en": "like that; that kind; that sort"
+  },
+  "奶茶": {
+   "p": "nǎi chá",
+   "fr": "thé au lait",
+   "en": "milk tea"
+  },
+  "奶奶": {
+   "p": "nǎi nai",
+   "fr": "grand-mère (paternelle); bonne-maman",
+   "en": "grandma (father's mother); (informal) grandma (paternal grandmother); (respectful) mistress of the house"
+  },
+  "男孩儿": {
+   "p": "nán háir",
+   "fr": "garçon",
+   "en": "boy"
+  },
+  "鸟": {
+   "p": "niǎo",
+   "fr": "oiseau",
+   "en": "bird"
+  },
+  "女孩儿": {
+   "p": "nǚ háir",
+   "fr": "fille; petite fille; fille (enfant)",
+   "en": "girl"
+  },
+  "旁边": {
+   "p": "páng biān",
+   "fr": "à côté; latérale; côté; sur le côté",
+   "en": "beside; next to; side; adjacent place"
+  },
+  "跑": {
+   "p": "pǎo",
+   "fr": "courir; s'enfuir; s'échapper; gratter le sol (pour un animal)",
+   "en": "to run; (of an animal) to paw (the ground)"
+  },
+  "跑步": {
+   "p": "pǎo bù",
+   "fr": "courir",
+   "en": "to run; to jog; (military) to march at the double"
+  },
+  "票": {
+   "p": "piào",
+   "fr": "billet; ticket; bulletin de vote",
+   "en": "ticket; ballot; banknote; person held for ransom; amateur performance of Chinese opera; classifier for groups, batches, business transactions"
+  },
+  "妻子": {
+   "p": "qī zi",
+   "fr": "épouse; femme; femme (partenaire)",
+   "en": "wife; wife and children"
+  },
+  "起来": {
+   "p": "qǐ lái",
+   "fr": "se lever; se mettre debout; (après un verbe) indique le début et la poursuite d'une action ou d'un état; indique un mouvement vers le haut; faire des choses ensemble",
+   "en": "to get up; to stand up; also pr. [qǐ lái]"
+  },
+  "前面": {
+   "p": "qián miàn",
+   "fr": "devant; avant; ci-dessus",
+   "en": "in front; ahead; preceding; above; also pr. [qián mian]"
+  },
+  "晴": {
+   "p": "qíng",
+   "fr": "ensoleillé; dégagé; clair; serein",
+   "en": "sunny; clear (weather); clear; fine (weather)"
+  },
+  "球": {
+   "p": "qiú",
+   "fr": "balle; ballon; globe",
+   "en": "ball; sphere; globe; ball game; match"
+  },
+  "让": {
+   "p": "ràng",
+   "fr": "laisser; céder le passage; céder; autoriser; permettre; laisser faire; par",
+   "en": "to let; to give way; to yield; to permit; to let sb do sth; to have sb do sth; to make sb (feel sad etc); by (indicates the agent in a passive clause, like 被)"
+  },
+  "肉": {
+   "p": "ròu",
+   "fr": "viande; chair; pulpe",
+   "en": "meat; flesh; pulp (of a fruit); (coll.) (of a fruit) squashy; (of a person) flabby; irresolute; Kangxi radical 130"
+  },
+  "商场": {
+   "p": "shāng chǎng",
+   "fr": "centre commercial",
+   "en": "shopping mall; shopping center; department store; emporium; the business world"
+  },
+  "上来": {
+   "p": "shàng lái",
+   "fr": "monter (vers moi); monter vers soi; Viens ! (à qqn plus bas que soi)",
+   "en": "to come up; to approach; (verb complement indicating success)"
+  },
+  "上面": {
+   "p": "shàng miàn",
+   "fr": "au-dessus; dessus; supérieur; là-haut; sur; ci-dessus",
+   "en": "above; on top; on top of; above-mentioned; also pr. [shàng mian]"
+  },
+  "上去": {
+   "p": "shàng qù",
+   "fr": "monter (en s'éloignant); (placé après un verbe pour indiquer une action de bas en haut ou une longue distance); monter",
+   "en": "to go up"
+  },
+  "上网": {
+   "p": "shàng wǎng",
+   "fr": "aller sur Internet; être connecté; être en ligne; naviguer sur Internet",
+   "en": "to go online; to connect to the Internet; (of a document etc) to be uploaded to the Internet; (tennis, volleyball etc) to move in close to the net"
+  },
+  "身体": {
+   "p": "shēn tǐ",
+   "fr": "corps; santé",
+   "en": "body; health; the body; one's health; in person"
+  },
+  "生日": {
+   "p": "shēng rì",
+   "fr": "anniversaire",
+   "en": "birthday"
+  },
+  "时": {
+   "p": "shí",
+   "fr": "heure; moment; temps; souvent; actuel; courant; occasion",
+   "en": "hour; time"
+  },
+  "事情": {
+   "p": "shì qing",
+   "fr": "affaire; chose; besogne",
+   "en": "matter; affair; thing; business"
+  },
+  "手": {
+   "p": "shǒu",
+   "fr": "main; ouvrier",
+   "en": "hand; (formal) to hold; person engaged in certain types of work; person skilled in certain types of work; personal(ly); convenient; classifier for skill"
+  },
+  "手表": {
+   "p": "shǒu biǎo",
+   "fr": "montre; montre (horlogerie)",
+   "en": "wristwatch"
+  },
+  "书包": {
+   "p": "shū bāo",
+   "fr": "cartable",
+   "en": "schoolbag; satchel; bookbag"
+  },
+  "舒服": {
+   "p": "shū fu",
+   "fr": "confortable; à l'aise",
+   "en": "comfortable; feeling well"
+  },
+  "送": {
+   "p": "sòng",
+   "fr": "offrir; raccompagner; envoyer; reconduire",
+   "en": "to give (a gift); to see off; to send; to deliver; to transmit; to give (as a present); to see (sb) off; to accompany; to go along with"
+  },
+  "虽然": {
+   "p": "suī rán",
+   "fr": "bien que; quoique; même si",
+   "en": "although; even though (often used correlatively with 是 or 是 etc)"
+  },
+  "所以": {
+   "p": "suǒ yǐ",
+   "fr": "donc; c'est pourquoi; par conséquent; ainsi; (c'est) la raison pour laquelle",
+   "en": "so; therefore; as a result; the reason why"
+  },
+  "疼": {
+   "p": "téng",
+   "fr": "avoir mal; chérir; douloureux; endolori",
+   "en": "to ache; to hurt; (it) hurts; sore; to love dearly"
+  },
+  "踢": {
+   "p": "tī",
+   "fr": "donner un coup de pied; jouer (au football)",
+   "en": "to kick; to play (e.g. soccer)"
+  },
+  "题": {
+   "p": "tí",
+   "fr": "question (d'exercice); sujet; titre; question; inscrire",
+   "en": "question (in an exercise); topic"
+  },
+  "条": {
+   "p": "tiáo",
+   "fr": "(classificateur des choses longues); mot de mesure pour les objets longs ou fins (ruban, rivière, ...); bande; article",
+   "en": "(measure word for long thin things); strip; item; article; clause (of law or treaty); classifier for long thin things (ribbon, river, road, trousers etc)"
+  },
+  "跳舞": {
+   "p": "tiào wǔ",
+   "fr": "danser",
+   "en": "to dance"
+  },
+  "头": {
+   "p": "tóu",
+   "fr": "tête; extrémité; chef; premier; aspect; (classificateur pour le bétail); (suffixe pour former certains noms)",
+   "en": "head; hair style; the top; end; beginning or end; a stub; remnant; chief; boss; side; aspect; first; leading; classifier for pigs or livestock"
+  },
+  "外国": {
+   "p": "wài guó",
+   "fr": "pays étranger",
+   "en": "foreign country; foreign (country)"
+  },
+  "外面": {
+   "p": "wài miàn",
+   "fr": "dehors; à l'extérieur; en dehors",
+   "en": "outside; outside (also pr. [wài mian] for this sense); surface; exterior; external appearance"
+  },
+  "完": {
+   "p": "wán",
+   "fr": "finir; terminé; terminer; s'épuiser",
+   "en": "to finish; to be over; whole; complete; entire"
+  },
+  "万": {
+   "p": "wàn",
+   "fr": "dix mille; absolument; un grand nombre de",
+   "en": "ten thousand"
+  },
+  "网上": {
+   "p": "wǎng shàng",
+   "fr": "en ligne; sur Internet; en-ligne",
+   "en": "online"
+  },
+  "往": {
+   "p": "wǎng",
+   "fr": "vers; en direction de; ancien; passé; aller; se rendre; dans la direction de",
+   "en": "toward; to go (in a direction); to; towards; (of a train) bound for; past; previous"
+  },
+  "忘": {
+   "p": "wàng",
+   "fr": "oublier",
+   "en": "to forget; to overlook; to neglect"
+  },
+  "为什么": {
+   "p": "wèi shén me",
+   "fr": "pourquoi",
+   "en": "why; why?; for what reason?"
+  },
+  "位": {
+   "p": "wèi",
+   "fr": "(classificateur poli des personnes); position; emplacement; (mot mesure pour les personnes); place; siège",
+   "en": "(polite measure word for people); position; location; place; seat; classifier for people (honorific); classifier for binary bits (e.g. 十六位 16-bit or 2 bytes); (physics) potential"
+  },
+  "希望": {
+   "p": "xī wàng",
+   "fr": "espérer; espoir; désirer; espérance; promesse",
+   "en": "to hope; hope; a hope; a wish"
+  },
+  "洗": {
+   "p": "xǐ",
+   "fr": "laver; massacrer; développer (une photo)",
+   "en": "to wash; to bathe; to develop (photographs); to shuffle (cards etc); to erase (a recording)"
+  },
+  "洗手间": {
+   "p": "xǐ shǒu jiān",
+   "fr": "toilettes",
+   "en": "toilet; restroom; lavatory; washroom"
+  },
+  "下来": {
+   "p": "xià lái",
+   "fr": "descendre (vers moi); descendre (du point de vue de qqn vers qui on se déplace)",
+   "en": "to come down; (completed action marker); (after verb of motion, indicates motion down and towards us, also fig.); (indicates continuation from the past towards us); to be harvested (of crops); to be over (of a period of time); to go among the masses (said of leaders)"
+  },
+  "下面": {
+   "p": "xià miàn",
+   "fr": "en dessous; dessous; prochain; suivant; inférieur; subalterne; bas; en bas; au-dessous; en-dessous",
+   "en": "below; under; next; the following; also pr. [xià mian]"
+  },
+  "下去": {
+   "p": "xià qù",
+   "fr": "descendre (en s'éloignant); descendre; continuer; passer (par une ouverture); avaler; quitter un emploi; (suffixe verbal indiquant la continuité ou un mouvement descendant)",
+   "en": "to go down; to descend; to go on; to continue; (of a servant) to withdraw"
+  },
+  "小孩儿": {
+   "p": "xiǎo háir",
+   "fr": "petit enfant; enfant",
+   "en": "little child; child"
+  },
+  "小时候": {
+   "p": "xiǎo shí hou",
+   "fr": "dans l'enfance; quand on était petit; enfance; jeunesse",
+   "en": "in one's childhood"
+  },
+  "笑": {
+   "p": "xiào",
+   "fr": "rire; sourire; ridiculiser",
+   "en": "to laugh; to smile"
+  },
+  "姓": {
+   "p": "xìng",
+   "fr": "nom de famille; s'appeler (nom)",
+   "en": "surname; to be surnamed; family name"
+  },
+  "姓名": {
+   "p": "xìng míng",
+   "fr": "nom et prénom; noms; nom complet",
+   "en": "full name"
+  },
+  "颜色": {
+   "p": "yán sè",
+   "fr": "couleur",
+   "en": "colour; color; countenance; appearance; facial expression; pigment; dyestuff"
+  },
+  "眼睛": {
+   "p": "yǎn jing",
+   "fr": "œil; yeux; oeil",
+   "en": "eye; eyes"
+  },
+  "药": {
+   "p": "yào",
+   "fr": "médicament; remède; empoisonner",
+   "en": "medicine; leaf of the iris"
+  },
+  "药店": {
+   "p": "yào diàn",
+   "fr": "pharmacie",
+   "en": "pharmacy"
+  },
+  "爷爷": {
+   "p": "yé ye",
+   "fr": "grand-père (paternel); grand-père",
+   "en": "grandpa (father's father); (coll.) father's father; paternal grandfather"
+  },
+  "一会儿": {
+   "p": "yī huìr",
+   "fr": "un petit moment; un moment; un instant; dans un moment; bientôt; tantôt ... tantôt",
+   "en": "a little while; a moment; a while; in a moment; now...now...; also pr. [yī huǐ r]"
+  },
+  "一起": {
+   "p": "yī qǐ",
+   "fr": "ensemble; avec; en compagnie de; en tout",
+   "en": "together; in the same place; with; altogether (in total)"
+  },
+  "已经": {
+   "p": "yǐ jīng",
+   "fr": "déjà",
+   "en": "already"
+  },
+  "意思": {
+   "p": "yì si",
+   "fr": "sens; signification; opinion; intention; souhait; sentiment",
+   "en": "meaning; idea; opinion; wish; desire; interest; fun; token of appreciation, affection etc; to give as a small token; to do sth as a gesture of goodwill etc"
+  },
+  "因为": {
+   "p": "yīn wèi",
+   "fr": "parce que; car",
+   "en": "because; owing to; on account of"
+  },
+  "阴": {
+   "p": "yīn",
+   "fr": "couvert; nuageux; yin; (principe féminin, opposé du yang); ombre; sombre; lunaire; sournois; sinistre; négatif (électricité)",
+   "en": "overcast; cloudy"
+  },
+  "游": {
+   "p": "yóu",
+   "fr": "nager; visiter; faire du tourisme",
+   "en": "to swim"
+  },
+  "游泳": {
+   "p": "yóu yǒng",
+   "fr": "nager; natation",
+   "en": "to swim; swimming"
+  },
+  "有时": {
+   "p": "yǒu shí",
+   "fr": "parfois; de temps en temps",
+   "en": "sometimes; now and then"
+  },
+  "有意思": {
+   "p": "yǒu yì si",
+   "fr": "intéressant; amusant",
+   "en": "interesting; meaningful; enjoyable; fun"
+  },
+  "右": {
+   "p": "yòu",
+   "fr": "droite; côté droit",
+   "en": "right; (bound form) right; right-hand side; (bound form) (politics) right of center; (bound form) (old) west; (literary) the right side as the side of precedence"
+  },
+  "右边": {
+   "p": "yòu bian",
+   "fr": "à droite; côté droit; droite",
+   "en": "the right side; right side; right, to the right"
+  },
+  "鱼": {
+   "p": "yú",
+   "fr": "poisson",
+   "en": "fish"
+  },
+  "远": {
+   "p": "yuǎn",
+   "fr": "loin; éloigné",
+   "en": "far; distant; remote; (intensifier in a comparison) by far; much (lower etc)"
+  },
+  "运动": {
+   "p": "yùn dòng",
+   "fr": "faire du sport; sport; mouvements; faire des exercices physiques",
+   "en": "to exercise; sport; to move; sports; exercise; motion; movement; campaign"
+  },
+  "站": {
+   "p": "zhàn",
+   "fr": "se tenir debout; rester debout; s'arrêter; gare; arrêt; station",
+   "en": "to stand; station; to halt; to stop; branch of a company or organization; website"
+  },
+  "长": {
+   "p": "cháng",
+   "fr": "long; chef; tête; aîné; grandir; développer; accroître; renforcer; durable",
+   "en": "long; length; forever; always; constantly"
+  },
+  "丈夫": {
+   "p": "zhàng fu",
+   "fr": "mari; époux",
+   "en": "husband"
+  },
+  "这么": {
+   "p": "zhè me",
+   "fr": "si; à ce point; comme ceci; ainsi; comme ça; de cette façon",
+   "en": "so; this much; so much; how much?; this way; like this"
+  },
+  "这样": {
+   "p": "zhè yàng",
+   "fr": "comme ceci; ainsi; de cette façon",
+   "en": "like this; this kind of; so; this way; such"
+  },
+  "着": {
+   "p": "zhe",
+   "fr": "(particule) état qui dure; perdre la tête; s'énerver; atteindre; brûler; (marque le déroulement d'une action); toucher; appliquer (une couleur); porter; se vêtir; mouvement (échecs); d'accord!; (dialecte) pour ajouter",
+   "en": "(particle) ongoing state; (chess) move; trick; all right!; (dialect) to add"
+  },
+  "正": {
+   "p": "zhèng",
+   "fr": "droit; juste en train de; premier mois de l'année lunaire; positif; correct; justement; précisément",
+   "en": "straight; just now; first month of the lunar year"
+  },
+  "周": {
+   "p": "zhōu",
+   "fr": "semaine; cercle; circonférence; entourer; de tous les côtés; attentif",
+   "en": "week; Zhou Dynasty (1046-256 BC)"
+  },
+  "准备": {
+   "p": "zhǔn bèi",
+   "fr": "préparer; s'apprêter à; projeter; compter faire qch",
+   "en": "to prepare; to get ready; preparation; to intend; to be about to; reserve (fund)"
+  },
+  "自己": {
+   "p": "zì jǐ",
+   "fr": "soi-même; personnel; propre",
+   "en": "oneself; one's own"
+  },
+  "走": {
+   "p": "zǒu",
+   "fr": "marcher; partir; voyager",
+   "en": "to walk; to leave; to go; to run; to move (of vehicle); to visit; to go away; to die (euph.); from; through; away (in compound verbs, such as 走); to change (shape, form, meaning)"
+  },
+  "走路": {
+   "p": "zǒu lù",
+   "fr": "marcher; aller à pied",
+   "en": "to walk; to go on foot"
+  },
+  "足球": {
+   "p": "zú qiú",
+   "fr": "football; ballon de foot",
+   "en": "football; soccer; soccer ball; a football"
+  },
+  "最": {
+   "p": "zuì",
+   "fr": "le plus",
+   "en": "most; -est"
+  },
+  "左": {
+   "p": "zuǒ",
+   "fr": "gauche; opposé",
+   "en": "left"
+  },
+  "左边": {
+   "p": "zuǒ bian",
+   "fr": "à gauche; côté gauche; gauche",
+   "en": "the left side; left; to the left of"
+  }
+ }
+}

@@ -112,13 +112,13 @@ for (const [pageName, active] of [['app.html', 'Dictionnaire'], ['quiz.html', "Q
   }
 }
 
-test('quiz (phone): the hub puts the exercise choice and the start button above the fold', { skip }, async () => {
+test('quiz (phone): the hub puts « Apprendre » above the fold and offers the four exercises', { skip }, async () => {
   const { p, ctx } = await open('quiz.html', 'phone');
   try {
     assert.equal(await p.isVisible('#hub'), true);
     assert.equal(await p.isVisible('#session'), false);
-    assert.equal(await p.$$eval('#modeTabs .mode-tab', b => b.length), 3);
-    const start = await p.$eval('#startBtn', e => e.getBoundingClientRect().bottom);
+    assert.equal(await p.$$eval('#modeTabs .mode-tab', b => b.length), 4);
+    const start = await p.$eval('#learnBtn', e => e.getBoundingClientRect().bottom);
     const bar = await p.$eval('.site-nav', e => e.getBoundingClientRect().top);
     assert.ok(start <= bar, `start button (${start}) hides behind the tab bar (${bar})`);
   } finally { await ctx.close(); }
@@ -448,7 +448,7 @@ test('generated SEO page: content is in the HTML, with title, canonical, JSON-LD
   if (!files.length) return;
   const { p, ctx, errors } = await open(`mot/${files[0]}`, 'phone');
   try {
-    assert.ok((await p.title()).endsWith('xuehanyu.org'));
+    assert.match(await p.title(), /\| xuehanyu(\.org)?$/);
     assert.ok((await p.getAttribute('link[rel=canonical]', 'href')).startsWith('https://www.xuehanyu.org/mot/ai4-'));
     assert.equal(await p.$$eval('h1', h => h.length), 1);
     assert.equal(await p.$$eval('script[type="application/ld+json"]', s => s.length), 1);
@@ -684,7 +684,7 @@ test('lessons: the first lesson lists its grammar points, each with a pattern, a
     assert.equal(await p.textContent('#grammar .gp-pattern'), 'A 是 B');
     const tags = await p.$$eval('#grammar .gp-tag', a => a.map(t => t.textContent.trim()));
     assert.ok(tags.length >= 6 && tags.every(t => t === 'Nouveau'), `first lesson tags: ${tags}`);
-    assert.equal(await p.innerHTML('#grammar .gp-hanzi'), '<mark>我是老师</mark>。你呢？');
+    assert.equal(await p.innerHTML('#grammar .gp-hanzi'), '你好，小雪！我叫小雨。<mark>我是老师</mark>。你呢？');
     assert.deepEqual(errors, []);
   } finally { await ctx.close(); }
 });
@@ -709,8 +709,8 @@ test('lessons: tapping the example plays that line and lights it up in the dialo
     await p.waitForTimeout(300);
     const spoken = await p.evaluate(() => window.__spoken);
     assert.equal(spoken.length, 1);
-    assert.equal(spoken[0].text, '我是老师。你呢？');
-    assert.equal(await p.$eval('.exchange[data-i="2"]', e => e.classList.contains('speaking')), true);
+    assert.equal(spoken[0].text, '你好，小雪！我叫小雨。我是老师。你呢？');
+    assert.equal(await p.$eval('.exchange[data-i="1"]', e => e.classList.contains('speaking')), true);
   } finally { await ctx.close(); }
 });
 
@@ -740,12 +740,13 @@ test('lessons (phone): grammar cards fit the screen without sideways scroll', { 
 // ------------------------------------------------------------------ fiche d'un mot : LA MÊME que dans le dictionnaire
 const FAKE_WRITER = `
   window.__writer = [];
-  window.HanziWriter = { create(host, ch, opts) {
+  const fake = { create(host, ch, opts) {
     const rec = { ch, size: opts.width, animated: 0, quiz: 0 };
     window.__writer.push(rec);
     host.innerHTML = '<svg data-ch="' + ch + '" width="' + opts.width + '" height="' + opts.width + '"></svg>';
     return { animateCharacter() { rec.animated++; }, quiz() { rec.quiz++; } };
   } };
+  Object.defineProperty(window, 'HanziWriter', { get: () => fake, set() {} });      // the real library, served by the site, must not replace it
 `;
 const openFamilyWord = async (p, word) => {            // 爸爸 est dans la leçon 6, et dans le dictionnaire de test
   if (await p.isVisible('#lessonList')) await p.click('#lessonList > :nth-child(6)');
@@ -775,7 +776,7 @@ test('lessons: a vocabulary word opens the full dictionary card (hero, badges, s
 });
 
 test('lessons: the card is byte-for-byte the dictionary\'s (one implementation, not a copy)', { skip }, async () => {
-  const strip = html => html.replace(/(<div id="writer-host"[^>]*>)[\s\S]*?(<\/div>\s*<div class="char-nav")/, '$1$2');
+  const strip = html => html.replace(/(<div id="writer-host"[^>]*>)[\s\S]*?(<\/div>\s*<p class="trace-status")/, '$1$2');
   const dict = await open('app.html?w=%E7%88%B8%E7%88%B8&l=1', 'desktop', FAKE_WRITER);
   const les = await open('lessons.html', 'desktop', FAKE_WRITER);
   try {
@@ -874,10 +875,383 @@ test('lessons (phone): the card covers the bottom bar and its end is reachable',
   } finally { await ctx.close(); }
 });
 
-test('lessons: without Hanzi Writer (offline, CDN blocked) the card still shows the character', { skip }, async () => {
-  const { p, ctx } = await open('lessons.html', 'desktop');          // external scripts are blocked in these tests
+for (const [what, init] of [
+  ['the library', "Object.defineProperty(window, 'HanziWriter', { get: () => undefined, set() {} });"],
+  ['the data', "const real = window.fetch; window.fetch = (u, ...a) => String(u).includes('/strokes/') ? Promise.reject(new TypeError('offline')) : real(u, ...a);"]
+]) {
+  test(`lessons: without ${what} of the strokes the card still shows the character`, { skip }, async () => {
+    const { p, ctx } = await open('lessons.html', 'desktop', init);
+    try {
+      await openFamilyWord(p, '爸爸');
+      await p.waitForFunction(() => /爸/.test(document.querySelector('#writer-host').textContent));
+    } finally { await ctx.close(); }
+  });
+}
+
+// ---------------------------------------------------------------------------
+// The guided path, listening, HSK 2, lesson exercises, search over all levels
+// ---------------------------------------------------------------------------
+test('quiz: « Apprendre » presents a word with its picture and example, then asks it back', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'phone');
   try {
-    await openFamilyWord(p, '爸爸');
-    assert.match(await p.textContent('#writer-host'), /爸/);
+    await p.click('#learnBtn');
+    await p.waitForSelector('.intro-card');
+    const hanzi = await p.textContent('.intro-card .flash-hanzi');
+    assert.ok(await p.$('.intro-card .q-example'), 'a new word comes without a sentence');
+    await p.click('#btnCont');
+    await p.waitForSelector('#choices .choice');
+    await p.click(`#choices .choice:has-text("${hanzi}")`);
+    assert.equal(await p.$$eval('#choices .choice.right', c => c.length), 1);
+    await p.click('#btnCont');
+    await p.waitForSelector('.intro-card');
+    assert.notEqual(await p.textContent('.intro-card .flash-hanzi'), hanzi);
+    assert.deepEqual(errors, []);
   } finally { await ctx.close(); }
+});
+
+test('quiz: « Je le connais déjà » replaces the word and never asks it in the session', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'phone');
+  try {
+    await p.click('#learnBtn');
+    const first = await p.textContent('.intro-card .flash-hanzi');
+    const h = await p.$$eval('.dock-row .btn', b => b.map(x => x.scrollWidth <= x.clientWidth + 1 && x.getBoundingClientRect().height < 60));
+    assert.deepEqual(h, [true, true], 'the buttons wrap or overflow');
+    await p.click('#btnKnown');
+    assert.notEqual(await p.textContent('.intro-card .flash-hanzi'), first);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('quiz: listening hides the pinyin until the answer, and can be swapped for pictures', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'phone');
+  try {
+    await p.click('.mode-tab[data-mode="listen"]');
+    await p.click('#startBtn');
+    await p.waitForSelector('.listen-btn');
+    const shown = () => p.$$eval('#choices .choice-pinyin', e => e.filter(x => x.checkVisibility({ visibilityProperty: true, opacityProperty: true })).length);
+    assert.equal(await shown(), 0, 'the pinyin gives the answer away');
+    await p.click('#choices .choice');
+    await p.waitForSelector('#btnCont');
+    assert.equal(await shown(), 4);
+    await p.click('#btnCont');
+    await p.click('#cantListen');
+    await p.waitForSelector('.q-image');
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('quiz: a word without an illustration is drawn on a canvas, and the canvas is not blank', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'desktop');
+  try {
+    await p.evaluate(() => {
+      deck = WORDS.filter(w => w.scene).slice(0, 1); kinds = ['cards']; idx = 0; view = 'session';
+      hubEl.hidden = true; sessionEl.hidden = false; render();
+    });
+    await p.waitForSelector('canvas.q-image, .q-image canvas');
+    await p.waitForTimeout(300);
+    const colours = await p.$eval('canvas.q-image, .q-image canvas', c => {
+      const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data, set = new Set();
+      for (let i = 0; i < d.length; i += 404) set.add(`${d[i]},${d[i + 1]},${d[i + 2]}`);
+      return set.size;
+    });
+    assert.ok(colours > 5, `${colours} colours only`);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('the language chosen on one page is kept on the others', { skip }, async () => {
+  const { p, ctx } = await open('quiz.html', 'desktop');
+  try {
+    await p.click('[data-lang="en"]');
+    await p.goto(`${base}/lessons.html`);
+    await p.waitForTimeout(600);
+    assert.equal(await p.textContent('#btnPractice span'), 'Practise');
+    await p.goto(`${base}/app.html`);
+    await p.waitForTimeout(600);
+    assert.equal(await p.getAttribute('html', 'lang'), 'en');
+  } finally { await ctx.close(); }
+});
+
+test('lessons: the HSK 2 switch shows the 20 lessons, and the choice survives a reload', { skip }, async () => {
+  const { p, ctx, errors } = await open('lessons.html', 'desktop');
+  try {
+    await p.click('#levelTabs [data-level="2"]');
+    assert.equal(await p.$$eval('.lesson-item', e => e.length), 20);
+    assert.match(await p.textContent('#pathCount'), /^0 \/ 20/);
+    await p.reload();
+    await p.waitForTimeout(600);
+    assert.equal(await p.$$eval('.lesson-item', e => e.length), 20);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('lessons (phone): the action bar stays on one row, also with the next lesson offered', { skip }, async () => {
+  const { p, ctx } = await open('lessons.html', 'phone');
+  const rows = () => p.$$eval('.lesson-dock .btn', b => new Set(b.filter(x => !x.hidden).map(x => Math.round(x.getBoundingClientRect().top))).size);
+  const fits = () => p.$$eval('.lesson-dock .btn', b => b.every(x => x.hidden || x.scrollWidth <= x.clientWidth + 1));
+  try {
+    assert.equal(await rows(), 1);
+    await p.click('#btnReview');
+    assert.equal(await p.isVisible('#btnNext'), true);
+    assert.equal(await rows(), 1);
+    assert.ok(await fits(), 'a label is cut');
+    assert.ok(await p.$eval('.lesson-dock', d => d.lastElementChild.getBoundingClientRect().right <= d.getBoundingClientRect().right), 'the last button leaves the bar');
+    assert.equal(await p.$$eval('.lesson-tools .tool-btn', b => new Set(b.map(x => x.getBoundingClientRect().top)).size), 1, 'the switches wrap');
+  } finally { await ctx.close(); }
+});
+
+test('lessons: exercises answered right mark the lesson as reviewed; Escape leaves and gives the focus back', { skip }, async () => {
+  const { p, ctx, errors } = await open('lessons.html', 'phone');
+  try {
+    await p.click('#btnPractice');
+    await p.waitForSelector('.practice');
+    await p.keyboard.press('Escape');
+    assert.equal(await p.$('.practice'), null);
+    assert.equal(await p.evaluate(() => document.activeElement.id), 'btnPractice');
+    await p.click('#btnPractice');
+    for (let i = 0; i < 12 && !(await p.$('.pr-end')); i++) {
+      if (await p.$('.pr-tiles')) {
+        // the line is found from its translation, then its words are placed in order
+        const words = await p.evaluate(() => {
+          const fr = document.querySelector('.pr-tr').textContent;
+          return LESSONS[currentLesson].exchanges.find(e => e.fr === fr).words;
+        });
+        for (const w of words) await p.evaluate(x => [...document.querySelectorAll('[data-off]')].find(b => b.textContent === x).click(), w);
+        await p.click('[data-check]');
+      } else if (await p.$('.pr-line')) {
+        const word = await p.evaluate(() => {
+          const fr = document.querySelector('.pr-tr').textContent;
+          const [a, b] = [...document.querySelector('.pr-line').childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).concat('');
+          const start = document.querySelector('.pr-line').firstChild.nodeType === 3 ? a : '';
+          const end = start ? b : a;
+          const h = LESSONS[currentLesson].exchanges.find(e => e.fr === fr).hanzi;
+          return h.slice(start.length, h.length - end.length);
+        });
+        await p.evaluate(x => [...document.querySelectorAll('.pr-choice')].find(b => b.querySelector('.pr-hz').textContent === x).click(), word);
+      } else {
+        await p.click('[data-mute]');
+        continue;
+      }
+      assert.ok(await p.$('.pr-dock.ok'), 'a right answer is refused');
+      await p.click('[data-next]');
+    }
+    await p.waitForSelector('.pr-end');
+    await p.click('[data-quit]');
+    assert.equal(await p.getAttribute('#btnReview', 'aria-pressed'), 'true');
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: after one visit, the lesson, its text and its recordings work offline', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone });
+  try {
+    const p = await ctx.newPage();
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    await p.goto(`${base}/lessons.html`);
+    await p.evaluate(() => navigator.serviceWorker.ready);
+    await p.reload();                                            // the worker now serves the page
+    const cached = () => p.evaluate(async () => (await (await caches.open((await caches.keys())[0])).keys()).filter(r => r.url.includes('/audio/l/')).length);
+    for (let i = 0; i < 60 && await cached() < 11; i++) await p.waitForTimeout(250);
+    assert.ok(await cached() >= 11, 'the recordings of the lesson were not fetched ahead');
+    await ctx.setOffline(true);
+    await p.reload();
+    await p.waitForSelector('.exchange');
+    await p.waitForFunction(() => navigator.serviceWorker.controller && LESSONS.length);
+    const played = await p.evaluate(async () => (await fetch('audio/l/' + LESSONS[currentLesson].id + '-3.mp3')).ok);
+    assert.equal(played, true);
+    await p.click('#levelTabs [data-level="2"]');
+    assert.equal(await p.$$eval('#lessonSelect option', o => o.length), 20);
+    await p.goto(`${base}/quiz.html`);
+    await p.click('#learnBtn');
+    await p.waitForSelector('.intro-card');
+  } finally { await ctx.close(); }
+});
+
+test('quiz: answering faster than the recordings load never falls back to the system voice', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  try {
+    await ctx.addInitScript(() => {
+      window.spoken = 0;
+      speechSynthesis.getVoices = () => [{ lang: 'en-US', name: 'English' }];
+      speechSynthesis.speak = u => { if (u.text.trim()) window.spoken++; };
+    });
+    const p = await ctx.newPage();
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    await p.route('**/audio/w/**', async r => { await new Promise(f => setTimeout(f, 60)); await r.continue(); });
+    await p.goto(`${base}/lessons.html`);
+    await p.waitForTimeout(600);
+    const results = await p.evaluate(async () => {
+      const all = [];
+      for (let i = 0; i < 12; i++) { all.push(Speech.speak('你', { src: `audio/w/4f60.mp3?${i}` })); await new Promise(r => setTimeout(r, 25 + i * 10)); }
+      Speech.stop();
+      return Promise.all(all);
+    });
+    assert.deepEqual([...new Set(results)], ['stopped']);
+    assert.equal(await p.evaluate(() => window.spoken), 0);
+    assert.equal(await p.$('.speech-notice'), null, 'the “no Chinese voice” message shows although the files exist');
+  } finally { await ctx.close(); }
+});
+
+for (const width of [320, 360]) {
+  test(`every app page fits a ${width} px phone, in both languages`, { skip }, async () => {
+    for (const lang of ['fr', 'en']) await Promise.all(['index.html', 'app.html', 'quiz.html', 'lessons.html'].map(async page => {
+      const ctx = await browser.newContext({ viewport: { width, height: 640 }, serviceWorkers: 'block' });
+      try {
+        await ctx.addInitScript(l => localStorage.setItem('xuehanyu.lang', l), lang);
+        const p = await ctx.newPage();
+        await p.route(u => !u.toString().startsWith(base), r => r.abort());
+        await p.goto(`${base}/${page}`);
+        await p.waitForTimeout(700);
+        const out = await p.evaluate(() => (document.documentElement.scrollWidth <= innerWidth + 1 ? [] :
+          [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > innerWidth + 1).slice(0, 4).map(e => e.id || e.className || e.tagName)));
+        assert.deepEqual(out, [], `${page} (${lang})`);
+        if (page === 'lessons.html') {
+          await p.click('#btnReview');
+          assert.ok(await p.evaluate(() => document.getElementById('btnNext').getBoundingClientRect().right <= document.querySelector('.lesson-dock').getBoundingClientRect().right), `${lang}: the next button leaves the bar`);
+        }
+      } finally { await ctx.close(); }
+    }));
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Several tabs, small phones, names, keyboard: found by hand, kept fixed here
+// ---------------------------------------------------------------------------
+test('quiz: answers saved in another tab are taken in, not overwritten', { skip }, async () => {
+  const { p, ctx } = await open('quiz.html', 'phone');
+  try {
+    const q = await ctx.newPage();
+    await q.goto(base + '/quiz.html');
+    await q.waitForSelector('#nextWords .nw');
+    await q.evaluate(() => gradeWord(WORDS[0], true));
+    await p.waitForFunction(() => cards[WORDS[0].slug]);
+    await p.evaluate(() => gradeWord(WORDS[1], true));
+    const saved = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('xuehanyu.srs.v1'))).length);
+    assert.equal(saved, 2);
+  } finally { await ctx.close(); }
+});
+
+test('quiz: the hub previews the next new words and says « 1 jour de suite »', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'phone');
+  try {
+    assert.equal(await p.$$eval('#nextWords .nw', e => e.length), 5);
+    await p.evaluate(() => { Progress.add(1); updateHub(); });
+    assert.match(await p.textContent('.stats'), /1\s*jour de suite/);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('quiz: on a 360 × 640 phone the picture and the four answers fit together, and « can’t listen » goes once answered', { skip }, async () => {
+  const { p, ctx } = await open('quiz.html', 'phone');
+  try {
+    await p.setViewportSize({ width: 360, height: 640 });
+    await p.click('.mode-tab[data-mode="img2word"]');
+    await p.click('#startBtn');
+    await p.waitForSelector('#choices .choice');
+    const bottom = await p.$$eval('#choices .choice', c => Math.max(...c.map(x => x.getBoundingClientRect().bottom)));
+    assert.ok(bottom <= 640, `the last answer ends at ${bottom}px`);
+    await p.click('#sessionClose');
+    await p.click('.mode-tab[data-mode="listen"]');
+    await p.click('#startBtn');
+    await p.click('#choices .choice');
+    assert.equal(await p.isVisible('#cantListen'), false);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: 小雪 and 小雨 are shown as one first name, never as « small » + « snow »', { skip }, async () => {
+  const { p, ctx, errors } = await open('lessons.html', 'phone');
+  try {
+    const chips = await p.$$eval('.exchange[data-i="0"] .chip', c => c.map(x => x.textContent));
+    assert.ok(chips.includes('小雪') && !chips.includes('雪'), chips.join(' '));
+    assert.match(await p.textContent('.vocab-item.name'), /小雪.*Xiǎo Xuě.*prénom/s);
+    await p.click('.exchange[data-i="0"] .chip:has-text("小雪")');
+    assert.match(await p.textContent('.word-pop'), /prénom/);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: every lesson of both levels has its picture', { skip }, async () => {
+  const { p, ctx } = await open('lessons.html', 'phone');
+  try {
+    const bare = await p.evaluate(() => LEVELS.flatMap(n => SETS[n].lessons).filter(l => !wordPicture(COVERS[l.id] || '')).map(l => l.id));
+    assert.deepEqual(bare, []);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: ticking, unticking and ticking a lesson counts its words once a day', { skip }, async () => {
+  const { p, ctx } = await open('lessons.html', 'phone');
+  try {
+    const today = () => p.evaluate(() => Progress.today(Progress.load()));
+    await p.click('#btnReview');
+    const once = await today();
+    assert.ok(once > 0);
+    await p.click('#btnReview');
+    await p.click('#btnReview');
+    assert.equal(await today(), once);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: ?lang=en opens the page in English, and the switch still works', { skip }, async () => {
+  const { p, ctx } = await open('lessons.html?lang=en', 'phone');
+  try {
+    assert.equal(await p.getAttribute('html', 'lang'), 'en');
+    assert.match(await p.textContent('#sandhiNote'), /3rd tones/);
+    await p.click('.lang-switch [data-lang="fr"]');
+    assert.equal(await p.getAttribute('html', 'lang'), 'fr');
+    assert.match(await p.textContent('#sandhiNote'), /3es tons/);
+  } finally { await ctx.close(); }
+});
+
+test('lessons → quiz: « Apprendre ces mots » learns the words of that lesson only', { skip }, async () => {
+  const { p, ctx, errors } = await open('lessons.html', 'phone');
+  try {
+    await p.click('.lesson-vocab-head a');
+    await p.waitForSelector('#focusLesson b');
+    assert.equal(await p.textContent('#focusLesson b'), 'Se présenter');
+    const outside = await p.evaluate(() => {
+      const words = Examples.lessons.get('presentation').words;
+      startSession('learn');
+      return deck.filter(w => !words.includes(w.char)).map(w => w.char);
+    });
+    assert.deepEqual(outside, []);
+    await p.click('#sessionClose');
+    await p.click('#focusLesson button');
+    assert.equal(await p.isVisible('#focusLesson'), false);
+    assert.ok(!p.url().includes('lesson='));
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('film → quiz: ?text= learns the words of that text only, an unknown one falls back to the level', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html?text=film-titanic', 'phone');
+  try {
+    await p.waitForSelector('#focusLesson b');
+    assert.equal(await p.textContent('#focusLesson b'), 'Titanic');
+    const outside = await p.evaluate(async () => {
+      const film = (await (await fetch('texts/films.json')).json()).texts.find(x => x.id === 'film-titanic');
+      const words = film.paragraphs.flat().flatMap(s => s.words);
+      startSession('learn');
+      return { n: deck.length, out: deck.filter(w => !words.includes(w.char)).map(w => w.char) };
+    });
+    assert.ok(outside.n >= 5);
+    assert.deepEqual(outside.out, []);
+    await p.goto(`${base}/quiz.html?text=film-nothing`);
+    await p.waitForSelector('#learnBtn:not([disabled])');
+    assert.equal(await p.isVisible('#focusLesson'), false);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+test('no page asks a third-party server for anything (the site promises « sans traçage »)', { skip }, async () => {
+  for (const name of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
+    const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+    try {
+      const p = await ctx.newPage();
+      const out = [];
+      await p.route(u => !u.toString().startsWith(base), r => { out.push(new URL(r.request().url()).hostname); return r.abort(); });
+      await p.goto(`${base}/${name}`);
+      await p.waitForTimeout(900);
+      assert.deepEqual([...new Set(out)].filter(h => h !== 'analytics.mintaka.cc'), [], name);      // our own anonymous counter
+    } finally { await ctx.close(); }
+  }
 });

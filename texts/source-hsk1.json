@@ -1,0 +1,2117 @@
+{
+ "level": 1,
+ "texts": [
+  {
+   "id": "le-chat-et-le-lait",
+   "title": {
+    "zh": "猫和牛奶",
+    "fr": "Le chat et le lait",
+    "en": "The cat and the milk"
+   },
+   "summary": {
+    "fr": "Une tasse de lait sur la table, un chat gourmand : qui a bu le lait pendant l'appel téléphonique ?",
+    "en": "A cup of milk on the table and a cat who loves milk: who drank it during the phone call?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我家的猫很小，也很漂亮。",
+      "fr": "Notre chat est petit, et très beau aussi.",
+      "en": "Our cat is small, and very pretty too."
+     },
+     {
+      "zh": "它非常喜欢喝牛奶。",
+      "fr": "Il adore boire du lait.",
+      "en": "It loves drinking milk."
+     }
+    ],
+    [
+     {
+      "zh": "今天早上，我的牛奶在桌子上。",
+      "fr": "Ce matin, mon lait était sur la table.",
+      "en": "This morning, my milk was on the table."
+     },
+     {
+      "zh": "我去外边打电话。",
+      "fr": "Je suis sorti téléphoner.",
+      "en": "I went outside to make a phone call."
+     },
+     {
+      "zh": "我回来的时候，杯子里没有牛奶了。",
+      "fr": "Quand je suis revenu, il n'y avait plus de lait dans la tasse.",
+      "en": "When I came back, there was no milk left in the cup."
+     },
+     {
+      "zh": "猫在椅子上睡觉。",
+      "fr": "Le chat dormait sur la chaise.",
+      "en": "The cat was sleeping on the chair."
+     },
+     {
+      "zh": "是谁喝了我的牛奶？",
+      "fr": "Qui a bu mon lait ?",
+      "en": "Who drank my milk?"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "早上，牛奶在哪儿？",
+      "fr": "Où était le lait, ce matin ?",
+      "en": "Where was the milk this morning?"
+     },
+     "a": {
+      "zh": "牛奶在桌子上。",
+      "fr": "Le lait était sur la table.",
+      "en": "The milk was on the table."
+     }
+    },
+    {
+     "q": {
+      "zh": "我回来的时候，猫在做什么？",
+      "fr": "Que faisait le chat quand je suis revenu ?",
+      "en": "What was the cat doing when I came back?"
+     },
+     "a": {
+      "zh": "猫在椅子上睡觉。",
+      "fr": "Le chat dormait sur la chaise.",
+      "en": "The cat was sleeping on the chair."
+     }
+    },
+    {
+     "q": {
+      "zh": "谁喝了牛奶？",
+      "fr": "Qui a bu le lait ?",
+      "en": "Who drank the milk?"
+     },
+     "a": {
+      "zh": "是猫喝了牛奶。",
+      "fr": "C'est le chat qui a bu le lait.",
+      "en": "The cat drank the milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "un-coup-de-fil-au-professeur",
+   "title": {
+    "zh": "给老师打电话",
+    "fr": "Un coup de fil au professeur",
+    "en": "A phone call to the teacher"
+   },
+   "summary": {
+    "fr": "Un élève n'a pas envie d'aller en classe et téléphone à son professeur, mais il se trahit tout seul.",
+    "en": "A pupil does not feel like going to school and calls his teacher, but he gives himself away."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "今天小雨不想去上学。",
+      "fr": "Aujourd'hui, Xiaoyu n'a pas envie d'aller à l'école.",
+      "en": "Today Xiaoyu doesn't want to go to school."
+     },
+     {
+      "zh": "早上七点半，他给老师打电话。",
+      "fr": "À sept heures et demie du matin, il téléphone à son professeur.",
+      "en": "At half past seven in the morning, he calls his teacher."
+     }
+    ],
+    [
+     {
+      "zh": "喂，是老师吗？您好！",
+      "fr": "Allô, c'est le professeur ? Bonjour !",
+      "en": "Hello, is that the teacher? Good morning!"
+     },
+     {
+      "zh": "我儿子小雨生病了，今天不能去学校。",
+      "fr": "Mon fils Xiaoyu est malade, il ne peut pas aller à l'école aujourd'hui.",
+      "en": "My son Xiaoyu is ill, he can't go to school today."
+     }
+    ],
+    [
+     {
+      "zh": "老师说：我知道了。",
+      "fr": "Le professeur dit : « C'est noté. »",
+      "en": "The teacher says, \"I see.\""
+     },
+     {
+      "zh": "老师问：请问，您是谁？",
+      "fr": "Le professeur demande : « Et vous êtes ? »",
+      "en": "The teacher asks, \"And who is speaking, please?\""
+     },
+     {
+      "zh": "小雨说：我是我爸爸！",
+      "fr": "Xiaoyu répond : « Je suis mon papa ! »",
+      "en": "Xiaoyu says, \"I'm my dad!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "小雨几点给老师打电话？",
+      "fr": "À quelle heure Xiaoyu téléphone-t-il au professeur ?",
+      "en": "What time does Xiaoyu call the teacher?"
+     },
+     "a": {
+      "zh": "他早上七点半给老师打电话。",
+      "fr": "Il téléphone au professeur à sept heures et demie du matin.",
+      "en": "He calls the teacher at half past seven in the morning."
+     }
+    },
+    {
+     "q": {
+      "zh": "小雨真的生病了吗？",
+      "fr": "Xiaoyu est-il vraiment malade ?",
+      "en": "Is Xiaoyu really ill?"
+     },
+     "a": {
+      "zh": "他没有生病，他不想去上学。",
+      "fr": "Il n'est pas malade, il n'a pas envie d'aller à l'école.",
+      "en": "He isn't ill, he doesn't want to go to school."
+     }
+    },
+    {
+     "q": {
+      "zh": "小雨说他是谁？",
+      "fr": "Qui Xiaoyu dit-il être ?",
+      "en": "Who does Xiaoyu say he is?"
+     },
+     "a": {
+      "zh": "他说：我是我爸爸！",
+      "fr": "Il dit : « Je suis mon papa ! »",
+      "en": "He says, \"I'm my dad!\""
+     }
+    }
+   ]
+  },
+  {
+   "id": "un-dimanche-matin",
+   "title": {
+    "zh": "星期天的早上",
+    "fr": "Un dimanche matin",
+    "en": "A Sunday morning"
+   },
+   "summary": {
+    "fr": "Dimanche, dix heures : le père et l'enfant dorment encore quand la mère téléphone du supermarché.",
+    "en": "Sunday, ten o'clock: father and child are still asleep when Mum calls from the supermarket."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "今天是星期天。",
+      "fr": "Aujourd'hui, c'est dimanche.",
+      "en": "Today is Sunday."
+     },
+     {
+      "zh": "爸爸不上班，我也不上学。",
+      "fr": "Papa ne travaille pas, et moi, je n'ai pas école.",
+      "en": "Dad isn't working, and I don't have school."
+     },
+     {
+      "zh": "上午十点了，我们还在睡觉。",
+      "fr": "Il est dix heures du matin et nous dormons encore.",
+      "en": "It's ten in the morning and we are still asleep."
+     }
+    ],
+    [
+     {
+      "zh": "妈妈在超市给爸爸打电话。",
+      "fr": "Du supermarché, maman téléphone à papa.",
+      "en": "Mum calls Dad from the supermarket."
+     },
+     {
+      "zh": "她问：你们起床了吗？",
+      "fr": "Elle demande : « Vous êtes levés ? »",
+      "en": "She asks, \"Are you up?\""
+     },
+     {
+      "zh": "爸爸说：起床了，我们正在吃面包呢。",
+      "fr": "Papa répond : « Oui, nous sommes en train de manger du pain. »",
+      "en": "Dad says, \"Yes, we're just eating some bread.\""
+     },
+     {
+      "zh": "妈妈说：家里没有面包了，我正在买呢！",
+      "fr": "Maman dit : « Il n'y a plus de pain à la maison, je suis justement en train d'en acheter ! »",
+      "en": "Mum says, \"There's no bread left at home, I'm buying some right now!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "今天星期几？",
+      "fr": "Quel jour sommes-nous ?",
+      "en": "What day is it today?"
+     },
+     "a": {
+      "zh": "今天是星期天。",
+      "fr": "Aujourd'hui, c'est dimanche.",
+      "en": "Today is Sunday."
+     }
+    },
+    {
+     "q": {
+      "zh": "妈妈在哪儿？",
+      "fr": "Où est maman ?",
+      "en": "Where is Mum?"
+     },
+     "a": {
+      "zh": "妈妈在超市。",
+      "fr": "Maman est au supermarché.",
+      "en": "Mum is at the supermarket."
+     }
+    },
+    {
+     "q": {
+      "zh": "爸爸真的在吃面包吗？",
+      "fr": "Papa est-il vraiment en train de manger du pain ?",
+      "en": "Is Dad really eating bread?"
+     },
+     "a": {
+      "zh": "没有，家里没有面包了。",
+      "fr": "Non, il n'y a plus de pain à la maison.",
+      "en": "No, there is no bread left at home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "quelle-heure-est-il",
+   "title": {
+    "zh": "八点了！",
+    "fr": "Il est huit heures !",
+    "en": "It's eight o'clock!"
+   },
+   "summary": {
+    "fr": "Xiaoyu se réveille en retard et part à l'école sans petit déjeuner, mais une fois arrivé il ne trouve personne.",
+    "en": "Xiaoyu wakes up late and leaves for school without breakfast, but when he arrives nobody is there."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "小雨看了看手机：八点了！",
+      "fr": "Xiaoyu regarde son téléphone : huit heures !",
+      "en": "Xiaoyu looks at his phone: eight o'clock!"
+     },
+     {
+      "zh": "他八点要上课。",
+      "fr": "Il a cours à huit heures.",
+      "en": "He has class at eight."
+     },
+     {
+      "zh": "他没有吃早饭，也没有喝水。",
+      "fr": "Il ne prend pas de petit déjeuner et ne boit même pas d'eau.",
+      "en": "He doesn't eat breakfast, and doesn't even drink any water."
+     }
+    ],
+    [
+     {
+      "zh": "八点二十分，小雨到了学校。",
+      "fr": "À huit heures vingt, Xiaoyu arrive à l'école.",
+      "en": "At twenty past eight, Xiaoyu gets to school."
+     },
+     {
+      "zh": "学校里一个人也没有。",
+      "fr": "Dans l'école, il n'y a personne.",
+      "en": "There is nobody in the school."
+     },
+     {
+      "zh": "他给同学打电话：你们都在哪儿？",
+      "fr": "Il téléphone à un camarade : « Vous êtes tous où ? »",
+      "en": "He calls a classmate: \"Where are you all?\""
+     },
+     {
+      "zh": "同学说：都在家里睡觉呢。",
+      "fr": "Le camarade répond : « On est tous chez nous, en train de dormir. »",
+      "en": "The classmate says, \"We're all at home, sleeping.\""
+     },
+     {
+      "zh": "今天是星期六！",
+      "fr": "« On est samedi ! »",
+      "en": "\"It's Saturday!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "小雨几点到学校？",
+      "fr": "À quelle heure Xiaoyu arrive-t-il à l'école ?",
+      "en": "What time does Xiaoyu get to school?"
+     },
+     "a": {
+      "zh": "他八点二十分到学校。",
+      "fr": "Il arrive à l'école à huit heures vingt.",
+      "en": "He gets to school at twenty past eight."
+     }
+    },
+    {
+     "q": {
+      "zh": "学校里有学生吗？",
+      "fr": "Y a-t-il des élèves dans l'école ?",
+      "en": "Are there any pupils in the school?"
+     },
+     "a": {
+      "zh": "没有，学校里一个人也没有。",
+      "fr": "Non, il n'y a personne dans l'école.",
+      "en": "No, there is nobody in the school."
+     }
+    },
+    {
+     "q": {
+      "zh": "同学们都在哪儿？",
+      "fr": "Où sont tous les camarades ?",
+      "en": "Where are all the classmates?"
+     },
+     "a": {
+      "zh": "他们都在家里睡觉。",
+      "fr": "Ils dorment tous chez eux.",
+      "en": "They are all at home, sleeping."
+     }
+    }
+   ]
+  },
+  {
+   "id": "le-chien-qui-ne-veut-pas-rentrer",
+   "title": {
+    "zh": "狗不想回家",
+    "fr": "Le chien qui ne veut pas rentrer",
+    "en": "The dog that doesn't want to go home"
+   },
+   "summary": {
+    "fr": "Il est tard, il fait froid, mais le chien veut rester dehors. Comment le faire rentrer à la maison ?",
+    "en": "It is late and cold, but the dog wants to stay outside. How do you get it to come home?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我家的狗三岁了，非常大。",
+      "fr": "Notre chien a trois ans, il est très grand.",
+      "en": "Our dog is three years old and very big."
+     },
+     {
+      "zh": "它很喜欢去外边玩。",
+      "fr": "Il aime beaucoup aller jouer dehors.",
+      "en": "It loves going outside to play."
+     }
+    ],
+    [
+     {
+      "zh": "今天下午，我和它在外边玩了两个小时。",
+      "fr": "Cet après-midi, j'ai joué deux heures dehors avec lui.",
+      "en": "This afternoon, I played outside with it for two hours."
+     },
+     {
+      "zh": "六点了，天很冷，我说：我们回家吧！",
+      "fr": "À six heures, il faisait froid, j'ai dit : « On rentre ! »",
+      "en": "At six o'clock it was cold, and I said, \"Let's go home!\""
+     },
+     {
+      "zh": "狗看了看我，坐下了。",
+      "fr": "Le chien m'a regardé et s'est assis.",
+      "en": "The dog looked at me and sat down."
+     },
+     {
+      "zh": "它不想回家。",
+      "fr": "Il ne voulait pas rentrer.",
+      "en": "It didn't want to go home."
+     }
+    ],
+    [
+     {
+      "zh": "我说：家里有好吃的东西！",
+      "fr": "J'ai dit : « Il y a de bonnes choses à manger à la maison ! »",
+      "en": "I said, \"There's something good to eat at home!\""
+     },
+     {
+      "zh": "现在狗在前边，我在后边。",
+      "fr": "Maintenant, c'est le chien qui est devant, et moi derrière.",
+      "en": "Now the dog is in front, and I'm behind."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "狗几岁了？",
+      "fr": "Quel âge a le chien ?",
+      "en": "How old is the dog?"
+     },
+     "a": {
+      "zh": "狗三岁了。",
+      "fr": "Le chien a trois ans.",
+      "en": "The dog is three years old."
+     }
+    },
+    {
+     "q": {
+      "zh": "他们在外边玩了几个小时？",
+      "fr": "Combien d'heures ont-ils joué dehors ?",
+      "en": "How many hours did they play outside?"
+     },
+     "a": {
+      "zh": "他们在外边玩了两个小时。",
+      "fr": "Ils ont joué deux heures dehors.",
+      "en": "They played outside for two hours."
+     }
+    },
+    {
+     "q": {
+      "zh": "家里有什么？",
+      "fr": "Qu'y a-t-il à la maison ?",
+      "en": "What is there at home?"
+     },
+     "a": {
+      "zh": "家里有好吃的东西。",
+      "fr": "Il y a de bonnes choses à manger à la maison.",
+      "en": "There is something good to eat at home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "acheter-des-pommes",
+   "title": {
+    "zh": "买苹果",
+    "fr": "Acheter des pommes",
+    "en": "Buying apples"
+   },
+   "summary": {
+    "fr": "Un enfant achète huit pommes pour sa mère, mais il en reste beaucoup moins quand il arrive à la maison.",
+    "en": "A child buys eight apples for his mother, but far fewer are left by the time he gets home."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "妈妈想吃苹果，我去水果店买。",
+      "fr": "Maman a envie de pommes, je vais en acheter chez le marchand de fruits.",
+      "en": "Mum feels like apples, so I go to the fruit shop to buy some."
+     },
+     {
+      "zh": "卖苹果的女士说：两块钱一个，很便宜！",
+      "fr": "La vendeuse de pommes dit : « Deux yuans pièce, ce n'est pas cher ! »",
+      "en": "The lady selling apples says, \"Two yuan each, that's cheap!\""
+     },
+     {
+      "zh": "我买了八个。",
+      "fr": "J'en achète huit.",
+      "en": "I buy eight."
+     }
+    ],
+    [
+     {
+      "zh": "回家的时候，我看见了小雪和小雨。",
+      "fr": "En rentrant, je vois Xiaoxue et Xiaoyu.",
+      "en": "On my way home, I see Xiaoxue and Xiaoyu."
+     },
+     {
+      "zh": "我给了他们三个苹果。",
+      "fr": "Je leur donne trois pommes.",
+      "en": "I give them three apples."
+     },
+     {
+      "zh": "我也吃了两个，真好吃！",
+      "fr": "J'en mange deux aussi. Qu'elles sont bonnes !",
+      "en": "I eat two as well. They're really good!"
+     }
+    ],
+    [
+     {
+      "zh": "到家后，妈妈问：你买了几个苹果？",
+      "fr": "À la maison, maman demande : « Tu as acheté combien de pommes ? »",
+      "en": "Once I'm home, Mum asks, \"How many apples did you buy?\""
+     },
+     {
+      "zh": "我说：我买了八个，现在还有三个。",
+      "fr": "Je réponds : « J'en ai acheté huit, il en reste trois. »",
+      "en": "I say, \"I bought eight, and there are three left.\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "苹果多少钱一个？",
+      "fr": "Combien coûte une pomme ?",
+      "en": "How much is one apple?"
+     },
+     "a": {
+      "zh": "苹果两块钱一个。",
+      "fr": "Les pommes coûtent deux yuans pièce.",
+      "en": "The apples are two yuan each."
+     }
+    },
+    {
+     "q": {
+      "zh": "我给了小雪和小雨几个苹果？",
+      "fr": "Combien de pommes ai-je données à Xiaoxue et Xiaoyu ?",
+      "en": "How many apples did I give Xiaoxue and Xiaoyu?"
+     },
+     "a": {
+      "zh": "我给了他们三个苹果。",
+      "fr": "Je leur ai donné trois pommes.",
+      "en": "I gave them three apples."
+     }
+    },
+    {
+     "q": {
+      "zh": "到家的时候还有几个苹果？",
+      "fr": "Combien de pommes reste-t-il en arrivant à la maison ?",
+      "en": "How many apples are left when I get home?"
+     },
+     "a": {
+      "zh": "还有三个苹果。",
+      "fr": "Il reste trois pommes.",
+      "en": "There are three apples left."
+     }
+    }
+   ]
+  },
+  {
+   "id": "le-telephone-perdu",
+   "title": {
+    "zh": "我的手机呢？",
+    "fr": "Où est mon téléphone ?",
+    "en": "Where's my phone?"
+   },
+   "summary": {
+    "fr": "Xiaoyu cherche son téléphone dans toute la maison ; sa mère l'appelle, et la sonnerie vient de dehors.",
+    "en": "Xiaoyu looks for his phone all over the house; his mother calls it, and the sound comes from outside."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "小雨在找他的手机。",
+      "fr": "Xiaoyu cherche son téléphone.",
+      "en": "Xiaoyu is looking for his phone."
+     },
+     {
+      "zh": "桌子上没有，椅子上也没有。",
+      "fr": "Il n'est pas sur la table, ni sur la chaise.",
+      "en": "It isn't on the table, and it isn't on the chair either."
+     },
+     {
+      "zh": "他问妈妈：你看见我的手机了吗？",
+      "fr": "Il demande à sa mère : « Tu as vu mon téléphone ? »",
+      "en": "He asks his mum, \"Have you seen my phone?\""
+     },
+     {
+      "zh": "妈妈说：没有看见。",
+      "fr": "Sa mère répond : « Non, je ne l'ai pas vu. »",
+      "en": "His mum says, \"No, I haven't.\""
+     }
+    ],
+    [
+     {
+      "zh": "小雨说：妈妈，你给我打电话吧！",
+      "fr": "Xiaoyu dit : « Maman, appelle-moi ! »",
+      "en": "Xiaoyu says, \"Mum, give me a call!\""
+     },
+     {
+      "zh": "妈妈给他打电话，他们听见了，手机在外边！",
+      "fr": "Sa mère l'appelle, et ils l'entendent : le téléphone est dehors !",
+      "en": "His mum calls him, and they hear it: the phone is outside!"
+     }
+    ],
+    [
+     {
+      "zh": "外边没有人，狗坐在那儿。",
+      "fr": "Dehors, il n'y a personne ; le chien est assis là.",
+      "en": "There is nobody outside; the dog is sitting there."
+     },
+     {
+      "zh": "手机在狗那里！",
+      "fr": "C'est le chien qui a le téléphone !",
+      "en": "The dog has the phone!"
+     },
+     {
+      "zh": "它也想打电话吗？",
+      "fr": "Lui aussi, il veut téléphoner ?",
+      "en": "Does it want to make a call too?"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "小雨在找什么？",
+      "fr": "Que cherche Xiaoyu ?",
+      "en": "What is Xiaoyu looking for?"
+     },
+     "a": {
+      "zh": "他在找他的手机。",
+      "fr": "Il cherche son téléphone.",
+      "en": "He is looking for his phone."
+     }
+    },
+    {
+     "q": {
+      "zh": "谁给小雨打电话？",
+      "fr": "Qui téléphone à Xiaoyu ?",
+      "en": "Who calls Xiaoyu?"
+     },
+     "a": {
+      "zh": "妈妈给小雨打电话。",
+      "fr": "C'est sa mère qui téléphone à Xiaoyu.",
+      "en": "His mum calls Xiaoyu."
+     }
+    },
+    {
+     "q": {
+      "zh": "手机在哪儿？",
+      "fr": "Où est le téléphone ?",
+      "en": "Where is the phone?"
+     },
+     "a": {
+      "zh": "手机在外边，在狗那里。",
+      "fr": "Le téléphone est dehors, c'est le chien qui l'a.",
+      "en": "The phone is outside, the dog has it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "le-taxi",
+   "title": {
+    "zh": "坐出租车",
+    "fr": "Prendre un taxi",
+    "en": "Taking a taxi"
+   },
+   "summary": {
+    "fr": "Un soir de pluie, un client monte dans un taxi pour aller à un hôtel qui est plus près qu'il ne croit.",
+    "en": "One rainy evening, a passenger takes a taxi to a hotel that is nearer than he thinks."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我是开出租车的。",
+      "fr": "Je suis chauffeur de taxi.",
+      "en": "I'm a taxi driver."
+     },
+     {
+      "zh": "今天下雨，坐出租车的人很多。",
+      "fr": "Aujourd'hui, il pleut, beaucoup de gens prennent le taxi.",
+      "en": "It's raining today, and lots of people are taking taxis."
+     }
+    ],
+    [
+     {
+      "zh": "晚上八点，有一个先生上了我的车。",
+      "fr": "À huit heures du soir, un monsieur monte dans ma voiture.",
+      "en": "At eight in the evening, a man gets into my car."
+     },
+     {
+      "zh": "我问：先生，您去哪儿？",
+      "fr": "Je demande : « Où allez-vous, monsieur ? »",
+      "en": "I ask, \"Where to, sir?\""
+     },
+     {
+      "zh": "他说：我去中国饭店。",
+      "fr": "Il répond : « À l'Hôtel de Chine. »",
+      "en": "He says, \"To the China Hotel.\""
+     },
+     {
+      "zh": "我说：您看，那边是中国饭店！",
+      "fr": "Je dis : « Regardez, l'Hôtel de Chine est juste là ! »",
+      "en": "I say, \"Look, the China Hotel is right over there!\""
+     }
+    ],
+    [
+     {
+      "zh": "他看了看外边，问：到了？多少钱？",
+      "fr": "Il regarde dehors et demande : « On est arrivés ? Combien je vous dois ? »",
+      "en": "He looks outside and asks, \"We're here? How much is it?\""
+     },
+     {
+      "zh": "我说：不要钱，您只坐了一分钟。",
+      "fr": "Je réponds : « Rien du tout, vous n'êtes resté assis qu'une minute. »",
+      "en": "I say, \"Nothing at all. You only sat here for one minute.\""
+     },
+     {
+      "zh": "他说：谢谢！今天的出租车真便宜！",
+      "fr": "Il dit : « Merci ! Les taxis ne sont vraiment pas chers aujourd'hui ! »",
+      "en": "He says, \"Thank you! Taxis are really cheap today!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "今天天气怎么样？",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "en": "What's the weather like today?"
+     },
+     "a": {
+      "zh": "今天下雨。",
+      "fr": "Aujourd'hui, il pleut.",
+      "en": "It's raining today."
+     }
+    },
+    {
+     "q": {
+      "zh": "那个先生想去哪儿？",
+      "fr": "Où le monsieur veut-il aller ?",
+      "en": "Where does the man want to go?"
+     },
+     "a": {
+      "zh": "他想去中国饭店。",
+      "fr": "Il veut aller à l'Hôtel de Chine.",
+      "en": "He wants to go to the China Hotel."
+     }
+    },
+    {
+     "q": {
+      "zh": "他坐了几分钟的车？",
+      "fr": "Combien de minutes est-il resté dans le taxi ?",
+      "en": "How many minutes was he in the taxi?"
+     },
+     "a": {
+      "zh": "他只坐了一分钟。",
+      "fr": "Il n'y est resté qu'une minute.",
+      "en": "He was in it for only one minute."
+     }
+    }
+   ]
+  },
+  {
+   "id": "la-nouvelle-ecole",
+   "title": {
+    "zh": "新学校",
+    "fr": "La nouvelle école",
+    "en": "The new school"
+   },
+   "summary": {
+    "fr": "Premier jour dans une nouvelle école : Xiaoxue ne connaît personne, jusqu'à une rencontre à midi.",
+    "en": "First day at a new school: Xiaoxue doesn't know anybody, until she meets someone at noon."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "今天是九月一号，我去新学校上学。",
+      "fr": "Aujourd'hui, c'est le premier septembre, je vais dans une nouvelle école.",
+      "en": "Today is the first of September, and I'm going to a new school."
+     },
+     {
+      "zh": "学校很大，学生很多，我谁也不认识。",
+      "fr": "L'école est grande, il y a beaucoup d'élèves, et je ne connais personne.",
+      "en": "The school is big, there are lots of pupils, and I don't know anybody."
+     }
+    ],
+    [
+     {
+      "zh": "中午，我一个人坐在外边吃饭。",
+      "fr": "À midi, je mange dehors, assise toute seule.",
+      "en": "At noon, I sit outside and eat on my own."
+     },
+     {
+      "zh": "来了一个女同学，她问我叫什么名字。",
+      "fr": "Une camarade arrive et me demande comment je m'appelle.",
+      "en": "A girl from my class comes over and asks me my name."
+     },
+     {
+      "zh": "我说：我叫小雪。",
+      "fr": "Je réponds : « Je m'appelle Xiaoxue. »",
+      "en": "I say, \"My name is Xiaoxue.\""
+     },
+     {
+      "zh": "她很高兴，说：我也叫小雪！",
+      "fr": "Toute contente, elle dit : « Moi aussi, je m'appelle Xiaoxue ! »",
+      "en": "She is delighted and says, \"My name is Xiaoxue too!\""
+     }
+    ],
+    [
+     {
+      "zh": "下午上课的时候，老师问：小雪，这个字怎么读？",
+      "fr": "L'après-midi, en classe, le professeur demande : « Xiaoxue, comment se lit ce caractère ? »",
+      "en": "In class that afternoon, the teacher asks, \"Xiaoxue, how do you read this character?\""
+     },
+     {
+      "zh": "我们两个都说：对不起，我不会！",
+      "fr": "Toutes les deux, nous répondons : « Désolée, je ne sais pas ! »",
+      "en": "We both say, \"Sorry, I don't know!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "她哪天去新学校上学？",
+      "fr": "Quel jour va-t-elle dans sa nouvelle école ?",
+      "en": "What day does she go to her new school?"
+     },
+     "a": {
+      "zh": "她九月一号去新学校上学。",
+      "fr": "Elle va dans sa nouvelle école le premier septembre.",
+      "en": "She goes to her new school on the first of September."
+     }
+    },
+    {
+     "q": {
+      "zh": "中午她在哪儿吃饭？",
+      "fr": "Où mange-t-elle à midi ?",
+      "en": "Where does she eat at noon?"
+     },
+     "a": {
+      "zh": "她一个人坐在外边吃饭。",
+      "fr": "Elle mange dehors, assise toute seule.",
+      "en": "She sits outside and eats on her own."
+     }
+    },
+    {
+     "q": {
+      "zh": "那个女同学叫什么名字？",
+      "fr": "Comment s'appelle sa camarade ?",
+      "en": "What is the other girl's name?"
+     },
+     "a": {
+      "zh": "她也叫小雪。",
+      "fr": "Elle s'appelle Xiaoxue, elle aussi.",
+      "en": "Her name is Xiaoxue too."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ma-journee",
+   "title": {
+    "zh": "我的一天",
+    "fr": "Ma journée",
+    "en": "My day"
+   },
+   "summary": {
+    "fr": "Le narrateur se lève tôt, garde la maison et ne manque pas d'occupations. Saurez-vous deviner qui il est ?",
+    "en": "The narrator gets up early, stays at home and has plenty to do. Can you guess who it is?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我早上六点起床。",
+      "fr": "Je me lève à six heures du matin.",
+      "en": "I get up at six in the morning."
+     },
+     {
+      "zh": "家人都在睡觉，我去叫他们起床。",
+      "fr": "Toute la famille dort, je vais les réveiller.",
+      "en": "The whole family is asleep, so I go and wake them up."
+     },
+     {
+      "zh": "他们给我做早饭，我吃很多。",
+      "fr": "Ils me préparent le petit déjeuner, et je mange beaucoup.",
+      "en": "They make my breakfast, and I eat a lot."
+     }
+    ],
+    [
+     {
+      "zh": "上午，他们都去上班、上学了。",
+      "fr": "Le matin, ils partent tous au travail ou à l'école.",
+      "en": "In the morning, they all go off to work or school."
+     },
+     {
+      "zh": "我一个人在家，也很忙。",
+      "fr": "Moi, je reste tout seul à la maison, et je suis très occupé aussi.",
+      "en": "I stay at home on my own, and I'm very busy too."
+     },
+     {
+      "zh": "我看看外边的车，喝一点儿水，再睡四个小时。",
+      "fr": "Je regarde les voitures dehors, je bois un peu d'eau et je redors quatre heures.",
+      "en": "I watch the cars outside, drink a little water and sleep for another four hours."
+     }
+    ],
+    [
+     {
+      "zh": "下午五点孩子回来，我和他玩。",
+      "fr": "À cinq heures de l'après-midi, l'enfant rentre et je joue avec lui.",
+      "en": "At five in the afternoon the child comes home, and I play with him."
+     },
+     {
+      "zh": "晚上，大家看电视，我坐在爸爸的书上。",
+      "fr": "Le soir, tout le monde regarde la télévision, et moi, je m'installe sur le livre de papa.",
+      "en": "In the evening, everybody watches television, and I sit on Dad's book."
+     }
+    ],
+    [
+     {
+      "zh": "我不上班，也不上学。",
+      "fr": "Je ne travaille pas et je ne vais pas à l'école.",
+      "en": "I don't go to work, and I don't go to school."
+     },
+     {
+      "zh": "我是谁？我是猫！",
+      "fr": "Qui suis-je ? Je suis le chat !",
+      "en": "Who am I? I'm the cat!"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "它几点起床？",
+      "fr": "À quelle heure se lève-t-il ?",
+      "en": "What time does it get up?"
+     },
+     "a": {
+      "zh": "它早上六点起床。",
+      "fr": "Il se lève à six heures du matin.",
+      "en": "It gets up at six in the morning."
+     }
+    },
+    {
+     "q": {
+      "zh": "孩子几点回来？",
+      "fr": "À quelle heure l'enfant rentre-t-il ?",
+      "en": "What time does the child come home?"
+     },
+     "a": {
+      "zh": "孩子下午五点回来。",
+      "fr": "L'enfant rentre à cinq heures de l'après-midi.",
+      "en": "The child comes home at five in the afternoon."
+     }
+    },
+    {
+     "q": {
+      "zh": "晚上它坐在哪儿？",
+      "fr": "Où s'installe-t-il le soir ?",
+      "en": "Where does it sit in the evening?"
+     },
+     "a": {
+      "zh": "它坐在爸爸的书上。",
+      "fr": "Il s'installe sur le livre de papa.",
+      "en": "It sits on Dad's book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "ma-maison",
+   "title": {
+    "zh": "我家的房间",
+    "fr": "Les pièces de ma maison",
+    "en": "The rooms in my home"
+   },
+   "summary": {
+    "fr": "Une visite de la maison, pièce par pièce, avec une chaise que le chat ne veut plus rendre au père.",
+    "en": "A tour of the home, room by room, and a chair that the cat will not give back to the father."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我家有爸爸、妈妈、妹妹和我，还有猫。",
+      "fr": "Chez moi, il y a papa, maman, ma petite sœur et moi, et aussi le chat.",
+      "en": "In my family there are Dad, Mum, my little sister and me, and also the cat."
+     },
+     {
+      "zh": "我们家不大，有四个房间。",
+      "fr": "Notre maison n'est pas grande, elle a quatre pièces.",
+      "en": "Our home isn't big: it has four rooms."
+     }
+    ],
+    [
+     {
+      "zh": "爸爸妈妈住大房间，我和妹妹住小房间。",
+      "fr": "Papa et maman ont la grande chambre, ma petite sœur et moi la petite.",
+      "en": "Mum and Dad have the big room, and my little sister and I have the small one."
+     },
+     {
+      "zh": "我们在第三个房间里吃饭、看电视。",
+      "fr": "Dans la troisième pièce, nous mangeons et nous regardons la télévision.",
+      "en": "In the third room we eat and watch television."
+     },
+     {
+      "zh": "第四个房间里有爸爸的电脑，还有五百本书。",
+      "fr": "Dans la quatrième, il y a l'ordinateur de papa et cinq cents livres.",
+      "en": "In the fourth room, there's Dad's computer and five hundred books."
+     },
+     {
+      "zh": "他喜欢在那儿看书。",
+      "fr": "Il aime y lire.",
+      "en": "He likes to read there."
+     }
+    ],
+    [
+     {
+      "zh": "猫没有房间，它喜欢爸爸的椅子。",
+      "fr": "Le chat n'a pas de chambre, il aime la chaise de papa.",
+      "en": "The cat has no room of its own; it likes Dad's chair."
+     },
+     {
+      "zh": "它白天在椅子上睡觉，晚上也在那儿睡。",
+      "fr": "Il dort sur la chaise le jour, et la nuit aussi.",
+      "en": "It sleeps on the chair in the daytime, and at night too."
+     },
+     {
+      "zh": "爸爸问它：你睡在这儿，我坐哪儿呢？",
+      "fr": "Papa lui demande : « Si tu dors ici, moi, je m'assieds où ? »",
+      "en": "Dad asks it, \"If you sleep here, where do I sit?\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "他们家有几个房间？",
+      "fr": "Combien de pièces leur maison a-t-elle ?",
+      "en": "How many rooms does their home have?"
+     },
+     "a": {
+      "zh": "他们家有四个房间。",
+      "fr": "Leur maison a quatre pièces.",
+      "en": "Their home has four rooms."
+     }
+    },
+    {
+     "q": {
+      "zh": "第四个房间里有什么？",
+      "fr": "Qu'y a-t-il dans la quatrième pièce ?",
+      "en": "What is there in the fourth room?"
+     },
+     "a": {
+      "zh": "第四个房间里有爸爸的电脑，还有五百本书。",
+      "fr": "Dans la quatrième pièce, il y a l'ordinateur de papa et cinq cents livres.",
+      "en": "In the fourth room, there's Dad's computer and five hundred books."
+     }
+    },
+    {
+     "q": {
+      "zh": "猫喜欢在哪儿睡觉？",
+      "fr": "Où le chat aime-t-il dormir ?",
+      "en": "Where does the cat like to sleep?"
+     },
+     "a": {
+      "zh": "它喜欢在爸爸的椅子上睡觉。",
+      "fr": "Il aime dormir sur la chaise de papa.",
+      "en": "It likes to sleep on Dad's chair."
+     }
+    }
+   ]
+  },
+  {
+   "id": "au-restaurant",
+   "title": {
+    "zh": "我会读汉字！",
+    "fr": "Je sais lire les caractères !",
+    "en": "I can read Chinese characters!"
+   },
+   "summary": {
+    "fr": "Un étudiant fier de son chinois commande pour ses amis dans un restaurant, sans tout comprendre.",
+    "en": "A student who is proud of his Chinese orders for his friends in a restaurant, without understanding it all."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我是大学生，学了一年汉语。",
+      "fr": "Je suis étudiant, j'ai fait un an de chinois.",
+      "en": "I'm a university student, and I've studied Chinese for a year."
+     },
+     {
+      "zh": "昨天晚上，我和两个朋友去饭店吃饭。",
+      "fr": "Hier soir, je suis allé dîner au restaurant avec deux amis.",
+      "en": "Yesterday evening, I went to a restaurant with two friends."
+     },
+     {
+      "zh": "饭店里写的都是汉字。",
+      "fr": "Au restaurant, tout était écrit en caractères chinois.",
+      "en": "Everything in the restaurant was written in Chinese characters."
+     }
+    ],
+    [
+     {
+      "zh": "朋友问我：这些字你都认识吗？",
+      "fr": "Mes amis m'ont demandé : « Tu connais tous ces caractères ? »",
+      "en": "My friends asked me, \"Do you know all these characters?\""
+     },
+     {
+      "zh": "有些字我不认识，我没有说。",
+      "fr": "Il y en avait que je ne connaissais pas, mais je ne l'ai pas dit.",
+      "en": "There were some I didn't know, but I didn't say so."
+     },
+     {
+      "zh": "我说：我会读！我们要这个、这个和这个。",
+      "fr": "J'ai dit : « Je sais lire ! Nous prendrons ça, ça et ça. »",
+      "en": "I said, \"I can read them! We'll have this, this and this.\""
+     }
+    ],
+    [
+     {
+      "zh": "饭店的人看了看我们，说：对不起，先生。",
+      "fr": "La serveuse nous a regardés et a dit : « Excusez-moi, monsieur. »",
+      "en": "The waitress looked at us and said, \"Excuse me, sir.\""
+     },
+     {
+      "zh": "这三个都是茶，你们不吃饭吗？",
+      "fr": "« Ce sont trois thés. Vous ne mangez pas ? »",
+      "en": "\"These three are all teas. Aren't you eating?\""
+     },
+     {
+      "zh": "我说：吃！我们再要三十个饺子！",
+      "fr": "J'ai répondu : « Si ! Nous prendrons aussi trente raviolis ! »",
+      "en": "I said, \"Yes, we are! We'll have thirty dumplings as well!\""
+     },
+     {
+      "zh": "饺子这两个字，我真的认识。",
+      "fr": "Ces deux caractères-là, « raviolis », je les connais vraiment.",
+      "en": "\"Dumplings\": those two characters I really do know."
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "这个、这个和这个都是什么？",
+      "fr": "« Ça, ça et ça », qu'est-ce que c'était ?",
+      "en": "\"This one, this one and this one\": what were they?"
+     },
+     "a": {
+      "zh": "这三个都是茶。",
+      "fr": "Les trois, c'étaient des thés.",
+      "en": "All three were teas."
+     }
+    },
+    {
+     "q": {
+      "zh": "他和谁去饭店吃饭？",
+      "fr": "Avec qui est-il allé au restaurant ?",
+      "en": "Who did he go to the restaurant with?"
+     },
+     "a": {
+      "zh": "他和两个朋友去饭店吃饭。",
+      "fr": "Il est allé au restaurant avec deux amis.",
+      "en": "He went to the restaurant with two friends."
+     }
+    },
+    {
+     "q": {
+      "zh": "他们要了多少个饺子？",
+      "fr": "Combien de raviolis ont-ils commandés ?",
+      "en": "How many dumplings did they order?"
+     },
+     "a": {
+      "zh": "他们要了三十个饺子。",
+      "fr": "Ils ont commandé trente raviolis.",
+      "en": "They ordered thirty dumplings."
+     }
+    }
+   ]
+  },
+  {
+   "id": "apprendre-les-caracteres",
+   "title": {
+    "zh": "汉字真好玩儿",
+    "fr": "Que les caractères sont amusants !",
+    "en": "Chinese characters are fun"
+   },
+   "summary": {
+    "fr": "La professeure ajoute un trait à chaque caractère : 人, 大, 天. Et si l'on en ajoute encore un ?",
+    "en": "The teacher adds one stroke to each character: 人, 大, 天. What happens if you add another?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我们的汉语老师是中国人，大家都喜欢上她的课。",
+      "fr": "Notre professeure de chinois est chinoise, tout le monde aime ses cours.",
+      "en": "Our Chinese teacher is from China, and everybody likes her lessons."
+     },
+     {
+      "zh": "今天上午，她写了一个字，问：这是什么字？",
+      "fr": "Ce matin, elle a écrit un caractère et demandé : « Quel est ce caractère ? »",
+      "en": "This morning she wrote a character and asked, \"What character is this?\""
+     },
+     {
+      "zh": "我们都会读：是人！",
+      "fr": "Nous savions tous le lire : « C'est 人 (une personne) ! »",
+      "en": "We could all read it: \"It's 人 (person)!\""
+     }
+    ],
+    [
+     {
+      "zh": "老师在人字上写了一个一，问：现在呢？",
+      "fr": "Elle a tracé un 一 (un) sur 人 et demandé : « Et maintenant ? »",
+      "en": "The teacher wrote 一 (one) on top of 人 and asked, \"And now?\""
+     },
+     {
+      "zh": "我们说：是大！",
+      "fr": "Nous avons dit : « C'est 大 (grand) ! »",
+      "en": "We said, \"It's 大 (big)!\""
+     },
+     {
+      "zh": "她在大字上也写了一个一，问：现在呢？",
+      "fr": "Elle a tracé un 一 sur 大 aussi et demandé : « Et maintenant ? »",
+      "en": "She wrote 一 on top of 大 too and asked, \"And now?\""
+     },
+     {
+      "zh": "我说：是天！今天的天！",
+      "fr": "J'ai dit : « C'est 天 (jour) ! Comme dans aujourd'hui ! »",
+      "en": "I said, \"It's 天 (day)! As in 'today'!\""
+     }
+    ],
+    [
+     {
+      "zh": "老师很高兴，说：很好！",
+      "fr": "La professeure, contente, a dit : « Très bien ! »",
+      "en": "The teacher was pleased and said, \"Very good!\""
+     },
+     {
+      "zh": "小雨说：老师，我有一个问题。",
+      "fr": "Xiaoyu a dit : « Madame, j'ai une question. »",
+      "en": "Xiaoyu said, \"Teacher, I have a question.\""
+     },
+     {
+      "zh": "天字上再写一个一，是明天吗？",
+      "fr": "« Si on ajoute encore un 一 sur 天, est-ce que ça fait demain ? »",
+      "en": "\"If you write another 一 on top of 天, is it 'tomorrow'?\""
+     },
+     {
+      "zh": "老师说：不对，我们明天再学吧！",
+      "fr": "Elle a répondu : « Non ! On verra la suite demain ! »",
+      "en": "The teacher said, \"No! Let's learn some more tomorrow!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "老师是哪国人？",
+      "fr": "De quel pays est la professeure ?",
+      "en": "What country is the teacher from?"
+     },
+     "a": {
+      "zh": "老师是中国人。",
+      "fr": "La professeure est chinoise.",
+      "en": "The teacher is from China."
+     }
+    },
+    {
+     "q": {
+      "zh": "老师写的第一个字是什么？",
+      "fr": "Quel est le premier caractère écrit par la professeure ?",
+      "en": "What is the first character the teacher writes?"
+     },
+     "a": {
+      "zh": "第一个字是人。",
+      "fr": "Le premier caractère est 人 (une personne).",
+      "en": "The first character is 人 (person)."
+     }
+    },
+    {
+     "q": {
+      "zh": "大字上写一个一，是什么字？",
+      "fr": "Si l'on trace un 一 sur 大, quel caractère obtient-on ?",
+      "en": "If you write 一 on top of 大, what character is it?"
+     },
+     "a": {
+      "zh": "是天，今天的天。",
+      "fr": "C'est 天, comme dans « aujourd'hui ».",
+      "en": "It's 天, as in \"today\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "au-cinema",
+   "title": {
+    "zh": "哥哥看电影",
+    "fr": "Mon frère au cinéma",
+    "en": "My brother at the cinema"
+   },
+   "summary": {
+    "fr": "Après une longue journée, un jeune homme emmène sa petite amie au cinéma et s'endort pendant le film.",
+    "en": "After a long day at work, a young man takes his girlfriend to the cinema and falls asleep during the film."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "哥哥的女朋友很喜欢看中国电影。",
+      "fr": "La petite amie de mon frère aime beaucoup les films chinois.",
+      "en": "My brother's girlfriend loves Chinese films."
+     },
+     {
+      "zh": "昨天下班后，他请她去电影院看电影。",
+      "fr": "Hier, après le travail, il l'a invitée au cinéma.",
+      "en": "Yesterday after work, he took her to the cinema."
+     },
+     {
+      "zh": "那个电影是晚上八点的，他们买了水和面包。",
+      "fr": "Le film était à huit heures du soir, ils ont acheté de l'eau et du pain.",
+      "en": "The film was at eight in the evening, and they bought water and some bread."
+     }
+    ],
+    [
+     {
+      "zh": "电影很好看，歌也很好听。",
+      "fr": "Le film était très bien, et les chansons étaient belles aussi.",
+      "en": "The film was good, and the songs were lovely too."
+     },
+     {
+      "zh": "哥哥看了十分钟，睡了两个小时。",
+      "fr": "Mon frère a regardé dix minutes, et il a dormi deux heures.",
+      "en": "My brother watched for ten minutes and slept for two hours."
+     }
+    ],
+    [
+     {
+      "zh": "女朋友问他：你觉得电影怎么样？",
+      "fr": "Sa petite amie lui a demandé : « Comment as-tu trouvé le film ? »",
+      "en": "His girlfriend asked him, \"What did you think of the film?\""
+     },
+     {
+      "zh": "哥哥说：非常好！我很喜欢那个医生。",
+      "fr": "Mon frère a répondu : « Excellent ! J'ai beaucoup aimé le médecin. »",
+      "en": "My brother said, \"It was great! I really liked the doctor.\""
+     },
+     {
+      "zh": "女朋友说：电影里没有医生。",
+      "fr": "Sa petite amie a dit : « Il n'y avait pas de médecin dans le film. »",
+      "en": "His girlfriend said, \"There was no doctor in the film.\""
+     },
+     {
+      "zh": "哥哥说：对不起，我请你再看一个吧。",
+      "fr": "Mon frère a dit : « Pardon. Je t'invite à en voir un autre. »",
+      "en": "My brother said, \"Sorry. Let me take you to see another one.\""
+     },
+     {
+      "zh": "她说：好，我看电影，你在家睡觉！",
+      "fr": "Elle a répondu : « D'accord : moi, je vais au cinéma, et toi, tu dors à la maison ! »",
+      "en": "She said, \"All right. I'll watch the film, and you can sleep at home!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "电影是几点的？",
+      "fr": "À quelle heure était le film ?",
+      "en": "What time was the film?"
+     },
+     "a": {
+      "zh": "电影是晚上八点的。",
+      "fr": "Le film était à huit heures du soir.",
+      "en": "The film was at eight in the evening."
+     }
+    },
+    {
+     "q": {
+      "zh": "哥哥看了多少分钟的电影？",
+      "fr": "Combien de minutes du film mon frère a-t-il regardées ?",
+      "en": "How many minutes of the film did my brother watch?"
+     },
+     "a": {
+      "zh": "他看了十分钟。",
+      "fr": "Il en a regardé dix minutes.",
+      "en": "He watched ten minutes of it."
+     }
+    },
+    {
+     "q": {
+      "zh": "电影里有医生吗？",
+      "fr": "Y avait-il un médecin dans le film ?",
+      "en": "Was there a doctor in the film?"
+     },
+     "a": {
+      "zh": "没有，电影里没有医生。",
+      "fr": "Non, il n'y avait pas de médecin dans le film.",
+      "en": "No, there was no doctor in the film."
+     }
+    }
+   ]
+  },
+  {
+   "id": "les-nouveaux-vetements",
+   "title": {
+    "zh": "太贵了！",
+    "fr": "C'est trop cher !",
+    "en": "Too expensive!"
+   },
+   "summary": {
+    "fr": "La mère renonce à un vêtement trop cher et en choisit de moins chers. A-t-elle vraiment économisé ?",
+    "en": "Mum gives up an expensive piece of clothing and picks cheaper ones. Has she really saved any money?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "星期日上午，爸爸和妈妈去商店买衣服。",
+      "fr": "Dimanche matin, papa et maman vont acheter des vêtements au magasin.",
+      "en": "On Sunday morning, Dad and Mum go to a shop to buy clothes."
+     },
+     {
+      "zh": "今天买东西的人真不少！",
+      "fr": "Il y en a, du monde, aujourd'hui !",
+      "en": "There are a lot of shoppers today!"
+     }
+    ],
+    [
+     {
+      "zh": "妈妈看见一件新衣服，非常漂亮。",
+      "fr": "Maman voit un vêtement tout neuf, très beau.",
+      "en": "Mum sees a new piece of clothing, very beautiful."
+     },
+     {
+      "zh": "她问：请问，这件多少钱？",
+      "fr": "Elle demande : « Excusez-moi, combien coûte celui-ci ? »",
+      "en": "She asks, \"Excuse me, how much is this one?\""
+     },
+     {
+      "zh": "商店的人说：一千二百元。",
+      "fr": "Le vendeur répond : « Mille deux cents yuans. »",
+      "en": "The shop assistant says, \"One thousand two hundred yuan.\""
+     },
+     {
+      "zh": "爸爸说：太贵了！不要买了！",
+      "fr": "Papa dit : « C'est trop cher ! Ne l'achète pas ! »",
+      "en": "Dad says, \"That's too expensive! Don't buy it!\""
+     }
+    ],
+    [
+     {
+      "zh": "妈妈去那边看了看，那边的衣服三百元一件。",
+      "fr": "Maman va voir plus loin : là-bas, les vêtements sont à trois cents yuans pièce.",
+      "en": "Mum goes to have a look over there, where the clothes are three hundred yuan each."
+     },
+     {
+      "zh": "她看了一个小时，买了四件。",
+      "fr": "Elle regarde pendant une heure et en achète quatre.",
+      "en": "She looks for an hour and buys four."
+     },
+     {
+      "zh": "妈妈非常高兴，说：这儿的衣服真便宜！",
+      "fr": "Maman, ravie, dit : « Les vêtements d'ici ne sont vraiment pas chers ! »",
+      "en": "Mum is delighted and says, \"The clothes here are so cheap!\""
+     }
+    ],
+    [
+     {
+      "zh": "回家的时候，爸爸不说话。",
+      "fr": "Sur le chemin du retour, papa ne dit rien.",
+      "en": "On the way home, Dad is silent."
+     },
+     {
+      "zh": "他在想：四件衣服是多少钱呢？",
+      "fr": "Il se demande : « Quatre vêtements, ça fait combien ? »",
+      "en": "He is thinking, \"Four pieces of clothing: how much is that?\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "第一件衣服多少钱？",
+      "fr": "Combien coûte le premier vêtement ?",
+      "en": "How much is the first piece of clothing?"
+     },
+     "a": {
+      "zh": "第一件衣服一千二百元。",
+      "fr": "Le premier vêtement coûte mille deux cents yuans.",
+      "en": "The first piece of clothing is one thousand two hundred yuan."
+     }
+    },
+    {
+     "q": {
+      "zh": "妈妈买了几件衣服？",
+      "fr": "Combien de vêtements maman achète-t-elle ?",
+      "en": "How many pieces of clothing does Mum buy?"
+     },
+     "a": {
+      "zh": "妈妈买了四件衣服。",
+      "fr": "Maman achète quatre vêtements.",
+      "en": "Mum buys four pieces of clothing."
+     }
+    },
+    {
+     "q": {
+      "zh": "四件衣服是多少钱？",
+      "fr": "Combien coûtent les quatre vêtements ?",
+      "en": "How much are the four pieces of clothing?"
+     },
+     "a": {
+      "zh": "四件衣服也是一千二百元。",
+      "fr": "Les quatre vêtements coûtent aussi mille deux cents yuans.",
+      "en": "The four pieces of clothing are also one thousand two hundred yuan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a-lhopital",
+   "title": {
+    "zh": "爸爸生病了",
+    "fr": "Papa est malade",
+    "en": "Dad is ill"
+   },
+   "summary": {
+    "fr": "Un père qui travaille trop tombe malade ; le médecin lui conseille du repos, il pense à son ordinateur.",
+    "en": "A father who works too much falls ill; the doctor tells him to rest, but he thinks of his computer."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "爸爸在一个大公司上班，工作很忙。",
+      "fr": "Papa travaille dans une grande entreprise, il est très occupé.",
+      "en": "Dad works for a big company and is very busy."
+     },
+     {
+      "zh": "星期三，他生病了。他们去了医院，是妈妈开的车。",
+      "fr": "Mercredi, il est tombé malade. Ils sont allés à l'hôpital, c'est maman qui conduisait.",
+      "en": "On Wednesday he fell ill. They went to the hospital, and Mum drove."
+     },
+     {
+      "zh": "看病的人很多，他们坐了一个半小时。",
+      "fr": "Il y avait beaucoup de patients, ils sont restés assis une heure et demie.",
+      "en": "There were lots of patients, and they sat there for an hour and a half."
+     }
+    ],
+    [
+     {
+      "zh": "医生问：您早上几点上班？",
+      "fr": "Le médecin a demandé : « À quelle heure commencez-vous le matin ? »",
+      "en": "The doctor asked, \"What time do you start work in the morning?\""
+     },
+     {
+      "zh": "爸爸说：七点。",
+      "fr": "Papa a répondu : « À sept heures. »",
+      "en": "Dad said, \"At seven.\""
+     },
+     {
+      "zh": "医生问：晚上几点下班？",
+      "fr": "« Et le soir, vous finissez à quelle heure ? »",
+      "en": "\"And what time do you finish in the evening?\""
+     },
+     {
+      "zh": "爸爸说：十点。",
+      "fr": "« À dix heures. »",
+      "en": "\"At ten.\""
+     },
+     {
+      "zh": "医生问：那您什么时候休息？",
+      "fr": "Le médecin a demandé : « Mais alors, quand vous reposez-vous ? »",
+      "en": "The doctor asked, \"So when do you rest?\""
+     },
+     {
+      "zh": "爸爸想了想，说：现在！",
+      "fr": "Papa a réfléchi, puis il a dit : « Maintenant ! »",
+      "en": "Dad thought about it and said, \"Now!\""
+     }
+    ],
+    [
+     {
+      "zh": "医生说：您这个病要多休息，在医院住两天吧。",
+      "fr": "Le médecin a dit : « Pour guérir, il faut beaucoup de repos. Restez deux jours à l'hôpital. »",
+      "en": "The doctor said, \"What you need for this is plenty of rest. Stay in hospital for two days.\""
+     },
+     {
+      "zh": "爸爸问：我的电脑也可以来吗？",
+      "fr": "Papa a demandé : « Mon ordinateur peut venir aussi ? »",
+      "en": "Dad asked, \"Can my computer come too?\""
+     },
+     {
+      "zh": "医生说：不可以，它没有生病！",
+      "fr": "Le médecin a répondu : « Non, lui, il n'est pas malade ! »",
+      "en": "The doctor said, \"No, it can't. It isn't ill!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "是谁开的车？",
+      "fr": "Qui conduisait ?",
+      "en": "Who drove?"
+     },
+     "a": {
+      "zh": "是妈妈开的车。",
+      "fr": "C'est maman qui conduisait.",
+      "en": "Mum drove."
+     }
+    },
+    {
+     "q": {
+      "zh": "爸爸晚上几点下班？",
+      "fr": "À quelle heure papa finissait-il le soir ?",
+      "en": "What time did Dad finish work in the evening?"
+     },
+     "a": {
+      "zh": "他晚上十点下班。",
+      "fr": "Il finissait à dix heures du soir.",
+      "en": "He finished work at ten in the evening."
+     }
+    },
+    {
+     "q": {
+      "zh": "爸爸要在医院住几天？",
+      "fr": "Combien de jours papa devait-il rester à l'hôpital ?",
+      "en": "How many days did Dad have to stay in hospital?"
+     },
+     "a": {
+      "zh": "他要在医院住两天。",
+      "fr": "Il devait rester deux jours à l'hôpital.",
+      "en": "He had to stay in hospital for two days."
+     }
+    }
+   ]
+  },
+  {
+   "id": "la-pluie-et-le-telephone",
+   "title": {
+    "zh": "今天会下雨吗？",
+    "fr": "Va-t-il pleuvoir aujourd'hui ?",
+    "en": "Will it rain today?"
+   },
+   "summary": {
+    "fr": "Le père croit son téléphone, la mère regarde le ciel : qui a raison sur le temps qu'il fera à midi ?",
+    "en": "Dad trusts his phone, Mum looks at the sky: who is right about the weather at lunchtime?"
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "星期六，我们想去外边吃午饭。",
+      "fr": "Samedi, nous voulons déjeuner dehors.",
+      "en": "On Saturday, we want to have lunch outdoors."
+     },
+     {
+      "zh": "爸爸看了看手机，说：今天天气很好，不冷也不热。",
+      "fr": "Papa regarde son téléphone et dit : « Il fait beau aujourd'hui, ni froid ni chaud. »",
+      "en": "Dad looks at his phone and says, \"The weather is nice today, neither cold nor hot.\""
+     },
+     {
+      "zh": "妈妈看了看天，说：我觉得会下雨，不要穿新衣服。",
+      "fr": "Maman regarde le ciel et dit : « Je crois qu'il va pleuvoir, ne mettez pas vos habits neufs. »",
+      "en": "Mum looks at the sky and says, \"I think it's going to rain. Don't wear your new clothes.\""
+     },
+     {
+      "zh": "爸爸说：不会下雨，手机什么都知道！",
+      "fr": "Papa répond : « Il ne pleuvra pas, le téléphone sait tout ! »",
+      "en": "Dad says, \"It won't rain. The phone knows everything!\""
+     }
+    ],
+    [
+     {
+      "zh": "中午十二点，我们坐在外边，正在吃包子。",
+      "fr": "À midi, nous sommes assis dehors, en train de manger des baozi.",
+      "en": "At twelve noon, we are sitting outside, eating baozi."
+     },
+     {
+      "zh": "下雨了！雨非常大！",
+      "fr": "Il se met à pleuvoir ! Il pleut très fort !",
+      "en": "It starts to rain! It's pouring!"
+     },
+     {
+      "zh": "我们都回到车里，衣服上都是水。",
+      "fr": "Nous retournons tous à la voiture, les vêtements trempés.",
+      "en": "We all go back to the car, our clothes soaking wet."
+     }
+    ],
+    [
+     {
+      "zh": "爸爸看了看妈妈，没有说话。",
+      "fr": "Papa regarde maman et ne dit rien.",
+      "en": "Dad looks at Mum and doesn't say a word."
+     },
+     {
+      "zh": "妈妈说：你问问手机，现在天气怎么样？",
+      "fr": "Maman dit : « Demande donc au téléphone quel temps il fait maintenant ! »",
+      "en": "Mum says, \"Ask your phone: what's the weather like now?\""
+     },
+     {
+      "zh": "弟弟很高兴，他说：在车里吃饭真好玩儿！",
+      "fr": "Mon petit frère est ravi : « C'est vraiment amusant de manger dans la voiture ! »",
+      "en": "My little brother is delighted. He says, \"Eating in the car is such fun!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "星期六他们想做什么？",
+      "fr": "Que veulent-ils faire samedi ?",
+      "en": "What do they want to do on Saturday?"
+     },
+     "a": {
+      "zh": "他们想去外边吃午饭。",
+      "fr": "Ils veulent déjeuner dehors.",
+      "en": "They want to have lunch outdoors."
+     }
+    },
+    {
+     "q": {
+      "zh": "谁觉得会下雨？",
+      "fr": "Qui pense qu'il va pleuvoir ?",
+      "en": "Who thinks it is going to rain?"
+     },
+     "a": {
+      "zh": "妈妈觉得会下雨。",
+      "fr": "C'est maman qui pense qu'il va pleuvoir.",
+      "en": "Mum thinks it is going to rain."
+     }
+    },
+    {
+     "q": {
+      "zh": "下雨的时候，他们正在吃什么？",
+      "fr": "Que mangent-ils quand il se met à pleuvoir ?",
+      "en": "What are they eating when it starts to rain?"
+     },
+     "a": {
+      "zh": "他们正在吃包子。",
+      "fr": "Ils sont en train de manger des baozi.",
+      "en": "They are eating baozi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "les-raviolis-de-maman",
+   "title": {
+    "zh": "妈妈的饺子",
+    "fr": "Les raviolis de maman",
+    "en": "Mum's dumplings"
+   },
+   "summary": {
+    "fr": "La grande sœur étudie loin de chez elle et dit qu'elle ne peut pas rentrer ; ce soir, il y a des raviolis.",
+    "en": "The elder sister studies far away and says she can't come home; tonight there are dumplings."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我是中学生，姐姐是大学生，今年二十岁。",
+      "fr": "Je suis au collège ; ma grande sœur est étudiante, elle a vingt ans.",
+      "en": "I'm at secondary school. My elder sister is a university student, and she is twenty."
+     },
+     {
+      "zh": "她在外边读书，坐火车回家要九个小时。",
+      "fr": "Elle étudie loin d'ici, il lui faut neuf heures de train pour rentrer.",
+      "en": "She studies away from home, and it takes her nine hours to come back by train."
+     },
+     {
+      "zh": "妈妈很想她。",
+      "fr": "Elle manque beaucoup à maman.",
+      "en": "Mum misses her very much."
+     }
+    ],
+    [
+     {
+      "zh": "星期四，妈妈给她打电话：你这个星期能回来吗？",
+      "fr": "Jeudi, maman lui a téléphoné : « Tu peux rentrer cette semaine ? »",
+      "en": "On Thursday, Mum called her: \"Can you come home this week?\""
+     },
+     {
+      "zh": "姐姐说：对不起，妈妈，我太忙了，不能回家。",
+      "fr": "Ma sœur a répondu : « Désolée, maman, je suis trop occupée, je ne peux pas rentrer. »",
+      "en": "My sister said, \"Sorry, Mum, I'm too busy. I can't come home.\""
+     },
+     {
+      "zh": "妈妈说：没关系，你要多吃一点儿，多休息。",
+      "fr": "Maman a dit : « Ce n'est pas grave. Mange bien et repose-toi. »",
+      "en": "Mum said, \"That's all right. Make sure you eat well and get plenty of rest.\""
+     }
+    ],
+    [
+     {
+      "zh": "星期六晚上，妈妈做了很多饺子。",
+      "fr": "Samedi soir, maman a préparé beaucoup de raviolis.",
+      "en": "On Saturday evening, Mum made a lot of dumplings."
+     },
+     {
+      "zh": "她说：你姐姐非常喜欢吃饺子。",
+      "fr": "Elle a dit : « Ta sœur adore les raviolis. »",
+      "en": "She said, \"Your sister loves dumplings.\""
+     },
+     {
+      "zh": "我们正在吃饭的时候，听见外边有人说话。",
+      "fr": "Pendant que nous mangions, nous avons entendu quelqu'un parler dehors.",
+      "en": "While we were eating, we heard somebody talking outside."
+     },
+     {
+      "zh": "妈妈，还有饺子吗？",
+      "fr": "« Maman, il reste des raviolis ? »",
+      "en": "\"Mum, are there any dumplings left?\""
+     },
+     {
+      "zh": "是姐姐！她坐飞机回来了！",
+      "fr": "C'était ma sœur ! Elle était rentrée en avion !",
+      "en": "It was my sister! She had flown home!"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "姐姐今年多大？",
+      "fr": "Quel âge a la grande sœur ?",
+      "en": "How old is the elder sister?"
+     },
+     "a": {
+      "zh": "姐姐今年二十岁。",
+      "fr": "Elle a vingt ans.",
+      "en": "She is twenty."
+     }
+    },
+    {
+     "q": {
+      "zh": "星期六晚上妈妈做了什么？",
+      "fr": "Qu'a préparé maman samedi soir ?",
+      "en": "What did Mum make on Saturday evening?"
+     },
+     "a": {
+      "zh": "妈妈做了很多饺子。",
+      "fr": "Maman a préparé beaucoup de raviolis.",
+      "en": "Mum made a lot of dumplings."
+     }
+    },
+    {
+     "q": {
+      "zh": "姐姐是怎么回来的？",
+      "fr": "Comment la grande sœur est-elle rentrée ?",
+      "en": "How did the elder sister come home?"
+     },
+     "a": {
+      "zh": "她是坐飞机回来的。",
+      "fr": "Elle est rentrée en avion.",
+      "en": "She came home by plane."
+     }
+    }
+   ]
+  },
+  {
+   "id": "un-repas-chez-des-amis-chinois",
+   "title": {
+    "zh": "哪里，哪里！",
+    "fr": "Où ça, où ça ?",
+    "en": "Where? Where?"
+   },
+   "summary": {
+    "fr": "Invité à dîner chez un ami chinois, le narrateur découvre une formule de politesse et la prend au mot.",
+    "en": "Invited to dinner at a Chinese friend's home, the narrator takes a polite phrase quite literally."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "我有一个中国朋友，他叫小雨。",
+      "fr": "J'ai un ami chinois qui s'appelle Xiaoyu.",
+      "en": "I have a Chinese friend called Xiaoyu."
+     },
+     {
+      "zh": "昨天，他请我去他家吃晚饭。",
+      "fr": "Hier, il m'a invité à dîner chez lui.",
+      "en": "Yesterday he invited me to his home for dinner."
+     }
+    ],
+    [
+     {
+      "zh": "晚上六点，我到了他家，认识了他的家人。",
+      "fr": "À six heures du soir, je suis arrivé chez lui et j'ai fait la connaissance de sa famille.",
+      "en": "At six in the evening I arrived at his home and met his family."
+     },
+     {
+      "zh": "他妈妈说：今天没有什么菜，请坐，请吃！",
+      "fr": "Sa mère a dit : « Il n'y a pas grand-chose ce soir. Assieds-toi, mange, je t'en prie ! »",
+      "en": "His mother said, \"There isn't much to eat today. Please sit down, please eat!\""
+     },
+     {
+      "zh": "我看了看，桌子上有十二个菜！",
+      "fr": "J'ai regardé : il y avait douze plats sur la table !",
+      "en": "I looked: there were twelve dishes on the table!"
+     },
+     {
+      "zh": "有鸡蛋，有水果，还有我爱吃的面条儿。",
+      "fr": "Il y avait des œufs, des fruits, et aussi les nouilles que j'adore.",
+      "en": "There were eggs and fruit, and also the noodles I love."
+     },
+     {
+      "zh": "我吃了很多，他妈妈说：太少了，再吃一点儿！",
+      "fr": "J'ai beaucoup mangé, et sa mère a dit : « C'est trop peu, prends-en encore un peu ! »",
+      "en": "I ate a lot, and his mother said, \"That's not enough, have a little more!\""
+     }
+    ],
+    [
+     {
+      "zh": "我说：您做的菜太好吃了！",
+      "fr": "J'ai dit : « Votre cuisine est vraiment délicieuse ! »",
+      "en": "I said, \"Your cooking is so good!\""
+     },
+     {
+      "zh": "她说：哪里，哪里！",
+      "fr": "Elle a répondu : « Nali, nali ! », mot à mot : « Où ça, où ça ? »",
+      "en": "She said, \"Nali, nali!\", literally \"Where? Where?\""
+     },
+     {
+      "zh": "我想了想，说：这里，那里，都好吃！",
+      "fr": "J'ai réfléchi et j'ai dit : « Ici, là, tout est bon ! »",
+      "en": "I thought about it and said, \"Here, there, it's all good!\""
+     }
+    ],
+    [
+     {
+      "zh": "大家听了都非常高兴。",
+      "fr": "Tout le monde a été ravi de ma réponse.",
+      "en": "Everybody was delighted with my answer."
+     },
+     {
+      "zh": "小雨说：我妈妈不是问你哪里好吃！",
+      "fr": "Xiaoyu a dit : « Ma mère ne te demandait pas où c'était bon ! »",
+      "en": "Xiaoyu said, \"My mum wasn't asking you where it's good!\""
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "他是几点到小雨家的？",
+      "fr": "À quelle heure est-il arrivé chez Xiaoyu ?",
+      "en": "What time did he get to Xiaoyu's home?"
+     },
+     "a": {
+      "zh": "他是晚上六点到小雨家的。",
+      "fr": "Il est arrivé chez Xiaoyu à six heures du soir.",
+      "en": "He got to Xiaoyu's home at six in the evening."
+     }
+    },
+    {
+     "q": {
+      "zh": "桌子上有多少个菜？",
+      "fr": "Combien de plats y avait-il sur la table ?",
+      "en": "How many dishes were there on the table?"
+     },
+     "a": {
+      "zh": "桌子上有十二个菜。",
+      "fr": "Il y avait douze plats sur la table.",
+      "en": "There were twelve dishes on the table."
+     }
+    },
+    {
+     "q": {
+      "zh": "小雨的妈妈做的菜怎么样？",
+      "fr": "Comment est la cuisine de la mère de Xiaoyu ?",
+      "en": "What is Xiaoyu's mother's cooking like?"
+     },
+     "a": {
+      "zh": "她做的菜非常好吃。",
+      "fr": "Sa cuisine est délicieuse.",
+      "en": "Her cooking is delicious."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lettre-a-une-amie",
+   "title": {
+    "zh": "写给小雪",
+    "fr": "Une lettre à Xiaoxue",
+    "en": "A letter to Xiaoxue"
+   },
+   "summary": {
+    "fr": "Xiaoyu étudie en Chine et écrit à son amie : les cours, sa chambre, la neige et une invitation.",
+    "en": "Xiaoyu is studying in China and writes to his friend about classes, his room, the snow and a visit."
+   },
+   "paragraphs": [
+    [
+     {
+      "zh": "小雪，你好！",
+      "fr": "Bonjour, Xiaoxue !",
+      "en": "Hello Xiaoxue,"
+     },
+     {
+      "zh": "你现在怎么样？工作忙不忙？",
+      "fr": "Comment vas-tu en ce moment ? Tu as beaucoup de travail ?",
+      "en": "How are you these days? Are you busy at work?"
+     }
+    ],
+    [
+     {
+      "zh": "我来中国三个月了，在这儿的大学学习汉语。",
+      "fr": "Je suis en Chine depuis trois mois, j'étudie le chinois à l'université ici.",
+      "en": "I've been in China for three months, studying Chinese at the university here."
+     },
+     {
+      "zh": "我们上午有课，下课后我写汉字，也去书店看书。",
+      "fr": "Nous avons cours le matin ; ensuite, j'écris des caractères et je vais aussi lire à la librairie.",
+      "en": "We have class in the morning; after class I write characters, and I also go to the bookshop to read."
+     },
+     {
+      "zh": "我住在学校里，房间很小，也很便宜。",
+      "fr": "J'habite à l'université ; ma chambre est petite, et très bon marché aussi.",
+      "en": "I live at the university. My room is small, and very cheap too."
+     },
+     {
+      "zh": "同学们都很好，有的还会唱中文歌。",
+      "fr": "Mes camarades sont très gentils, certains savent même chanter en chinois.",
+      "en": "My classmates are very nice, and some can even sing in Chinese."
+     }
+    ],
+    [
+     {
+      "zh": "昨天下雪了，外边非常冷，也非常漂亮。",
+      "fr": "Hier, il a neigé ; dehors, il faisait très froid, et c'était très beau.",
+      "en": "It snowed yesterday. It was very cold outside, and very beautiful."
+     },
+     {
+      "zh": "下雪的时候，我有点儿想家，也想你。",
+      "fr": "Quand il neige, j'ai un peu le mal du pays, et tu me manques aussi.",
+      "en": "When it snows, I feel a little homesick, and I miss you too."
+     }
+    ],
+    [
+     {
+      "zh": "你去年说想来中国，现在还想来吗？",
+      "fr": "L'année dernière, tu disais vouloir venir en Chine : tu en as toujours envie ?",
+      "en": "Last year you said you wanted to come to China. Do you still want to?"
+     },
+     {
+      "zh": "有时间的时候，给我打电话吧！",
+      "fr": "Quand tu auras le temps, téléphone-moi !",
+      "en": "Give me a call when you have time!"
+     },
+     {
+      "zh": "明年来中国看我吧，我请你吃饺子！",
+      "fr": "Viens me voir en Chine l'année prochaine, je t'inviterai à manger des raviolis !",
+      "en": "Come and see me in China next year, and I'll treat you to dumplings!"
+     },
+     {
+      "zh": "再见！你的朋友小雨",
+      "fr": "Au revoir ! Ton ami, Xiaoyu",
+      "en": "Goodbye! Your friend, Xiaoyu"
+     },
+     {
+      "zh": "十二月九号",
+      "fr": "Le 9 décembre",
+      "en": "9 December"
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "zh": "小雨来中国几个月了？",
+      "fr": "Depuis combien de mois Xiaoyu est-il en Chine ?",
+      "en": "How many months has Xiaoyu been in China?"
+     },
+     "a": {
+      "zh": "他来中国三个月了。",
+      "fr": "Il est en Chine depuis trois mois.",
+      "en": "He has been in China for three months."
+     }
+    },
+    {
+     "q": {
+      "zh": "小雨住在哪儿？",
+      "fr": "Où habite Xiaoyu ?",
+      "en": "Where does Xiaoyu live?"
+     },
+     "a": {
+      "zh": "他住在学校里。",
+      "fr": "Il habite à l'université.",
+      "en": "He lives at the university."
+     }
+    },
+    {
+     "q": {
+      "zh": "昨天天气怎么样？",
+      "fr": "Quel temps faisait-il hier ?",
+      "en": "What was the weather like yesterday?"
+     },
+     "a": {
+      "zh": "昨天下雪了，非常冷。",
+      "fr": "Hier, il a neigé et il faisait très froid.",
+      "en": "It snowed yesterday, and it was very cold."
+     }
+    }
+   ]
+  }
+ ]
+}

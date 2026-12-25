@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Leçons de conversation HSK 1 — Dialogues | xuehanyu.org</title>
-<meta name="description" content="Dix leçons de conversation en chinois HSK 1 : des dialogues courts qui n'emploient que le vocabulaire HSK 1, avec pinyin, traduction et audio.">
+<title>Leçons de conversation HSK 1 et 2 — Dialogues | xuehanyu</title>
+<meta name="description" content="45 leçons de conversation en chinois : 25 dialogues HSK 1, puis 20 dialogues HSK 2, limités au vocabulaire du niveau, avec pinyin, traduction et audio.">
 <meta name="author" content="xuehanyu.org">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.xuehanyu.org/lessons.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="xuehanyu.org">
+<meta property="og:site_name" content="xuehanyu">
 <meta property="og:url" content="https://www.xuehanyu.org/lessons.html">
-<meta property="og:title" content="Leçons de conversation HSK 1 — Dialogues | xuehanyu.org">
-<meta property="og:description" content="Dix dialogues courts en chinois, restreints au vocabulaire HSK 1, avec pinyin, traduction et lecture audio.">
+<meta property="og:title" content="Leçons de conversation HSK 1 et 2 — Dialogues | xuehanyu">
+<meta property="og:description" content="45 dialogues courts en chinois, limités au vocabulaire HSK 1 puis HSK 2, avec pinyin, traduction et lecture audio.">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Leçons de conversation HSK 1 — Dialogues">
-<meta name="twitter:description" content="Dix dialogues courts en chinois, restreints au vocabulaire HSK 1.">
+<meta name="twitter:title" content="Leçons de conversation HSK 1 et 2 — Dialogues">
+<meta name="twitter:description" content="45 dialogues courts en chinois, limités au vocabulaire HSK 1 puis HSK 2.">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -25,10 +25,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="xuehanyu">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="fonts/manrope.css?v=20261107w">
-<link rel="stylesheet" href="style.css?v=20261107w">
-<link rel="stylesheet" href="lessons.css?v=20261107w">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261225b">
+<link rel="stylesheet" href="fonts/manrope.css?v=20261225b">
+<link rel="stylesheet" href="style.css?v=20261225b">
+<link rel="stylesheet" href="lessons.css?v=20261225b">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body class="lessons-body">
@@ -38,7 +38,7 @@
 <div class="app lessons-app">
 
   <header class="topbar">
-    <a class="brand" href="index.html" aria-label="xuehanyu.org"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
+    <a class="brand" href="index.html"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
     <div class="header-right">
       <div class="lang-switch" role="group" aria-label="Language">
         <button data-lang="fr" class="active">FR</button>
@@ -59,30 +59,38 @@
     <aside class="lesson-side">
       <div class="path-head">
         <div class="path-title">
-          <span class="lesson-level">HSK 1</span>
           <b data-i18n="navTitle">Leçons de conversation</b>
+          <div class="seg lesson-levels" id="levelTabs" role="group" aria-label="Niveau" data-en-label="Level">
+            <button type="button" data-level="1" class="active" aria-pressed="true">HSK 1</button>
+            <button type="button" data-level="2" aria-pressed="false">HSK 2</button>
+          </div>
         </div>
         <div class="mastery">
           <div class="mastery-bar" role="presentation"><i id="pathFill"></i></div>
-          <span id="pathCount"></span>
+          <span id="pathCount">&nbsp;</span>
         </div>
       </div>
-      <select class="lesson-select" id="lessonSelect" aria-label="Leçon"></select>
-      <nav class="lesson-list" id="lessonList" aria-label="Leçons"></nav>
+      <select class="lesson-select" id="lessonSelect" aria-label="Leçon" data-en-label="Lesson"></select>
+      <nav class="lesson-list" id="lessonList" aria-label="Leçons" data-en-label="Lessons"></nav>
     </aside>
 
     <section class="lesson-panel">
 
       <div class="lesson-head">
+        <div class="lesson-cover" id="lessonCover" aria-hidden="true"><i class="word-picture"></i></div>
         <div class="lesson-head-text">
           <h1 class="lesson-title" id="lessonTitle">—</h1>
           <p class="lesson-sub" id="lessonSub">—</p>
         </div>
-        <div class="lesson-tools" role="group" aria-label="Affichage">
+        <div class="lesson-tools" role="group" aria-label="Affichage" data-en-label="Display">
           <button class="tool-btn active" id="btnPinyin" type="button" aria-pressed="true"><span class="switch"><i></i></span><span data-i18n="pinyin">Pinyin</span></button>
           <button class="tool-btn active" id="btnTrans" type="button" aria-pressed="true"><span class="switch"><i></i></span><span data-i18n="trans">Traduction</span></button>
+          <button class="tool-btn" id="btnSlow" type="button" aria-pressed="false"><span class="switch"><i></i></span><span data-i18n="slow">Lent</span></button>
         </div>
+        <p class="lesson-scene" id="lessonScene"></p>
       </div>
+
+      <p class="lesson-note" id="sandhiNote" data-en="Pinyin as it is really said: nǐ hǎo is written ní hǎo, because the first of two 3rd tones rises.">Pinyin tel qu’on le dit : nǐ hǎo est écrit ní hǎo, car le premier de deux 3es tons devient montant.</p>
 
       <div class="lesson-dialogue" id="dialogue"></div>
 
@@ -92,8 +100,9 @@
 
       <div class="lesson-dock">
         <button class="btn" id="btnPlay" type="button"><i class="fa-solid fa-play"></i><span data-i18n="playAll">Écouter</span></button>
-        <button class="btn primary" id="btnReview" type="button"><i class="fa-solid fa-check"></i><span data-i18n="markReviewed">Marquer comme revu</span></button>
-        <button class="btn" id="btnNext" type="button" hidden><span data-i18n="nextLesson">Leçon suivante</span><i class="fa-solid fa-arrow-right"></i></button>
+        <button class="btn primary" id="btnPractice" type="button"><i class="fa-solid fa-dumbbell"></i><span data-i18n="practise">S'exercer</span></button>
+        <button class="btn" id="btnReview" type="button"><i class="fa-solid fa-check"></i><span data-i18n="markReviewed">Marquer comme revu</span></button>
+        <button class="btn" id="btnNext" type="button" hidden><span data-i18n="nextLesson">Suivante</span><i class="fa-solid fa-arrow-right"></i></button>
       </div>
 
     </section>
@@ -104,26 +113,49 @@
   <div class="popup-overlay" id="wordOverlay">
     <div class="popup word-sheet" id="wordSheet" role="dialog" aria-modal="true" aria-labelledby="wordTitle">
       <div class="popup-header">
-        <span class="popup-title" id="wordTitle" lang="zh"></span>
-        <button class="btn icon" id="wordClose" type="button" aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+        <span class="popup-title" id="wordTitle" lang="zh-Hans"></span>
+        <button class="btn icon" id="wordClose" type="button" aria-label="Fermer" data-en-label="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
       <div class="popup-body" id="wordBody"></div>
     </div>
   </div>
 
+  <!-- Lecture : pages générées par scripts/build-seo.mjs, mêmes listes de mots -->
+  <nav class="read-more" aria-label="À lire" data-en-label="To read">
+    <a class="read-card" href="/films/">
+      <span class="read-hz" lang="zh-Hans" aria-hidden="true">电影</span>
+      <span><strong data-en="Films you already know">Les films que tu connais</strong>
+      <span data-en="Titanic, The Lion King, Totoro… told with HSK 1 and 2 words">Titanic, Le Roi lion, Totoro… racontés avec les mots HSK 1 et 2</span></span>
+    </a>
+    <a class="read-card" href="/textes/">
+      <span class="read-hz" lang="zh-Hans" aria-hidden="true">读书</span>
+      <span><strong data-en="Short texts">Petits textes</strong>
+      <span data-en="40 stories with pinyin, translation and questions">40 histoires avec pinyin, traduction et questions</span></span>
+    </a>
+  </nav>
+
   <footer class="lessons-footer">
-    <span><span id="footerNote" data-i18n="footerNote">Dialogues restreints au vocabulaire HSK 1</span> · <span id="lessonVersion"></span> · <span class="voice-credit">Audio : <a href="https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh" target="_blank" rel="noopener">Kokoro</a> (Apache-2.0)</span></span>
+    <span class="promise" data-en="Completely free · no ads · no tracking">Entièrement gratuit · sans publicité · sans traçage</span>
+    <span><span id="footerNote">Dialogues restreints au vocabulaire HSK 1</span> · <span id="lessonVersion"></span> · <span class="voice-credit">Audio : <a href="https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh" target="_blank" rel="noopener">Kokoro</a> (Apache-2.0)</span></span>
   </footer>
 
 </div>
 
-<script defer src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js" integrity="sha384-p2WzfM2NW1JYnm3bFTXjUZyzgPx3NMnP4qIJN5M+PqItIAWRvwKyM7f/ZdFLFUad" crossorigin="anonymous"></script>
-<script src="speech.js?v=20261110a"></script>
-<script src="lessons-pinyin.js?v=20261107w"></script>
-<script src="progress.js?v=20261107w"></script>
-<script src="tone-dsp.js?v=20261107w"></script>
-<script src="word-detail.js?v=20261107w"></script>
-<script src="lessons.js?v=20261107w"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261107w'));</script>
+<script defer src="vendor/hanzi-writer.min.js?v=20261225b"></script>
+<script src="speech.js?v=20261225b"></script>
+<script src="confetti.js?v=20261225b"></script>
+<script src="lessons-pinyin.js?v=20261225b"></script>
+<script src="progress.js?v=20261225b"></script>
+<script src="tone-dsp.js?v=20261225b"></script>
+<script src="lang.js?v=20261225b"></script>
+<script src="examples.js?v=20261225b"></script>
+<script src="word-fixes.js?v=20261225b"></script>
+<script src="fr-typos.js?v=20261225b"></script>
+<script src="scenes-kit.js?v=20261225b"></script>
+<script src="scenes.js?v=20261225b"></script>
+<script src="word-detail.js?v=20261225b"></script>
+<script src="practice.js?v=20261225b"></script>
+<script src="lessons.js?v=20261225b"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261225b'));</script>
 </body>
 </html>

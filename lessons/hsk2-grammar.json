@@ -1,0 +1,966 @@
+{
+ "version": 1,
+ "level": 2,
+ "points": [
+  {
+   "id": "h2_zui",
+   "lesson": "h2-birthday",
+   "pattern": "最 + verbe / adj.",
+   "title": {
+    "fr": "最 : le plus",
+    "en": "最: the most"
+   },
+   "text": {
+    "fr": "« 最 » se place devant un verbe de sentiment ou un adjectif : 最喜欢 = aimer le plus, préférer.",
+    "en": "“最” goes before a feeling verb or an adjective: 最喜欢 = to like best."
+   },
+   "line": 4,
+   "mark": "最喜欢这个颜色",
+   "rx": "最"
+  },
+  {
+   "id": "h2_shide",
+   "lesson": "h2-birthday",
+   "pattern": "是 … 的",
+   "title": {
+    "fr": "是…的 : préciser qui, quand, où",
+    "en": "是…的: who, when, where"
+   },
+   "text": {
+    "fr": "L'action est déjà connue ; 是…的 met en avant un détail : ici, qui a offert les fleurs.",
+    "en": "The action is already known; 是…的 stresses one detail: here, who gave the flowers."
+   },
+   "line": 6,
+   "mark": "是你妻子送的",
+   "rx": "是你妻子送的"
+  },
+  {
+   "id": "h2_yiqi",
+   "lesson": "h2-birthday",
+   "pattern": "一起 + verbe",
+   "title": {
+    "fr": "一起 : ensemble",
+    "en": "一起: together"
+   },
+   "text": {
+    "fr": "« 一起 » se place devant le verbe, jamais à la fin de la phrase comme en français.",
+    "en": "“一起” goes before the verb, never at the end of the sentence."
+   },
+   "line": 7,
+   "mark": "一起吃饭",
+   "rx": "一起"
+  },
+  {
+   "id": "h2_haishi",
+   "lesson": "h2-cafe",
+   "pattern": "A 还是 B ？",
+   "title": {
+    "fr": "还是 : ou, dans une question",
+    "en": "还是: or, in a question"
+   },
+   "text": {
+    "fr": "« 还是 » propose un choix dans une question. Pas besoin de 吗 à la fin. Hors question, 还是…吧 = plutôt, mieux vaut : 还是喝茶吧.",
+    "en": "“还是” offers a choice in a question. No 吗 is needed at the end. Outside a question, 还是…吧 = rather, better: 还是喝茶吧."
+   },
+   "line": 0,
+   "mark": "喝咖啡还是喝茶",
+   "rx": "还是"
+  },
+  {
+   "id": "h2_meidou",
+   "lesson": "h2-cafe",
+   "pattern": "每 … 都 …",
+   "title": {
+    "fr": "每…都 : chaque, sans exception",
+    "en": "每…都: every single"
+   },
+   "text": {
+    "fr": "Après 每 (chaque), on ajoute presque toujours 都 devant le verbe.",
+    "en": "After 每 (every), 都 is almost always added before the verb."
+   },
+   "line": 4,
+   "mark": "每天都喝",
+   "rx": "每.*都"
+  },
+  {
+   "id": "h2_de_adv",
+   "lesson": "h2-cafe",
+   "pattern": "adj. + 地 + verbe",
+   "title": {
+    "fr": "地 : la manière",
+    "en": "地: the manner"
+   },
+   "text": {
+    "fr": "Un adjectif (souvent doublé) + 地 devant le verbe dit comment on fait l'action, comme « -ment ».",
+    "en": "An adjective (often doubled) + 地 before the verb says how the action is done, like “-ly”."
+   },
+   "line": 7,
+   "mark": "慢慢地喝",
+   "rx": "慢地"
+  },
+  {
+   "id": "h2_wang",
+   "lesson": "h2-directions",
+   "pattern": "往 + direction + verbe",
+   "title": {
+    "fr": "往 : vers",
+    "en": "往: toward"
+   },
+   "text": {
+    "fr": "« 往 » + direction se place avant le verbe : 往左走 = aller vers la gauche.",
+    "en": "“往” + direction goes before the verb: 往左走 = go left."
+   },
+   "line": 1,
+   "mark": "往左走",
+   "rx": "往"
+  },
+  {
+   "id": "h2_li",
+   "lesson": "h2-directions",
+   "pattern": "A 离 B + 远 / 近",
+   "title": {
+    "fr": "离 : la distance",
+    "en": "离: distance"
+   },
+   "text": {
+    "fr": "« 离 » donne la distance entre deux lieux : A 离 B 远 = A est loin de B.",
+    "en": "“离” gives the distance between two places: A 离 B 远 = A is far from B."
+   },
+   "line": 2,
+   "mark": "离这儿远",
+   "rx": "离"
+  },
+  {
+   "id": "h2_congdao",
+   "lesson": "h2-directions",
+   "pattern": "从 A 到 B",
+   "title": {
+    "fr": "从…到 : de… à",
+    "en": "从…到: from… to"
+   },
+   "text": {
+    "fr": "Le départ après 从, l'arrivée après 到. Le tout vient avant le verbe principal.",
+    "en": "The start after 从, the end after 到. Both come before the main verb."
+   },
+   "line": 4,
+   "mark": "从地铁站到商场",
+   "rx": "从.*到"
+  },
+  {
+   "id": "h2_bie",
+   "lesson": "h2-directions",
+   "pattern": "别 + verbe (+ 了)",
+   "title": {
+    "fr": "别 : ne… pas !",
+    "en": "别: don't!"
+   },
+   "text": {
+    "fr": "« 别 » interdit ou déconseille. Avec 了 à la fin : arrête de faire, ou renonce à faire.",
+    "en": "“别” forbids or advises against. With 了 at the end: stop doing it, or give up the idea."
+   },
+   "line": 5,
+   "mark": "别坐地铁了",
+   "rx": "别"
+  },
+  {
+   "id": "h2_cishu",
+   "lesson": "h2-doctor",
+   "pattern": "durée + verbe + nombre + 次",
+   "title": {
+    "fr": "次 : combien de fois",
+    "en": "次: how many times"
+   },
+   "text": {
+    "fr": "Le nombre de fois se place après le verbe : 吃两次 = prendre deux fois.",
+    "en": "The number of times goes after the verb: 吃两次 = take twice."
+   },
+   "line": 8,
+   "mark": "一天吃两次",
+   "rx": "两次"
+  },
+  {
+   "id": "h2_jiu_place",
+   "lesson": "h2-doctor",
+   "pattern": "lieu + 就 + 有",
+   "title": {
+    "fr": "就 : juste là",
+    "en": "就: right there"
+   },
+   "text": {
+    "fr": "« 就 » souligne que c'est tout près, ou plus simple qu'on ne croit.",
+    "en": "“就” stresses that it is very near, or easier than expected."
+   },
+   "line": 10,
+   "mark": "门口就有",
+   "rx": "口就"
+  },
+  {
+   "id": "h2_de_comp",
+   "lesson": "h2-sport",
+   "pattern": "verbe + 得 + adj.",
+   "title": {
+    "fr": "得 : comment on fait",
+    "en": "得: how well"
+   },
+   "text": {
+    "fr": "« 得 » suit le verbe et introduit une appréciation : 跑得很快 = courir vite. Si le verbe a un objet, on répète le verbe : 他打球打得很好.",
+    "en": "“得” follows the verb and introduces a judgement: 跑得很快 = to run fast. If the verb has an object, repeat the verb: 他打球打得很好."
+   },
+   "line": 5,
+   "mark": "跑得很快",
+   "rx": "[跑游]得"
+  },
+  {
+   "id": "h2_youshi",
+   "lesson": "h2-sport",
+   "pattern": "经常 / 有时 + verbe",
+   "title": {
+    "fr": "La fréquence avant le verbe",
+    "en": "Frequency before the verb"
+   },
+   "text": {
+    "fr": "经常 (souvent) et 有时 (parfois) se placent avant le verbe.",
+    "en": "经常 (often) and 有时 (sometimes) go before the verb."
+   },
+   "line": 1,
+   "mark": "经常踢足球",
+   "rx": "经常"
+  },
+  {
+   "id": "h2_zheng",
+   "lesson": "h2-sport",
+   "pattern": "正 + verbe",
+   "title": {
+    "fr": "正 : justement",
+    "en": "正: just, precisely"
+   },
+   "text": {
+    "fr": "« 正 » dit que l'action tombe au bon moment : 我正想去 = j'avais justement envie d'y aller.",
+    "en": "“正” says that the timing is just right: 我正想去 = I was just wanting to go."
+   },
+   "line": 7,
+   "mark": "正想去",
+   "rx": "正想"
+  },
+  {
+   "id": "h2_jiuyao",
+   "lesson": "h2-exam",
+   "pattern": "就要 … 了",
+   "title": {
+    "fr": "就要…了 : imminent",
+    "en": "就要…了: about to happen"
+   },
+   "text": {
+    "fr": "Avec une date ou une heure, 就要…了 annonce ce qui arrive très bientôt.",
+    "en": "With a date or a time, 就要…了 announces what is about to happen."
+   },
+   "line": 0,
+   "mark": "就要考试了",
+   "rx": "就要.*了"
+  },
+  {
+   "id": "h2_res_cuo",
+   "lesson": "h2-exam",
+   "pattern": "verbe + 好 / 错 / 完",
+   "title": {
+    "fr": "Le résultat après le verbe",
+    "en": "The result after the verb"
+   },
+   "text": {
+    "fr": "Un petit mot collé au verbe donne le résultat : 做错 = se tromper, 准备好 = être prêt.",
+    "en": "A short word attached to the verb gives the result: 做错 = to get it wrong, 准备好 = to be ready."
+   },
+   "line": 6,
+   "mark": "做错了",
+   "rx": "做错"
+  },
+  {
+   "id": "h2_biewang",
+   "lesson": "h2-exam",
+   "pattern": "别忘了 + verbe",
+   "title": {
+    "fr": "别忘了 : n'oublie pas de",
+    "en": "别忘了: don't forget to"
+   },
+   "text": {
+    "fr": "别忘了 + verbe rappelle une chose à faire. Ici, 了 ne veut pas dire « arrête de » : 别忘了 = n'oublie pas.",
+    "en": "别忘了 + verb reminds someone to do something. Here 了 does not mean “stop doing”: 别忘了 = don't forget."
+   },
+   "line": 9,
+   "mark": "别忘了拿笔",
+   "rx": "别忘了"
+  },
+  {
+   "id": "h2_xiwang",
+   "lesson": "h2-exam",
+   "pattern": "希望 + phrase",
+   "title": {
+    "fr": "希望 : espérer",
+    "en": "希望: to hope"
+   },
+   "text": {
+    "fr": "希望 est suivi directement de la phrase, sans mot de liaison.",
+    "en": "希望 is directly followed by the clause, with no linking word."
+   },
+   "line": 10,
+   "mark": "希望我们都考得好",
+   "rx": "希望"
+  },
+  {
+   "id": "h2_bi",
+   "lesson": "h2-clothes",
+   "pattern": "A 比 B + adj.",
+   "title": {
+    "fr": "比 : plus… que",
+    "en": "比: more… than"
+   },
+   "text": {
+    "fr": "A 比 B + adjectif = A est plus… que B. On ne met pas 很 devant l'adjectif. Le contraire se dit avec 没有 : 白色的没有黑色的好看.",
+    "en": "A 比 B + adjective = A is more… than B. No 很 before the adjective. For “not as… as”, use 没有: 白色的没有黑色的好看."
+   },
+   "line": 3,
+   "mark": "黑色的比白色的好看",
+   "rx": "比"
+  },
+  {
+   "id": "h2_tiao",
+   "lesson": "h2-clothes",
+   "pattern": "条 / 件 + vêtement",
+   "title": {
+    "fr": "条 et 件 : compter les vêtements",
+    "en": "条 and 件: counting clothes"
+   },
+   "text": {
+    "fr": "条 pour ce qui est long (pantalon, poisson, route), 件 pour les hauts.",
+    "en": "条 for long things (trousers, fish, roads), 件 for tops."
+   },
+   "line": 0,
+   "mark": "这条白色的裤子",
+   "rx": "条.*裤子"
+  },
+  {
+   "id": "h2_zheme",
+   "lesson": "h2-clothes",
+   "pattern": "这么 / 那么 + adj.",
+   "title": {
+    "fr": "这么 : si, à ce point",
+    "en": "这么: so, this much"
+   },
+   "text": {
+    "fr": "« 这么 » + adjectif marque la surprise devant un degré : 这么贵 ! = si cher !",
+    "en": "“这么” + adjective shows surprise at a degree: 这么贵! = so expensive!"
+   },
+   "line": 6,
+   "mark": "这么贵",
+   "rx": "这么贵"
+  },
+  {
+   "id": "h2_guo",
+   "lesson": "h2-travel",
+   "pattern": "verbe + 过",
+   "title": {
+    "fr": "过 : l'avoir déjà fait",
+    "en": "过: having done it before"
+   },
+   "text": {
+    "fr": "« 过 » après le verbe parle d'une expérience vécue : 去过 = être déjà allé. Négatif : 没有去过.",
+    "en": "“过” after the verb refers to a past experience: 去过 = to have been. Negative: 没有去过."
+   },
+   "line": 1,
+   "mark": "去过中国",
+   "rx": "去过"
+  },
+  {
+   "id": "h2_jiu_time",
+   "lesson": "h2-travel",
+   "pattern": "durée / moment + 就 + verbe",
+   "title": {
+    "fr": "就 : si vite",
+    "en": "就: so soon"
+   },
+   "text": {
+    "fr": "« 就 » après une durée ou un moment dit que c'est tôt ou rapide.",
+    "en": "“就” after a duration or a time says that it is early or quick."
+   },
+   "line": 4,
+   "mark": "十个小时就到了",
+   "rx": "小时就"
+  },
+  {
+   "id": "h2_xianzaijiu",
+   "lesson": "h2-travel",
+   "pattern": "现在就 + verbe",
+   "title": {
+    "fr": "现在就 : tout de suite",
+    "en": "现在就: right now"
+   },
+   "text": {
+    "fr": "现在就 + verbe : l'action se fait immédiatement.",
+    "en": "现在就 + verb: the action happens immediately."
+   },
+   "line": 8,
+   "mark": "现在就买",
+   "rx": "现在就"
+  },
+  {
+   "id": "h2_hai_mei",
+   "lesson": "h2-travel",
+   "pattern": "还没有 + verbe",
+   "title": {
+    "fr": "还没有 : pas encore",
+    "en": "还没有: not yet"
+   },
+   "text": {
+    "fr": "还没有 + verbe = l'action n'est pas encore faite. Pas de 了 à la fin.",
+    "en": "还没有 + verb = the action has not been done yet. No 了 at the end."
+   },
+   "line": 9,
+   "mark": "还没有准备好",
+   "rx": "还没有准"
+  },
+  {
+   "id": "h2_lai_qu",
+   "lesson": "h2-visit",
+   "pattern": "verbe + 来 / 去",
+   "title": {
+    "fr": "来 vers moi, 去 en s'éloignant",
+    "en": "来 toward me, 去 away"
+   },
+   "text": {
+    "fr": "上来 : monte vers celui qui parle. 上去 : monte en s'éloignant de lui.",
+    "en": "上来: come up toward the speaker. 上去: go up away from the speaker."
+   },
+   "line": 2,
+   "mark": "你上来吧",
+   "rx": "上来"
+  },
+  {
+   "id": "h2_zhe",
+   "lesson": "h2-visit",
+   "pattern": "verbe + 着",
+   "title": {
+    "fr": "着 : un état qui dure",
+    "en": "着: an ongoing state"
+   },
+   "text": {
+    "fr": "« 着 » dit que l'état continue : 门开着 = la porte est (reste) ouverte.",
+    "en": "“着” says that a state continues: 门开着 = the door is open."
+   },
+   "line": 2,
+   "mark": "门开着",
+   "rx": "着"
+  },
+  {
+   "id": "h2_jian",
+   "lesson": "h2-visit",
+   "pattern": "nombre + 间 + pièce",
+   "title": {
+    "fr": "间 : compter les pièces",
+    "en": "间: counting rooms"
+   },
+   "text": {
+    "fr": "间 est le classificateur des pièces. Quand on sait de quoi on parle, le nom tombe : 三间, 左边那间. Avec 房间, on dit aussi 个 : 三个房间.",
+    "en": "间 is the measure word for rooms. When the noun is clear, it is dropped: 三间, 左边那间. With 房间, 个 is also used: 三个房间."
+   },
+   "line": 6,
+   "mark": "三间",
+   "rx": "三间|那间"
+  },
+  {
+   "id": "h2_suiran",
+   "lesson": "h2-outside",
+   "pattern": "虽然 … 但是 …",
+   "title": {
+    "fr": "虽然…但是 : bien que",
+    "en": "虽然…但是: although"
+   },
+   "text": {
+    "fr": "En chinois on dit les deux : 虽然 dans la première partie, 但是 dans la seconde.",
+    "en": "Chinese uses both words: 虽然 in the first part, 但是 in the second."
+   },
+   "line": 3,
+   "mark": "虽然有点儿冷，但是",
+   "rx": "虽然"
+  },
+  {
+   "id": "h2_yinwei",
+   "lesson": "h2-outside",
+   "pattern": "因为 … 所以 …",
+   "title": {
+    "fr": "因为 / 所以 : cause et effet",
+    "en": "因为 / 所以: cause and effect"
+   },
+   "text": {
+    "fr": "因为 introduit la cause, 所以 la conséquence. On peut les employer ensemble ou séparément.",
+    "en": "因为 introduces the cause, 所以 the result. They can be used together or alone."
+   },
+   "line": 8,
+   "mark": "因为这个月",
+   "rx": "因为"
+  },
+  {
+   "id": "h2_le_change",
+   "lesson": "h2-outside",
+   "pattern": "adj. + 了",
+   "title": {
+    "fr": "了 : la situation a changé",
+    "en": "了: a change"
+   },
+   "text": {
+    "fr": "« 了 » après un adjectif signale un changement : 晴了 = le ciel s'est dégagé.",
+    "en": "“了” after an adjective signals a change: 晴了 = it has cleared up."
+   },
+   "line": 1,
+   "mark": "现在晴了",
+   "rx": "晴了"
+  },
+  {
+   "id": "h2_rang",
+   "lesson": "h2-eating",
+   "pattern": "让 + personne + verbe",
+   "title": {
+    "fr": "让 : faire faire, laisser",
+    "en": "让: to have someone do"
+   },
+   "text": {
+    "fr": "让 + personne + verbe : demander à quelqu'un de faire, ou le laisser faire.",
+    "en": "让 + person + verb: to tell someone to do something, or to let them."
+   },
+   "line": 7,
+   "mark": "让我少吃肉",
+   "rx": "让"
+  },
+  {
+   "id": "h2_duoshao_v",
+   "lesson": "h2-eating",
+   "pattern": "多 / 少 + verbe",
+   "title": {
+    "fr": "多 / 少 : plus, moins",
+    "en": "多 / 少: more, less"
+   },
+   "text": {
+    "fr": "Devant le verbe, 多 = faire plus, 少 = faire moins : 少吃肉.",
+    "en": "Before the verb, 多 = do more, 少 = do less: 少吃肉."
+   },
+   "line": 7,
+   "mark": "少吃肉",
+   "rx": "少吃"
+  },
+  {
+   "id": "h2_wei",
+   "lesson": "h2-eating",
+   "pattern": "nombre + 位",
+   "title": {
+    "fr": "位 : compter avec respect",
+    "en": "位: polite counting"
+   },
+   "text": {
+    "fr": "位 remplace 个 pour parler poliment de personnes : 两位.",
+    "en": "位 replaces 个 to speak politely about people: 两位."
+   },
+   "line": 2,
+   "mark": "那边两位",
+   "rx": "位"
+  },
+  {
+   "id": "h2_yixia",
+   "lesson": "h2-family",
+   "pattern": "verbe + 一下",
+   "title": {
+    "fr": "一下 : adoucir le verbe",
+    "en": "一下: softening the verb"
+   },
+   "text": {
+    "fr": "一下 après le verbe rend l'action brève ou la demande plus légère.",
+    "en": "一下 after the verb makes the action brief or the request lighter."
+   },
+   "line": 0,
+   "mark": "介绍一下",
+   "rx": "一下"
+  },
+  {
+   "id": "h2_bi_num",
+   "lesson": "h2-family",
+   "pattern": "A 比 B + adj. + nombre",
+   "title": {
+    "fr": "比 : de combien",
+    "en": "比: by how much"
+   },
+   "text": {
+    "fr": "La différence se place à la fin : 大两岁 = plus âgé de deux ans.",
+    "en": "The difference goes at the end: 大两岁 = two years older."
+   },
+   "line": 8,
+   "mark": "比她大两岁",
+   "rx": "比她大"
+  },
+  {
+   "id": "h2_loc_de",
+   "lesson": "h2-family",
+   "pattern": "lieu + 的 + nom",
+   "title": {
+    "fr": "Situer un nom avec 的",
+    "en": "Locating a noun with 的"
+   },
+   "text": {
+    "fr": "Le lieu passe avant le nom : 前面的小孩儿 = l'enfant qui est devant.",
+    "en": "The place comes before the noun: 前面的小孩儿 = the child in front."
+   },
+   "line": 5,
+   "mark": "前面的小孩儿",
+   "rx": "前面的"
+  },
+  {
+   "id": "h2_shihou",
+   "lesson": "h2-memories",
+   "pattern": "… 的时候",
+   "title": {
+    "fr": "的时候 : quand",
+    "en": "的时候: when"
+   },
+   "text": {
+    "fr": "« … 的时候 » se place à la fin de la partie « quand » : 高中的时候 = quand j'étais au lycée.",
+    "en": "“… 的时候” closes the “when” part: 高中的时候 = when I was at high school."
+   },
+   "line": 0,
+   "mark": "高中的时候",
+   "rx": "高中的时候"
+  },
+  {
+   "id": "h2_congxiao",
+   "lesson": "h2-memories",
+   "pattern": "从 + moment + 就",
+   "title": {
+    "fr": "从…就 : depuis déjà",
+    "en": "从…就: ever since"
+   },
+   "text": {
+    "fr": "从小就 + verbe : depuis l'enfance, et ça continue.",
+    "en": "从小就 + verb: since childhood, and still now."
+   },
+   "line": 4,
+   "mark": "从小就喜欢",
+   "rx": "从小就"
+  },
+  {
+   "id": "h2_gen",
+   "lesson": "h2-memories",
+   "pattern": "跟 + personne + verbe",
+   "title": {
+    "fr": "跟 : avec quelqu'un",
+    "en": "跟: with someone"
+   },
+   "text": {
+    "fr": "跟 + personne se place avant le verbe : 跟你学 = apprendre avec toi.",
+    "en": "跟 + person goes before the verb: 跟你学 = learn from you (literally “with you”)."
+   },
+   "line": 7,
+   "mark": "跟你学",
+   "rx": "跟"
+  },
+  {
+   "id": "h2_v_yi_v",
+   "lesson": "h2-lost",
+   "pattern": "verbe + 一 + verbe",
+   "title": {
+    "fr": "想一想 : un petit moment",
+    "en": "想一想: just a moment"
+   },
+   "text": {
+    "fr": "Doubler le verbe veut dire « un peu, un instant ». Le 一 au milieu ne va qu'avec un verbe d'une syllabe.",
+    "en": "Doubling the verb means “a bit, for a moment”. 一 in the middle only works with one-syllable verbs."
+   },
+   "line": 2,
+   "mark": "想一想",
+   "rx": "想一想"
+  },
+  {
+   "id": "h2_keneng",
+   "lesson": "h2-lost",
+   "pattern": "可能 + verbe",
+   "title": {
+    "fr": "可能 : peut-être",
+    "en": "可能: maybe"
+   },
+   "text": {
+    "fr": "« 可能 » se place avant le verbe ou en tête de phrase.",
+    "en": "“可能” goes before the verb or at the start of the sentence."
+   },
+   "line": 6,
+   "mark": "可能在出租车上",
+   "rx": "可能"
+  },
+  {
+   "id": "h2_res_dao",
+   "lesson": "h2-lost",
+   "pattern": "verbe + 到",
+   "title": {
+    "fr": "到 : y arriver",
+    "en": "到: managing to"
+   },
+   "text": {
+    "fr": "找 = chercher ; 找到 = trouver. 到 dit que l'action a abouti.",
+    "en": "找 = to look for; 找到 = to find. 到 says that the action succeeded."
+   },
+   "line": 9,
+   "mark": "找到了",
+   "rx": "找到"
+  },
+  {
+   "id": "h2_kuaiyao",
+   "lesson": "h2-newyear",
+   "pattern": "快要 … 了",
+   "title": {
+    "fr": "快要…了 : bientôt",
+    "en": "快要…了: soon"
+   },
+   "text": {
+    "fr": "快要…了 annonce un événement proche. Avec une date précise, on dit plutôt 就要…了.",
+    "en": "快要…了 announces something close. With a precise date, use 就要…了 instead."
+   },
+   "line": 0,
+   "mark": "快要过年了",
+   "rx": "快要"
+  },
+  {
+   "id": "h2_yijing",
+   "lesson": "h2-newyear",
+   "pattern": "已经 … 了",
+   "title": {
+    "fr": "已经…了 : déjà",
+    "en": "已经…了: already"
+   },
+   "text": {
+    "fr": "已经 devant le verbe, et 了 à la fin : c'est déjà fait.",
+    "en": "已经 before the verb and 了 at the end: it is already done."
+   },
+   "line": 1,
+   "mark": "已经买好火车票了",
+   "rx": "已经买"
+  },
+  {
+   "id": "h2_duochang",
+   "lesson": "h2-newyear",
+   "pattern": "多 + adj. ？",
+   "title": {
+    "fr": "多长 : de quelle longueur",
+    "en": "多长: how long"
+   },
+   "text": {
+    "fr": "多 + adjectif demande un degré : 多长 (combien de long), 多大 (quel âge), 多远 (à quelle distance).",
+    "en": "多 + adjective asks about a degree: 多长 (how long), 多大 (how old), 多远 (how far)."
+   },
+   "line": 2,
+   "mark": "多长时间",
+   "rx": "多长"
+  },
+  {
+   "id": "h2_v_zhe_v",
+   "lesson": "h2-late",
+   "pattern": "verbe 1 + 着 + verbe 2",
+   "title": {
+    "fr": "着 : en faisant",
+    "en": "着: while doing"
+   },
+   "text": {
+    "fr": "跑着来 : la première action dit comment se fait la seconde (venir en courant).",
+    "en": "跑着来: the first action says how the second is done (come running)."
+   },
+   "line": 6,
+   "mark": "跑着来",
+   "rx": "跑着"
+  },
+  {
+   "id": "h2_dir_guolai",
+   "lesson": "h2-late",
+   "pattern": "verbe + 过来 / 过去",
+   "title": {
+    "fr": "过来, 过去 : vers moi, vers là-bas",
+    "en": "过来, 过去: over here, over there"
+   },
+   "text": {
+    "fr": "走过来 = venir à pied vers celui qui parle ; 走过去 = aller à pied vers un autre endroit : 你别动，我走过去.",
+    "en": "走过来 = walk over to the speaker; 走过去 = walk over to somewhere else: 你别动，我走过去."
+   },
+   "line": 9,
+   "mark": "走过去",
+   "rx": "走过去"
+  },
+  {
+   "id": "h2_duo_num",
+   "lesson": "h2-museum",
+   "pattern": "nombre + 多",
+   "title": {
+    "fr": "多 : et quelques",
+    "en": "多: more than"
+   },
+   "text": {
+    "fr": "多 après un nombre rond veut dire « et quelques » : 一万多件东西 = plus de dix mille objets.",
+    "en": "多 after a round number means “and a bit”: 一万多件东西 = over ten thousand things."
+   },
+   "line": 4,
+   "mark": "一万多件",
+   "rx": "万多"
+  },
+  {
+   "id": "h2_zheyang",
+   "lesson": "h2-museum",
+   "pattern": "这样 / 那样 + verbe",
+   "title": {
+    "fr": "这样 : de cette manière",
+    "en": "这样: this way"
+   },
+   "text": {
+    "fr": "这样 et 那样 se placent avant le verbe pour dire de quelle façon on agit.",
+    "en": "这样 and 那样 go before the verb to say how something is done."
+   },
+   "line": 9,
+   "mark": "这样看着他",
+   "rx": "这样"
+  },
+  {
+   "id": "h2_cong_v",
+   "lesson": "h2-museum",
+   "pattern": "从 + lieu + verbe",
+   "title": {
+    "fr": "从 : par où, d'où",
+    "en": "从: from, through"
+   },
+   "text": {
+    "fr": "从 + lieu avant le verbe indique le point de départ ou de passage.",
+    "en": "从 + place before the verb gives the starting point or the way through."
+   },
+   "line": 3,
+   "mark": "从右边的门进",
+   "rx": "从右边"
+  },
+  {
+   "id": "h2_ming",
+   "lesson": "h2-job",
+   "pattern": "一 + 名 + métier",
+   "title": {
+    "fr": "名 : devant un métier",
+    "en": "名: before a profession"
+   },
+   "text": {
+    "fr": "名 est le classificateur soigné des métiers : 一名医生, 一名老师.",
+    "en": "名 is the formal measure word for professions: 一名医生, 一名老师."
+   },
+   "line": 3,
+   "mark": "一名医生",
+   "rx": "一名"
+  },
+  {
+   "id": "h2_rel_de",
+   "lesson": "h2-job",
+   "pattern": "verbe + 的 + nom",
+   "title": {
+    "fr": "的 : « que je veux… »",
+    "en": "的: “that I want…”"
+   },
+   "text": {
+    "fr": "Toute la description passe avant le nom, reliée par 的 : 我最想做的事情.",
+    "en": "The whole description comes before the noun, linked by 的: 我最想做的事情."
+   },
+   "line": 7,
+   "mark": "最想做的事情",
+   "rx": "做的事"
+  },
+  {
+   "id": "h2_zai_yihuir",
+   "lesson": "h2-sunday",
+   "pattern": "再 + verbe + 一会儿",
+   "title": {
+    "fr": "再…一会儿 : encore un peu",
+    "en": "再…一会儿: a bit longer"
+   },
+   "text": {
+    "fr": "再 avant le verbe et 一会儿 après : prolonger l'action un moment.",
+    "en": "再 before the verb and 一会儿 after it: keep doing it a while longer."
+   },
+   "line": 1,
+   "mark": "再睡一会儿",
+   "rx": "再睡"
+  },
+  {
+   "id": "h2_wan_jiu",
+   "lesson": "h2-sunday",
+   "pattern": "verbe + 完 … 就 …",
+   "title": {
+    "fr": "完…就 : aussitôt après",
+    "en": "完…就: as soon as"
+   },
+   "text": {
+    "fr": "吃完就走 : une fois la première action finie, la seconde suit aussitôt. Même idée avec 一…就 (dès que) : 一下课就回家.",
+    "en": "吃完就走: once the first action is over, the second follows at once. Same idea with 一…就 (as soon as): 一下课就回家."
+   },
+   "line": 7,
+   "mark": "吃完我们就走",
+   "rx": "吃完"
+  },
+  {
+   "id": "h2_bu_le",
+   "lesson": "h2-sunday",
+   "pattern": "不 + verbe + 了",
+   "title": {
+    "fr": "不…了 : ne… plus",
+    "en": "不…了: not any more"
+   },
+   "text": {
+    "fr": "不 + verbe + 了 : ce qui se faisait ne se fait plus.",
+    "en": "不 + verb + 了: what was going on has stopped."
+   },
+   "line": 4,
+   "mark": "现在不下了",
+   "rx": "不下了"
+  },
+  {
+   "id": "h2_v_zai",
+   "lesson": "h2-park",
+   "pattern": "verbe + 在 + lieu",
+   "title": {
+    "fr": "站在 : la position",
+    "en": "站在: position"
+   },
+   "text": {
+    "fr": "Après 站, 坐, 住, le lieu suit le verbe avec 在 : 站在桌子上.",
+    "en": "After 站, 坐, 住, the place follows the verb with 在: 站在桌子上."
+   },
+   "line": 0,
+   "mark": "站在桌子上",
+   "rx": "站在桌"
+  },
+  {
+   "id": "h2_laiqu",
+   "lesson": "h2-park",
+   "pattern": "verbe + 来 + verbe + 去",
+   "title": {
+    "fr": "游来游去 : dans tous les sens",
+    "en": "游来游去: to and fro"
+   },
+   "text": {
+    "fr": "Verbe + 来 + même verbe + 去 : l'action se répète dans tous les sens.",
+    "en": "Verb + 来 + same verb + 去: the action goes back and forth."
+   },
+   "line": 9,
+   "mark": "游来游去",
+   "rx": "来游去"
+  },
+  {
+   "id": "h2_gen_yiqi",
+   "lesson": "h2-park",
+   "pattern": "跟 + personne + 一起 + verbe",
+   "title": {
+    "fr": "跟…一起 : avec",
+    "en": "跟…一起: together with"
+   },
+   "text": {
+    "fr": "跟 + personne + 一起 se place en bloc devant le verbe.",
+    "en": "跟 + person + 一起 goes as a block before the verb."
+   },
+   "line": 5,
+   "mark": "跟他们一起踢球",
+   "rx": "跟.*一起"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "学汉语 · xuehanyu.org",
+  "name": "xuehanyu — apprendre le chinois librement",
   "short_name": "学汉语",
-  "description": "Apprendre le chinois : dictionnaire HSK 1-6, tracé des caractères, quiz d'images et leçons.",
+  "description": "Gratuit, sans publicité et sans traçage : dictionnaire HSK 1-6, tracé des caractères, quiz d'images et leçons.",
   "lang": "fr",
   "dir": "ltr",
   "categories": ["education"],

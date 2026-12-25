@@ -1,0 +1,8264 @@
+{
+ "version": 1,
+ "level": 2,
+ "texts": [
+  {
+   "id": "le-chat-qui-aime-les-chansons",
+   "level": 2,
+   "title": {
+    "hanzi": "爱听歌的猫",
+    "pinyin": "ài tīng gē de māo",
+    "fr": "Le chat qui aime les chansons",
+    "en": "The cat that likes songs",
+    "words": [
+     "爱",
+     "听",
+     "歌",
+     "的",
+     "猫"
+    ]
+   },
+   "summary": {
+    "fr": "Un chat blanc vient écouter des chansons tous les soirs près de l'ordinateur, jusqu'au jour où son maître se met à chanter.",
+    "en": "Every evening a white cat comes to listen to songs by the computer, until the day its owner starts to sing."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我家的猫是白色的，今年三岁。",
+      "pinyin": "wǒ jiā de māo shì bái sè de, jīn nián sān suì.",
+      "fr": "Notre chat est blanc ; il a trois ans.",
+      "en": "Our cat is white; it is three years old.",
+      "words": [
+       "我",
+       "家",
+       "的",
+       "猫",
+       "是",
+       "白色",
+       "的",
+       "今年",
+       "三",
+       "岁"
+      ]
+     },
+     {
+      "hanzi": "它不喜欢出门，也不喜欢跑。",
+      "pinyin": "tā bù xǐ huan chū mén, yě bù xǐ huan pǎo.",
+      "fr": "Il n'aime ni sortir ni courir.",
+      "en": "It does not like going out, and it does not like running.",
+      "words": [
+       "它",
+       "不",
+       "喜欢",
+       "出门",
+       "也",
+       "不",
+       "喜欢",
+       "跑"
+      ]
+     },
+     {
+      "hanzi": "它最喜欢听歌。",
+      "pinyin": "tā zuì xǐ huan tīng gē.",
+      "fr": "Ce qu'il préfère, c'est écouter des chansons.",
+      "en": "What it likes best is listening to songs.",
+      "words": [
+       "它",
+       "最",
+       "喜欢",
+       "听",
+       "歌"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "每天晚上，我一打开电脑听歌，它就过来。",
+      "pinyin": "měi tiān wǎn shang, wǒ yī dǎ kāi diàn nǎo tīng gē, tā jiù guò lái.",
+      "fr": "Tous les soirs, dès que j'allume l'ordinateur pour écouter des chansons, il arrive.",
+      "en": "Every evening, as soon as I turn on the computer to listen to songs, it comes over.",
+      "words": [
+       "每",
+       "天",
+       "晚上",
+       "我",
+       "一",
+       "打开",
+       "电脑",
+       "听",
+       "歌",
+       "它",
+       "就",
+       "过来"
+      ]
+     },
+     {
+      "hanzi": "它坐在电脑旁边，听得很高兴。",
+      "pinyin": "tā zuò zài diàn nǎo páng biān, tīng de hěn gāo xìng.",
+      "fr": "Il s'assied à côté de l'ordinateur et écoute, tout content.",
+      "en": "It sits next to the computer and listens happily.",
+      "words": [
+       "它",
+       "坐",
+       "在",
+       "电脑",
+       "旁边",
+       "听",
+       "得",
+       "很",
+       "高兴"
+      ]
+     },
+     {
+      "hanzi": "歌一完，它就开始叫，还要再听。",
+      "pinyin": "gē yī wán, tā jiù kāi shǐ jiào, hái yào zài tīng.",
+      "fr": "Dès que la chanson est finie, il se met à miauler : il en veut encore.",
+      "en": "As soon as the song ends, it starts to miaow: it wants to hear more.",
+      "words": [
+       "歌",
+       "一",
+       "完",
+       "它",
+       "就",
+       "开始",
+       "叫",
+       "还",
+       "要",
+       "再",
+       "听"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "昨天我的电脑坏了。",
+      "pinyin": "zuó tiān wǒ de diàn nǎo huài le.",
+      "fr": "Hier, mon ordinateur est tombé en panne.",
+      "en": "Yesterday my computer broke down.",
+      "words": [
+       "昨天",
+       "我",
+       "的",
+       "电脑",
+       "坏",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我想：没关系，我自己给它唱吧。",
+      "pinyin": "wǒ xiǎng: méi guān xi, wǒ zì jǐ gěi tā chàng ba.",
+      "fr": "Je me suis dit : « Pas grave, je vais lui chanter quelque chose moi-même. »",
+      "en": "I thought, \"Never mind, I'll sing for it myself.\"",
+      "words": [
+       "我",
+       "想",
+       "没关系",
+       "我",
+       "自己",
+       "给",
+       "它",
+       "唱",
+       "吧"
+      ]
+     },
+     {
+      "hanzi": "猫看了我一会儿，站起来，走了。",
+      "pinyin": "māo kàn le wǒ yī huìr, zhàn qǐ lái, zǒu le.",
+      "fr": "Le chat m'a regardé un moment, s'est levé et est parti.",
+      "en": "The cat looked at me for a while, stood up and left.",
+      "words": [
+       "猫",
+       "看",
+       "了",
+       "我",
+       "一会儿",
+       "站",
+       "起来",
+       "走",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "爸爸笑着说：你看，它真的会听歌！",
+      "pinyin": "bà ba xiào zhe shuō: nǐ kàn, tā zhēn de huì tīng gē!",
+      "fr": "Mon père a dit en riant : « Tu vois, il a vraiment de l'oreille ! »",
+      "en": "My father laughed and said, \"You see, it really does have an ear for music!\"",
+      "words": [
+       "爸爸",
+       "笑",
+       "着",
+       "说",
+       "你",
+       "看",
+       "它",
+       "真",
+       "的",
+       "会",
+       "听",
+       "歌"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "猫是什么颜色的？",
+      "pinyin": "māo shì shén me yán sè de?",
+      "fr": "De quelle couleur est le chat ?",
+      "en": "What colour is the cat?",
+      "words": [
+       "猫",
+       "是",
+       "什么",
+       "颜色",
+       "的"
+      ]
+     },
+     "a": {
+      "hanzi": "它是白色的。",
+      "pinyin": "tā shì bái sè de.",
+      "fr": "Il est blanc.",
+      "en": "It is white.",
+      "words": [
+       "它",
+       "是",
+       "白色",
+       "的"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "它最喜欢做什么？",
+      "pinyin": "tā zuì xǐ huan zuò shén me?",
+      "fr": "Qu'est-ce qu'il préfère faire ?",
+      "en": "What does it like doing best?",
+      "words": [
+       "它",
+       "最",
+       "喜欢",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "它最喜欢听歌。",
+      "pinyin": "tā zuì xǐ huan tīng gē.",
+      "fr": "Ce qu'il préfère, c'est écouter des chansons.",
+      "en": "What it likes best is listening to songs.",
+      "words": [
+       "它",
+       "最",
+       "喜欢",
+       "听",
+       "歌"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "昨天为什么没有歌？",
+      "pinyin": "zuó tiān wèi shén me méi yǒu gē?",
+      "fr": "Pourquoi n'y avait-il pas de chansons hier ?",
+      "en": "Why were there no songs yesterday?",
+      "words": [
+       "昨天",
+       "为什么",
+       "没有",
+       "歌"
+      ]
+     },
+     "a": {
+      "hanzi": "因为电脑坏了。",
+      "pinyin": "yīn wèi diàn nǎo huài le.",
+      "fr": "Parce que l'ordinateur était en panne.",
+      "en": "Because the computer was broken.",
+      "words": [
+       "因为",
+       "电脑",
+       "坏",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "听见我唱歌，猫做了什么？",
+      "pinyin": "tīng jiàn wǒ chàng gē, māo zuò le shén me?",
+      "fr": "Qu'a fait le chat en m'entendant chanter ?",
+      "en": "What did the cat do when it heard me sing?",
+      "words": [
+       "听见",
+       "我",
+       "唱",
+       "歌",
+       "猫",
+       "做",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "它看了我一会儿，就走了。",
+      "pinyin": "tā kàn le wǒ yī huìr, jiù zǒu le.",
+      "fr": "Il m'a regardé un moment, puis il est parti.",
+      "en": "It looked at me for a while, then left.",
+      "words": [
+       "它",
+       "看",
+       "了",
+       "我",
+       "一会儿",
+       "就",
+       "走",
+       "了"
+      ]
+     }
+    }
+   ],
+   "chars": 114
+  },
+  {
+   "id": "le-mauvais-bus",
+   "level": 2,
+   "title": {
+    "hanzi": "坐错了车",
+    "pinyin": "zuò cuò le chē",
+    "fr": "Dans le mauvais bus",
+    "en": "On the wrong bus",
+    "words": [
+     "坐",
+     "错",
+     "了",
+     "车"
+    ]
+   },
+   "summary": {
+    "fr": "Un samedi matin, Xiaoyu part déjeuner chez son grand-père, mais il monte dans le mauvais bus et se retrouve à l'aéroport.",
+    "en": "One Saturday morning, Xiaoyu sets off to have lunch at his grandfather's, but he takes the wrong bus and ends up at the airport."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "星期六上午，小雨去爷爷家吃午饭。",
+      "pinyin": "xīng qī liù shàng wǔ, xiǎo yǔ qù yé ye jiā chī wǔ fàn.",
+      "fr": "Samedi matin, Xiaoyu va déjeuner chez son grand-père.",
+      "en": "On Saturday morning, Xiaoyu is going to his grandfather's for lunch.",
+      "words": [
+       "星期",
+       "六",
+       "上午",
+       "小",
+       "雨",
+       "去",
+       "爷爷",
+       "家",
+       "吃",
+       "午饭"
+      ]
+     },
+     {
+      "hanzi": "爷爷家有点儿远，要坐五路公交车。",
+      "pinyin": "yé ye jiā yǒu diǎnr yuǎn, yào zuò wǔ lù gōng jiāo chē.",
+      "fr": "C'est un peu loin : il faut prendre le bus numéro cinq.",
+      "en": "It is a bit far: you have to take the number five bus.",
+      "words": [
+       "爷爷",
+       "家",
+       "有点儿",
+       "远",
+       "要",
+       "坐",
+       "五",
+       "路",
+       "公交车"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "路上，小雨在听歌，没有看外面。",
+      "pinyin": "lù shang, xiǎo yǔ zài tīng gē, méi yǒu kàn wài miàn.",
+      "fr": "En chemin, Xiaoyu écoute des chansons et ne regarde pas dehors.",
+      "en": "On the way, Xiaoyu listens to songs and does not look outside.",
+      "words": [
+       "路上",
+       "小",
+       "雨",
+       "在",
+       "听",
+       "歌",
+       "没有",
+       "看",
+       "外面"
+      ]
+     },
+     {
+      "hanzi": "半个小时后，他看见了一个大机场。",
+      "pinyin": "bàn ge xiǎo shí hòu, tā kàn jiàn le yī ge dà jī chǎng.",
+      "fr": "Une demi-heure plus tard, il aperçoit un grand aéroport.",
+      "en": "Half an hour later, he sees a big airport.",
+      "words": [
+       "半",
+       "个",
+       "小时",
+       "后",
+       "他",
+       "看见",
+       "了",
+       "一",
+       "个",
+       "大",
+       "机场"
+      ]
+     },
+     {
+      "hanzi": "他问旁边的人：请问，这是五路车吗？",
+      "pinyin": "tā wèn páng biān de rén: qǐng wèn, zhè shì wǔ lù chē ma?",
+      "fr": "Il demande à son voisin : « Excusez-moi, c'est bien le bus numéro cinq ? »",
+      "en": "He asks the person next to him, \"Excuse me, is this the number five bus?\"",
+      "words": [
+       "他",
+       "问",
+       "旁边",
+       "的",
+       "人",
+       "请问",
+       "这",
+       "是",
+       "五",
+       "路",
+       "车",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "那个人笑着说：不是，这是六路车。",
+      "pinyin": "nà ge rén xiào zhe shuō: bù shì, zhè shì liù lù chē.",
+      "fr": "L'homme répond en souriant : « Non, c'est le six. »",
+      "en": "The man says with a smile, \"No, this is the number six.\"",
+      "words": [
+       "那",
+       "个",
+       "人",
+       "笑",
+       "着",
+       "说",
+       "不",
+       "是",
+       "这",
+       "是",
+       "六",
+       "路",
+       "车"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "小雨下了车，给爷爷打电话。",
+      "pinyin": "xiǎo yǔ xià le chē, gěi yé ye dǎ diàn huà.",
+      "fr": "Xiaoyu descend du bus et téléphone à son grand-père.",
+      "en": "Xiaoyu gets off the bus and phones his grandfather.",
+      "words": [
+       "小",
+       "雨",
+       "下",
+       "了",
+       "车",
+       "给",
+       "爷爷",
+       "打电话"
+      ]
+     },
+     {
+      "hanzi": "爷爷说：没关系，你在车站等我。",
+      "pinyin": "yé ye shuō: méi guān xi, nǐ zài chē zhàn děng wǒ.",
+      "fr": "Son grand-père lui dit : « Ce n'est pas grave, attends-moi à l'arrêt. »",
+      "en": "His grandfather says, \"It's all right, wait for me at the bus stop.\"",
+      "words": [
+       "爷爷",
+       "说",
+       "没关系",
+       "你",
+       "在",
+       "车站",
+       "等",
+       "我"
+      ]
+     },
+     {
+      "hanzi": "二十分钟后，爷爷开着车来了。",
+      "pinyin": "èr shí fēn zhōng hòu, yé ye kāi zhe chē lái le.",
+      "fr": "Vingt minutes plus tard, le grand-père arrive en voiture.",
+      "en": "Twenty minutes later, his grandfather arrives by car.",
+      "words": [
+       "二",
+       "十",
+       "分钟",
+       "后",
+       "爷爷",
+       "开",
+       "着",
+       "车",
+       "来",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "他们没有回家，在机场旁边吃了面条儿。",
+      "pinyin": "tā men méi yǒu huí jiā, zài jī chǎng páng biān chī le miàn tiáor.",
+      "fr": "Ils ne rentrent pas à la maison : ils mangent des nouilles à côté de l'aéroport.",
+      "en": "They do not go home: they eat noodles next to the airport.",
+      "words": [
+       "他们",
+       "没有",
+       "回",
+       "家",
+       "在",
+       "机场",
+       "旁边",
+       "吃",
+       "了",
+       "面条儿"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "小雨要去哪儿？",
+      "pinyin": "xiǎo yǔ yào qù nǎr?",
+      "fr": "Où va Xiaoyu ?",
+      "en": "Where is Xiaoyu going?",
+      "words": [
+       "小",
+       "雨",
+       "要",
+       "去",
+       "哪儿"
+      ]
+     },
+     "a": {
+      "hanzi": "他要去爷爷家吃午饭。",
+      "pinyin": "tā yào qù yé ye jiā chī wǔ fàn.",
+      "fr": "Il va déjeuner chez son grand-père.",
+      "en": "He is going to his grandfather's for lunch.",
+      "words": [
+       "他",
+       "要",
+       "去",
+       "爷爷",
+       "家",
+       "吃",
+       "午饭"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他坐的是几路车？",
+      "pinyin": "tā zuò de shì jǐ lù chē?",
+      "fr": "Quel bus a-t-il pris ?",
+      "en": "Which bus did he take?",
+      "words": [
+       "他",
+       "坐",
+       "的",
+       "是",
+       "几",
+       "路",
+       "车"
+      ]
+     },
+     "a": {
+      "hanzi": "他坐的是六路车。",
+      "pinyin": "tā zuò de shì liù lù chē.",
+      "fr": "Il a pris le bus numéro six.",
+      "en": "He took the number six bus.",
+      "words": [
+       "他",
+       "坐",
+       "的",
+       "是",
+       "六",
+       "路",
+       "车"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "爷爷是怎么来的？",
+      "pinyin": "yé ye shì zěn me lái de?",
+      "fr": "Comment le grand-père est-il venu ?",
+      "en": "How did his grandfather come?",
+      "words": [
+       "爷爷",
+       "是",
+       "怎么",
+       "来",
+       "的"
+      ]
+     },
+     "a": {
+      "hanzi": "爷爷是开车来的。",
+      "pinyin": "yé ye shì kāi chē lái de.",
+      "fr": "Il est venu en voiture.",
+      "en": "He came by car.",
+      "words": [
+       "爷爷",
+       "是",
+       "开车",
+       "来",
+       "的"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他们在哪儿吃了午饭？",
+      "pinyin": "tā men zài nǎr chī le wǔ fàn?",
+      "fr": "Où ont-ils déjeuné ?",
+      "en": "Where did they have lunch?",
+      "words": [
+       "他们",
+       "在",
+       "哪儿",
+       "吃",
+       "了",
+       "午饭"
+      ]
+     },
+     "a": {
+      "hanzi": "他们在机场旁边吃了面条儿。",
+      "pinyin": "tā men zài jī chǎng páng biān chī le miàn tiáor.",
+      "fr": "Ils ont mangé des nouilles à côté de l'aéroport.",
+      "en": "They ate noodles next to the airport.",
+      "words": [
+       "他们",
+       "在",
+       "机场",
+       "旁边",
+       "吃",
+       "了",
+       "面条儿"
+      ]
+     }
+    }
+   ],
+   "chars": 132
+  },
+  {
+   "id": "le-pantalon-rouge",
+   "level": 2,
+   "title": {
+    "hanzi": "红色的裤子",
+    "pinyin": "hóng sè de kù zi",
+    "fr": "Le pantalon rouge",
+    "en": "The red trousers",
+    "words": [
+     "红色",
+     "的",
+     "裤子"
+    ]
+   },
+   "summary": {
+    "fr": "Une jeune femme achète un pantalon rouge que sa sœur aînée trouve laid. Le lendemain matin, le pantalon n'est plus là.",
+    "en": "A young woman buys red trousers that her older sister finds ugly. The next morning, the trousers are gone."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "昨天下午，我和姐姐去商场买衣服。",
+      "pinyin": "zuó tiān xià wǔ, wǒ hé jiě jie qù shāng chǎng mǎi yī fu.",
+      "fr": "Hier après-midi, je suis allée au centre commercial avec ma sœur aînée pour acheter des vêtements.",
+      "en": "Yesterday afternoon, my older sister and I went to the shopping centre to buy clothes.",
+      "words": [
+       "昨天",
+       "下午",
+       "我",
+       "和",
+       "姐姐",
+       "去",
+       "商场",
+       "买",
+       "衣服"
+      ]
+     },
+     {
+      "hanzi": "我看见一条红色的裤子，非常喜欢。",
+      "pinyin": "wǒ kàn jiàn yī tiáo hóng sè de kù zi, fēi cháng xǐ huan.",
+      "fr": "J'ai vu un pantalon rouge qui m'a beaucoup plu.",
+      "en": "I saw a pair of red trousers and liked them very much.",
+      "words": [
+       "我",
+       "看见",
+       "一",
+       "条",
+       "红色",
+       "的",
+       "裤子",
+       "非常",
+       "喜欢"
+      ]
+     },
+     {
+      "hanzi": "姐姐说：这个颜色不好看，还是买黑色的吧。",
+      "pinyin": "jiě jie shuō: zhè ge yán sè bù hǎo kàn, hái shi mǎi hēi sè de ba.",
+      "fr": "Ma sœur a dit : « Cette couleur n'est pas jolie, prends plutôt le noir. »",
+      "en": "My sister said, \"That colour isn't nice, you'd better buy the black ones.\"",
+      "words": [
+       "姐姐",
+       "说",
+       "这",
+       "个",
+       "颜色",
+       "不",
+       "好看",
+       "还是",
+       "买",
+       "黑色",
+       "的",
+       "吧"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "我穿上裤子，问店里的女士怎么样。",
+      "pinyin": "wǒ chuān shàng kù zi, wèn diàn lǐ de nǚ shì zěn me yàng.",
+      "fr": "J'ai enfilé le pantalon et j'ai demandé à la vendeuse ce qu'elle en pensait.",
+      "en": "I put the trousers on and asked the lady in the shop what she thought.",
+      "words": [
+       "我",
+       "穿",
+       "上",
+       "裤子",
+       "问",
+       "店",
+       "里",
+       "的",
+       "女士",
+       "怎么样"
+      ]
+     },
+     {
+      "hanzi": "她笑着说：你穿红色的真漂亮！",
+      "pinyin": "tā xiào zhe shuō: nǐ chuān hóng sè de zhēn piào liang!",
+      "fr": "Elle a dit en souriant : « Le rouge vous va vraiment bien ! »",
+      "en": "She said with a smile, \"You look really pretty in red!\"",
+      "words": [
+       "她",
+       "笑",
+       "着",
+       "说",
+       "你",
+       "穿",
+       "红色",
+       "的",
+       "真",
+       "漂亮"
+      ]
+     },
+     {
+      "hanzi": "裤子也不贵，我就买了。",
+      "pinyin": "kù zi yě bù guì, wǒ jiù mǎi le.",
+      "fr": "Comme en plus il n'était pas cher, je l'ai acheté.",
+      "en": "They were not expensive either, so I bought them.",
+      "words": [
+       "裤子",
+       "也",
+       "不",
+       "贵",
+       "我",
+       "就",
+       "买",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天早上，我想穿新裤子去上班。",
+      "pinyin": "jīn tiān zǎo shang, wǒ xiǎng chuān xīn kù zi qù shàng bān.",
+      "fr": "Ce matin, je voulais mettre mon pantalon neuf pour aller au travail.",
+      "en": "This morning, I wanted to wear my new trousers to work.",
+      "words": [
+       "今天",
+       "早上",
+       "我",
+       "想",
+       "穿",
+       "新",
+       "裤子",
+       "去",
+       "上班"
+      ]
+     },
+     {
+      "hanzi": "但是我找了很长时间，都没有找到。",
+      "pinyin": "dàn shì wǒ zhǎo le hěn cháng shí jiān, dōu méi yǒu zhǎo dào.",
+      "fr": "Mais j'ai eu beau chercher longtemps, je ne l'ai pas trouvé.",
+      "en": "But I looked for a long time and could not find them.",
+      "words": [
+       "但是",
+       "我",
+       "找",
+       "了",
+       "很",
+       "长",
+       "时间",
+       "都",
+       "没有",
+       "找",
+       "到"
+      ]
+     },
+     {
+      "hanzi": "我打电话问姐姐：你看见我的裤子了吗？",
+      "pinyin": "wǒ dǎ diàn huà wèn jiě jie: nǐ kàn jiàn wǒ de kù zi le ma?",
+      "fr": "J'ai téléphoné à ma sœur : « Tu as vu mon pantalon ? »",
+      "en": "I phoned my sister and asked, \"Have you seen my trousers?\"",
+      "words": [
+       "我",
+       "打电话",
+       "问",
+       "姐姐",
+       "你",
+       "看见",
+       "我",
+       "的",
+       "裤子",
+       "了",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "姐姐说：不好意思，我正穿着呢！",
+      "pinyin": "jiě jie shuō: bù hǎo yì si, wǒ zhèng chuān zhe ne!",
+      "fr": "Elle a répondu : « Désolée, je l'ai sur moi ! »",
+      "en": "She said, \"Sorry, I'm wearing them!\"",
+      "words": [
+       "姐姐",
+       "说",
+       "不好意思",
+       "我",
+       "正",
+       "穿",
+       "着",
+       "呢"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "在商场，姐姐觉得红色的裤子怎么样？",
+      "pinyin": "zài shāng chǎng, jiě jie jué de hóng sè de kù zi zěn me yàng?",
+      "fr": "Au centre commercial, que pense la sœur du pantalon rouge ?",
+      "en": "At the shopping centre, what does the sister think of the red trousers?",
+      "words": [
+       "在",
+       "商场",
+       "姐姐",
+       "觉得",
+       "红色",
+       "的",
+       "裤子",
+       "怎么样"
+      ]
+     },
+     "a": {
+      "hanzi": "她觉得这个颜色不好看。",
+      "pinyin": "tā jué de zhè ge yán sè bù hǎo kàn.",
+      "fr": "Elle trouve que cette couleur n'est pas jolie.",
+      "en": "She thinks that colour isn't nice.",
+      "words": [
+       "她",
+       "觉得",
+       "这",
+       "个",
+       "颜色",
+       "不",
+       "好看"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "店里的女士说了什么？",
+      "pinyin": "diàn lǐ de nǚ shì shuō le shén me?",
+      "fr": "Qu'a dit la vendeuse ?",
+      "en": "What did the lady in the shop say?",
+      "words": [
+       "店",
+       "里",
+       "的",
+       "女士",
+       "说",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她说：你穿红色的真漂亮！",
+      "pinyin": "tā shuō: nǐ chuān hóng sè de zhēn piào liang!",
+      "fr": "Elle a dit : « Le rouge vous va vraiment bien ! »",
+      "en": "She said, \"You look really pretty in red!\"",
+      "words": [
+       "她",
+       "说",
+       "你",
+       "穿",
+       "红色",
+       "的",
+       "真",
+       "漂亮"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "今天早上，她想做什么？",
+      "pinyin": "jīn tiān zǎo shang, tā xiǎng zuò shén me?",
+      "fr": "Que voulait faire la narratrice ce matin ?",
+      "en": "What did the narrator want to do this morning?",
+      "words": [
+       "今天",
+       "早上",
+       "她",
+       "想",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她想穿新裤子去上班。",
+      "pinyin": "tā xiǎng chuān xīn kù zi qù shàng bān.",
+      "fr": "Elle voulait mettre son pantalon neuf pour aller au travail.",
+      "en": "She wanted to wear her new trousers to work.",
+      "words": [
+       "她",
+       "想",
+       "穿",
+       "新",
+       "裤子",
+       "去",
+       "上班"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "裤子在哪儿？",
+      "pinyin": "kù zi zài nǎr?",
+      "fr": "Où est le pantalon ?",
+      "en": "Where are the trousers?",
+      "words": [
+       "裤子",
+       "在",
+       "哪儿"
+      ]
+     },
+     "a": {
+      "hanzi": "姐姐正穿着呢。",
+      "pinyin": "jiě jie zhèng chuān zhe ne.",
+      "fr": "Sa sœur l'a sur elle.",
+      "en": "Her sister is wearing them.",
+      "words": [
+       "姐姐",
+       "正",
+       "穿",
+       "着",
+       "呢"
+      ]
+     }
+    }
+   ],
+   "chars": 135
+  },
+  {
+   "id": "le-cartable-oublie",
+   "level": 2,
+   "title": {
+    "hanzi": "忘了书包",
+    "pinyin": "wàng le shū bāo",
+    "fr": "Le cartable oublié",
+    "en": "The forgotten schoolbag",
+    "words": [
+     "忘",
+     "了",
+     "书包"
+    ]
+   },
+   "summary": {
+    "fr": "Un petit garçon court à l'école parce qu'il est en retard, puis s'aperçoit en arrivant qu'il a oublié son cartable.",
+    "en": "A little boy runs to school because he is late, then realises when he gets there that he has forgotten his schoolbag."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "弟弟今年上小学，每天早上都很慢。",
+      "pinyin": "dì di jīn nián shàng xiǎo xué, měi tiān zǎo shang dōu hěn màn.",
+      "fr": "Mon petit frère est entré à l'école primaire cette année ; tous les matins, il traîne.",
+      "en": "My little brother started primary school this year, and he is slow every morning.",
+      "words": [
+       "弟弟",
+       "今年",
+       "上",
+       "小学",
+       "每",
+       "天",
+       "早上",
+       "都",
+       "很",
+       "慢"
+      ]
+     },
+     {
+      "hanzi": "今天他起床晚了，已经快八点了。",
+      "pinyin": "jīn tiān tā qǐ chuáng wǎn le, yǐ jīng kuài bā diǎn le.",
+      "fr": "Aujourd'hui, il s'est levé tard : il était déjà presque huit heures.",
+      "en": "Today he got up late: it was already nearly eight.",
+      "words": [
+       "今天",
+       "他",
+       "起床",
+       "晚",
+       "了",
+       "已经",
+       "快",
+       "八",
+       "点",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "他喝了牛奶，拿了一个包子，就跑出去了。",
+      "pinyin": "tā hē le niú nǎi, ná le yī ge bāo zi, jiù pǎo chū qù le.",
+      "fr": "Il a bu son lait, pris un petit pain farci et il est sorti en courant.",
+      "en": "He drank his milk, took a steamed bun and ran out.",
+      "words": [
+       "他",
+       "喝",
+       "了",
+       "牛奶",
+       "拿",
+       "了",
+       "一",
+       "个",
+       "包子",
+       "就",
+       "跑",
+       "出去",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "到了教室门口，他觉得有点儿不对。",
+      "pinyin": "dào le jiào shì mén kǒu, tā jué de yǒu diǎnr bù duì.",
+      "fr": "Arrivé à la porte de la classe, il a senti que quelque chose n'allait pas.",
+      "en": "At the classroom door, he felt that something was not right.",
+      "words": [
+       "到",
+       "了",
+       "教室",
+       "门口",
+       "他",
+       "觉得",
+       "有点儿",
+       "不",
+       "对"
+      ]
+     },
+     {
+      "hanzi": "今天跑得这么快，为什么一点儿也不累呢？",
+      "pinyin": "jīn tiān pǎo de zhè me kuài, wèi shén me yī diǎnr yě bù lèi ne?",
+      "fr": "Il avait couru si vite aujourd'hui : pourquoi n'était-il pas du tout fatigué ?",
+      "en": "He had run so fast today: why wasn't he tired at all?",
+      "words": [
+       "今天",
+       "跑",
+       "得",
+       "这么",
+       "快",
+       "为什么",
+       "一点儿",
+       "也",
+       "不",
+       "累",
+       "呢"
+      ]
+     },
+     {
+      "hanzi": "他想了一会儿：我忘了拿书包！",
+      "pinyin": "tā xiǎng le yī huìr: wǒ wàng le ná shū bāo!",
+      "fr": "Il a réfléchi un instant : « J'ai oublié mon cartable ! »",
+      "en": "He thought for a moment: \"I forgot my schoolbag!\"",
+      "words": [
+       "他",
+       "想",
+       "了",
+       "一会儿",
+       "我",
+       "忘",
+       "了",
+       "拿",
+       "书包"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "这时，他看见爸爸站在教室外面。",
+      "pinyin": "zhè shí, tā kàn jiàn bà ba zhàn zài jiào shì wài miàn.",
+      "fr": "À ce moment-là, il a vu papa debout devant la salle de classe.",
+      "en": "Just then, he saw Dad standing outside the classroom.",
+      "words": [
+       "这",
+       "时",
+       "他",
+       "看见",
+       "爸爸",
+       "站",
+       "在",
+       "教室",
+       "外面"
+      ]
+     },
+     {
+      "hanzi": "爸爸是开车来的，手里拿着他的书包。",
+      "pinyin": "bà ba shì kāi chē lái de, shǒu lǐ ná zhe tā de shū bāo.",
+      "fr": "Papa était venu en voiture et tenait le cartable à la main.",
+      "en": "Dad had come by car and was holding his schoolbag.",
+      "words": [
+       "爸爸",
+       "是",
+       "开车",
+       "来",
+       "的",
+       "手",
+       "里",
+       "拿",
+       "着",
+       "他",
+       "的",
+       "书包"
+      ]
+     },
+     {
+      "hanzi": "弟弟说：谢谢爸爸，我下次不会忘了！",
+      "pinyin": "dì di shuō: xiè xie bà ba, wǒ xià cì bù huì wàng le!",
+      "fr": "Mon petit frère a dit : « Merci, papa, je ne l'oublierai plus la prochaine fois ! »",
+      "en": "My brother said, \"Thank you, Dad, I won't forget it next time!\"",
+      "words": [
+       "弟弟",
+       "说",
+       "谢谢",
+       "爸爸",
+       "我",
+       "下",
+       "次",
+       "不",
+       "会",
+       "忘",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "爸爸笑了：你看看，你穿的是谁的衣服？",
+      "pinyin": "bà ba xiào le: nǐ kàn kan, nǐ chuān de shì shéi de yī fu?",
+      "fr": "Papa a ri : « Regarde un peu : à qui sont les vêtements que tu portes ? »",
+      "en": "Dad laughed: \"Take a look: whose clothes are you wearing?\"",
+      "words": [
+       "爸爸",
+       "笑",
+       "了",
+       "你",
+       "看",
+       "看",
+       "你",
+       "穿",
+       "的",
+       "是",
+       "谁",
+       "的",
+       "衣服"
+      ]
+     },
+     {
+      "hanzi": "弟弟一看，是姐姐的！",
+      "pinyin": "dì di yī kàn, shì jiě jie de!",
+      "fr": "Mon petit frère a regardé : c'étaient ceux de notre grande sœur !",
+      "en": "My brother looked: they were our big sister's!",
+      "words": [
+       "弟弟",
+       "一",
+       "看",
+       "是",
+       "姐姐",
+       "的"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "弟弟为什么跑着去学校？",
+      "pinyin": "dì di wèi shén me pǎo zhe qù xué xiào?",
+      "fr": "Pourquoi le petit frère est-il allé à l'école en courant ?",
+      "en": "Why did the little brother run to school?",
+      "words": [
+       "弟弟",
+       "为什么",
+       "跑",
+       "着",
+       "去",
+       "学校"
+      ]
+     },
+     "a": {
+      "hanzi": "因为他起床晚了。",
+      "pinyin": "yīn wèi tā qǐ chuáng wǎn le.",
+      "fr": "Parce qu'il s'était levé tard.",
+      "en": "Because he got up late.",
+      "words": [
+       "因为",
+       "他",
+       "起床",
+       "晚",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他忘了拿什么？",
+      "pinyin": "tā wàng le ná shén me?",
+      "fr": "Qu'a-t-il oublié ?",
+      "en": "What did he forget?",
+      "words": [
+       "他",
+       "忘",
+       "了",
+       "拿",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他忘了拿书包。",
+      "pinyin": "tā wàng le ná shū bāo.",
+      "fr": "Il a oublié son cartable.",
+      "en": "He forgot his schoolbag.",
+      "words": [
+       "他",
+       "忘",
+       "了",
+       "拿",
+       "书包"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "谁在教室外面？",
+      "pinyin": "shéi zài jiào shì wài miàn?",
+      "fr": "Qui était devant la salle de classe ?",
+      "en": "Who was outside the classroom?",
+      "words": [
+       "谁",
+       "在",
+       "教室",
+       "外面"
+      ]
+     },
+     "a": {
+      "hanzi": "他爸爸在教室外面。",
+      "pinyin": "tā bà ba zài jiào shì wài miàn.",
+      "fr": "Son père était devant la salle de classe.",
+      "en": "His father was outside the classroom.",
+      "words": [
+       "他",
+       "爸爸",
+       "在",
+       "教室",
+       "外面"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他穿的是谁的衣服？",
+      "pinyin": "tā chuān de shì shéi de yī fu?",
+      "fr": "À qui étaient les vêtements qu'il portait ?",
+      "en": "Whose clothes was he wearing?",
+      "words": [
+       "他",
+       "穿",
+       "的",
+       "是",
+       "谁",
+       "的",
+       "衣服"
+      ]
+     },
+     "a": {
+      "hanzi": "他穿的是姐姐的衣服。",
+      "pinyin": "tā chuān de shì jiě jie de yī fu.",
+      "fr": "Il portait les vêtements de sa grande sœur.",
+      "en": "He was wearing his big sister's clothes.",
+      "words": [
+       "他",
+       "穿",
+       "的",
+       "是",
+       "姐姐",
+       "的",
+       "衣服"
+      ]
+     }
+    }
+   ],
+   "chars": 151
+  },
+  {
+   "id": "grand-pere-et-son-telephone",
+   "level": 2,
+   "title": {
+    "hanzi": "爷爷的新手机",
+    "pinyin": "yé ye de xīn shǒu jī",
+    "fr": "Le nouveau téléphone de grand-père",
+    "en": "Grandfather's new phone",
+    "words": [
+     "爷爷",
+     "的",
+     "新",
+     "手机"
+    ]
+   },
+   "summary": {
+    "fr": "Un grand-père de soixante-dix ans ne veut pas de téléphone portable. Une fois qu'il sait s'en servir, il ne le quitte plus.",
+    "en": "A seventy-year-old grandfather does not want a mobile phone. Once he knows how to use it, he cannot put it down."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "爷爷七十岁了，他不喜欢手机。",
+      "pinyin": "yé ye qī shí suì le, tā bù xǐ huan shǒu jī.",
+      "fr": "Grand-père a soixante-dix ans et il n'aime pas les téléphones portables.",
+      "en": "Grandfather is seventy and does not like mobile phones.",
+      "words": [
+       "爷爷",
+       "七",
+       "十",
+       "岁",
+       "了",
+       "他",
+       "不",
+       "喜欢",
+       "手机"
+      ]
+     },
+     {
+      "hanzi": "他经常说：家里有电话，还要手机做什么？",
+      "pinyin": "tā jīng cháng shuō: jiā lǐ yǒu diàn huà, hái yào shǒu jī zuò shén me?",
+      "fr": "Il dit souvent : « Il y a le téléphone à la maison, à quoi bon un portable ? »",
+      "en": "He often says, \"We have a phone at home, what do I need a mobile for?\"",
+      "words": [
+       "他",
+       "经常",
+       "说",
+       "家",
+       "里",
+       "有",
+       "电话",
+       "还",
+       "要",
+       "手机",
+       "做",
+       "什么"
+      ]
+     },
+     {
+      "hanzi": "去年，爸爸还是送了他一个新手机。",
+      "pinyin": "qù nián, bà ba hái shi sòng le tā yī ge xīn shǒu jī.",
+      "fr": "L'année dernière, papa lui en a tout de même offert un neuf.",
+      "en": "Last year, Dad gave him a new one all the same.",
+      "words": [
+       "去年",
+       "爸爸",
+       "还是",
+       "送",
+       "了",
+       "他",
+       "一",
+       "个",
+       "新",
+       "手机"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "开始时，爷爷什么都不会。",
+      "pinyin": "kāi shǐ shí, yé ye shén me dōu bù huì.",
+      "fr": "Au début, grand-père ne savait rien faire avec.",
+      "en": "At first, Grandfather could not do anything with it.",
+      "words": [
+       "开始",
+       "时",
+       "爷爷",
+       "什么",
+       "都",
+       "不",
+       "会"
+      ]
+     },
+     {
+      "hanzi": "我每个星期日都去教他。",
+      "pinyin": "wǒ měi ge xīng qī rì dōu qù jiāo tā.",
+      "fr": "J'allais lui apprendre tous les dimanches.",
+      "en": "I went to teach him every Sunday.",
+      "words": [
+       "我",
+       "每",
+       "个",
+       "星期日",
+       "都",
+       "去",
+       "教",
+       "他"
+      ]
+     },
+     {
+      "hanzi": "第一周，他学会了打电话。",
+      "pinyin": "dì yī zhōu, tā xué huì le dǎ diàn huà.",
+      "fr": "La première semaine, il a appris à téléphoner.",
+      "en": "In the first week, he learned to make calls.",
+      "words": [
+       "第",
+       "一",
+       "周",
+       "他",
+       "学",
+       "会",
+       "了",
+       "打电话"
+      ]
+     },
+     {
+      "hanzi": "第二周，他学会了上网看电影。",
+      "pinyin": "dì èr zhōu, tā xué huì le shàng wǎng kàn diàn yǐng.",
+      "fr": "La deuxième semaine, il a appris à regarder des films sur Internet.",
+      "en": "In the second week, he learned to watch films online.",
+      "words": [
+       "第",
+       "二",
+       "周",
+       "他",
+       "学",
+       "会",
+       "了",
+       "上网",
+       "看",
+       "电影"
+      ]
+     },
+     {
+      "hanzi": "他学得很慢，但是学得很好。",
+      "pinyin": "tā xué de hěn màn, dàn shì xué de hěn hǎo.",
+      "fr": "Il apprenait lentement, mais bien.",
+      "en": "He learned slowly, but well.",
+      "words": [
+       "他",
+       "学",
+       "得",
+       "很",
+       "慢",
+       "但是",
+       "学",
+       "得",
+       "很",
+       "好"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "现在，他吃饭时看手机，坐车时也看手机。",
+      "pinyin": "xiàn zài, tā chī fàn shí kàn shǒu jī, zuò chē shí yě kàn shǒu jī.",
+      "fr": "Maintenant, il regarde son téléphone en mangeant, et dans le bus aussi.",
+      "en": "Now he looks at his phone while eating, and on the bus too.",
+      "words": [
+       "现在",
+       "他",
+       "吃",
+       "饭",
+       "时",
+       "看",
+       "手机",
+       "坐",
+       "车",
+       "时",
+       "也",
+       "看",
+       "手机"
+      ]
+     },
+     {
+      "hanzi": "奶奶不高兴了：别看手机了，看看我吧！",
+      "pinyin": "nǎi nai bù gāo xìng le: bié kàn shǒu jī le, kàn kan wǒ ba!",
+      "fr": "Grand-mère s'est fâchée : « Arrête de regarder ton téléphone, regarde-moi un peu ! »",
+      "en": "Grandmother was not pleased: \"Stop looking at your phone and look at me!\"",
+      "words": [
+       "奶奶",
+       "不",
+       "高兴",
+       "了",
+       "别",
+       "看",
+       "手机",
+       "了",
+       "看",
+       "看",
+       "我",
+       "吧"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天晚上，爷爷在手机上给奶奶写了几个字。",
+      "pinyin": "jīn tiān wǎn shang, yé ye zài shǒu jī shàng gěi nǎi nai xiě le jǐ ge zì.",
+      "fr": "Ce soir, grand-père a écrit quelques mots à grand-mère sur son téléphone.",
+      "en": "This evening, Grandfather wrote Grandmother a few words on his phone.",
+      "words": [
+       "今天",
+       "晚上",
+       "爷爷",
+       "在",
+       "手机",
+       "上",
+       "给",
+       "奶奶",
+       "写",
+       "了",
+       "几",
+       "个",
+       "字"
+      ]
+     },
+     {
+      "hanzi": "奶奶打开自己的手机，看见上面写着：你比手机好看！",
+      "pinyin": "nǎi nai dǎ kāi zì jǐ de shǒu jī, kàn jiàn shàng miàn xiě zhe: nǐ bǐ shǒu jī hǎo kàn!",
+      "fr": "Grand-mère a ouvert le sien et a lu : « Tu es plus belle que mon téléphone ! »",
+      "en": "Grandmother opened hers and read, \"You are nicer to look at than my phone!\"",
+      "words": [
+       "奶奶",
+       "打开",
+       "自己",
+       "的",
+       "手机",
+       "看见",
+       "上面",
+       "写",
+       "着",
+       "你",
+       "比",
+       "手机",
+       "好看"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "新手机是谁送的？",
+      "pinyin": "xīn shǒu jī shì shéi sòng de?",
+      "fr": "Qui a offert le nouveau téléphone ?",
+      "en": "Who gave him the new phone?",
+      "words": [
+       "新",
+       "手机",
+       "是",
+       "谁",
+       "送",
+       "的"
+      ]
+     },
+     "a": {
+      "hanzi": "是爸爸送的。",
+      "pinyin": "shì bà ba sòng de.",
+      "fr": "C'est papa qui l'a offert.",
+      "en": "Dad gave it to him.",
+      "words": [
+       "是",
+       "爸爸",
+       "送",
+       "的"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "第一周，爷爷学会了什么？",
+      "pinyin": "dì yī zhōu, yé ye xué huì le shén me?",
+      "fr": "Qu'a appris grand-père la première semaine ?",
+      "en": "What did Grandfather learn in the first week?",
+      "words": [
+       "第",
+       "一",
+       "周",
+       "爷爷",
+       "学",
+       "会",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他学会了打电话。",
+      "pinyin": "tā xué huì le dǎ diàn huà.",
+      "fr": "Il a appris à téléphoner.",
+      "en": "He learned to make calls.",
+      "words": [
+       "他",
+       "学",
+       "会",
+       "了",
+       "打电话"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "奶奶为什么不高兴？",
+      "pinyin": "nǎi nai wèi shén me bù gāo xìng?",
+      "fr": "Pourquoi grand-mère n'est-elle pas contente ?",
+      "en": "Why is Grandmother not pleased?",
+      "words": [
+       "奶奶",
+       "为什么",
+       "不",
+       "高兴"
+      ]
+     },
+     "a": {
+      "hanzi": "因为爷爷吃饭、坐车时都看手机。",
+      "pinyin": "yīn wèi yé ye chī fàn, zuò chē shí dōu kàn shǒu jī.",
+      "fr": "Parce que grand-père regarde son téléphone en mangeant et dans le bus.",
+      "en": "Because Grandfather looks at his phone while eating and on the bus.",
+      "words": [
+       "因为",
+       "爷爷",
+       "吃",
+       "饭",
+       "坐",
+       "车",
+       "时",
+       "都",
+       "看",
+       "手机"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "爷爷给奶奶写了什么？",
+      "pinyin": "yé ye gěi nǎi nai xiě le shén me?",
+      "fr": "Qu'a écrit grand-père à grand-mère ?",
+      "en": "What did Grandfather write to Grandmother?",
+      "words": [
+       "爷爷",
+       "给",
+       "奶奶",
+       "写",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他写了：你比手机好看！",
+      "pinyin": "tā xiě le: nǐ bǐ shǒu jī hǎo kàn!",
+      "fr": "Il a écrit : « Tu es plus belle que mon téléphone ! »",
+      "en": "He wrote, \"You are nicer to look at than my phone!\"",
+      "words": [
+       "他",
+       "写",
+       "了",
+       "你",
+       "比",
+       "手机",
+       "好看"
+      ]
+     }
+    }
+   ],
+   "chars": 165
+  },
+  {
+   "id": "la-boutique-de-the-au-lait",
+   "level": 2,
+   "title": {
+    "hanzi": "学校旁边的奶茶店",
+    "pinyin": "xué xiào páng biān de nǎi chá diàn",
+    "fr": "La boutique de thé au lait",
+    "en": "The milk tea shop",
+    "words": [
+     "学校",
+     "旁边",
+     "的",
+     "奶茶",
+     "店"
+    ]
+   },
+   "summary": {
+    "fr": "Un nouveau café ouvre à côté de la petite boutique de thé au lait des élèves. L'un d'eux essaie les deux et fait son choix.",
+    "en": "A new café opens next to the students' little milk tea shop. One of them tries both and makes a choice."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我们学校旁边有一家奶茶店。",
+      "pinyin": "wǒ men xué xiào páng biān yǒu yī jiā nǎi chá diàn.",
+      "fr": "À côté de notre école, il y a une boutique de thé au lait.",
+      "en": "There is a milk tea shop next to our school.",
+      "words": [
+       "我们",
+       "学校",
+       "旁边",
+       "有",
+       "一",
+       "家",
+       "奶茶",
+       "店"
+      ]
+     },
+     {
+      "hanzi": "店很小，但是每天下课后，门口都站着很多学生。",
+      "pinyin": "diàn hěn xiǎo, dàn shì měi tiān xià kè hòu, mén kǒu dōu zhàn zhe hěn duō xué sheng.",
+      "fr": "Elle est toute petite, mais chaque jour après les cours, beaucoup d'élèves attendent devant la porte.",
+      "en": "It is very small, but every day after class many students stand outside the door.",
+      "words": [
+       "店",
+       "很",
+       "小",
+       "但是",
+       "每",
+       "天",
+       "下课",
+       "后",
+       "门口",
+       "都",
+       "站",
+       "着",
+       "很",
+       "多",
+       "学生"
+      ]
+     },
+     {
+      "hanzi": "那里的奶茶十块钱，红茶和绿茶六块钱。",
+      "pinyin": "nà lǐ de nǎi chá shí kuài qián, hóng chá hé lǜ chá liù kuài qián.",
+      "fr": "Le thé au lait y coûte dix yuans, le thé noir et le thé vert six.",
+      "en": "Milk tea there costs ten yuan, black tea and green tea six.",
+      "words": [
+       "那里",
+       "的",
+       "奶茶",
+       "十",
+       "块",
+       "钱",
+       "红茶",
+       "和",
+       "绿茶",
+       "六",
+       "块",
+       "钱"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "上个月，奶茶店的右边新开了一家咖啡店。",
+      "pinyin": "shàng ge yuè, nǎi chá diàn de yòu bian xīn kāi le yī jiā kā fēi diàn.",
+      "fr": "Le mois dernier, un nouveau café a ouvert à droite de la boutique.",
+      "en": "Last month, a new café opened to the right of the milk tea shop.",
+      "words": [
+       "上",
+       "个",
+       "月",
+       "奶茶",
+       "店",
+       "的",
+       "右边",
+       "新",
+       "开",
+       "了",
+       "一",
+       "家",
+       "咖啡",
+       "店"
+      ]
+     },
+     {
+      "hanzi": "那家店比奶茶店大，也比奶茶店漂亮。",
+      "pinyin": "nà jiā diàn bǐ nǎi chá diàn dà, yě bǐ nǎi chá diàn piào liang.",
+      "fr": "Il est plus grand que la boutique de thé, et plus joli aussi.",
+      "en": "It is bigger than the milk tea shop, and prettier too.",
+      "words": [
+       "那",
+       "家",
+       "店",
+       "比",
+       "奶茶",
+       "店",
+       "大",
+       "也",
+       "比",
+       "奶茶",
+       "店",
+       "漂亮"
+      ]
+     },
+     {
+      "hanzi": "我也去过一次，咖啡不错，椅子也很舒服。",
+      "pinyin": "wǒ yě qù guo yī cì, kā fēi bù cuò, yǐ zi yě hěn shū fu.",
+      "fr": "J'y suis allé une fois : le café n'est pas mauvais et les chaises sont confortables.",
+      "en": "I went there once: the coffee is not bad and the chairs are comfortable.",
+      "words": [
+       "我",
+       "也",
+       "去",
+       "过",
+       "一",
+       "次",
+       "咖啡",
+       "不错",
+       "椅子",
+       "也",
+       "很",
+       "舒服"
+      ]
+     },
+     {
+      "hanzi": "但是那里的人都看着电脑，不说话，没意思。",
+      "pinyin": "dàn shì nà lǐ de rén dōu kàn zhe diàn nǎo, bù shuō huà, méi yì si.",
+      "fr": "Mais là-bas, tout le monde regarde son ordinateur sans parler : c'est ennuyeux.",
+      "en": "But everyone there looks at their computer and nobody talks: it is boring.",
+      "words": [
+       "但是",
+       "那里",
+       "的",
+       "人",
+       "都",
+       "看",
+       "着",
+       "电脑",
+       "不",
+       "说话",
+       "没意思"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天，我还是去了奶茶店。",
+      "pinyin": "jīn tiān, wǒ hái shi qù le nǎi chá diàn.",
+      "fr": "Aujourd'hui, je suis quand même allé à la boutique de thé au lait.",
+      "en": "Today, I went to the milk tea shop after all.",
+      "words": [
+       "今天",
+       "我",
+       "还是",
+       "去",
+       "了",
+       "奶茶",
+       "店"
+      ]
+     },
+     {
+      "hanzi": "店里的女孩儿一看见我，就问：还是绿茶，对吗？",
+      "pinyin": "diàn lǐ de nǚ háir yī kàn jiàn wǒ, jiù wèn: hái shi lǜ chá, duì ma?",
+      "fr": "Dès qu'elle m'a vu, la jeune fille de la boutique a demandé : « Un thé vert, comme d'habitude ? »",
+      "en": "As soon as she saw me, the girl in the shop asked, \"Green tea as usual, right?\"",
+      "words": [
+       "店",
+       "里",
+       "的",
+       "女孩儿",
+       "一",
+       "看见",
+       "我",
+       "就",
+       "问",
+       "还是",
+       "绿茶",
+       "对",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "我很高兴，因为她还记得我。",
+      "pinyin": "wǒ hěn gāo xìng, yīn wèi tā hái jì de wǒ.",
+      "fr": "J'étais content, parce qu'elle se souvenait de moi.",
+      "en": "I was happy, because she still remembered me.",
+      "words": [
+       "我",
+       "很",
+       "高兴",
+       "因为",
+       "她",
+       "还",
+       "记得",
+       "我"
+      ]
+     },
+     {
+      "hanzi": "咖啡店很漂亮，但是这里有认识我的人。",
+      "pinyin": "kā fēi diàn hěn piào liang, dàn shì zhè lǐ yǒu rèn shi wǒ de rén.",
+      "fr": "Le café est joli, mais ici, il y a quelqu'un qui me connaît.",
+      "en": "The café is pretty, but here there is someone who knows me.",
+      "words": [
+       "咖啡",
+       "店",
+       "很",
+       "漂亮",
+       "但是",
+       "这里",
+       "有",
+       "认识",
+       "我",
+       "的",
+       "人"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "奶茶多少钱？",
+      "pinyin": "nǎi chá duō shǎo qián?",
+      "fr": "Combien coûte le thé au lait ?",
+      "en": "How much is the milk tea?",
+      "words": [
+       "奶茶",
+       "多少",
+       "钱"
+      ]
+     },
+     "a": {
+      "hanzi": "奶茶十块钱。",
+      "pinyin": "nǎi chá shí kuài qián.",
+      "fr": "Le thé au lait coûte dix yuans.",
+      "en": "The milk tea costs ten yuan.",
+      "words": [
+       "奶茶",
+       "十",
+       "块",
+       "钱"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "咖啡店在哪儿？",
+      "pinyin": "kā fēi diàn zài nǎr?",
+      "fr": "Où est le café ?",
+      "en": "Where is the café?",
+      "words": [
+       "咖啡",
+       "店",
+       "在",
+       "哪儿"
+      ]
+     },
+     "a": {
+      "hanzi": "咖啡店在奶茶店的右边。",
+      "pinyin": "kā fēi diàn zài nǎi chá diàn de yòu bian.",
+      "fr": "Le café est à droite de la boutique de thé au lait.",
+      "en": "The café is to the right of the milk tea shop.",
+      "words": [
+       "咖啡",
+       "店",
+       "在",
+       "奶茶",
+       "店",
+       "的",
+       "右边"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他为什么觉得咖啡店没意思？",
+      "pinyin": "tā wèi shén me jué de kā fēi diàn méi yì si?",
+      "fr": "Pourquoi trouve-t-il le café ennuyeux ?",
+      "en": "Why does he find the café boring?",
+      "words": [
+       "他",
+       "为什么",
+       "觉得",
+       "咖啡",
+       "店",
+       "没意思"
+      ]
+     },
+     "a": {
+      "hanzi": "因为那里的人都看着电脑，不说话。",
+      "pinyin": "yīn wèi nà lǐ de rén dōu kàn zhe diàn nǎo, bù shuō huà.",
+      "fr": "Parce que tout le monde y regarde son ordinateur sans parler.",
+      "en": "Because everyone there looks at their computer and nobody talks.",
+      "words": [
+       "因为",
+       "那里",
+       "的",
+       "人",
+       "都",
+       "看",
+       "着",
+       "电脑",
+       "不",
+       "说话"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "店里的女孩儿记得什么？",
+      "pinyin": "diàn lǐ de nǚ háir jì de shén me?",
+      "fr": "De quoi se souvient la jeune fille de la boutique ?",
+      "en": "What does the girl in the shop remember?",
+      "words": [
+       "店",
+       "里",
+       "的",
+       "女孩儿",
+       "记得",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她记得他喜欢喝绿茶。",
+      "pinyin": "tā jì de tā xǐ huan hē lǜ chá.",
+      "fr": "Elle se souvient qu'il aime le thé vert.",
+      "en": "She remembers that he likes green tea.",
+      "words": [
+       "她",
+       "记得",
+       "他",
+       "喜欢",
+       "喝",
+       "绿茶"
+      ]
+     }
+    }
+   ],
+   "chars": 167
+  },
+  {
+   "id": "l-oiseau-devant-la-porte",
+   "level": 2,
+   "title": {
+    "hanzi": "门口的小鸟",
+    "pinyin": "mén kǒu de xiǎo niǎo",
+    "fr": "Le petit oiseau devant la porte",
+    "en": "The little bird at the door",
+    "words": [
+     "门口",
+     "的",
+     "小",
+     "鸟"
+    ]
+   },
+   "summary": {
+    "fr": "Un jour de neige, une mère et sa fille trouvent devant leur porte un petit oiseau qui ne peut plus voler, et s'occupent de lui.",
+    "en": "On a snowy day, a mother and her daughter find a little bird at their door that cannot fly, and they look after it."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "上个星期二下了一天的雪，外面非常冷。",
+      "pinyin": "shàng ge xīng qī èr xià le yī tiān de xuě, wài miàn fēi cháng lěng.",
+      "fr": "Mardi dernier, il a neigé toute la journée et il faisait très froid dehors.",
+      "en": "Last Tuesday it snowed all day and it was very cold outside.",
+      "words": [
+       "上",
+       "个",
+       "星期",
+       "二",
+       "下",
+       "了",
+       "一",
+       "天",
+       "的",
+       "雪",
+       "外面",
+       "非常",
+       "冷"
+      ]
+     },
+     {
+      "hanzi": "晚上我和女儿回到家，看见门口有东西在动。",
+      "pinyin": "wǎn shang wǒ hé nǚ ér huí dào jiā, kàn jiàn mén kǒu yǒu dōng xi zài dòng.",
+      "fr": "Le soir, en rentrant, ma fille et moi avons vu quelque chose bouger devant la porte.",
+      "en": "When my daughter and I got home in the evening, we saw something moving at the door.",
+      "words": [
+       "晚上",
+       "我",
+       "和",
+       "女儿",
+       "回",
+       "到",
+       "家",
+       "看见",
+       "门口",
+       "有",
+       "东西",
+       "在",
+       "动"
+      ]
+     },
+     {
+      "hanzi": "女儿说：妈妈，是小鸟！",
+      "pinyin": "nǚ ér shuō: mā ma, shì xiǎo niǎo!",
+      "fr": "Ma fille a dit : « Maman, c'est un petit oiseau ! »",
+      "en": "My daughter said, \"Mum, it's a little bird!\"",
+      "words": [
+       "女儿",
+       "说",
+       "妈妈",
+       "是",
+       "小",
+       "鸟"
+      ]
+     },
+     {
+      "hanzi": "它看着我们，但是没有飞走。",
+      "pinyin": "tā kàn zhe wǒ men, dàn shì méi yǒu fēi zǒu.",
+      "fr": "Il nous regardait, mais il ne s'envolait pas.",
+      "en": "It looked at us but did not fly away.",
+      "words": [
+       "它",
+       "看",
+       "着",
+       "我们",
+       "但是",
+       "没有",
+       "飞",
+       "走"
+      ]
+     },
+     {
+      "hanzi": "我说：它可能病了，让它进来吧。",
+      "pinyin": "wǒ shuō: tā kě néng bìng le, ràng tā jìn lái ba.",
+      "fr": "J'ai répondu : « Il est peut-être malade, faisons-le entrer. »",
+      "en": "I said, \"Maybe it's ill, let's bring it in.\"",
+      "words": [
+       "我",
+       "说",
+       "它",
+       "可能",
+       "病",
+       "了",
+       "让",
+       "它",
+       "进来",
+       "吧"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "我们给了它一点儿水和面包。",
+      "pinyin": "wǒ men gěi le tā yī diǎnr shuǐ hé miàn bāo.",
+      "fr": "Nous lui avons donné un peu d'eau et de pain.",
+      "en": "We gave it a little water and bread.",
+      "words": [
+       "我们",
+       "给",
+       "了",
+       "它",
+       "一点儿",
+       "水",
+       "和",
+       "面包"
+      ]
+     },
+     {
+      "hanzi": "白天它睡觉，晚上就在房间里走来走去。",
+      "pinyin": "bái tiān tā shuì jiào, wǎn shang jiù zài fáng jiān lǐ zǒu lái zǒu qù.",
+      "fr": "Le jour, il dormait ; la nuit, il allait et venait dans la chambre.",
+      "en": "It slept during the day, and at night it walked up and down the room.",
+      "words": [
+       "白天",
+       "它",
+       "睡觉",
+       "晚上",
+       "就",
+       "在",
+       "房间",
+       "里",
+       "走",
+       "来",
+       "走",
+       "去"
+      ]
+     },
+     {
+      "hanzi": "女儿每天一下课就跑回家看它。",
+      "pinyin": "nǚ ér měi tiān yī xià kè jiù pǎo huí jiā kàn tā.",
+      "fr": "Tous les jours, dès la fin des cours, ma fille courait à la maison pour le voir.",
+      "en": "Every day, as soon as classes were over, my daughter ran home to see it.",
+      "words": [
+       "女儿",
+       "每",
+       "天",
+       "一",
+       "下课",
+       "就",
+       "跑",
+       "回",
+       "家",
+       "看",
+       "它"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "三天后，天晴了，小鸟也好了。",
+      "pinyin": "sān tiān hòu, tiān qíng le, xiǎo niǎo yě hǎo le.",
+      "fr": "Trois jours plus tard, le ciel s'est dégagé et l'oiseau était guéri.",
+      "en": "Three days later, the sky cleared and the bird was well again.",
+      "words": [
+       "三",
+       "天",
+       "后",
+       "天",
+       "晴",
+       "了",
+       "小",
+       "鸟",
+       "也",
+       "好",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "女儿打开门，对它说：别忘了我们！",
+      "pinyin": "nǚ ér dǎ kāi mén, duì tā shuō: bié wàng le wǒ men!",
+      "fr": "Ma fille a ouvert la porte et lui a dit : « Ne nous oublie pas ! »",
+      "en": "My daughter opened the door and said to it, \"Don't forget us!\"",
+      "words": [
+       "女儿",
+       "打开",
+       "门",
+       "对",
+       "它",
+       "说",
+       "别",
+       "忘",
+       "了",
+       "我们"
+      ]
+     },
+     {
+      "hanzi": "它飞出去，很快就看不见了。",
+      "pinyin": "tā fēi chū qù, hěn kuài jiù kàn bu jiàn le.",
+      "fr": "Il s'est envolé et nous l'avons vite perdu de vue.",
+      "en": "It flew out and was soon out of sight.",
+      "words": [
+       "它",
+       "飞",
+       "出去",
+       "很",
+       "快",
+       "就",
+       "看",
+       "不",
+       "见",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天早上，女儿听见外面有鸟在叫。",
+      "pinyin": "jīn tiān zǎo shang, nǚ ér tīng jiàn wài miàn yǒu niǎo zài jiào.",
+      "fr": "Ce matin, ma fille a entendu des oiseaux chanter dehors.",
+      "en": "This morning, my daughter heard birds singing outside.",
+      "words": [
+       "今天",
+       "早上",
+       "女儿",
+       "听见",
+       "外面",
+       "有",
+       "鸟",
+       "在",
+       "叫"
+      ]
+     },
+     {
+      "hanzi": "她开门一看，小鸟回来了，旁边还有一个朋友！",
+      "pinyin": "tā kāi mén yī kàn, xiǎo niǎo huí lái le, páng biān hái yǒu yī ge péng you!",
+      "fr": "Elle a ouvert la porte : le petit oiseau était revenu, avec un ami à côté de lui !",
+      "en": "She opened the door and looked: the little bird was back, with a friend beside it!",
+      "words": [
+       "她",
+       "开",
+       "门",
+       "一",
+       "看",
+       "小",
+       "鸟",
+       "回来",
+       "了",
+       "旁边",
+       "还",
+       "有",
+       "一",
+       "个",
+       "朋友"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "上个星期二天气怎么样？",
+      "pinyin": "shàng ge xīng qī èr tiān qì zěn me yàng?",
+      "fr": "Quel temps faisait-il mardi dernier ?",
+      "en": "What was the weather like last Tuesday?",
+      "words": [
+       "上",
+       "个",
+       "星期",
+       "二",
+       "天气",
+       "怎么样"
+      ]
+     },
+     "a": {
+      "hanzi": "那天下雪，非常冷。",
+      "pinyin": "nà tiān xià xuě, fēi cháng lěng.",
+      "fr": "Il neigeait et il faisait très froid.",
+      "en": "It was snowing and very cold.",
+      "words": [
+       "那",
+       "天",
+       "下",
+       "雪",
+       "非常",
+       "冷"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "她们给了小鸟什么？",
+      "pinyin": "tā men gěi le xiǎo niǎo shén me?",
+      "fr": "Qu'ont-elles donné au petit oiseau ?",
+      "en": "What did they give the little bird?",
+      "words": [
+       "她们",
+       "给",
+       "了",
+       "小",
+       "鸟",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她们给了它一点儿水和面包。",
+      "pinyin": "tā men gěi le tā yī diǎnr shuǐ hé miàn bāo.",
+      "fr": "Elles lui ont donné un peu d'eau et de pain.",
+      "en": "They gave it a little water and bread.",
+      "words": [
+       "她们",
+       "给",
+       "了",
+       "它",
+       "一点儿",
+       "水",
+       "和",
+       "面包"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "小鸟什么时候好了？",
+      "pinyin": "xiǎo niǎo shén me shí hou hǎo le?",
+      "fr": "Quand l'oiseau a-t-il été guéri ?",
+      "en": "When did the bird get well?",
+      "words": [
+       "小",
+       "鸟",
+       "什么",
+       "时候",
+       "好",
+       "了"
+      ]
+     },
+     "a": {
+      "hanzi": "三天后，它好了。",
+      "pinyin": "sān tiān hòu, tā hǎo le.",
+      "fr": "Trois jours plus tard, il était guéri.",
+      "en": "Three days later, it was well.",
+      "words": [
+       "三",
+       "天",
+       "后",
+       "它",
+       "好",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "小鸟是自己回来的吗？",
+      "pinyin": "xiǎo niǎo shì zì jǐ huí lái de ma?",
+      "fr": "L'oiseau est-il revenu seul ?",
+      "en": "Did the bird come back alone?",
+      "words": [
+       "小",
+       "鸟",
+       "是",
+       "自己",
+       "回来",
+       "的",
+       "吗"
+      ]
+     },
+     "a": {
+      "hanzi": "不是，它和一个朋友一起回来了。",
+      "pinyin": "bù shì, tā hé yī ge péng you yī qǐ huí lái le.",
+      "fr": "Non, il est revenu avec un ami.",
+      "en": "No, it came back with a friend.",
+      "words": [
+       "不",
+       "是",
+       "它",
+       "和",
+       "一",
+       "个",
+       "朋友",
+       "一起",
+       "回来",
+       "了"
+      ]
+     }
+    }
+   ],
+   "chars": 173
+  },
+  {
+   "id": "le-match-sous-la-pluie",
+   "level": 2,
+   "title": {
+    "hanzi": "雨里的足球",
+    "pinyin": "yǔ lǐ de zú qiú",
+    "fr": "Le match sous la pluie",
+    "en": "Football in the rain",
+    "words": [
+     "雨",
+     "里",
+     "的",
+     "足球"
+    ]
+   },
+   "summary": {
+    "fr": "Toute une famille regarde un match de lycée sous une pluie froide. La mère veut rentrer, jusqu'au but de son fils.",
+    "en": "A whole family watches a school football match in cold rain. The mother wants to go home, until her son scores."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我哥哥上高中，他最大的爱好是踢足球。",
+      "pinyin": "wǒ gē ge shàng gāo zhōng, tā zuì dà de ài hào shì tī zú qiú.",
+      "fr": "Mon grand frère est au lycée ; sa grande passion, c'est le football.",
+      "en": "My older brother is in high school; his biggest hobby is playing football.",
+      "words": [
+       "我",
+       "哥哥",
+       "上",
+       "高中",
+       "他",
+       "最",
+       "大",
+       "的",
+       "爱好",
+       "是",
+       "踢",
+       "足球"
+      ]
+     },
+     {
+      "hanzi": "上个星期六，他们班跟二班踢球，我们一家人都去看了。",
+      "pinyin": "shàng ge xīng qī liù, tā men bān gēn èr bān tī qiú, wǒ men yī jiā rén dōu qù kàn le.",
+      "fr": "Samedi dernier, sa classe jouait contre la classe deux et nous y sommes tous allés.",
+      "en": "Last Saturday, his class played Class Two, and our whole family went to watch.",
+      "words": [
+       "上",
+       "个",
+       "星期",
+       "六",
+       "他们",
+       "班",
+       "跟",
+       "二",
+       "班",
+       "踢",
+       "球",
+       "我们",
+       "一",
+       "家人",
+       "都",
+       "去",
+       "看",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "那天是阴天，有点儿冷。",
+      "pinyin": "nà tiān shì yīn tiān, yǒu diǎnr lěng.",
+      "fr": "Ce jour-là, le ciel était couvert et il faisait un peu froid.",
+      "en": "It was a cloudy day and a little cold.",
+      "words": [
+       "那",
+       "天",
+       "是",
+       "阴",
+       "天",
+       "有点儿",
+       "冷"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "他们踢了十分钟，就开始下雨了。",
+      "pinyin": "tā men tī le shí fēn zhōng, jiù kāi shǐ xià yǔ le.",
+      "fr": "Ils jouaient depuis dix minutes quand il s'est mis à pleuvoir.",
+      "en": "They had been playing for ten minutes when it started to rain.",
+      "words": [
+       "他们",
+       "踢",
+       "了",
+       "十",
+       "分钟",
+       "就",
+       "开始",
+       "下雨",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "雨下得很大，但是没有人走。",
+      "pinyin": "yǔ xià de hěn dà, dàn shì méi yǒu rén zǒu.",
+      "fr": "Il pleuvait fort, mais personne n'est parti.",
+      "en": "It rained hard, but nobody left.",
+      "words": [
+       "雨",
+       "下",
+       "得",
+       "很",
+       "大",
+       "但是",
+       "没有",
+       "人",
+       "走"
+      ]
+     },
+     {
+      "hanzi": "二班踢得非常好，很快就进了两个球。",
+      "pinyin": "èr bān tī de fēi cháng hǎo, hěn kuài jiù jìn le liǎng ge qiú.",
+      "fr": "La classe deux jouait très bien et a vite marqué deux buts.",
+      "en": "Class Two played very well and soon scored two goals.",
+      "words": [
+       "二",
+       "班",
+       "踢",
+       "得",
+       "非常",
+       "好",
+       "很",
+       "快",
+       "就",
+       "进",
+       "了",
+       "两",
+       "个",
+       "球"
+      ]
+     },
+     {
+      "hanzi": "妈妈说：太冷了，我们回去吧。",
+      "pinyin": "mā ma shuō: tài lěng le, wǒ men huí qù ba.",
+      "fr": "Maman a dit : « Il fait trop froid, rentrons. »",
+      "en": "Mum said, \"It's too cold, let's go home.\"",
+      "words": [
+       "妈妈",
+       "说",
+       "太",
+       "冷",
+       "了",
+       "我们",
+       "回去",
+       "吧"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "这时，哥哥拿到了球，他跑得比谁都快。",
+      "pinyin": "zhè shí, gē ge ná dào le qiú, tā pǎo de bǐ shéi dōu kuài.",
+      "fr": "À ce moment-là, mon frère a eu le ballon ; il courait plus vite que tout le monde.",
+      "en": "Just then, my brother got the ball; he ran faster than anyone.",
+      "words": [
+       "这",
+       "时",
+       "哥哥",
+       "拿",
+       "到",
+       "了",
+       "球",
+       "他",
+       "跑",
+       "得",
+       "比",
+       "谁",
+       "都",
+       "快"
+      ]
+     },
+     {
+      "hanzi": "球进了！",
+      "pinyin": "qiú jìn le!",
+      "fr": "But !",
+      "en": "Goal!",
+      "words": [
+       "球",
+       "进",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "妈妈站起来大叫：那是我儿子！",
+      "pinyin": "mā ma zhàn qǐ lái dà jiào: nà shì wǒ ér zi!",
+      "fr": "Maman s'est levée en criant : « C'est mon fils ! »",
+      "en": "Mum stood up and shouted, \"That's my son!\"",
+      "words": [
+       "妈妈",
+       "站",
+       "起来",
+       "大",
+       "叫",
+       "那",
+       "是",
+       "我",
+       "儿子"
+      ]
+     },
+     {
+      "hanzi": "从那时到踢完球，她都没有再坐下来。",
+      "pinyin": "cóng nà shí dào tī wán qiú, tā dōu méi yǒu zài zuò xià lái.",
+      "fr": "Elle ne s'est plus rassise jusqu'à la fin.",
+      "en": "She did not sit down again until the end.",
+      "words": [
+       "从",
+       "那",
+       "时",
+       "到",
+       "踢",
+       "完",
+       "球",
+       "她",
+       "都",
+       "没有",
+       "再",
+       "坐",
+       "下来"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "哥哥的班少进了一个球。",
+      "pinyin": "gē ge de bān shǎo jìn le yī ge qiú.",
+      "fr": "La classe de mon frère a perdu d'un but.",
+      "en": "My brother's class lost by one goal.",
+      "words": [
+       "哥哥",
+       "的",
+       "班",
+       "少",
+       "进",
+       "了",
+       "一",
+       "个",
+       "球"
+      ]
+     },
+     {
+      "hanzi": "回家的路上，他一个字也没有说。",
+      "pinyin": "huí jiā de lù shang, tā yī ge zì yě méi yǒu shuō.",
+      "fr": "Sur le chemin du retour, il n'a pas dit un mot.",
+      "en": "On the way home, he did not say a word.",
+      "words": [
+       "回",
+       "家",
+       "的",
+       "路上",
+       "他",
+       "一",
+       "个",
+       "字",
+       "也",
+       "没有",
+       "说"
+      ]
+     },
+     {
+      "hanzi": "妈妈说：你踢得真不错，下次我还来看。",
+      "pinyin": "mā ma shuō: nǐ tī de zhēn bù cuò, xià cì wǒ hái lái kàn.",
+      "fr": "Maman lui a dit : « Tu as vraiment bien joué, je reviendrai la prochaine fois. »",
+      "en": "Mum said, \"You played really well, I'll come and watch again next time.\"",
+      "words": [
+       "妈妈",
+       "说",
+       "你",
+       "踢",
+       "得",
+       "真",
+       "不错",
+       "下",
+       "次",
+       "我",
+       "还",
+       "来",
+       "看"
+      ]
+     },
+     {
+      "hanzi": "哥哥笑了：好，但是你别叫了！",
+      "pinyin": "gē ge xiào le: hǎo, dàn shì nǐ bié jiào le!",
+      "fr": "Mon frère a souri : « D'accord, mais arrête de crier ! »",
+      "en": "My brother smiled: \"All right, but no more shouting!\"",
+      "words": [
+       "哥哥",
+       "笑",
+       "了",
+       "好",
+       "但是",
+       "你",
+       "别",
+       "叫",
+       "了"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "哥哥的爱好是什么？",
+      "pinyin": "gē ge de ài hào shì shén me?",
+      "fr": "Quelle est la passion du grand frère ?",
+      "en": "What is the older brother's hobby?",
+      "words": [
+       "哥哥",
+       "的",
+       "爱好",
+       "是",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他的爱好是踢足球。",
+      "pinyin": "tā de ài hào shì tī zú qiú.",
+      "fr": "Sa passion, c'est le football.",
+      "en": "His hobby is playing football.",
+      "words": [
+       "他",
+       "的",
+       "爱好",
+       "是",
+       "踢",
+       "足球"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "什么时候开始下雨的？",
+      "pinyin": "shén me shí hou kāi shǐ xià yǔ de?",
+      "fr": "Quand s'est-il mis à pleuvoir ?",
+      "en": "When did it start to rain?",
+      "words": [
+       "什么",
+       "时候",
+       "开始",
+       "下雨",
+       "的"
+      ]
+     },
+     "a": {
+      "hanzi": "踢了十分钟，就下雨了。",
+      "pinyin": "tī le shí fēn zhōng, jiù xià yǔ le.",
+      "fr": "Au bout de dix minutes de jeu.",
+      "en": "After ten minutes of play.",
+      "words": [
+       "踢",
+       "了",
+       "十",
+       "分钟",
+       "就",
+       "下雨",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "妈妈为什么想回去？",
+      "pinyin": "mā ma wèi shén me xiǎng huí qù?",
+      "fr": "Pourquoi maman voulait-elle rentrer ?",
+      "en": "Why did Mum want to go home?",
+      "words": [
+       "妈妈",
+       "为什么",
+       "想",
+       "回去"
+      ]
+     },
+     "a": {
+      "hanzi": "因为她觉得太冷了。",
+      "pinyin": "yīn wèi tā jué de tài lěng le.",
+      "fr": "Parce qu'elle trouvait qu'il faisait trop froid.",
+      "en": "Because she felt it was too cold.",
+      "words": [
+       "因为",
+       "她",
+       "觉得",
+       "太",
+       "冷",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "哥哥让妈妈下次别做什么？",
+      "pinyin": "gē ge ràng mā ma xià cì bié zuò shén me?",
+      "fr": "Qu'est-ce que le frère demande à sa mère de ne plus faire ?",
+      "en": "What does the brother ask his mother not to do next time?",
+      "words": [
+       "哥哥",
+       "让",
+       "妈妈",
+       "下",
+       "次",
+       "别",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他让妈妈别叫了。",
+      "pinyin": "tā ràng mā ma bié jiào le.",
+      "fr": "Il lui demande de ne plus crier.",
+      "en": "He asks her not to shout any more.",
+      "words": [
+       "他",
+       "让",
+       "妈妈",
+       "别",
+       "叫",
+       "了"
+      ]
+     }
+    }
+   ],
+   "chars": 191
+  },
+  {
+   "id": "le-cadeau-de-maman",
+   "level": 2,
+   "title": {
+    "hanzi": "送妈妈什么？",
+    "pinyin": "sòng mā ma shén me?",
+    "fr": "Qu'offrir à maman ?",
+    "en": "What to give Mum?",
+    "words": [
+     "送",
+     "妈妈",
+     "什么"
+    ]
+   },
+   "summary": {
+    "fr": "Un enfant n'a que trente yuans pour l'anniversaire de sa mère. En rentrant du centre commercial, il trouve une meilleure idée.",
+    "en": "A child has only thirty yuan for Mum's birthday. On the way back from the shopping centre, a better idea comes up."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "妈妈的生日快要到了，我想送她一件东西。",
+      "pinyin": "mā ma de shēng rì kuài yào dào le, wǒ xiǎng sòng tā yī jiàn dōng xi.",
+      "fr": "L'anniversaire de maman approchait et je voulais lui offrir quelque chose.",
+      "en": "Mum's birthday was coming and I wanted to give her something.",
+      "words": [
+       "妈妈",
+       "的",
+       "生日",
+       "快要",
+       "到",
+       "了",
+       "我",
+       "想",
+       "送",
+       "她",
+       "一",
+       "件",
+       "东西"
+      ]
+     },
+     {
+      "hanzi": "我不知道她喜欢什么，就去问家人。",
+      "pinyin": "wǒ bù zhī dào tā xǐ huan shén me, jiù qù wèn jiā rén.",
+      "fr": "Je ne savais pas ce qui lui plairait, alors j'ai demandé à la famille.",
+      "en": "I did not know what she would like, so I asked the family.",
+      "words": [
+       "我",
+       "不",
+       "知道",
+       "她",
+       "喜欢",
+       "什么",
+       "就",
+       "去",
+       "问",
+       "家人"
+      ]
+     },
+     {
+      "hanzi": "爸爸说：她喜欢花。",
+      "pinyin": "bà ba shuō: tā xǐ huan huā.",
+      "fr": "Papa a dit : « Elle aime les fleurs. »",
+      "en": "Dad said, \"She likes flowers.\"",
+      "words": [
+       "爸爸",
+       "说",
+       "她",
+       "喜欢",
+       "花"
+      ]
+     },
+     {
+      "hanzi": "姐姐说：她的手表坏了，你送她手表吧。",
+      "pinyin": "jiě jie shuō: tā de shǒu biǎo huài le, nǐ sòng tā shǒu biǎo ba.",
+      "fr": "Ma sœur a dit : « Sa montre est cassée, offre-lui une montre. »",
+      "en": "My sister said, \"Her watch is broken, give her a watch.\"",
+      "words": [
+       "姐姐",
+       "说",
+       "她",
+       "的",
+       "手表",
+       "坏",
+       "了",
+       "你",
+       "送",
+       "她",
+       "手表",
+       "吧"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "星期五我去了商场，那里的手表太贵了，花也不便宜。",
+      "pinyin": "xīng qī wǔ wǒ qù le shāng chǎng, nà lǐ de shǒu biǎo tài guì le, huā yě bù pián yi.",
+      "fr": "Vendredi, je suis allé au centre commercial : les montres étaient trop chères, et les fleurs n'étaient pas données non plus.",
+      "en": "On Friday I went to the shopping centre: the watches were too expensive, and the flowers were not cheap either.",
+      "words": [
+       "星期",
+       "五",
+       "我",
+       "去",
+       "了",
+       "商场",
+       "那里",
+       "的",
+       "手表",
+       "太",
+       "贵",
+       "了",
+       "花",
+       "也",
+       "不",
+       "便宜"
+      ]
+     },
+     {
+      "hanzi": "我就有三十块钱，能买什么呢？",
+      "pinyin": "wǒ jiù yǒu sān shí kuài qián, néng mǎi shén me ne?",
+      "fr": "Je n'avais que trente yuans : que pouvais-je acheter ?",
+      "en": "I only had thirty yuan: what could I buy?",
+      "words": [
+       "我",
+       "就",
+       "有",
+       "三",
+       "十",
+       "块",
+       "钱",
+       "能",
+       "买",
+       "什么",
+       "呢"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "在回家的路上，我想到了妈妈的手。",
+      "pinyin": "zài huí jiā de lù shang, wǒ xiǎng dào le mā ma de shǒu.",
+      "fr": "Sur le chemin du retour, j'ai pensé aux mains de maman.",
+      "en": "On the way home, I thought of Mum's hands.",
+      "words": [
+       "在",
+       "回",
+       "家",
+       "的",
+       "路上",
+       "我",
+       "想",
+       "到",
+       "了",
+       "妈妈",
+       "的",
+       "手"
+      ]
+     },
+     {
+      "hanzi": "她每天工作完，还要回来做饭、洗衣服。",
+      "pinyin": "tā měi tiān gōng zuò wán, hái yào huí lái zuò fàn, xǐ yī fu.",
+      "fr": "Tous les jours, après son travail, elle doit encore rentrer faire la cuisine et la lessive.",
+      "en": "Every day after work, she still has to come home, cook and do the washing.",
+      "words": [
+       "她",
+       "每",
+       "天",
+       "工作",
+       "完",
+       "还",
+       "要",
+       "回来",
+       "做饭",
+       "洗",
+       "衣服"
+      ]
+     },
+     {
+      "hanzi": "我知道送什么了！",
+      "pinyin": "wǒ zhī dào sòng shén me le!",
+      "fr": "J'ai su quoi lui offrir !",
+      "en": "I knew what to give her!",
+      "words": [
+       "我",
+       "知道",
+       "送",
+       "什么",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "生日那天，我五点半就起床了。",
+      "pinyin": "shēng rì nà tiān, wǒ wǔ diǎn bàn jiù qǐ chuáng le.",
+      "fr": "Le jour de son anniversaire, je me suis levé dès cinq heures et demie.",
+      "en": "On her birthday, I got up at half past five.",
+      "words": [
+       "生日",
+       "那",
+       "天",
+       "我",
+       "五",
+       "点",
+       "半",
+       "就",
+       "起床",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我洗了衣服，还做了一家人的早饭。",
+      "pinyin": "wǒ xǐ le yī fu, hái zuò le yī jiā rén de zǎo fàn.",
+      "fr": "J'ai fait la lessive et préparé le petit déjeuner de toute la famille.",
+      "en": "I did the washing and made breakfast for the whole family.",
+      "words": [
+       "我",
+       "洗",
+       "了",
+       "衣服",
+       "还",
+       "做",
+       "了",
+       "一",
+       "家人",
+       "的",
+       "早饭"
+      ]
+     },
+     {
+      "hanzi": "因为是第一次做，所以鸡蛋不太好看。",
+      "pinyin": "yīn wèi shì dì yī cì zuò, suǒ yǐ jī dàn bù tài hǎo kàn.",
+      "fr": "Comme c'était la première fois, les œufs n'étaient pas très beaux.",
+      "en": "As it was my first time, the eggs did not look very nice.",
+      "words": [
+       "因为",
+       "是",
+       "第",
+       "一",
+       "次",
+       "做",
+       "所以",
+       "鸡蛋",
+       "不",
+       "太",
+       "好看"
+      ]
+     },
+     {
+      "hanzi": "我对妈妈说：生日快乐，今天您休息，家里的事我来做！",
+      "pinyin": "wǒ duì mā ma shuō: shēng rì kuài lè, jīn tiān nín xiū xi, jiā lǐ de shì wǒ lái zuò!",
+      "fr": "J'ai dit à maman : « Joyeux anniversaire ! Aujourd'hui, tu te reposes, je m'occupe de la maison ! »",
+      "en": "I said to Mum, \"Happy birthday! Today you rest, I'll take care of the housework!\"",
+      "words": [
+       "我",
+       "对",
+       "妈妈",
+       "说",
+       "生日",
+       "快乐",
+       "今天",
+       "您",
+       "休息",
+       "家",
+       "里",
+       "的",
+       "事",
+       "我",
+       "来",
+       "做"
+      ]
+     },
+     {
+      "hanzi": "妈妈笑着说：我希望每天都是我的生日。",
+      "pinyin": "mā ma xiào zhe shuō: wǒ xī wàng měi tiān dōu shì wǒ de shēng rì.",
+      "fr": "Maman a dit en riant : « J'aimerais que ce soit mon anniversaire tous les jours. »",
+      "en": "Mum laughed and said, \"I wish every day were my birthday.\"",
+      "words": [
+       "妈妈",
+       "笑",
+       "着",
+       "说",
+       "我",
+       "希望",
+       "每",
+       "天",
+       "都",
+       "是",
+       "我",
+       "的",
+       "生日"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "姐姐说送什么？",
+      "pinyin": "jiě jie shuō sòng shén me?",
+      "fr": "Qu'est-ce que la sœur propose d'offrir ?",
+      "en": "What does the sister suggest giving?",
+      "words": [
+       "姐姐",
+       "说",
+       "送",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "姐姐说送手表。",
+      "pinyin": "jiě jie shuō sòng shǒu biǎo.",
+      "fr": "Elle propose d'offrir une montre.",
+      "en": "She suggests giving a watch.",
+      "words": [
+       "姐姐",
+       "说",
+       "送",
+       "手表"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "孩子为什么没有买花？",
+      "pinyin": "hái zi wèi shén me méi yǒu mǎi huā?",
+      "fr": "Pourquoi l'enfant n'a-t-il pas acheté de fleurs ?",
+      "en": "Why didn't the child buy flowers?",
+      "words": [
+       "孩子",
+       "为什么",
+       "没有",
+       "买",
+       "花"
+      ]
+     },
+     "a": {
+      "hanzi": "因为花不便宜，他就有三十块钱。",
+      "pinyin": "yīn wèi huā bù pián yi, tā jiù yǒu sān shí kuài qián.",
+      "fr": "Parce que les fleurs n'étaient pas bon marché et qu'il n'avait que trente yuans.",
+      "en": "Because flowers were not cheap and the child only had thirty yuan.",
+      "words": [
+       "因为",
+       "花",
+       "不",
+       "便宜",
+       "他",
+       "就",
+       "有",
+       "三",
+       "十",
+       "块",
+       "钱"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "妈妈工作完，还要做什么？",
+      "pinyin": "mā ma gōng zuò wán, hái yào zuò shén me?",
+      "fr": "Que doit encore faire maman après son travail ?",
+      "en": "What does Mum still have to do after work?",
+      "words": [
+       "妈妈",
+       "工作",
+       "完",
+       "还",
+       "要",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她还要做饭、洗衣服。",
+      "pinyin": "tā hái yào zuò fàn, xǐ yī fu.",
+      "fr": "Elle doit encore faire la cuisine et la lessive.",
+      "en": "She still has to cook and do the washing.",
+      "words": [
+       "她",
+       "还",
+       "要",
+       "做饭",
+       "洗",
+       "衣服"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "妈妈希望什么？",
+      "pinyin": "mā ma xī wàng shén me?",
+      "fr": "Qu'est-ce que maman aimerait ?",
+      "en": "What does Mum wish?",
+      "words": [
+       "妈妈",
+       "希望",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她希望每天都是她的生日。",
+      "pinyin": "tā xī wàng měi tiān dōu shì tā de shēng rì.",
+      "fr": "Elle aimerait que ce soit son anniversaire tous les jours.",
+      "en": "She wishes every day were her birthday.",
+      "words": [
+       "她",
+       "希望",
+       "每",
+       "天",
+       "都",
+       "是",
+       "她",
+       "的",
+       "生日"
+      ]
+     }
+    }
+   ],
+   "chars": 200
+  },
+  {
+   "id": "le-restaurant-le-plus-lent",
+   "level": 2,
+   "title": {
+    "hanzi": "最慢的饭馆",
+    "pinyin": "zuì màn de fàn guǎn",
+    "fr": "Le restaurant le plus lent",
+    "en": "The slowest restaurant",
+    "words": [
+     "最",
+     "慢",
+     "的",
+     "饭馆"
+    ]
+   },
+   "summary": {
+    "fr": "Un couple attend longtemps ses raviolis dans un petit restaurant, jusqu'à ce que le mari aille voir en cuisine.",
+    "en": "A couple waits a long time for dumplings in a small restaurant, until the husband goes to look in the kitchen."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我家旁边有一家小饭馆，大家都说那里的饺子最好吃。",
+      "pinyin": "wǒ jiā páng biān yǒu yī jiā xiǎo fàn guǎn, dà jiā dōu shuō nà lǐ de jiǎo zi zuì hǎo chī.",
+      "fr": "Près de chez moi, il y a un petit restaurant ; tout le monde dit que ses raviolis sont les meilleurs.",
+      "en": "There is a small restaurant near my home; everyone says its dumplings are the best.",
+      "words": [
+       "我",
+       "家",
+       "旁边",
+       "有",
+       "一",
+       "家",
+       "小",
+       "饭馆",
+       "大家",
+       "都",
+       "说",
+       "那里",
+       "的",
+       "饺子",
+       "最",
+       "好吃"
+      ]
+     },
+     {
+      "hanzi": "昨天晚上，我和丈夫去那里吃饭。",
+      "pinyin": "zuó tiān wǎn shang, wǒ hé zhàng fu qù nà lǐ chī fàn.",
+      "fr": "Hier soir, mon mari et moi sommes allés y dîner.",
+      "en": "Last night, my husband and I went there for dinner.",
+      "words": [
+       "昨天",
+       "晚上",
+       "我",
+       "和",
+       "丈夫",
+       "去",
+       "那里",
+       "吃",
+       "饭"
+      ]
+     },
+     {
+      "hanzi": "店里坐着很多人，我们在门口等了二十分钟。",
+      "pinyin": "diàn lǐ zuò zhe hěn duō rén, wǒ men zài mén kǒu děng le èr shí fēn zhōng.",
+      "fr": "Il y avait beaucoup de monde et nous avons attendu vingt minutes à la porte.",
+      "en": "The place was full of people, and we waited twenty minutes at the door.",
+      "words": [
+       "店",
+       "里",
+       "坐",
+       "着",
+       "很",
+       "多",
+       "人",
+       "我们",
+       "在",
+       "门口",
+       "等",
+       "了",
+       "二",
+       "十",
+       "分钟"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "坐下来后，我们要了饺子和鱼。",
+      "pinyin": "zuò xià lái hòu, wǒ men yào le jiǎo zi hé yú.",
+      "fr": "Une fois assis, nous avons commandé des raviolis et du poisson.",
+      "en": "Once seated, we ordered dumplings and fish.",
+      "words": [
+       "坐",
+       "下来",
+       "后",
+       "我们",
+       "要",
+       "了",
+       "饺子",
+       "和",
+       "鱼"
+      ]
+     },
+     {
+      "hanzi": "鱼很快就来了，但是饺子没有来。",
+      "pinyin": "yú hěn kuài jiù lái le, dàn shì jiǎo zi méi yǒu lái.",
+      "fr": "Le poisson est vite arrivé, mais pas les raviolis.",
+      "en": "The fish came quickly, but the dumplings did not.",
+      "words": [
+       "鱼",
+       "很",
+       "快",
+       "就",
+       "来",
+       "了",
+       "但是",
+       "饺子",
+       "没有",
+       "来"
+      ]
+     },
+     {
+      "hanzi": "半个小时过去了，丈夫问：饺子快好了吗？",
+      "pinyin": "bàn ge xiǎo shí guò qù le, zhàng fu wèn: jiǎo zi kuài hǎo le ma?",
+      "fr": "Une demi-heure a passé ; mon mari a demandé : « Les raviolis sont bientôt prêts ? »",
+      "en": "Half an hour went by; my husband asked, \"Are the dumplings nearly ready?\"",
+      "words": [
+       "半",
+       "个",
+       "小时",
+       "过去",
+       "了",
+       "丈夫",
+       "问",
+       "饺子",
+       "快",
+       "好",
+       "了",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "店里的男孩儿说：快了，快了！",
+      "pinyin": "diàn lǐ de nán háir shuō: kuài le, kuài le!",
+      "fr": "Le jeune serveur a répondu : « Bientôt, bientôt ! »",
+      "en": "The young waiter said, \"Soon, soon!\"",
+      "words": [
+       "店",
+       "里",
+       "的",
+       "男孩儿",
+       "说",
+       "快",
+       "了",
+       "快",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "丈夫不想再等了，就自己进去看。",
+      "pinyin": "zhàng fu bù xiǎng zài děng le, jiù zì jǐ jìn qù kàn.",
+      "fr": "Mon mari ne voulait plus attendre, il est allé voir lui-même.",
+      "en": "My husband did not want to wait any longer, so he went in to look for himself.",
+      "words": [
+       "丈夫",
+       "不",
+       "想",
+       "再",
+       "等",
+       "了",
+       "就",
+       "自己",
+       "进去",
+       "看"
+      ]
+     },
+     {
+      "hanzi": "一位奶奶正在里面包饺子，就她一个人。",
+      "pinyin": "yī wèi nǎi nai zhèng zài lǐ miàn bāo jiǎo zi, jiù tā yī ge rén.",
+      "fr": "À l'intérieur, une vieille dame préparait les raviolis, toute seule.",
+      "en": "Inside, an old lady was making dumplings, all by herself.",
+      "words": [
+       "一",
+       "位",
+       "奶奶",
+       "正在",
+       "里面",
+       "包",
+       "饺子",
+       "就",
+       "她",
+       "一",
+       "个",
+       "人"
+      ]
+     },
+     {
+      "hanzi": "她笑着说：对不起，今天人太多了。",
+      "pinyin": "tā xiào zhe shuō: duì bu qǐ, jīn tiān rén tài duō le.",
+      "fr": "Elle a dit en souriant : « Désolée, il y a trop de monde aujourd'hui. »",
+      "en": "She smiled and said, \"Sorry, there are too many people today.\"",
+      "words": [
+       "她",
+       "笑",
+       "着",
+       "说",
+       "对不起",
+       "今天",
+       "人",
+       "太",
+       "多",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "丈夫洗了手，开始帮她包饺子。",
+      "pinyin": "zhàng fu xǐ le shǒu, kāi shǐ bāng tā bāo jiǎo zi.",
+      "fr": "Mon mari s'est lavé les mains et s'est mis à l'aider à faire les raviolis.",
+      "en": "My husband washed his hands and started to help her make them.",
+      "words": [
+       "丈夫",
+       "洗",
+       "了",
+       "手",
+       "开始",
+       "帮",
+       "她",
+       "包",
+       "饺子"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "九点半，我们的饺子来了。",
+      "pinyin": "jiǔ diǎn bàn, wǒ men de jiǎo zi lái le.",
+      "fr": "À neuf heures et demie, nos raviolis sont arrivés.",
+      "en": "At half past nine, our dumplings came.",
+      "words": [
+       "九",
+       "点",
+       "半",
+       "我们",
+       "的",
+       "饺子",
+       "来",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "虽然等了很长时间，但是真的非常好吃！",
+      "pinyin": "suī rán děng le hěn cháng shí jiān, dàn shì zhēn de fēi cháng hǎo chī!",
+      "fr": "Nous avions attendu longtemps, mais ils étaient vraiment délicieux !",
+      "en": "We had waited a long time, but they were really delicious!",
+      "words": [
+       "虽然",
+       "等",
+       "了",
+       "很",
+       "长",
+       "时间",
+       "但是",
+       "真",
+       "的",
+       "非常",
+       "好吃"
+      ]
+     },
+     {
+      "hanzi": "走的时候，奶奶问我丈夫：你明天还来帮忙吗？",
+      "pinyin": "zǒu de shí hou, nǎi nai wèn wǒ zhàng fu: nǐ míng tiān hái lái bāng máng ma?",
+      "fr": "Quand nous sommes partis, la vieille dame a demandé à mon mari : « Vous revenez m'aider demain ? »",
+      "en": "As we were leaving, the old lady asked my husband, \"Are you coming back to help tomorrow?\"",
+      "words": [
+       "走",
+       "的",
+       "时候",
+       "奶奶",
+       "问",
+       "我",
+       "丈夫",
+       "你",
+       "明天",
+       "还",
+       "来",
+       "帮忙",
+       "吗"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "大家为什么喜欢这家饭馆？",
+      "pinyin": "dà jiā wèi shén me xǐ huan zhè jiā fàn guǎn?",
+      "fr": "Pourquoi les gens aiment-ils ce restaurant ?",
+      "en": "Why do people like this restaurant?",
+      "words": [
+       "大家",
+       "为什么",
+       "喜欢",
+       "这",
+       "家",
+       "饭馆"
+      ]
+     },
+     "a": {
+      "hanzi": "因为那里的饺子最好吃。",
+      "pinyin": "yīn wèi nà lǐ de jiǎo zi zuì hǎo chī.",
+      "fr": "Parce que ses raviolis sont les meilleurs.",
+      "en": "Because its dumplings are the best.",
+      "words": [
+       "因为",
+       "那里",
+       "的",
+       "饺子",
+       "最",
+       "好吃"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "什么来得很快？",
+      "pinyin": "shén me lái de hěn kuài?",
+      "fr": "Qu'est-ce qui est arrivé vite ?",
+      "en": "What came quickly?",
+      "words": [
+       "什么",
+       "来",
+       "得",
+       "很",
+       "快"
+      ]
+     },
+     "a": {
+      "hanzi": "鱼来得很快。",
+      "pinyin": "yú lái de hěn kuài.",
+      "fr": "Le poisson est arrivé vite.",
+      "en": "The fish came quickly.",
+      "words": [
+       "鱼",
+       "来",
+       "得",
+       "很",
+       "快"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "饺子为什么那么慢？",
+      "pinyin": "jiǎo zi wèi shén me nà me màn?",
+      "fr": "Pourquoi les raviolis étaient-ils si longs à venir ?",
+      "en": "Why were the dumplings so slow?",
+      "words": [
+       "饺子",
+       "为什么",
+       "那么",
+       "慢"
+      ]
+     },
+     "a": {
+      "hanzi": "因为人太多了，包饺子的就一位奶奶。",
+      "pinyin": "yīn wèi rén tài duō le, bāo jiǎo zi de jiù yī wèi nǎi nai.",
+      "fr": "Parce qu'il y avait trop de monde et une seule vieille dame pour les préparer.",
+      "en": "Because there were too many people and only one old lady making them.",
+      "words": [
+       "因为",
+       "人",
+       "太",
+       "多",
+       "了",
+       "包",
+       "饺子",
+       "的",
+       "就",
+       "一",
+       "位",
+       "奶奶"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "丈夫帮奶奶做了什么？",
+      "pinyin": "zhàng fu bāng nǎi nai zuò le shén me?",
+      "fr": "Comment le mari a-t-il aidé la vieille dame ?",
+      "en": "How did the husband help the old lady?",
+      "words": [
+       "丈夫",
+       "帮",
+       "奶奶",
+       "做",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他帮奶奶包了饺子。",
+      "pinyin": "tā bāng nǎi nai bāo le jiǎo zi.",
+      "fr": "Il l'a aidée à préparer les raviolis.",
+      "en": "He helped her make dumplings.",
+      "words": [
+       "他",
+       "帮",
+       "奶奶",
+       "包",
+       "了",
+       "饺子"
+      ]
+     }
+    }
+   ],
+   "chars": 203
+  },
+  {
+   "id": "premier-voyage-en-avion",
+   "level": 2,
+   "title": {
+    "hanzi": "奶奶第一次坐飞机",
+    "pinyin": "nǎi nai dì yī cì zuò fēi jī",
+    "fr": "Le premier avion de grand-mère",
+    "en": "Grandmother's first flight",
+    "words": [
+     "奶奶",
+     "第",
+     "一",
+     "次",
+     "坐",
+     "飞机"
+    ]
+   },
+   "summary": {
+    "fr": "À soixante-quinze ans, une grand-mère prend l'avion pour la première fois. Elle se demande comment un engin si gros peut voler.",
+    "en": "At seventy-five, a grandmother takes a plane for the first time. She wonders how something so big can fly."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "去年九月，我和奶奶坐飞机去旅游。",
+      "pinyin": "qù nián jiǔ yuè, wǒ hé nǎi nai zuò fēi jī qù lǚ yóu.",
+      "fr": "En septembre de l'année dernière, je suis partie en voyage en avion avec ma grand-mère.",
+      "en": "In September last year, I went on a trip by plane with my grandmother.",
+      "words": [
+       "去年",
+       "九",
+       "月",
+       "我",
+       "和",
+       "奶奶",
+       "坐",
+       "飞机",
+       "去",
+       "旅游"
+      ]
+     },
+     {
+      "hanzi": "奶奶那年七十五岁，是第一次坐飞机。",
+      "pinyin": "nǎi nai nà nián qī shí wǔ suì, shì dì yī cì zuò fēi jī.",
+      "fr": "À soixante-quinze ans, elle prenait l'avion pour la première fois.",
+      "en": "She was seventy-five that year, and it was her first time on a plane.",
+      "words": [
+       "奶奶",
+       "那",
+       "年",
+       "七",
+       "十",
+       "五",
+       "岁",
+       "是",
+       "第",
+       "一",
+       "次",
+       "坐",
+       "飞机"
+      ]
+     },
+     {
+      "hanzi": "虽然机票是下午的，但是她早上六点就准备好了。",
+      "pinyin": "suī rán jī piào shì xià wǔ de, dàn shì tā zǎo shang liù diǎn jiù zhǔn bèi hǎo le.",
+      "fr": "Notre vol était l'après-midi, mais elle était prête dès six heures du matin.",
+      "en": "Our flight was in the afternoon, but she was ready at six in the morning.",
+      "words": [
+       "虽然",
+       "机票",
+       "是",
+       "下午",
+       "的",
+       "但是",
+       "她",
+       "早上",
+       "六",
+       "点",
+       "就",
+       "准备",
+       "好",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "到了机场，奶奶觉得什么都很有意思。",
+      "pinyin": "dào le jī chǎng, nǎi nai jué de shén me dōu hěn yǒu yì si.",
+      "fr": "À l'aéroport, tout l'intéressait.",
+      "en": "At the airport, she found everything interesting.",
+      "words": [
+       "到",
+       "了",
+       "机场",
+       "奶奶",
+       "觉得",
+       "什么",
+       "都",
+       "很",
+       "有意思"
+      ]
+     },
+     {
+      "hanzi": "上了飞机，我让她坐里面，这样能看见外面。",
+      "pinyin": "shàng le fēi jī, wǒ ràng tā zuò lǐ miàn, zhè yàng néng kàn jiàn wài miàn.",
+      "fr": "Dans l'avion, je lui ai laissé la place côté hublot, pour qu'elle voie dehors.",
+      "en": "On the plane, I gave her the window seat so that she could see out.",
+      "words": [
+       "上",
+       "了",
+       "飞机",
+       "我",
+       "让",
+       "她",
+       "坐",
+       "里面",
+       "这样",
+       "能",
+       "看见",
+       "外面"
+      ]
+     },
+     {
+      "hanzi": "飞机快要飞了，她坐着不动，也不说话。",
+      "pinyin": "fēi jī kuài yào fēi le, tā zuò zhe bù dòng, yě bù shuō huà.",
+      "fr": "L'avion allait décoller ; elle restait assise sans bouger, sans rien dire.",
+      "en": "The plane was about to take off; she sat still and said nothing.",
+      "words": [
+       "飞机",
+       "快要",
+       "飞",
+       "了",
+       "她",
+       "坐",
+       "着",
+       "不",
+       "动",
+       "也",
+       "不",
+       "说话"
+      ]
+     },
+     {
+      "hanzi": "我问：奶奶，您不舒服吗？",
+      "pinyin": "wǒ wèn: nǎi nai, nín bù shū fu ma?",
+      "fr": "Je lui ai demandé : « Grand-mère, tu ne te sens pas bien ? »",
+      "en": "I asked, \"Grandma, aren't you feeling well?\"",
+      "words": [
+       "我",
+       "问",
+       "奶奶",
+       "您",
+       "不",
+       "舒服",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "她说：没有，我在想，这么大的东西怎么能飞呢？",
+      "pinyin": "tā shuō: méi yǒu, wǒ zài xiǎng, zhè me dà de dōng xi zěn me néng fēi ne?",
+      "fr": "Elle a répondu : « Si, mais je me demande comment une chose aussi grosse peut voler. »",
+      "en": "She said, \"I'm fine, I'm just wondering how something this big can fly.\"",
+      "words": [
+       "她",
+       "说",
+       "没有",
+       "我",
+       "在",
+       "想",
+       "这么",
+       "大",
+       "的",
+       "东西",
+       "怎么",
+       "能",
+       "飞",
+       "呢"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "旁边的先生听见了，笑着说：我也不懂。",
+      "pinyin": "páng biān de xiān sheng tīng jiàn le, xiào zhe shuō: wǒ yě bù dǒng.",
+      "fr": "Notre voisin l'a entendue et a dit en souriant : « Moi non plus, je ne comprends pas. »",
+      "en": "The man next to us heard her and said with a smile, \"I don't understand it either.\"",
+      "words": [
+       "旁边",
+       "的",
+       "先生",
+       "听见",
+       "了",
+       "笑",
+       "着",
+       "说",
+       "我",
+       "也",
+       "不",
+       "懂"
+      ]
+     },
+     {
+      "hanzi": "不一会儿，飞机就飞起来了。",
+      "pinyin": "bù yī huìr, fēi jī jiù fēi qǐ lái le.",
+      "fr": "Peu après, l'avion s'est envolé.",
+      "en": "A moment later, the plane took off.",
+      "words": [
+       "不",
+       "一会儿",
+       "飞机",
+       "就",
+       "飞",
+       "起来",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "奶奶看着下面，那些楼和路都那么小。",
+      "pinyin": "nǎi nai kàn zhe xià miàn, nà xiē lóu hé lù dōu nà me xiǎo.",
+      "fr": "Grand-mère regardait en bas : les immeubles et les routes étaient si petits !",
+      "en": "Grandmother looked down: the buildings and roads were so small!",
+      "words": [
+       "奶奶",
+       "看",
+       "着",
+       "下面",
+       "那些",
+       "楼",
+       "和",
+       "路",
+       "都",
+       "那么",
+       "小"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "她高兴地说：我小时候就想和鸟一起飞。",
+      "pinyin": "tā gāo xìng de shuō: wǒ xiǎo shí hou jiù xiǎng hé niǎo yī qǐ fēi.",
+      "fr": "Elle a dit, toute contente : « Petite, je rêvais déjà de voler avec les oiseaux. »",
+      "en": "She said happily, \"When I was little, I already wanted to fly with the birds.\"",
+      "words": [
+       "她",
+       "高兴",
+       "地",
+       "说",
+       "我",
+       "小时候",
+       "就",
+       "想",
+       "和",
+       "鸟",
+       "一起",
+       "飞"
+      ]
+     },
+     {
+      "hanzi": "从那时到下飞机，她都在看外面。",
+      "pinyin": "cóng nà shí dào xià fēi jī, tā dōu zài kàn wài miàn.",
+      "fr": "De ce moment jusqu'à l'arrivée, elle n'a cessé de regarder dehors.",
+      "en": "From then until we got off, she kept looking outside.",
+      "words": [
+       "从",
+       "那",
+       "时",
+       "到",
+       "下",
+       "飞机",
+       "她",
+       "都",
+       "在",
+       "看",
+       "外面"
+      ]
+     },
+     {
+      "hanzi": "下飞机时，她问我：下次我们去哪儿？",
+      "pinyin": "xià fēi jī shí, tā wèn wǒ: xià cì wǒ men qù nǎr?",
+      "fr": "En descendant de l'avion, elle m'a demandé : « La prochaine fois, on va où ? »",
+      "en": "As we got off the plane, she asked me, \"Where are we going next time?\"",
+      "words": [
+       "下",
+       "飞机",
+       "时",
+       "她",
+       "问",
+       "我",
+       "下",
+       "次",
+       "我们",
+       "去",
+       "哪儿"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "那年奶奶多大？",
+      "pinyin": "nà nián nǎi nai duō dà?",
+      "fr": "Quel âge avait grand-mère cette année-là ?",
+      "en": "How old was Grandmother that year?",
+      "words": [
+       "那",
+       "年",
+       "奶奶",
+       "多",
+       "大"
+      ]
+     },
+     "a": {
+      "hanzi": "她那年七十五岁。",
+      "pinyin": "tā nà nián qī shí wǔ suì.",
+      "fr": "Elle avait soixante-quinze ans.",
+      "en": "She was seventy-five.",
+      "words": [
+       "她",
+       "那",
+       "年",
+       "七",
+       "十",
+       "五",
+       "岁"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "那天，她几点就准备好了？",
+      "pinyin": "nà tiān, tā jǐ diǎn jiù zhǔn bèi hǎo le?",
+      "fr": "À quelle heure était-elle prête ce jour-là ?",
+      "en": "What time was she ready that day?",
+      "words": [
+       "那",
+       "天",
+       "她",
+       "几",
+       "点",
+       "就",
+       "准备",
+       "好",
+       "了"
+      ]
+     },
+     "a": {
+      "hanzi": "她早上六点就准备好了。",
+      "pinyin": "tā zǎo shang liù diǎn jiù zhǔn bèi hǎo le.",
+      "fr": "Elle était prête dès six heures du matin.",
+      "en": "She was ready at six in the morning.",
+      "words": [
+       "她",
+       "早上",
+       "六",
+       "点",
+       "就",
+       "准备",
+       "好",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "飞机飞起来前，奶奶在想什么？",
+      "pinyin": "fēi jī fēi qǐ lái qián, nǎi nai zài xiǎng shén me?",
+      "fr": "À quoi pensait grand-mère avant le décollage ?",
+      "en": "What was Grandmother thinking about before take-off?",
+      "words": [
+       "飞机",
+       "飞",
+       "起来",
+       "前",
+       "奶奶",
+       "在",
+       "想",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她在想，这么大的东西怎么能飞。",
+      "pinyin": "tā zài xiǎng, zhè me dà de dōng xi zěn me néng fēi.",
+      "fr": "Elle se demandait comment une chose aussi grosse peut voler.",
+      "en": "She was wondering how something this big can fly.",
+      "words": [
+       "她",
+       "在",
+       "想",
+       "这么",
+       "大",
+       "的",
+       "东西",
+       "怎么",
+       "能",
+       "飞"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "奶奶小时候想做什么？",
+      "pinyin": "nǎi nai xiǎo shí hou xiǎng zuò shén me?",
+      "fr": "De quoi rêvait grand-mère quand elle était petite ?",
+      "en": "What did Grandmother want to do when she was little?",
+      "words": [
+       "奶奶",
+       "小时候",
+       "想",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她想和鸟一起飞。",
+      "pinyin": "tā xiǎng hé niǎo yī qǐ fēi.",
+      "fr": "Elle rêvait de voler avec les oiseaux.",
+      "en": "She wanted to fly with the birds.",
+      "words": [
+       "她",
+       "想",
+       "和",
+       "鸟",
+       "一起",
+       "飞"
+      ]
+     }
+    }
+   ],
+   "chars": 207
+  },
+  {
+   "id": "la-petite-voisine",
+   "level": 2,
+   "title": {
+    "hanzi": "楼上的女孩儿",
+    "pinyin": "lóu shàng de nǚ háir",
+    "fr": "La petite voisine du dessus",
+    "en": "The girl upstairs",
+    "words": [
+     "楼",
+     "上",
+     "的",
+     "女孩儿"
+    ]
+   },
+   "summary": {
+    "fr": "Tous les soirs à huit heures, quelqu'un s'agite à l'étage au-dessus. Une voisine monte se plaindre et rencontre une petite fille.",
+    "en": "Every evening at eight there is noise from the floor above. A neighbour goes up to complain and meets a little girl."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "上个月，我家楼上住进了一家人。",
+      "pinyin": "shàng ge yuè, wǒ jiā lóu shàng zhù jìn le yī jiā rén.",
+      "fr": "Le mois dernier, une famille s'est installée au-dessus de chez moi.",
+      "en": "Last month, a family moved in above me.",
+      "words": [
+       "上",
+       "个",
+       "月",
+       "我",
+       "家",
+       "楼",
+       "上",
+       "住",
+       "进",
+       "了",
+       "一",
+       "家人"
+      ]
+     },
+     {
+      "hanzi": "每天晚上八点，上面就有人跑来跑去。",
+      "pinyin": "měi tiān wǎn shang bā diǎn, shàng miàn jiù yǒu rén pǎo lái pǎo qù.",
+      "fr": "Chaque soir à huit heures, quelqu'un courait dans tous les sens là-haut.",
+      "en": "Every evening at eight, someone up there ran back and forth.",
+      "words": [
+       "每",
+       "天",
+       "晚上",
+       "八",
+       "点",
+       "上面",
+       "就",
+       "有",
+       "人",
+       "跑",
+       "来",
+       "跑",
+       "去"
+      ]
+     },
+     {
+      "hanzi": "我想看书，但是一个字也看不进去。",
+      "pinyin": "wǒ xiǎng kàn shū, dàn shì yī ge zì yě kàn bu jìn qù.",
+      "fr": "Je voulais lire, mais je n'arrivais pas à me concentrer.",
+      "en": "I wanted to read, but I could not take in a single word.",
+      "words": [
+       "我",
+       "想",
+       "看",
+       "书",
+       "但是",
+       "一",
+       "个",
+       "字",
+       "也",
+       "看",
+       "不",
+       "进去"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "昨天晚上，我上去找他们。",
+      "pinyin": "zuó tiān wǎn shang, wǒ shàng qù zhǎo tā men.",
+      "fr": "Hier soir, je suis montée les voir.",
+      "en": "Last night, I went up to see them.",
+      "words": [
+       "昨天",
+       "晚上",
+       "我",
+       "上去",
+       "找",
+       "他们"
+      ]
+     },
+     {
+      "hanzi": "开门的是一个六七岁的女孩儿，个子不高，眼睛很大。",
+      "pinyin": "kāi mén de shì yī ge liù qī suì de nǚ háir, gè zi bù gāo, yǎn jing hěn dà.",
+      "fr": "C'est une petite fille de six ou sept ans, pas bien grande, avec de grands yeux, qui m'a ouvert.",
+      "en": "The door was opened by a girl of six or seven, not very tall, with big eyes.",
+      "words": [
+       "开",
+       "门",
+       "的",
+       "是",
+       "一",
+       "个",
+       "六",
+       "七",
+       "岁",
+       "的",
+       "女孩儿",
+       "个子",
+       "不",
+       "高",
+       "眼睛",
+       "很",
+       "大"
+      ]
+     },
+     {
+      "hanzi": "我说：小朋友，晚上能不能别跑了？",
+      "pinyin": "wǒ shuō: xiǎo péng yǒu, wǎn shang néng bù néng bié pǎo le?",
+      "fr": "Je lui ai dit : « Dis-moi, tu pourrais arrêter de courir le soir ? »",
+      "en": "I said, \"Hello there, could you please stop running in the evening?\"",
+      "words": [
+       "我",
+       "说",
+       "小朋友",
+       "晚上",
+       "能",
+       "不",
+       "能",
+       "别",
+       "跑",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "她说：对不起，我没有跑，我在学跳舞。",
+      "pinyin": "tā shuō: duì bu qǐ, wǒ méi yǒu pǎo, wǒ zài xué tiào wǔ.",
+      "fr": "Elle a répondu : « Pardon, je ne cours pas, j'apprends à danser. »",
+      "en": "She said, \"I'm sorry, I'm not running, I'm learning to dance.\"",
+      "words": [
+       "她",
+       "说",
+       "对不起",
+       "我",
+       "没有",
+       "跑",
+       "我",
+       "在",
+       "学",
+       "跳舞"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "她妈妈也出来了，请我进去喝茶。",
+      "pinyin": "tā mā ma yě chū lái le, qǐng wǒ jìn qù hē chá.",
+      "fr": "Sa mère est sortie à son tour et m'a invitée à entrer prendre un thé.",
+      "en": "Her mother came out too and invited me in for tea.",
+      "words": [
+       "她",
+       "妈妈",
+       "也",
+       "出来",
+       "了",
+       "请",
+       "我",
+       "进去",
+       "喝",
+       "茶"
+      ]
+     },
+     {
+      "hanzi": "她说，他们从外国回来，女儿在这里还没有朋友。",
+      "pinyin": "tā shuō, tā men cóng wài guó huí lái, nǚ ér zài zhè lǐ hái méi yǒu péng you.",
+      "fr": "Elle m'a dit qu'ils rentraient de l'étranger et que sa fille n'avait pas encore d'amis ici.",
+      "en": "She said they had come back from abroad and her daughter had no friends here yet.",
+      "words": [
+       "她",
+       "说",
+       "他们",
+       "从",
+       "外国",
+       "回来",
+       "女儿",
+       "在",
+       "这里",
+       "还",
+       "没有",
+       "朋友"
+      ]
+     },
+     {
+      "hanzi": "所以，每天晚上她都自己跳舞。",
+      "pinyin": "suǒ yǐ, měi tiān wǎn shang tā dōu zì jǐ tiào wǔ.",
+      "fr": "C'est pourquoi elle dansait toute seule chaque soir.",
+      "en": "That is why she danced by herself every evening.",
+      "words": [
+       "所以",
+       "每",
+       "天",
+       "晚上",
+       "她",
+       "都",
+       "自己",
+       "跳舞"
+      ]
+     },
+     {
+      "hanzi": "我对女孩儿说：没关系，我非常喜欢看跳舞。",
+      "pinyin": "wǒ duì nǚ háir shuō: méi guān xi, wǒ fēi cháng xǐ huan kàn tiào wǔ.",
+      "fr": "J'ai dit à la petite : « Ce n'est pas grave, j'aime beaucoup regarder danser. »",
+      "en": "I said to the girl, \"It's all right, I love watching people dance.\"",
+      "words": [
+       "我",
+       "对",
+       "女孩儿",
+       "说",
+       "没关系",
+       "我",
+       "非常",
+       "喜欢",
+       "看",
+       "跳舞"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天我下班回来，看见门口有一个绿色的本子。",
+      "pinyin": "jīn tiān wǒ xià bān huí lái, kàn jiàn mén kǒu yǒu yī ge lǜ sè de běn zi.",
+      "fr": "Aujourd'hui, en rentrant du travail, j'ai trouvé un cahier vert devant ma porte.",
+      "en": "Today, when I came home from work, I found a green notebook at my door.",
+      "words": [
+       "今天",
+       "我",
+       "下班",
+       "回来",
+       "看见",
+       "门口",
+       "有",
+       "一",
+       "个",
+       "绿色",
+       "的",
+       "本子"
+      ]
+     },
+     {
+      "hanzi": "打开本子，里面画着两个人在跳舞。",
+      "pinyin": "dǎ kāi běn zi, lǐ miàn huà zhe liǎng ge rén zài tiào wǔ.",
+      "fr": "Je l'ai ouvert : il y avait un dessin de deux personnes en train de danser.",
+      "en": "I opened it: inside was a drawing of two people dancing.",
+      "words": [
+       "打开",
+       "本子",
+       "里面",
+       "画",
+       "着",
+       "两",
+       "个",
+       "人",
+       "在",
+       "跳舞"
+      ]
+     },
+     {
+      "hanzi": "下面写着：姐姐，八点上来跳舞吧！",
+      "pinyin": "xià miàn xiě zhe: jiě jie, bā diǎn shàng lái tiào wǔ ba!",
+      "fr": "Dessous, il était écrit : « Grande sœur, monte danser à huit heures ! »",
+      "en": "Underneath was written: \"Big sister, come up and dance at eight!\"",
+      "words": [
+       "下面",
+       "写",
+       "着",
+       "姐姐",
+       "八",
+       "点",
+       "上来",
+       "跳舞",
+       "吧"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "每天晚上几点，楼上有人跑来跑去？",
+      "pinyin": "měi tiān wǎn shang jǐ diǎn, lóu shàng yǒu rén pǎo lái pǎo qù?",
+      "fr": "À quelle heure y a-t-il du bruit à l'étage chaque soir ?",
+      "en": "What time is there running about upstairs every evening?",
+      "words": [
+       "每",
+       "天",
+       "晚上",
+       "几",
+       "点",
+       "楼",
+       "上",
+       "有",
+       "人",
+       "跑",
+       "来",
+       "跑",
+       "去"
+      ]
+     },
+     "a": {
+      "hanzi": "每天晚上八点。",
+      "pinyin": "měi tiān wǎn shang bā diǎn.",
+      "fr": "À huit heures, chaque soir.",
+      "en": "At eight o'clock every evening.",
+      "words": [
+       "每",
+       "天",
+       "晚上",
+       "八",
+       "点"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "女孩儿晚上在做什么？",
+      "pinyin": "nǚ háir wǎn shang zài zuò shén me?",
+      "fr": "Que fait la petite fille le soir ?",
+      "en": "What does the girl do in the evening?",
+      "words": [
+       "女孩儿",
+       "晚上",
+       "在",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她在学跳舞。",
+      "pinyin": "tā zài xué tiào wǔ.",
+      "fr": "Elle apprend à danser.",
+      "en": "She is learning to dance.",
+      "words": [
+       "她",
+       "在",
+       "学",
+       "跳舞"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "她为什么自己跳舞？",
+      "pinyin": "tā wèi shén me zì jǐ tiào wǔ?",
+      "fr": "Pourquoi danse-t-elle toute seule ?",
+      "en": "Why does she dance by herself?",
+      "words": [
+       "她",
+       "为什么",
+       "自己",
+       "跳舞"
+      ]
+     },
+     "a": {
+      "hanzi": "因为她在这里还没有朋友。",
+      "pinyin": "yīn wèi tā zài zhè lǐ hái méi yǒu péng you.",
+      "fr": "Parce qu'elle n'a pas encore d'amis ici.",
+      "en": "Because she has no friends here yet.",
+      "words": [
+       "因为",
+       "她",
+       "在",
+       "这里",
+       "还",
+       "没有",
+       "朋友"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "本子里画着什么？",
+      "pinyin": "běn zi lǐ huà zhe shén me?",
+      "fr": "Qu'y a-t-il de dessiné dans le cahier ?",
+      "en": "What is drawn in the notebook?",
+      "words": [
+       "本子",
+       "里",
+       "画",
+       "着",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "里面画着两个人在跳舞。",
+      "pinyin": "lǐ miàn huà zhe liǎng ge rén zài tiào wǔ.",
+      "fr": "Deux personnes en train de danser.",
+      "en": "Two people dancing.",
+      "words": [
+       "里面",
+       "画",
+       "着",
+       "两",
+       "个",
+       "人",
+       "在",
+       "跳舞"
+      ]
+     }
+    }
+   ],
+   "chars": 207
+  },
+  {
+   "id": "le-jour-de-l-examen",
+   "level": 2,
+   "title": {
+    "hanzi": "考试那天",
+    "pinyin": "kǎo shì nà tiān",
+    "fr": "Le jour de l'examen",
+    "en": "The day of the exam",
+    "words": [
+     "考试",
+     "那",
+     "天"
+    ]
+   },
+   "summary": {
+    "fr": "Un étudiant arrive à son examen de chinois sans stylo. Un inconnu assis derrière lui l'aide, puis s'en va sans dire son nom.",
+    "en": "A student arrives at his Chinese exam without a pen. A stranger sitting behind him helps, then leaves without giving his name."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "上个星期五，我有汉语考试。",
+      "pinyin": "shàng ge xīng qī wǔ, wǒ yǒu hàn yǔ kǎo shì.",
+      "fr": "Vendredi dernier, j'avais un examen de chinois.",
+      "en": "Last Friday, I had a Chinese exam.",
+      "words": [
+       "上",
+       "个",
+       "星期",
+       "五",
+       "我",
+       "有",
+       "汉语",
+       "考试"
+      ]
+     },
+     {
+      "hanzi": "我准备了一个月，每天都学习到晚上十一点。",
+      "pinyin": "wǒ zhǔn bèi le yī ge yuè, měi tiān dōu xué xí dào wǎn shang shí yī diǎn.",
+      "fr": "Je l'avais préparé pendant un mois, en travaillant tous les soirs jusqu'à onze heures.",
+      "en": "I had prepared for a month, studying until eleven every night.",
+      "words": [
+       "我",
+       "准备",
+       "了",
+       "一",
+       "个",
+       "月",
+       "每",
+       "天",
+       "都",
+       "学习",
+       "到",
+       "晚上",
+       "十",
+       "一",
+       "点"
+      ]
+     },
+     {
+      "hanzi": "考试的教室离我家很近，走路十分钟就到。",
+      "pinyin": "kǎo shì de jiào shì lí wǒ jiā hěn jìn, zǒu lù shí fēn zhōng jiù dào.",
+      "fr": "La salle d'examen était tout près de chez moi, à dix minutes à pied.",
+      "en": "The exam room was very near my home, ten minutes on foot.",
+      "words": [
+       "考试",
+       "的",
+       "教室",
+       "离",
+       "我",
+       "家",
+       "很",
+       "近",
+       "走路",
+       "十",
+       "分钟",
+       "就",
+       "到"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "考试快要开始了，我打开书包找笔。",
+      "pinyin": "kǎo shì kuài yào kāi shǐ le, wǒ dǎ kāi shū bāo zhǎo bǐ.",
+      "fr": "L'examen allait commencer ; j'ai ouvert mon sac pour prendre un stylo.",
+      "en": "The exam was about to start; I opened my bag to get a pen.",
+      "words": [
+       "考试",
+       "快要",
+       "开始",
+       "了",
+       "我",
+       "打开",
+       "书包",
+       "找",
+       "笔"
+      ]
+     },
+     {
+      "hanzi": "包里有本子，有水果，但是没有笔！",
+      "pinyin": "bāo lǐ yǒu běn zi, yǒu shuǐ guǒ, dàn shì méi yǒu bǐ!",
+      "fr": "Il y avait un cahier et des fruits, mais pas de stylo !",
+      "en": "There was a notebook and some fruit, but no pen!",
+      "words": [
+       "包",
+       "里",
+       "有",
+       "本子",
+       "有",
+       "水果",
+       "但是",
+       "没有",
+       "笔"
+      ]
+     },
+     {
+      "hanzi": "后面的男孩儿问我：你是不是忘了拿笔？",
+      "pinyin": "hòu miàn de nán háir wèn wǒ: nǐ shì bù shì wàng le ná bǐ?",
+      "fr": "Le garçon assis derrière moi m'a demandé : « Tu as oublié ton stylo ? »",
+      "en": "The boy behind me asked, \"Did you forget your pen?\"",
+      "words": [
+       "后面",
+       "的",
+       "男孩儿",
+       "问",
+       "我",
+       "你",
+       "是",
+       "不",
+       "是",
+       "忘",
+       "了",
+       "拿",
+       "笔"
+      ]
+     },
+     {
+      "hanzi": "他拿出一些笔，对我说：给你，我有很多。",
+      "pinyin": "tā ná chū yī xiē bǐ, duì wǒ shuō: gěi nǐ, wǒ yǒu hěn duō.",
+      "fr": "Il a sorti plusieurs stylos et m'a dit : « Tiens, j'en ai plein. »",
+      "en": "He took out some pens and said to me, \"Here, I have lots.\"",
+      "words": [
+       "他",
+       "拿",
+       "出",
+       "一些",
+       "笔",
+       "对",
+       "我",
+       "说",
+       "给",
+       "你",
+       "我",
+       "有",
+       "很",
+       "多"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "那天的考试有六十个题，我都做完了。",
+      "pinyin": "nà tiān de kǎo shì yǒu liù shí ge tí, wǒ dōu zuò wán le.",
+      "fr": "Il y avait soixante questions et j'ai répondu à toutes.",
+      "en": "There were sixty questions in the exam that day, and I finished them all.",
+      "words": [
+       "那",
+       "天",
+       "的",
+       "考试",
+       "有",
+       "六",
+       "十",
+       "个",
+       "题",
+       "我",
+       "都",
+       "做",
+       "完",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "有的题我会，有的题我看不懂。",
+      "pinyin": "yǒu de tí wǒ huì, yǒu de tí wǒ kàn bu dǒng.",
+      "fr": "Il y en avait que je savais faire, et d'autres que je ne comprenais pas.",
+      "en": "Some questions I could do, and some I did not understand.",
+      "words": [
+       "有的",
+       "题",
+       "我",
+       "会",
+       "有的",
+       "题",
+       "我",
+       "看",
+       "不",
+       "懂"
+      ]
+     },
+     {
+      "hanzi": "考完后，我去找那个男孩儿，但是他已经走了。",
+      "pinyin": "kǎo wán hòu, wǒ qù zhǎo nà ge nán háir, dàn shì tā yǐ jīng zǒu le.",
+      "fr": "Après l'examen, j'ai cherché le garçon, mais il était déjà parti.",
+      "en": "After the exam, I looked for the boy, but he had already left.",
+      "words": [
+       "考",
+       "完",
+       "后",
+       "我",
+       "去",
+       "找",
+       "那",
+       "个",
+       "男孩儿",
+       "但是",
+       "他",
+       "已经",
+       "走",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我还不知道他姓什么、叫什么呢！",
+      "pinyin": "wǒ hái bù zhī dào tā xìng shén me, jiào shén me ne!",
+      "fr": "Je ne savais même pas comment il s'appelait !",
+      "en": "I did not even know his name!",
+      "words": [
+       "我",
+       "还",
+       "不",
+       "知道",
+       "他",
+       "姓",
+       "什么",
+       "叫",
+       "什么",
+       "呢"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "今天上课时，老师说要给我们介绍一位新同学。",
+      "pinyin": "jīn tiān shàng kè shí, lǎo shī shuō yào gěi wǒ men jiè shào yī wèi xīn tóng xué.",
+      "fr": "Aujourd'hui en classe, le professeur a dit qu'il allait nous présenter un nouveau camarade.",
+      "en": "Today in class, the teacher said there was a new classmate to introduce to us.",
+      "words": [
+       "今天",
+       "上课",
+       "时",
+       "老师",
+       "说",
+       "要",
+       "给",
+       "我们",
+       "介绍",
+       "一",
+       "位",
+       "新",
+       "同学"
+      ]
+     },
+     {
+      "hanzi": "门开了，进来的是那个男孩儿！",
+      "pinyin": "mén kāi le, jìn lái de shì nà ge nán háir!",
+      "fr": "La porte s'est ouverte, et c'est lui qui est entré !",
+      "en": "The door opened, and in came that very boy!",
+      "words": [
+       "门",
+       "开",
+       "了",
+       "进来",
+       "的",
+       "是",
+       "那",
+       "个",
+       "男孩儿"
+      ]
+     },
+     {
+      "hanzi": "他坐在我右边，笑着问：今天你有笔吗？",
+      "pinyin": "tā zuò zài wǒ yòu bian, xiào zhe wèn: jīn tiān nǐ yǒu bǐ ma?",
+      "fr": "Il s'est assis à ma droite et m'a demandé en souriant : « Tu as un stylo, aujourd'hui ? »",
+      "en": "He sat down on my right and asked with a smile, \"Do you have a pen today?\"",
+      "words": [
+       "他",
+       "坐",
+       "在",
+       "我",
+       "右边",
+       "笑",
+       "着",
+       "问",
+       "今天",
+       "你",
+       "有",
+       "笔",
+       "吗"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "考试的教室远吗？",
+      "pinyin": "kǎo shì de jiào shì yuǎn ma?",
+      "fr": "La salle d'examen est-elle loin ?",
+      "en": "Is the exam room far away?",
+      "words": [
+       "考试",
+       "的",
+       "教室",
+       "远",
+       "吗"
+      ]
+     },
+     "a": {
+      "hanzi": "不远，走路十分钟就到。",
+      "pinyin": "bù yuǎn, zǒu lù shí fēn zhōng jiù dào.",
+      "fr": "Non, elle est à dix minutes à pied.",
+      "en": "No, it is ten minutes on foot.",
+      "words": [
+       "不",
+       "远",
+       "走路",
+       "十",
+       "分钟",
+       "就",
+       "到"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "书包里没有什么？",
+      "pinyin": "shū bāo lǐ méi yǒu shén me?",
+      "fr": "Qu'est-ce qui manquait dans le sac ?",
+      "en": "What was missing from the bag?",
+      "words": [
+       "书包",
+       "里",
+       "没有",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "书包里没有笔。",
+      "pinyin": "shū bāo lǐ méi yǒu bǐ.",
+      "fr": "Il n'y avait pas de stylo.",
+      "en": "There was no pen in the bag.",
+      "words": [
+       "书包",
+       "里",
+       "没有",
+       "笔"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "考试有多少个题？",
+      "pinyin": "kǎo shì yǒu duō shǎo ge tí?",
+      "fr": "Combien de questions y avait-il à l'examen ?",
+      "en": "How many questions were in the exam?",
+      "words": [
+       "考试",
+       "有",
+       "多少",
+       "个",
+       "题"
+      ]
+     },
+     "a": {
+      "hanzi": "考试有六十个题。",
+      "pinyin": "kǎo shì yǒu liù shí ge tí.",
+      "fr": "Il y avait soixante questions.",
+      "en": "There were sixty questions.",
+      "words": [
+       "考试",
+       "有",
+       "六",
+       "十",
+       "个",
+       "题"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "新同学是谁？",
+      "pinyin": "xīn tóng xué shì shéi?",
+      "fr": "Qui est le nouveau camarade ?",
+      "en": "Who is the new classmate?",
+      "words": [
+       "新",
+       "同学",
+       "是",
+       "谁"
+      ]
+     },
+     "a": {
+      "hanzi": "他是那个有很多笔的男孩儿。",
+      "pinyin": "tā shì nà ge yǒu hěn duō bǐ de nán háir.",
+      "fr": "C'est le garçon qui avait plein de stylos.",
+      "en": "He is the boy who had lots of pens.",
+      "words": [
+       "他",
+       "是",
+       "那",
+       "个",
+       "有",
+       "很",
+       "多",
+       "笔",
+       "的",
+       "男孩儿"
+      ]
+     }
+    }
+   ],
+   "chars": 208
+  },
+  {
+   "id": "apprendre-a-nager",
+   "level": 2,
+   "title": {
+    "hanzi": "我和女儿学游泳",
+    "pinyin": "wǒ hé nǚ ér xué yóu yǒng",
+    "fr": "Ma fille et moi apprenons à nager",
+    "en": "Learning to swim with my daughter",
+    "words": [
+     "我",
+     "和",
+     "女儿",
+     "学",
+     "游泳"
+    ]
+   },
+   "summary": {
+    "fr": "Un père qui n'a jamais aimé l'eau apprend à nager avec sa fille. Il est le plus grand du groupe, et aussi le plus lent.",
+    "en": "A father who has never liked water learns to swim with his daughter. He is the tallest in the class, and also the slowest."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我从小就不喜欢水，朋友们都会游泳，就我不会。",
+      "pinyin": "wǒ cóng xiǎo jiù bù xǐ huan shuǐ, péng you men dōu huì yóu yǒng, jiù wǒ bù huì.",
+      "fr": "Je n'ai jamais aimé l'eau ; tous mes amis savent nager, sauf moi.",
+      "en": "I have never liked water; all my friends can swim except me.",
+      "words": [
+       "我",
+       "从小",
+       "就",
+       "不",
+       "喜欢",
+       "水",
+       "朋友",
+       "们",
+       "都",
+       "会",
+       "游泳",
+       "就",
+       "我",
+       "不",
+       "会"
+      ]
+     },
+     {
+      "hanzi": "今年六月，我想让女儿学游泳。",
+      "pinyin": "jīn nián liù yuè, wǒ xiǎng ràng nǚ ér xué yóu yǒng.",
+      "fr": "En juin, j'ai voulu que ma fille apprenne à nager.",
+      "en": "This June, I wanted my daughter to learn to swim.",
+      "words": [
+       "今年",
+       "六",
+       "月",
+       "我",
+       "想",
+       "让",
+       "女儿",
+       "学",
+       "游泳"
+      ]
+     },
+     {
+      "hanzi": "她说：爸爸不学，我也不学！",
+      "pinyin": "tā shuō: bà ba bù xué, wǒ yě bù xué!",
+      "fr": "Elle a dit : « Si papa n'apprend pas, moi non plus ! »",
+      "en": "She said, \"If Dad doesn't learn, I won't either!\"",
+      "words": [
+       "她",
+       "说",
+       "爸爸",
+       "不",
+       "学",
+       "我",
+       "也",
+       "不",
+       "学"
+      ]
+     },
+     {
+      "hanzi": "所以，我也开始学了。",
+      "pinyin": "suǒ yǐ, wǒ yě kāi shǐ xué le.",
+      "fr": "Alors je m'y suis mis aussi.",
+      "en": "So I started learning too.",
+      "words": [
+       "所以",
+       "我",
+       "也",
+       "开始",
+       "学",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "我们班有八个人，七个是小孩儿。",
+      "pinyin": "wǒ men bān yǒu bā ge rén, qī ge shì xiǎo háir.",
+      "fr": "Dans notre groupe, il y a huit personnes, dont sept enfants.",
+      "en": "There are eight people in our class, and seven are children.",
+      "words": [
+       "我们",
+       "班",
+       "有",
+       "八",
+       "个",
+       "人",
+       "七",
+       "个",
+       "是",
+       "小孩儿"
+      ]
+     },
+     {
+      "hanzi": "我的个子最高，但是游得最慢。",
+      "pinyin": "wǒ de gè zi zuì gāo, dàn shì yóu de zuì màn.",
+      "fr": "Je suis le plus grand, mais c'est moi qui nage le plus lentement.",
+      "en": "I am the tallest, but I swim the slowest.",
+      "words": [
+       "我",
+       "的",
+       "个子",
+       "最",
+       "高",
+       "但是",
+       "游",
+       "得",
+       "最",
+       "慢"
+      ]
+     },
+     {
+      "hanzi": "我的手在动，头也在动，但是人还在那儿！",
+      "pinyin": "wǒ de shǒu zài dòng, tóu yě zài dòng, dàn shì rén hái zài nàr!",
+      "fr": "Mes mains bougeaient, ma tête bougeait, mais je restais sur place !",
+      "en": "My hands moved, my head moved, but I stayed in the same spot!",
+      "words": [
+       "我",
+       "的",
+       "手",
+       "在",
+       "动",
+       "头",
+       "也",
+       "在",
+       "动",
+       "但是",
+       "人",
+       "还",
+       "在",
+       "那儿"
+      ]
+     },
+     {
+      "hanzi": "女儿在前面叫：爸爸，快来！",
+      "pinyin": "nǚ ér zài qián miàn jiào: bà ba, kuài lái!",
+      "fr": "Devant moi, ma fille criait : « Papa, viens vite ! »",
+      "en": "Ahead of me, my daughter shouted, \"Dad, come on!\"",
+      "words": [
+       "女儿",
+       "在",
+       "前面",
+       "叫",
+       "爸爸",
+       "快",
+       "来"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "上完第一次课，我身体很累，头也疼，不想再去了。",
+      "pinyin": "shàng wán dì yī cì kè, wǒ shēn tǐ hěn lèi, tóu yě téng, bù xiǎng zài qù le.",
+      "fr": "Après le premier cours, j'étais épuisé, j'avais mal à la tête et je ne voulais plus y retourner.",
+      "en": "After the first lesson, I was worn out, my head ached and I did not want to go again.",
+      "words": [
+       "上",
+       "完",
+       "第",
+       "一",
+       "次",
+       "课",
+       "我",
+       "身体",
+       "很",
+       "累",
+       "头",
+       "也",
+       "疼",
+       "不",
+       "想",
+       "再",
+       "去",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "女儿说：老师说了，慢没关系，经常来就好。",
+      "pinyin": "nǚ ér shuō: lǎo shī shuō le, màn méi guān xi, jīng cháng lái jiù hǎo.",
+      "fr": "Ma fille m'a dit : « Le professeur a dit que ce n'est pas grave d'être lent, il suffit de venir souvent. »",
+      "en": "My daughter said, \"The teacher said it's fine to be slow, you just have to come often.\"",
+      "words": [
+       "女儿",
+       "说",
+       "老师",
+       "说",
+       "了",
+       "慢",
+       "没关系",
+       "经常",
+       "来",
+       "就",
+       "好"
+      ]
+     },
+     {
+      "hanzi": "我想了想，第二天还是去了。",
+      "pinyin": "wǒ xiǎng le xiǎng, dì èr tiān hái shi qù le.",
+      "fr": "J'ai réfléchi, et le lendemain j'y suis quand même allé.",
+      "en": "I thought about it, and the next day I went after all.",
+      "words": [
+       "我",
+       "想",
+       "了",
+       "想",
+       "第",
+       "二",
+       "天",
+       "还是",
+       "去",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "两个月过去了，女儿已经能游很远了。",
+      "pinyin": "liǎng ge yuè guò qù le, nǚ ér yǐ jīng néng yóu hěn yuǎn le.",
+      "fr": "Deux mois ont passé et ma fille nage déjà loin.",
+      "en": "Two months have passed and my daughter can already swim a long way.",
+      "words": [
+       "两",
+       "个",
+       "月",
+       "过去",
+       "了",
+       "女儿",
+       "已经",
+       "能",
+       "游",
+       "很",
+       "远",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我还是游得比她慢，但是我开始喜欢水了。",
+      "pinyin": "wǒ hái shi yóu de bǐ tā màn, dàn shì wǒ kāi shǐ xǐ huan shuǐ le.",
+      "fr": "Je nage toujours moins vite qu'elle, mais je commence à aimer l'eau.",
+      "en": "I still swim more slowly than she does, but I am beginning to like the water.",
+      "words": [
+       "我",
+       "还是",
+       "游",
+       "得",
+       "比",
+       "她",
+       "慢",
+       "但是",
+       "我",
+       "开始",
+       "喜欢",
+       "水",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "昨天，她对妈妈说：爸爸是我们班最好的学生！",
+      "pinyin": "zuó tiān, tā duì mā ma shuō: bà ba shì wǒ men bān zuì hǎo de xué sheng!",
+      "fr": "Hier, elle a dit à sa mère : « Papa est le meilleur élève du groupe ! »",
+      "en": "Yesterday, she told her mother, \"Dad is the best student in our class!\"",
+      "words": [
+       "昨天",
+       "她",
+       "对",
+       "妈妈",
+       "说",
+       "爸爸",
+       "是",
+       "我们",
+       "班",
+       "最",
+       "好",
+       "的",
+       "学生"
+      ]
+     },
+     {
+      "hanzi": "妈妈问为什么，她说：因为他每次都第一个到。",
+      "pinyin": "mā ma wèn wèi shén me, tā shuō: yīn wèi tā měi cì dōu dì yī ge dào.",
+      "fr": "Quand sa mère a demandé pourquoi, elle a répondu : « Parce qu'il arrive toujours le premier. »",
+      "en": "When her mother asked why, she said, \"Because he is always the first to arrive.\"",
+      "words": [
+       "妈妈",
+       "问",
+       "为什么",
+       "她",
+       "说",
+       "因为",
+       "他",
+       "每",
+       "次",
+       "都",
+       "第",
+       "一",
+       "个",
+       "到"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "爸爸为什么也学游泳？",
+      "pinyin": "bà ba wèi shén me yě xué yóu yǒng?",
+      "fr": "Pourquoi le père apprend-il aussi à nager ?",
+      "en": "Why does the father learn to swim too?",
+      "words": [
+       "爸爸",
+       "为什么",
+       "也",
+       "学",
+       "游泳"
+      ]
+     },
+     "a": {
+      "hanzi": "因为他不学，女儿也不学。",
+      "pinyin": "yīn wèi tā bù xué, nǚ ér yě bù xué.",
+      "fr": "Parce que s'il n'apprend pas, sa fille non plus.",
+      "en": "Because if he doesn't learn, his daughter won't either.",
+      "words": [
+       "因为",
+       "他",
+       "不",
+       "学",
+       "女儿",
+       "也",
+       "不",
+       "学"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他们班有几个小孩儿？",
+      "pinyin": "tā men bān yǒu jǐ ge xiǎo háir?",
+      "fr": "Combien d'enfants y a-t-il dans leur groupe ?",
+      "en": "How many children are there in their class?",
+      "words": [
+       "他们",
+       "班",
+       "有",
+       "几",
+       "个",
+       "小孩儿"
+      ]
+     },
+     "a": {
+      "hanzi": "他们班有七个小孩儿。",
+      "pinyin": "tā men bān yǒu qī ge xiǎo háir.",
+      "fr": "Il y a sept enfants.",
+      "en": "There are seven children.",
+      "words": [
+       "他们",
+       "班",
+       "有",
+       "七",
+       "个",
+       "小孩儿"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "上完第一次课，爸爸怎么样？",
+      "pinyin": "shàng wán dì yī cì kè, bà ba zěn me yàng?",
+      "fr": "Comment était le père après le premier cours ?",
+      "en": "How was the father after the first lesson?",
+      "words": [
+       "上",
+       "完",
+       "第",
+       "一",
+       "次",
+       "课",
+       "爸爸",
+       "怎么样"
+      ]
+     },
+     "a": {
+      "hanzi": "他身体很累，头也疼。",
+      "pinyin": "tā shēn tǐ hěn lèi, tóu yě téng.",
+      "fr": "Il était épuisé et il avait mal à la tête.",
+      "en": "He was worn out and his head ached.",
+      "words": [
+       "他",
+       "身体",
+       "很",
+       "累",
+       "头",
+       "也",
+       "疼"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "女儿为什么说爸爸是最好的学生？",
+      "pinyin": "nǚ ér wèi shén me shuō bà ba shì zuì hǎo de xué sheng?",
+      "fr": "Pourquoi la fille dit-elle que son père est le meilleur élève ?",
+      "en": "Why does the daughter say her father is the best student?",
+      "words": [
+       "女儿",
+       "为什么",
+       "说",
+       "爸爸",
+       "是",
+       "最",
+       "好",
+       "的",
+       "学生"
+      ]
+     },
+     "a": {
+      "hanzi": "因为他每次都第一个到。",
+      "pinyin": "yīn wèi tā měi cì dōu dì yī ge dào.",
+      "fr": "Parce qu'il arrive toujours le premier.",
+      "en": "Because he is always the first to arrive.",
+      "words": [
+       "因为",
+       "他",
+       "每",
+       "次",
+       "都",
+       "第",
+       "一",
+       "个",
+       "到"
+      ]
+     }
+    }
+   ],
+   "chars": 214
+  },
+  {
+   "id": "lettre-de-l-etranger",
+   "level": 2,
+   "title": {
+    "hanzi": "奶奶，您好！",
+    "pinyin": "nǎi nai, nín hǎo!",
+    "fr": "Chère grand-mère",
+    "en": "Dear Grandma",
+    "words": [
+     "奶奶",
+     "您",
+     "好"
+    ]
+   },
+   "summary": {
+    "fr": "Une étudiante partie à l'étranger écrit à sa grand-mère : l'université, la cuisine avec les autres étudiants, et une surprise.",
+    "en": "A student who has gone abroad writes to her grandmother about university, cooking with other students, and a surprise."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "奶奶，您身体好吗？",
+      "pinyin": "nǎi nai, nín shēn tǐ hǎo ma?",
+      "fr": "Grand-mère, comment vas-tu ?",
+      "en": "Grandma, how are you?",
+      "words": [
+       "奶奶",
+       "您",
+       "身体",
+       "好",
+       "吗"
+      ]
+     },
+     {
+      "hanzi": "我出国已经三个月了，在这里很好。",
+      "pinyin": "wǒ chū guó yǐ jīng sān ge yuè le, zài zhè lǐ hěn hǎo.",
+      "fr": "Je suis à l'étranger depuis trois mois déjà et je vais bien.",
+      "en": "I have already been abroad for three months, and I am doing well here.",
+      "words": [
+       "我",
+       "出国",
+       "已经",
+       "三",
+       "个",
+       "月",
+       "了",
+       "在",
+       "这里",
+       "很",
+       "好"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "我们大学很大，有一万多个学生。",
+      "pinyin": "wǒ men dà xué hěn dà, yǒu yī wàn duō ge xué sheng.",
+      "fr": "Notre université est grande : elle compte plus de dix mille étudiants.",
+      "en": "Our university is big, with over ten thousand students.",
+      "words": [
+       "我们",
+       "大学",
+       "很",
+       "大",
+       "有",
+       "一",
+       "万",
+       "多",
+       "个",
+       "学生"
+      ]
+     },
+     {
+      "hanzi": "我住在三楼，房间不大，但是很舒服，外面都是花。",
+      "pinyin": "wǒ zhù zài sān lóu, fáng jiān bù dà, dàn shì hěn shū fu, wài miàn dōu shì huā.",
+      "fr": "J'habite au deuxième étage ; ma chambre n'est pas grande, mais elle est confortable, et dehors il y a des fleurs partout.",
+      "en": "My room is on the second floor; it is not big, but it is comfortable, and there are flowers everywhere outside.",
+      "words": [
+       "我",
+       "住",
+       "在",
+       "三",
+       "楼",
+       "房间",
+       "不",
+       "大",
+       "但是",
+       "很",
+       "舒服",
+       "外面",
+       "都",
+       "是",
+       "花"
+      ]
+     },
+     {
+      "hanzi": "楼里有很多外国学生，有时我们一起做饭。",
+      "pinyin": "lóu lǐ yǒu hěn duō wài guó xué sheng, yǒu shí wǒ men yī qǐ zuò fàn.",
+      "fr": "Il y a beaucoup d'étudiants étrangers dans l'immeuble et nous cuisinons parfois ensemble.",
+      "en": "There are many foreign students in the building, and sometimes we cook together.",
+      "words": [
+       "楼",
+       "里",
+       "有",
+       "很",
+       "多",
+       "外国",
+       "学生",
+       "有时",
+       "我们",
+       "一起",
+       "做饭"
+      ]
+     },
+     {
+      "hanzi": "上周我教他们包饺子，大家包得不好看，但是都吃完了！",
+      "pinyin": "shàng zhōu wǒ jiāo tā men bāo jiǎo zi, dà jiā bāo de bù hǎo kàn, dàn shì dōu chī wán le!",
+      "fr": "La semaine dernière, je leur ai appris à faire des raviolis : ils n'étaient pas bien beaux, mais on a tout mangé !",
+      "en": "Last week I taught them to make dumplings: they did not look very good, but we ate them all!",
+      "words": [
+       "上",
+       "周",
+       "我",
+       "教",
+       "他们",
+       "包",
+       "饺子",
+       "大家",
+       "包",
+       "得",
+       "不",
+       "好看",
+       "但是",
+       "都",
+       "吃",
+       "完",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "开学后的第一个月，我经常想家。",
+      "pinyin": "kāi xué hòu de dì yī ge yuè, wǒ jīng cháng xiǎng jiā.",
+      "fr": "Le premier mois après la rentrée, j'avais souvent le mal du pays.",
+      "en": "In the first month of term, I was often homesick.",
+      "words": [
+       "开学",
+       "后",
+       "的",
+       "第",
+       "一",
+       "个",
+       "月",
+       "我",
+       "经常",
+       "想",
+       "家"
+      ]
+     },
+     {
+      "hanzi": "有一天我头疼，自己去药店买药。",
+      "pinyin": "yǒu yī tiān wǒ tóu téng, zì jǐ qù yào diàn mǎi yào.",
+      "fr": "Un jour, j'avais mal à la tête et je suis allée seule à la pharmacie.",
+      "en": "One day I had a headache and went to the pharmacy on my own.",
+      "words": [
+       "有",
+       "一",
+       "天",
+       "我",
+       "头",
+       "疼",
+       "自己",
+       "去",
+       "药店",
+       "买",
+       "药"
+      ]
+     },
+     {
+      "hanzi": "那里的人说得太快，我听不懂。",
+      "pinyin": "nà lǐ de rén shuō de tài kuài, wǒ tīng bu dǒng.",
+      "fr": "Les gens y parlaient trop vite, je ne comprenais pas.",
+      "en": "The people there spoke too fast and I could not understand.",
+      "words": [
+       "那里",
+       "的",
+       "人",
+       "说",
+       "得",
+       "太",
+       "快",
+       "我",
+       "听",
+       "不",
+       "懂"
+      ]
+     },
+     {
+      "hanzi": "一个女孩儿过来帮了我，还打车送我回去。",
+      "pinyin": "yī ge nǚ háir guò lái bāng le wǒ, hái dǎ chē sòng wǒ huí qù.",
+      "fr": "Une jeune fille est venue m'aider et m'a même raccompagnée en taxi.",
+      "en": "A girl came over to help me and even took me home by taxi.",
+      "words": [
+       "一",
+       "个",
+       "女孩儿",
+       "过来",
+       "帮",
+       "了",
+       "我",
+       "还",
+       "打车",
+       "送",
+       "我",
+       "回去"
+      ]
+     },
+     {
+      "hanzi": "现在，她是我在这儿最好的朋友。",
+      "pinyin": "xiàn zài, tā shì wǒ zài zhèr zuì hǎo de péng you.",
+      "fr": "Maintenant, c'est ma meilleure amie ici.",
+      "en": "Now she is my best friend here.",
+      "words": [
+       "现在",
+       "她",
+       "是",
+       "我",
+       "在",
+       "这儿",
+       "最",
+       "好",
+       "的",
+       "朋友"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "奶奶，我告诉您一件事：我已经买了回家的机票！",
+      "pinyin": "nǎi nai, wǒ gào su nín yī jiàn shì: wǒ yǐ jīng mǎi le huí jiā de jī piào!",
+      "fr": "Grand-mère, j'ai une chose à te dire : j'ai déjà acheté mon billet pour rentrer !",
+      "en": "Grandma, let me tell you something: I have already bought my ticket home!",
+      "words": [
+       "奶奶",
+       "我",
+       "告诉",
+       "您",
+       "一",
+       "件",
+       "事",
+       "我",
+       "已经",
+       "买",
+       "了",
+       "回",
+       "家",
+       "的",
+       "机票"
+      ]
+     },
+     {
+      "hanzi": "一月二十号，我就能看见您了。",
+      "pinyin": "yī yuè èr shí hào, wǒ jiù néng kàn jiàn nín le.",
+      "fr": "Le vingt janvier, je pourrai enfin te voir.",
+      "en": "On the twentieth of January, I will be able to see you.",
+      "words": [
+       "一",
+       "月",
+       "二",
+       "十",
+       "号",
+       "我",
+       "就",
+       "能",
+       "看见",
+       "您",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "您别告诉爸爸妈妈，我想自己开门进去，让他们高兴高兴。",
+      "pinyin": "nín bié gào su bà ba mā ma, wǒ xiǎng zì jǐ kāi mén jìn qù, ràng tā men gāo xìng gāo xìng.",
+      "fr": "Ne dis rien à papa et maman : je veux ouvrir la porte moi-même et leur faire la surprise.",
+      "en": "Don't tell Mum and Dad: I want to open the door myself and give them a nice surprise.",
+      "words": [
+       "您",
+       "别",
+       "告诉",
+       "爸爸",
+       "妈妈",
+       "我",
+       "想",
+       "自己",
+       "开",
+       "门",
+       "进去",
+       "让",
+       "他们",
+       "高兴",
+       "高兴"
+      ]
+     },
+     {
+      "hanzi": "您的小雪",
+      "pinyin": "nín de xiǎo xuě",
+      "fr": "Ta Xiaoxue",
+      "en": "Your Xiaoxue",
+      "words": [
+       "您",
+       "的",
+       "小",
+       "雪"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "小雪出国多长时间了？",
+      "pinyin": "xiǎo xuě chū guó duō cháng shí jiān le?",
+      "fr": "Depuis combien de temps Xiaoxue est-elle à l'étranger ?",
+      "en": "How long has Xiaoxue been abroad?",
+      "words": [
+       "小",
+       "雪",
+       "出国",
+       "多",
+       "长",
+       "时间",
+       "了"
+      ]
+     },
+     "a": {
+      "hanzi": "她出国已经三个月了。",
+      "pinyin": "tā chū guó yǐ jīng sān ge yuè le.",
+      "fr": "Elle est à l'étranger depuis trois mois.",
+      "en": "She has been abroad for three months.",
+      "words": [
+       "她",
+       "出国",
+       "已经",
+       "三",
+       "个",
+       "月",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "上周她教大家做什么？",
+      "pinyin": "shàng zhōu tā jiāo dà jiā zuò shén me?",
+      "fr": "Qu'a-t-elle appris aux autres la semaine dernière ?",
+      "en": "What did she teach the others last week?",
+      "words": [
+       "上",
+       "周",
+       "她",
+       "教",
+       "大家",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她教大家包饺子。",
+      "pinyin": "tā jiāo dà jiā bāo jiǎo zi.",
+      "fr": "Elle leur a appris à faire des raviolis.",
+      "en": "She taught them to make dumplings.",
+      "words": [
+       "她",
+       "教",
+       "大家",
+       "包",
+       "饺子"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "她为什么去药店？",
+      "pinyin": "tā wèi shén me qù yào diàn?",
+      "fr": "Pourquoi est-elle allée à la pharmacie ?",
+      "en": "Why did she go to the pharmacy?",
+      "words": [
+       "她",
+       "为什么",
+       "去",
+       "药店"
+      ]
+     },
+     "a": {
+      "hanzi": "因为她头疼，要买药。",
+      "pinyin": "yīn wèi tā tóu téng, yào mǎi yào.",
+      "fr": "Parce qu'elle avait mal à la tête et voulait un médicament.",
+      "en": "Because she had a headache and needed medicine.",
+      "words": [
+       "因为",
+       "她",
+       "头",
+       "疼",
+       "要",
+       "买",
+       "药"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "奶奶不能告诉爸爸妈妈什么？",
+      "pinyin": "nǎi nai bù néng gào su bà ba mā ma shén me?",
+      "fr": "Qu'est-ce que la grand-mère ne doit pas dire aux parents ?",
+      "en": "What must Grandmother not tell the parents?",
+      "words": [
+       "奶奶",
+       "不",
+       "能",
+       "告诉",
+       "爸爸",
+       "妈妈",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "不能告诉他们，小雪一月二十号回家。",
+      "pinyin": "bù néng gào su tā men, xiǎo xuě yī yuè èr shí hào huí jiā.",
+      "fr": "Que Xiaoxue rentre le vingt janvier.",
+      "en": "That Xiaoxue is coming home on the twentieth of January.",
+      "words": [
+       "不",
+       "能",
+       "告诉",
+       "他们",
+       "小",
+       "雪",
+       "一",
+       "月",
+       "二",
+       "十",
+       "号",
+       "回",
+       "家"
+      ]
+     }
+    }
+   ],
+   "chars": 218
+  },
+  {
+   "id": "mon-mari-se-met-a-courir",
+   "level": 2,
+   "title": {
+    "hanzi": "丈夫开始跑步了",
+    "pinyin": "zhàng fu kāi shǐ pǎo bù le",
+    "fr": "Mon mari se met à courir",
+    "en": "My husband takes up running",
+    "words": [
+     "丈夫",
+     "开始",
+     "跑步",
+     "了"
+    ]
+   },
+   "summary": {
+    "fr": "Le médecin conseille à un homme de bouger davantage. Il achète tout le nécessaire, mais c'est sa femme qui court la première.",
+    "en": "A doctor tells a man to exercise more. He buys everything he needs, but it is his wife who goes running first."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "我丈夫今年四十五岁，每天坐在电脑前面工作。",
+      "pinyin": "wǒ zhàng fu jīn nián sì shí wǔ suì, měi tiān zuò zài diàn nǎo qián miàn gōng zuò.",
+      "fr": "Mon mari a quarante-cinq ans et travaille toute la journée assis devant un ordinateur.",
+      "en": "My husband is forty-five and works all day sitting in front of a computer.",
+      "words": [
+       "我",
+       "丈夫",
+       "今年",
+       "四",
+       "十",
+       "五",
+       "岁",
+       "每",
+       "天",
+       "坐",
+       "在",
+       "电脑",
+       "前面",
+       "工作"
+      ]
+     },
+     {
+      "hanzi": "他经常觉得累，走到三楼都要休息一会儿。",
+      "pinyin": "tā jīng cháng jué de lèi, zǒu dào sān lóu dōu yào xiū xi yī huìr.",
+      "fr": "Il se sent souvent fatigué ; rien que pour monter au deuxième étage, il doit se reposer un moment.",
+      "en": "He often feels tired; even walking up to the second floor, he needs a rest.",
+      "words": [
+       "他",
+       "经常",
+       "觉得",
+       "累",
+       "走",
+       "到",
+       "三",
+       "楼",
+       "都",
+       "要",
+       "休息",
+       "一会儿"
+      ]
+     },
+     {
+      "hanzi": "医生说：您没有病，但是运动太少了。",
+      "pinyin": "yī shēng shuō: nín méi yǒu bìng, dàn shì yùn dòng tài shǎo le.",
+      "fr": "Le médecin lui a dit : « Vous n'êtes pas malade, mais vous manquez d'exercice. »",
+      "en": "The doctor said, \"You're not ill, but you don't get enough exercise.\"",
+      "words": [
+       "医生",
+       "说",
+       "您",
+       "没有",
+       "病",
+       "但是",
+       "运动",
+       "太",
+       "少",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "第二天，他就上网买了新衣服、新裤子和跑步手表。",
+      "pinyin": "dì èr tiān, tā jiù shàng wǎng mǎi le xīn yī fu, xīn kù zi hé pǎo bù shǒu biǎo.",
+      "fr": "Dès le lendemain, il a acheté sur Internet des vêtements neufs, un pantalon neuf et une montre de course.",
+      "en": "The very next day, he bought new clothes, new trousers and a running watch online.",
+      "words": [
+       "第",
+       "二",
+       "天",
+       "他",
+       "就",
+       "上网",
+       "买",
+       "了",
+       "新",
+       "衣服",
+       "新",
+       "裤子",
+       "和",
+       "跑步",
+       "手表"
+      ]
+     },
+     {
+      "hanzi": "东西到了，但是那天下雨，他没有出门。",
+      "pinyin": "dōng xi dào le, dàn shì nà tiān xià yǔ, tā méi yǒu chū mén.",
+      "fr": "Le colis est arrivé, mais ce jour-là il pleuvait et il n'est pas sorti.",
+      "en": "The things arrived, but it was raining that day and he did not go out.",
+      "words": [
+       "东西",
+       "到",
+       "了",
+       "但是",
+       "那",
+       "天",
+       "下雨",
+       "他",
+       "没有",
+       "出门"
+      ]
+     },
+     {
+      "hanzi": "第二天是阴天，他说有点儿冷。",
+      "pinyin": "dì èr tiān shì yīn tiān, tā shuō yǒu diǎnr lěng.",
+      "fr": "Le lendemain, le ciel était gris : il a dit qu'il faisait un peu froid.",
+      "en": "The next day was cloudy, and he said it was a bit cold.",
+      "words": [
+       "第",
+       "二",
+       "天",
+       "是",
+       "阴",
+       "天",
+       "他",
+       "说",
+       "有点儿",
+       "冷"
+      ]
+     },
+     {
+      "hanzi": "第三天是晴天，他说要在家看篮球。",
+      "pinyin": "dì sān tiān shì qíng tiān, tā shuō yào zài jiā kàn lán qiú.",
+      "fr": "Le troisième jour, il faisait beau : il a dit qu'il voulait regarder le basket à la maison.",
+      "en": "The third day was sunny, and he said he wanted to stay in and watch basketball.",
+      "words": [
+       "第",
+       "三",
+       "天",
+       "是",
+       "晴",
+       "天",
+       "他",
+       "说",
+       "要",
+       "在",
+       "家",
+       "看",
+       "篮球"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "我没有说什么，拿了他的手表，自己出去跑步了。",
+      "pinyin": "wǒ méi yǒu shuō shén me, ná le tā de shǒu biǎo, zì jǐ chū qù pǎo bù le.",
+      "fr": "Je n'ai rien dit, j'ai pris sa montre et je suis allée courir toute seule.",
+      "en": "I said nothing, took his watch and went running by myself.",
+      "words": [
+       "我",
+       "没有",
+       "说",
+       "什么",
+       "拿",
+       "了",
+       "他",
+       "的",
+       "手表",
+       "自己",
+       "出去",
+       "跑步",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我回来时，他看了看手表，问：你跑了这么远？",
+      "pinyin": "wǒ huí lái shí, tā kàn le kàn shǒu biǎo, wèn: nǐ pǎo le zhè me yuǎn?",
+      "fr": "À mon retour, il a regardé la montre : « Tu as couru aussi loin que ça ? »",
+      "en": "When I came back, he looked at the watch and asked, \"You ran this far?\"",
+      "words": [
+       "我",
+       "回来",
+       "时",
+       "他",
+       "看",
+       "了",
+       "看",
+       "手表",
+       "问",
+       "你",
+       "跑",
+       "了",
+       "这么",
+       "远"
+      ]
+     },
+     {
+      "hanzi": "我说：对啊，明天我要跑得比今天还远。",
+      "pinyin": "wǒ shuō: duì a, míng tiān wǒ yào pǎo de bǐ jīn tiān hái yuǎn.",
+      "fr": "J'ai répondu : « Eh oui, et demain j'irai encore plus loin. »",
+      "en": "I said, \"That's right, and tomorrow I'll run even further.\"",
+      "words": [
+       "我",
+       "说",
+       "对",
+       "啊",
+       "明天",
+       "我",
+       "要",
+       "跑",
+       "得",
+       "比",
+       "今天",
+       "还",
+       "远"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "第二天早上六点，他已经站在门口等我了。",
+      "pinyin": "dì èr tiān zǎo shang liù diǎn, tā yǐ jīng zhàn zài mén kǒu děng wǒ le.",
+      "fr": "Le lendemain à six heures du matin, il m'attendait déjà devant la porte.",
+      "en": "At six the next morning, he was already standing at the door waiting for me.",
+      "words": [
+       "第",
+       "二",
+       "天",
+       "早上",
+       "六",
+       "点",
+       "他",
+       "已经",
+       "站",
+       "在",
+       "门口",
+       "等",
+       "我",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "现在我们每天一起跑，他身体好多了，也不说累了。",
+      "pinyin": "xiàn zài wǒ men měi tiān yī qǐ pǎo, tā shēn tǐ hǎo duō le, yě bù shuō lèi le.",
+      "fr": "Maintenant, nous courons ensemble tous les jours ; il va bien mieux et ne se plaint plus d'être fatigué.",
+      "en": "Now we run together every day; he is much better and no longer says he is tired.",
+      "words": [
+       "现在",
+       "我们",
+       "每",
+       "天",
+       "一起",
+       "跑",
+       "他",
+       "身体",
+       "好",
+       "多",
+       "了",
+       "也",
+       "不",
+       "说",
+       "累",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "医生问他：您吃了什么药？",
+      "pinyin": "yī shēng wèn tā: nín chī le shén me yào?",
+      "fr": "Le médecin lui a demandé : « Quel médicament avez-vous pris ? »",
+      "en": "The doctor asked him, \"What medicine did you take?\"",
+      "words": [
+       "医生",
+       "问",
+       "他",
+       "您",
+       "吃",
+       "了",
+       "什么",
+       "药"
+      ]
+     },
+     {
+      "hanzi": "他说：没有吃药，是我妻子跑得太快了！",
+      "pinyin": "tā shuō: méi yǒu chī yào, shì wǒ qī zi pǎo de tài kuài le!",
+      "fr": "Il a répondu : « Aucun, c'est ma femme qui court trop vite ! »",
+      "en": "He said, \"None, it's just that my wife runs too fast!\"",
+      "words": [
+       "他",
+       "说",
+       "没有",
+       "吃",
+       "药",
+       "是",
+       "我",
+       "妻子",
+       "跑",
+       "得",
+       "太",
+       "快",
+       "了"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "丈夫为什么经常觉得累？",
+      "pinyin": "zhàng fu wèi shén me jīng cháng jué de lèi?",
+      "fr": "Pourquoi le mari se sent-il souvent fatigué ?",
+      "en": "Why does the husband often feel tired?",
+      "words": [
+       "丈夫",
+       "为什么",
+       "经常",
+       "觉得",
+       "累"
+      ]
+     },
+     "a": {
+      "hanzi": "因为他运动太少了。",
+      "pinyin": "yīn wèi tā yùn dòng tài shǎo le.",
+      "fr": "Parce qu'il manque d'exercice.",
+      "en": "Because he does not get enough exercise.",
+      "words": [
+       "因为",
+       "他",
+       "运动",
+       "太",
+       "少",
+       "了"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他在网上买了什么？",
+      "pinyin": "tā zài wǎng shàng mǎi le shén me?",
+      "fr": "Qu'a-t-il acheté sur Internet ?",
+      "en": "What did he buy online?",
+      "words": [
+       "他",
+       "在",
+       "网上",
+       "买",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他买了新衣服、新裤子和手表。",
+      "pinyin": "tā mǎi le xīn yī fu, xīn kù zi hé shǒu biǎo.",
+      "fr": "Il a acheté des vêtements neufs, un pantalon neuf et une montre.",
+      "en": "He bought new clothes, new trousers and a watch.",
+      "words": [
+       "他",
+       "买",
+       "了",
+       "新",
+       "衣服",
+       "新",
+       "裤子",
+       "和",
+       "手表"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "晴天时，他说要做什么？",
+      "pinyin": "qíng tiān shí, tā shuō yào zuò shén me?",
+      "fr": "Qu'a-t-il dit vouloir faire le jour où il faisait beau ?",
+      "en": "What did he say he wanted to do on the sunny day?",
+      "words": [
+       "晴",
+       "天",
+       "时",
+       "他",
+       "说",
+       "要",
+       "做",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "他说要在家看篮球。",
+      "pinyin": "tā shuō yào zài jiā kàn lán qiú.",
+      "fr": "Il a dit qu'il voulait regarder le basket à la maison.",
+      "en": "He said he wanted to stay in and watch basketball.",
+      "words": [
+       "他",
+       "说",
+       "要",
+       "在",
+       "家",
+       "看",
+       "篮球"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "现在他身体怎么样？",
+      "pinyin": "xiàn zài tā shēn tǐ zěn me yàng?",
+      "fr": "Comment va-t-il maintenant ?",
+      "en": "How is he now?",
+      "words": [
+       "现在",
+       "他",
+       "身体",
+       "怎么样"
+      ]
+     },
+     "a": {
+      "hanzi": "他身体好多了。",
+      "pinyin": "tā shēn tǐ hǎo duō le.",
+      "fr": "Il va bien mieux.",
+      "en": "He is much better.",
+      "words": [
+       "他",
+       "身体",
+       "好",
+       "多",
+       "了"
+      ]
+     }
+    }
+   ],
+   "chars": 224
+  },
+  {
+   "id": "le-nouvel-an-en-famille",
+   "level": 2,
+   "title": {
+    "hanzi": "过年的饺子",
+    "pinyin": "guò nián de jiǎo zi",
+    "fr": "Les raviolis du Nouvel An",
+    "en": "The New Year dumplings",
+    "words": [
+     "过年",
+     "的",
+     "饺子"
+    ]
+   },
+   "summary": {
+    "fr": "Le soir du Nouvel An, une grand-mère cache une pièce dans un ravioli. Son petit-fils veut absolument tomber dessus.",
+    "en": "On New Year's Eve, a grandmother hides a coin in one dumpling. Her grandson is determined to be the one who finds it."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "每年过年，我们一家人都去爷爷奶奶家。",
+      "pinyin": "měi nián guò nián, wǒ men yī jiā rén dōu qù yé ye nǎi nai jiā.",
+      "fr": "Chaque année, au Nouvel An, toute la famille va chez mes grands-parents.",
+      "en": "Every New Year, our whole family goes to my grandparents' home.",
+      "words": [
+       "每",
+       "年",
+       "过年",
+       "我们",
+       "一",
+       "家人",
+       "都",
+       "去",
+       "爷爷",
+       "奶奶",
+       "家"
+      ]
+     },
+     {
+      "hanzi": "今年来了十二个人，椅子上、床上都坐着人。",
+      "pinyin": "jīn nián lái le shí èr ge rén, yǐ zi shàng, chuáng shàng dōu zuò zhe rén.",
+      "fr": "Cette année, nous étions douze : il y avait du monde sur les chaises et jusque sur les lits.",
+      "en": "This year twelve of us came: people were sitting on the chairs and even on the beds.",
+      "words": [
+       "今年",
+       "来",
+       "了",
+       "十",
+       "二",
+       "个",
+       "人",
+       "椅子",
+       "上",
+       "床",
+       "上",
+       "都",
+       "坐",
+       "着",
+       "人"
+      ]
+     },
+     {
+      "hanzi": "虽然外面下着雪，但是家里一点儿也不冷。",
+      "pinyin": "suī rán wài miàn xià zhe xuě, dàn shì jiā lǐ yī diǎnr yě bù lěng.",
+      "fr": "Il neigeait dehors, mais à la maison il ne faisait pas froid du tout.",
+      "en": "Although it was snowing outside, it was not cold at all inside.",
+      "words": [
+       "虽然",
+       "外面",
+       "下",
+       "着",
+       "雪",
+       "但是",
+       "家",
+       "里",
+       "一点儿",
+       "也",
+       "不",
+       "冷"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "下午，大家一起准备晚饭。",
+      "pinyin": "xià wǔ, dà jiā yī qǐ zhǔn bèi wǎn fàn.",
+      "fr": "L'après-midi, tout le monde a préparé le dîner.",
+      "en": "In the afternoon, everyone prepared dinner together.",
+      "words": [
+       "下午",
+       "大家",
+       "一起",
+       "准备",
+       "晚饭"
+      ]
+     },
+     {
+      "hanzi": "爸爸做鱼，妈妈做肉，我和弟弟帮奶奶包饺子。",
+      "pinyin": "bà ba zuò yú, mā ma zuò ròu, wǒ hé dì di bāng nǎi nai bāo jiǎo zi.",
+      "fr": "Papa s'occupait du poisson, maman de la viande ; mon petit frère et moi aidions grand-mère à faire les raviolis.",
+      "en": "Dad cooked the fish and Mum the meat; my little brother and I helped Grandmother make dumplings.",
+      "words": [
+       "爸爸",
+       "做",
+       "鱼",
+       "妈妈",
+       "做",
+       "肉",
+       "我",
+       "和",
+       "弟弟",
+       "帮",
+       "奶奶",
+       "包",
+       "饺子"
+      ]
+     },
+     {
+      "hanzi": "奶奶洗了一块钱，包在一个饺子里。",
+      "pinyin": "nǎi nai xǐ le yī kuài qián, bāo zài yī ge jiǎo zi lǐ.",
+      "fr": "Grand-mère a lavé une pièce d'un yuan et l'a mise dans un ravioli.",
+      "en": "Grandmother washed a one-yuan coin and wrapped it in a dumpling.",
+      "words": [
+       "奶奶",
+       "洗",
+       "了",
+       "一",
+       "块",
+       "钱",
+       "包",
+       "在",
+       "一",
+       "个",
+       "饺子",
+       "里"
+      ]
+     },
+     {
+      "hanzi": "她说：谁吃到这一块钱，谁明年就最快乐。",
+      "pinyin": "tā shuō: shéi chī dào zhè yī kuài qián, shéi míng nián jiù zuì kuài lè.",
+      "fr": "Elle a dit : « Celui qui tombera dessus sera le plus heureux l'année prochaine. »",
+      "en": "She said, \"Whoever finds this coin will be the happiest next year.\"",
+      "words": [
+       "她",
+       "说",
+       "谁",
+       "吃",
+       "到",
+       "这",
+       "一",
+       "块",
+       "钱",
+       "谁",
+       "明年",
+       "就",
+       "最",
+       "快乐"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "吃晚饭时，弟弟吃得非常快。",
+      "pinyin": "chī wǎn fàn shí, dì di chī de fēi cháng kuài.",
+      "fr": "Au dîner, mon petit frère mangeait très vite.",
+      "en": "At dinner, my little brother ate very fast.",
+      "words": [
+       "吃",
+       "晚饭",
+       "时",
+       "弟弟",
+       "吃",
+       "得",
+       "非常",
+       "快"
+      ]
+     },
+     {
+      "hanzi": "他吃了十个，没有；吃了十五个，还是没有。",
+      "pinyin": "tā chī le shí ge, méi yǒu; chī le shí wǔ ge, hái shi méi yǒu.",
+      "fr": "Dix raviolis : rien ; quinze : toujours rien.",
+      "en": "He ate ten: nothing; he ate fifteen: still nothing.",
+      "words": [
+       "他",
+       "吃",
+       "了",
+       "十",
+       "个",
+       "没有",
+       "吃",
+       "了",
+       "十",
+       "五",
+       "个",
+       "还是",
+       "没有"
+      ]
+     },
+     {
+      "hanzi": "妈妈说：别吃了，再吃就要不舒服了！",
+      "pinyin": "mā ma shuō: bié chī le, zài chī jiù yào bù shū fu le!",
+      "fr": "Maman a dit : « Arrête, tu vas finir par être malade ! »",
+      "en": "Mum said, \"Stop, any more and you'll be ill!\"",
+      "words": [
+       "妈妈",
+       "说",
+       "别",
+       "吃",
+       "了",
+       "再",
+       "吃",
+       "就",
+       "要",
+       "不",
+       "舒服",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "这时，奶奶给了他一个饺子，说：再吃一个吧。",
+      "pinyin": "zhè shí, nǎi nai gěi le tā yī ge jiǎo zi, shuō: zài chī yī ge ba.",
+      "fr": "Alors grand-mère lui a donné un ravioli en disant : « Allez, encore un. »",
+      "en": "Then Grandmother gave him a dumpling and said, \"Have just one more.\"",
+      "words": [
+       "这",
+       "时",
+       "奶奶",
+       "给",
+       "了",
+       "他",
+       "一",
+       "个",
+       "饺子",
+       "说",
+       "再",
+       "吃",
+       "一",
+       "个",
+       "吧"
+      ]
+     },
+     {
+      "hanzi": "弟弟一吃，就高兴地叫：我吃到了！",
+      "pinyin": "dì di yī chī, jiù gāo xìng de jiào: wǒ chī dào le!",
+      "fr": "Mon frère a mordu dedans et s'est écrié, ravi : « Je l'ai ! »",
+      "en": "He bit into it and shouted happily, \"I've got it!\"",
+      "words": [
+       "弟弟",
+       "一",
+       "吃",
+       "就",
+       "高兴",
+       "地",
+       "叫",
+       "我",
+       "吃",
+       "到",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "晚上，我问奶奶：您怎么知道钱在哪个饺子里？",
+      "pinyin": "wǎn shang, wǒ wèn nǎi nai: nín zěn me zhī dào qián zài nǎ ge jiǎo zi lǐ?",
+      "fr": "Plus tard, j'ai demandé à grand-mère : « Comment savais-tu dans quel ravioli était la pièce ? »",
+      "en": "Later that night, I asked Grandmother, \"How did you know which dumpling the coin was in?\"",
+      "words": [
+       "晚上",
+       "我",
+       "问",
+       "奶奶",
+       "您",
+       "怎么",
+       "知道",
+       "钱",
+       "在",
+       "哪",
+       "个",
+       "饺子",
+       "里"
+      ]
+     },
+     {
+      "hanzi": "奶奶笑了：那个饺子最大，我一看就知道。",
+      "pinyin": "nǎi nai xiào le: nà ge jiǎo zi zuì dà, wǒ yī kàn jiù zhī dào.",
+      "fr": "Elle a souri : « C'était le plus gros, je l'ai reconnu au premier coup d'œil. »",
+      "en": "She smiled: \"It was the biggest one, I knew it at a glance.\"",
+      "words": [
+       "奶奶",
+       "笑",
+       "了",
+       "那",
+       "个",
+       "饺子",
+       "最",
+       "大",
+       "我",
+       "一",
+       "看",
+       "就",
+       "知道"
+      ]
+     },
+     {
+      "hanzi": "去年是你吃到的，你忘了吗？",
+      "pinyin": "qù nián shì nǐ chī dào de, nǐ wàng le ma?",
+      "fr": "« L'année dernière, c'est toi qui l'as eue, tu as oublié ? »",
+      "en": "\"Last year you were the one who found it, have you forgotten?\"",
+      "words": [
+       "去年",
+       "是",
+       "你",
+       "吃",
+       "到",
+       "的",
+       "你",
+       "忘",
+       "了",
+       "吗"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "今年来了多少人？",
+      "pinyin": "jīn nián lái le duō shǎo rén?",
+      "fr": "Combien de personnes sont venues cette année ?",
+      "en": "How many people came this year?",
+      "words": [
+       "今年",
+       "来",
+       "了",
+       "多少",
+       "人"
+      ]
+     },
+     "a": {
+      "hanzi": "今年来了十二个人。",
+      "pinyin": "jīn nián lái le shí èr ge rén.",
+      "fr": "Douze personnes sont venues.",
+      "en": "Twelve people came.",
+      "words": [
+       "今年",
+       "来",
+       "了",
+       "十",
+       "二",
+       "个",
+       "人"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "奶奶在饺子里包了什么？",
+      "pinyin": "nǎi nai zài jiǎo zi lǐ bāo le shén me?",
+      "fr": "Qu'a mis grand-mère dans un ravioli ?",
+      "en": "What did Grandmother put in a dumpling?",
+      "words": [
+       "奶奶",
+       "在",
+       "饺子",
+       "里",
+       "包",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她包了一块钱。",
+      "pinyin": "tā bāo le yī kuài qián.",
+      "fr": "Elle y a mis une pièce d'un yuan.",
+      "en": "She put a one-yuan coin in it.",
+      "words": [
+       "她",
+       "包",
+       "了",
+       "一",
+       "块",
+       "钱"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "弟弟为什么吃得那么快？",
+      "pinyin": "dì di wèi shén me chī de nà me kuài?",
+      "fr": "Pourquoi le petit frère mangeait-il si vite ?",
+      "en": "Why was the little brother eating so fast?",
+      "words": [
+       "弟弟",
+       "为什么",
+       "吃",
+       "得",
+       "那么",
+       "快"
+      ]
+     },
+     "a": {
+      "hanzi": "因为他想吃到那一块钱。",
+      "pinyin": "yīn wèi tā xiǎng chī dào nà yī kuài qián.",
+      "fr": "Parce qu'il voulait tomber sur la pièce.",
+      "en": "Because he wanted to find the coin.",
+      "words": [
+       "因为",
+       "他",
+       "想",
+       "吃",
+       "到",
+       "那",
+       "一",
+       "块",
+       "钱"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "奶奶怎么知道钱在哪个饺子里？",
+      "pinyin": "nǎi nai zěn me zhī dào qián zài nǎ ge jiǎo zi lǐ?",
+      "fr": "Comment grand-mère savait-elle où était la pièce ?",
+      "en": "How did Grandmother know where the coin was?",
+      "words": [
+       "奶奶",
+       "怎么",
+       "知道",
+       "钱",
+       "在",
+       "哪",
+       "个",
+       "饺子",
+       "里"
+      ]
+     },
+     "a": {
+      "hanzi": "因为那个饺子最大。",
+      "pinyin": "yīn wèi nà ge jiǎo zi zuì dà.",
+      "fr": "Parce que ce ravioli était le plus gros.",
+      "en": "Because that dumpling was the biggest.",
+      "words": [
+       "因为",
+       "那",
+       "个",
+       "饺子",
+       "最",
+       "大"
+      ]
+     }
+    }
+   ],
+   "chars": 224
+  },
+  {
+   "id": "pourquoi-j-apprends-le-chinois",
+   "level": 2,
+   "title": {
+    "hanzi": "我为什么学汉语",
+    "pinyin": "wǒ wèi shén me xué hàn yǔ",
+    "fr": "Pourquoi j'apprends le chinois",
+    "en": "Why I learn Chinese",
+    "words": [
+     "我",
+     "为什么",
+     "学",
+     "汉语"
+    ]
+   },
+   "summary": {
+    "fr": "Tout a commencé dans un restaurant chinois, quand un vieil homme a appris à un adolescent de quinze ans à écrire un caractère.",
+    "en": "It all began in a Chinese restaurant, when an old man taught a fifteen-year-old how to write one character."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "经常有人问我：你为什么学汉语？",
+      "pinyin": "jīng cháng yǒu rén wèn wǒ: nǐ wèi shén me xué hàn yǔ?",
+      "fr": "On me demande souvent : « Pourquoi apprends-tu le chinois ? »",
+      "en": "People often ask me, \"Why are you learning Chinese?\"",
+      "words": [
+       "经常",
+       "有",
+       "人",
+       "问",
+       "我",
+       "你",
+       "为什么",
+       "学",
+       "汉语"
+      ]
+     },
+     {
+      "hanzi": "我是外国人，家里没有人会说汉语。",
+      "pinyin": "wǒ shì wài guó rén, jiā lǐ méi yǒu rén huì shuō hàn yǔ.",
+      "fr": "Je suis étranger et personne chez moi ne parle chinois.",
+      "en": "I am a foreigner, and nobody in my family speaks Chinese.",
+      "words": [
+       "我",
+       "是",
+       "外国",
+       "人",
+       "家",
+       "里",
+       "没有",
+       "人",
+       "会",
+       "说",
+       "汉语"
+      ]
+     },
+     {
+      "hanzi": "我学汉语，是因为一家饭馆和一位爷爷。",
+      "pinyin": "wǒ xué hàn yǔ, shì yīn wèi yī jiā fàn guǎn hé yī wèi yé ye.",
+      "fr": "Si j'apprends le chinois, c'est à cause d'un restaurant et d'un vieux monsieur.",
+      "en": "I am learning Chinese because of a restaurant and an old man.",
+      "words": [
+       "我",
+       "学",
+       "汉语",
+       "是",
+       "因为",
+       "一",
+       "家",
+       "饭馆",
+       "和",
+       "一",
+       "位",
+       "爷爷"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "十五岁时，我和家人去一家中国饭馆吃饭。",
+      "pinyin": "shí wǔ suì shí, wǒ hé jiā rén qù yī jiā zhōng guó fàn guǎn chī fàn.",
+      "fr": "À quinze ans, je suis allé manger dans un restaurant chinois avec ma famille.",
+      "en": "When I was fifteen, I went to eat at a Chinese restaurant with my family.",
+      "words": [
+       "十",
+       "五",
+       "岁",
+       "时",
+       "我",
+       "和",
+       "家人",
+       "去",
+       "一",
+       "家",
+       "中国",
+       "饭馆",
+       "吃",
+       "饭"
+      ]
+     },
+     {
+      "hanzi": "我们旁边坐着一位爷爷，他正在写汉字。",
+      "pinyin": "wǒ men páng biān zuò zhe yī wèi yé ye, tā zhèng zài xiě hàn zì.",
+      "fr": "À côté de nous, un vieux monsieur écrivait des caractères chinois.",
+      "en": "An old man sitting next to us was writing Chinese characters.",
+      "words": [
+       "我们",
+       "旁边",
+       "坐",
+       "着",
+       "一",
+       "位",
+       "爷爷",
+       "他",
+       "正在",
+       "写",
+       "汉字"
+      ]
+     },
+     {
+      "hanzi": "他写得很慢，每个字都写得很漂亮。",
+      "pinyin": "tā xiě de hěn màn, měi ge zì dōu xiě de hěn piào liang.",
+      "fr": "Il écrivait lentement et chaque caractère était très beau.",
+      "en": "He wrote slowly, and every character was beautiful.",
+      "words": [
+       "他",
+       "写",
+       "得",
+       "很",
+       "慢",
+       "每",
+       "个",
+       "字",
+       "都",
+       "写",
+       "得",
+       "很",
+       "漂亮"
+      ]
+     },
+     {
+      "hanzi": "我走过去看，他就教我写了一个字：人。",
+      "pinyin": "wǒ zǒu guò qù kàn, tā jiù jiāo wǒ xiě le yī ge zì: rén.",
+      "fr": "Je me suis approché pour regarder et il m'a appris à écrire un caractère : 人 (une personne).",
+      "en": "I went over to look, and he taught me to write one character: 人 (person).",
+      "words": [
+       "我",
+       "走",
+       "过去",
+       "看",
+       "他",
+       "就",
+       "教",
+       "我",
+       "写",
+       "了",
+       "一",
+       "个",
+       "字",
+       "人"
+      ]
+     },
+     {
+      "hanzi": "我问他是什么意思，他说：你看，这个人在走路呢。",
+      "pinyin": "wǒ wèn tā shì shén me yì si, tā shuō: nǐ kàn, zhè ge rén zài zǒu lù ne.",
+      "fr": "Je lui ai demandé ce que cela voulait dire. Il a répondu : « Regarde, cette personne est en train de marcher. »",
+      "en": "I asked him what it meant, and he said, \"Look, this person is walking.\"",
+      "words": [
+       "我",
+       "问",
+       "他",
+       "是",
+       "什么",
+       "意思",
+       "他",
+       "说",
+       "你",
+       "看",
+       "这",
+       "个",
+       "人",
+       "在",
+       "走路",
+       "呢"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "从那天开始，我就自己在网上学汉语。",
+      "pinyin": "cóng nà tiān kāi shǐ, wǒ jiù zì jǐ zài wǎng shàng xué hàn yǔ.",
+      "fr": "Depuis ce jour-là, j'apprends le chinois tout seul sur Internet.",
+      "en": "Since that day, I have been learning Chinese on my own online.",
+      "words": [
+       "从",
+       "那",
+       "天",
+       "开始",
+       "我",
+       "就",
+       "自己",
+       "在",
+       "网上",
+       "学",
+       "汉语"
+      ]
+     },
+     {
+      "hanzi": "很多人觉得汉字太多，学不完。",
+      "pinyin": "hěn duō rén jué de hàn zì tài duō, xué bu wán.",
+      "fr": "Beaucoup de gens trouvent qu'il y a trop de caractères et qu'on n'en vient jamais à bout.",
+      "en": "Many people think there are too many characters to ever learn them all.",
+      "words": [
+       "很",
+       "多",
+       "人",
+       "觉得",
+       "汉字",
+       "太",
+       "多",
+       "学",
+       "不",
+       "完"
+      ]
+     },
+     {
+      "hanzi": "我每天就学五个词，忘了就再学一次。",
+      "pinyin": "wǒ měi tiān jiù xué wǔ ge cí, wàng le jiù zài xué yī cì.",
+      "fr": "Moi, je n'apprends que cinq mots par jour, et si je les oublie, je les réapprends.",
+      "en": "I learn just five words a day, and if I forget them, I learn them again.",
+      "words": [
+       "我",
+       "每",
+       "天",
+       "就",
+       "学",
+       "五",
+       "个",
+       "词",
+       "忘",
+       "了",
+       "就",
+       "再",
+       "学",
+       "一",
+       "次"
+      ]
+     },
+     {
+      "hanzi": "虽然学得慢，但是我觉得很快乐。",
+      "pinyin": "suī rán xué de màn, dàn shì wǒ jué de hěn kuài lè.",
+      "fr": "J'avance lentement, mais cela me rend heureux.",
+      "en": "Although I learn slowly, it makes me happy.",
+      "words": [
+       "虽然",
+       "学",
+       "得",
+       "慢",
+       "但是",
+       "我",
+       "觉得",
+       "很",
+       "快乐"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "去年，我第一次去中国旅游。",
+      "pinyin": "qù nián, wǒ dì yī cì qù zhōng guó lǚ yóu.",
+      "fr": "L'année dernière, je suis allé en Chine pour la première fois.",
+      "en": "Last year, I travelled to China for the first time.",
+      "words": [
+       "去年",
+       "我",
+       "第",
+       "一",
+       "次",
+       "去",
+       "中国",
+       "旅游"
+      ]
+     },
+     {
+      "hanzi": "在路上，一位奶奶问我地铁站怎么走。",
+      "pinyin": "zài lù shang, yī wèi nǎi nai wèn wǒ dì tiě zhàn zěn me zǒu.",
+      "fr": "Dans la rue, une vieille dame m'a demandé le chemin de la station de métro.",
+      "en": "In the street, an old lady asked me the way to the underground station.",
+      "words": [
+       "在",
+       "路上",
+       "一",
+       "位",
+       "奶奶",
+       "问",
+       "我",
+       "地铁",
+       "站",
+       "怎么",
+       "走"
+      ]
+     },
+     {
+      "hanzi": "我听懂了，告诉她：往左走，就在前面。",
+      "pinyin": "wǒ tīng dǒng le, gào su tā: wǎng zuǒ zǒu, jiù zài qián miàn.",
+      "fr": "J'ai compris et je lui ai répondu : « Prenez à gauche, c'est juste devant vous. »",
+      "en": "I understood, and told her, \"Go left, it's just ahead.\"",
+      "words": [
+       "我",
+       "听",
+       "懂",
+       "了",
+       "告诉",
+       "她",
+       "往",
+       "左",
+       "走",
+       "就",
+       "在",
+       "前面"
+      ]
+     },
+     {
+      "hanzi": "她说了谢谢就走了，不知道我那时有多高兴！",
+      "pinyin": "tā shuō le xiè xie jiù zǒu le, bù zhī dào wǒ nà shí yǒu duō gāo xìng!",
+      "fr": "Elle a dit merci et elle est partie, sans savoir à quel point j'étais heureux !",
+      "en": "She said thank you and left, not knowing how happy I was!",
+      "words": [
+       "她",
+       "说",
+       "了",
+       "谢谢",
+       "就",
+       "走",
+       "了",
+       "不",
+       "知道",
+       "我",
+       "那",
+       "时",
+       "有",
+       "多",
+       "高兴"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "他为什么学汉语？",
+      "pinyin": "tā wèi shén me xué hàn yǔ?",
+      "fr": "Pourquoi apprend-il le chinois ?",
+      "en": "Why is he learning Chinese?",
+      "words": [
+       "他",
+       "为什么",
+       "学",
+       "汉语"
+      ]
+     },
+     "a": {
+      "hanzi": "因为一家饭馆和一位爷爷。",
+      "pinyin": "yīn wèi yī jiā fàn guǎn hé yī wèi yé ye.",
+      "fr": "À cause d'un restaurant et d'un vieux monsieur.",
+      "en": "Because of a restaurant and an old man.",
+      "words": [
+       "因为",
+       "一",
+       "家",
+       "饭馆",
+       "和",
+       "一",
+       "位",
+       "爷爷"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "那位爷爷教他写了什么字？",
+      "pinyin": "nà wèi yé ye jiāo tā xiě le shén me zì?",
+      "fr": "Quel caractère le vieux monsieur lui a-t-il appris ?",
+      "en": "Which character did the old man teach him?",
+      "words": [
+       "那",
+       "位",
+       "爷爷",
+       "教",
+       "他",
+       "写",
+       "了",
+       "什么",
+       "字"
+      ]
+     },
+     "a": {
+      "hanzi": "爷爷教他写了一个字：人。",
+      "pinyin": "yé ye jiāo tā xiě le yī ge zì: rén.",
+      "fr": "Il lui a appris à écrire 人 (une personne).",
+      "en": "He taught him to write 人 (person).",
+      "words": [
+       "爷爷",
+       "教",
+       "他",
+       "写",
+       "了",
+       "一",
+       "个",
+       "字",
+       "人"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "他每天学多少个词？",
+      "pinyin": "tā měi tiān xué duō shǎo ge cí?",
+      "fr": "Combien de mots apprend-il par jour ?",
+      "en": "How many words does he learn a day?",
+      "words": [
+       "他",
+       "每",
+       "天",
+       "学",
+       "多少",
+       "个",
+       "词"
+      ]
+     },
+     "a": {
+      "hanzi": "他每天学五个词。",
+      "pinyin": "tā měi tiān xué wǔ ge cí.",
+      "fr": "Il apprend cinq mots par jour.",
+      "en": "He learns five words a day.",
+      "words": [
+       "他",
+       "每",
+       "天",
+       "学",
+       "五",
+       "个",
+       "词"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "在中国，那位奶奶问了他什么？",
+      "pinyin": "zài zhōng guó, nà wèi nǎi nai wèn le tā shén me?",
+      "fr": "En Chine, que lui a demandé la vieille dame ?",
+      "en": "In China, what did the old lady ask him?",
+      "words": [
+       "在",
+       "中国",
+       "那",
+       "位",
+       "奶奶",
+       "问",
+       "了",
+       "他",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她问他地铁站怎么走。",
+      "pinyin": "tā wèn tā dì tiě zhàn zěn me zǒu.",
+      "fr": "Elle lui a demandé le chemin de la station de métro.",
+      "en": "She asked him the way to the underground station.",
+      "words": [
+       "她",
+       "问",
+       "他",
+       "地铁",
+       "站",
+       "怎么",
+       "走"
+      ]
+     }
+    }
+   ],
+   "chars": 237
+  },
+  {
+   "id": "la-montre-de-grand-pere",
+   "level": 2,
+   "title": {
+    "hanzi": "爷爷的手表",
+    "pinyin": "yé ye de shǒu biǎo",
+    "fr": "La montre de grand-père",
+    "en": "Grandfather's watch",
+    "words": [
+     "爷爷",
+     "的",
+     "手表"
+    ]
+   },
+   "summary": {
+    "fr": "Un vieil homme garde une montre qui ne marche plus depuis longtemps. Il raconte à son petit-enfant la nuit où tout a commencé.",
+    "en": "An old man keeps a watch that stopped working long ago. He tells his grandchild about the night when it all began."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "爷爷有一块黑色的手表，已经坏了很多年了。",
+      "pinyin": "yé ye yǒu yī kuài hēi sè de shǒu biǎo, yǐ jīng huài le hěn duō nián le.",
+      "fr": "Grand-père a une montre noire qui est cassée depuis bien des années.",
+      "en": "Grandfather has a black watch that has been broken for many years.",
+      "words": [
+       "爷爷",
+       "有",
+       "一",
+       "块",
+       "黑色",
+       "的",
+       "手表",
+       "已经",
+       "坏",
+       "了",
+       "很",
+       "多",
+       "年",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "爸爸想给他买新的，他说不要。",
+      "pinyin": "bà ba xiǎng gěi tā mǎi xīn de, tā shuō bù yào.",
+      "fr": "Papa veut lui en acheter une neuve, mais il refuse.",
+      "en": "Dad wants to buy him a new one, but he says no.",
+      "words": [
+       "爸爸",
+       "想",
+       "给",
+       "他",
+       "买",
+       "新",
+       "的",
+       "他",
+       "说",
+       "不要"
+      ]
+     },
+     {
+      "hanzi": "昨天我问他：手表都不走了，您为什么还要它？",
+      "pinyin": "zuó tiān wǒ wèn tā: shǒu biǎo dōu bù zǒu le, nín wèi shén me hái yào tā?",
+      "fr": "Hier, je lui ai demandé : « Elle ne marche même plus, pourquoi la gardes-tu ? »",
+      "en": "Yesterday I asked him, \"The watch doesn't even work any more, why do you keep it?\"",
+      "words": [
+       "昨天",
+       "我",
+       "问",
+       "他",
+       "手表",
+       "都",
+       "不",
+       "走",
+       "了",
+       "您",
+       "为什么",
+       "还",
+       "要",
+       "它"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "爷爷说：二十岁时，我在火车站旁边的饭馆工作。",
+      "pinyin": "yé ye shuō: èr shí suì shí, wǒ zài huǒ chē zhàn páng biān de fàn guǎn gōng zuò.",
+      "fr": "Grand-père a dit : « À vingt ans, je travaillais dans un restaurant à côté de la gare. »",
+      "en": "Grandfather said, \"When I was twenty, I worked in a restaurant next to the railway station.\"",
+      "words": [
+       "爷爷",
+       "说",
+       "二",
+       "十",
+       "岁",
+       "时",
+       "我",
+       "在",
+       "火车",
+       "站",
+       "旁边",
+       "的",
+       "饭馆",
+       "工作"
+      ]
+     },
+     {
+      "hanzi": "一天晚上，一个女孩儿跑进来，问我几点了。",
+      "pinyin": "yī tiān wǎn shang, yī ge nǚ háir pǎo jìn lái, wèn wǒ jǐ diǎn le.",
+      "fr": "« Un soir, une jeune fille est entrée en courant et m'a demandé l'heure. »",
+      "en": "\"One evening, a girl ran in and asked me the time.\"",
+      "words": [
+       "一",
+       "天",
+       "晚上",
+       "一",
+       "个",
+       "女孩儿",
+       "跑",
+       "进来",
+       "问",
+       "我",
+       "几",
+       "点",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "我看了看手表，说：九点十分。",
+      "pinyin": "wǒ kàn le kàn shǒu biǎo, shuō: jiǔ diǎn shí fēn.",
+      "fr": "« J'ai regardé ma montre et j'ai dit : “Neuf heures dix.” »",
+      "en": "\"I looked at my watch and said, 'Ten past nine.'\"",
+      "words": [
+       "我",
+       "看",
+       "了",
+       "看",
+       "手表",
+       "说",
+       "九",
+       "点",
+       "十",
+       "分"
+      ]
+     },
+     {
+      "hanzi": "她说：我来晚了，火车九点就开了！",
+      "pinyin": "tā shuō: wǒ lái wǎn le, huǒ chē jiǔ diǎn jiù kāi le!",
+      "fr": "« Elle a dit : “Je suis en retard, le train est parti à neuf heures !” »",
+      "en": "\"She said, 'I'm too late, the train left at nine!'\"",
+      "words": [
+       "她",
+       "说",
+       "我",
+       "来",
+       "晚",
+       "了",
+       "火车",
+       "九",
+       "点",
+       "就",
+       "开",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "外面下着大雪，酒店也很远。",
+      "pinyin": "wài miàn xià zhe dà xuě, jiǔ diàn yě hěn yuǎn.",
+      "fr": "« Dehors, il neigeait beaucoup, et l'hôtel était loin. »",
+      "en": "\"Outside it was snowing hard, and the hotel was far away.\"",
+      "words": [
+       "外面",
+       "下",
+       "着",
+       "大",
+       "雪",
+       "酒店",
+       "也",
+       "很",
+       "远"
+      ]
+     },
+     {
+      "hanzi": "我请她坐下来，给了她热水和包子。",
+      "pinyin": "wǒ qǐng tā zuò xià lái, gěi le tā rè shuǐ hé bāo zi.",
+      "fr": "« Je l'ai fait asseoir et je lui ai donné de l'eau chaude et des petits pains farcis. »",
+      "en": "\"I asked her to sit down and gave her hot water and steamed buns.\"",
+      "words": [
+       "我",
+       "请",
+       "她",
+       "坐",
+       "下来",
+       "给",
+       "了",
+       "她",
+       "热",
+       "水",
+       "和",
+       "包子"
+      ]
+     },
+     {
+      "hanzi": "我们说了很多事情，很快就到了早上。",
+      "pinyin": "wǒ men shuō le hěn duō shì qing, hěn kuài jiù dào le zǎo shang.",
+      "fr": "« Nous avons parlé de mille choses et le matin est vite arrivé. »",
+      "en": "\"We talked about many things, and soon it was morning.\"",
+      "words": [
+       "我们",
+       "说",
+       "了",
+       "很",
+       "多",
+       "事情",
+       "很",
+       "快",
+       "就",
+       "到",
+       "了",
+       "早上"
+      ]
+     },
+     {
+      "hanzi": "她坐火车走了，我忘了问她叫什么。",
+      "pinyin": "tā zuò huǒ chē zǒu le, wǒ wàng le wèn tā jiào shén me.",
+      "fr": "« Elle est partie en train et j'avais oublié de lui demander son nom. »",
+      "en": "\"She left by train, and I had forgotten to ask her name.\"",
+      "words": [
+       "她",
+       "坐",
+       "火车",
+       "走",
+       "了",
+       "我",
+       "忘",
+       "了",
+       "问",
+       "她",
+       "叫",
+       "什么"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "一个月后，她来找我，笑着说：你的手表不对！",
+      "pinyin": "yī ge yuè hòu, tā lái zhǎo wǒ, xiào zhe shuō: nǐ de shǒu biǎo bù duì!",
+      "fr": "« Un mois plus tard, elle est venue me trouver et m'a dit en riant : “Ta montre n'est pas à l'heure !” »",
+      "en": "\"A month later, she came to find me and said, laughing, 'Your watch is wrong!'\"",
+      "words": [
+       "一",
+       "个",
+       "月",
+       "后",
+       "她",
+       "来",
+       "找",
+       "我",
+       "笑",
+       "着",
+       "说",
+       "你",
+       "的",
+       "手表",
+       "不",
+       "对"
+      ]
+     },
+     {
+      "hanzi": "它快了二十分钟，那天我的火车还没有开呢！",
+      "pinyin": "tā kuài le èr shí fēn zhōng, nà tiān wǒ de huǒ chē hái méi yǒu kāi ne!",
+      "fr": "« “Elle avance de vingt minutes : ce soir-là, mon train n'était pas encore parti !” »",
+      "en": "\"'It is twenty minutes fast: that night, my train had not left yet!'\"",
+      "words": [
+       "它",
+       "快",
+       "了",
+       "二",
+       "十",
+       "分钟",
+       "那",
+       "天",
+       "我",
+       "的",
+       "火车",
+       "还",
+       "没有",
+       "开",
+       "呢"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "这时，奶奶从外面回来了，问我们在说什么。",
+      "pinyin": "zhè shí, nǎi nai cóng wài miàn huí lái le, wèn wǒ men zài shuō shén me.",
+      "fr": "À ce moment-là, grand-mère est rentrée et nous a demandé de quoi nous parlions.",
+      "en": "Just then, Grandmother came back in and asked us what we were talking about.",
+      "words": [
+       "这",
+       "时",
+       "奶奶",
+       "从",
+       "外面",
+       "回来",
+       "了",
+       "问",
+       "我们",
+       "在",
+       "说",
+       "什么"
+      ]
+     },
+     {
+      "hanzi": "爷爷说：在说你的火车。",
+      "pinyin": "yé ye shuō: zài shuō nǐ de huǒ chē.",
+      "fr": "Grand-père a répondu : « De ton train. »",
+      "en": "Grandfather said, \"About your train.\"",
+      "words": [
+       "爷爷",
+       "说",
+       "在",
+       "说",
+       "你",
+       "的",
+       "火车"
+      ]
+     },
+     {
+      "hanzi": "奶奶看了看手表，笑着说：这是最好的手表！",
+      "pinyin": "nǎi nai kàn le kàn shǒu biǎo, xiào zhe shuō: zhè shì zuì hǎo de shǒu biǎo!",
+      "fr": "Grand-mère a regardé la montre et a dit en souriant : « C'est la meilleure des montres ! »",
+      "en": "Grandmother looked at the watch and said with a smile, \"It's the best watch of all!\"",
+      "words": [
+       "奶奶",
+       "看",
+       "了",
+       "看",
+       "手表",
+       "笑",
+       "着",
+       "说",
+       "这",
+       "是",
+       "最",
+       "好",
+       "的",
+       "手表"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "二十岁时，爷爷在哪儿工作？",
+      "pinyin": "èr shí suì shí, yé ye zài nǎr gōng zuò?",
+      "fr": "Où travaillait grand-père à vingt ans ?",
+      "en": "Where did Grandfather work when he was twenty?",
+      "words": [
+       "二",
+       "十",
+       "岁",
+       "时",
+       "爷爷",
+       "在",
+       "哪儿",
+       "工作"
+      ]
+     },
+     "a": {
+      "hanzi": "他在火车站旁边的饭馆工作。",
+      "pinyin": "tā zài huǒ chē zhàn páng biān de fàn guǎn gōng zuò.",
+      "fr": "Il travaillait dans un restaurant à côté de la gare.",
+      "en": "He worked in a restaurant next to the railway station.",
+      "words": [
+       "他",
+       "在",
+       "火车",
+       "站",
+       "旁边",
+       "的",
+       "饭馆",
+       "工作"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "女孩儿的火车几点开？",
+      "pinyin": "nǚ háir de huǒ chē jǐ diǎn kāi?",
+      "fr": "À quelle heure partait le train de la jeune fille ?",
+      "en": "What time did the girl's train leave?",
+      "words": [
+       "女孩儿",
+       "的",
+       "火车",
+       "几",
+       "点",
+       "开"
+      ]
+     },
+     "a": {
+      "hanzi": "她的火车九点开。",
+      "pinyin": "tā de huǒ chē jiǔ diǎn kāi.",
+      "fr": "Son train partait à neuf heures.",
+      "en": "Her train left at nine.",
+      "words": [
+       "她",
+       "的",
+       "火车",
+       "九",
+       "点",
+       "开"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "那天，女孩儿真的来晚了吗？",
+      "pinyin": "nà tiān, nǚ háir zhēn de lái wǎn le ma?",
+      "fr": "Ce soir-là, la jeune fille était-elle vraiment en retard ?",
+      "en": "Was the girl really too late that night?",
+      "words": [
+       "那",
+       "天",
+       "女孩儿",
+       "真",
+       "的",
+       "来",
+       "晚",
+       "了",
+       "吗"
+      ]
+     },
+     "a": {
+      "hanzi": "没有，爷爷的手表快了二十分钟。",
+      "pinyin": "méi yǒu, yé ye de shǒu biǎo kuài le èr shí fēn zhōng.",
+      "fr": "Non, la montre de grand-père avançait de vingt minutes.",
+      "en": "No, Grandfather's watch was twenty minutes fast.",
+      "words": [
+       "没有",
+       "爷爷",
+       "的",
+       "手表",
+       "快",
+       "了",
+       "二",
+       "十",
+       "分钟"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "那个女孩儿是谁？",
+      "pinyin": "nà ge nǚ háir shì shéi?",
+      "fr": "Qui était cette jeune fille ?",
+      "en": "Who was the girl?",
+      "words": [
+       "那",
+       "个",
+       "女孩儿",
+       "是",
+       "谁"
+      ]
+     },
+     "a": {
+      "hanzi": "那个女孩儿是奶奶。",
+      "pinyin": "nà ge nǚ háir shì nǎi nai.",
+      "fr": "C'était grand-mère.",
+      "en": "The girl was Grandmother.",
+      "words": [
+       "那",
+       "个",
+       "女孩儿",
+       "是",
+       "奶奶"
+      ]
+     }
+    }
+   ],
+   "chars": 240
+  },
+  {
+   "id": "premier-jour-de-travail",
+   "level": 2,
+   "title": {
+    "hanzi": "小雪第一天上班",
+    "pinyin": "xiǎo xuě dì yī tiān shàng bān",
+    "fr": "Le premier jour de travail de Xiaoxue",
+    "en": "Xiaoxue's first day at work",
+    "words": [
+     "小",
+     "雪",
+     "第",
+     "一",
+     "天",
+     "上班"
+    ]
+   },
+   "summary": {
+    "fr": "Pour son premier jour dans une nouvelle entreprise, Xiaoxue aide une dame à porter des affaires, sans savoir qui elle est.",
+    "en": "On her first day at a new company, Xiaoxue helps a woman carry some things without knowing who she is."
+   },
+   "paragraphs": [
+    [
+     {
+      "hanzi": "今天是小雪第一天上班，她六点半就起来了。",
+      "pinyin": "jīn tiān shì xiǎo xuě dì yī tiān shàng bān, tā liù diǎn bàn jiù qǐ lái le.",
+      "fr": "Aujourd'hui, c'est le premier jour de travail de Xiaoxue ; elle s'est levée dès six heures et demie.",
+      "en": "Today is Xiaoxue's first day at work; she was up at half past six.",
+      "words": [
+       "今天",
+       "是",
+       "小",
+       "雪",
+       "第",
+       "一",
+       "天",
+       "上班",
+       "她",
+       "六",
+       "点",
+       "半",
+       "就",
+       "起来",
+       "了"
+      ]
+     },
+     {
+      "hanzi": "公司离她家很远，要坐五十分钟地铁。",
+      "pinyin": "gōng sī lí tā jiā hěn yuǎn, yào zuò wǔ shí fēn zhōng dì tiě.",
+      "fr": "L'entreprise est loin de chez elle : cinquante minutes de métro.",
+      "en": "The company is a long way from her home: fifty minutes on the underground.",
+      "words": [
+       "公司",
+       "离",
+       "她",
+       "家",
+       "很",
+       "远",
+       "要",
+       "坐",
+       "五",
+       "十",
+       "分钟",
+       "地铁"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "到了公司楼下，她看见一位女士拿着很多东西。",
+      "pinyin": "dào le gōng sī lóu xià, tā kàn jiàn yī wèi nǚ shì ná zhe hěn duō dōng xi.",
+      "fr": "En arrivant au pied de l'immeuble, elle a vu une dame les bras chargés.",
+      "en": "When she reached the building, she saw a woman carrying a lot of things.",
+      "words": [
+       "到",
+       "了",
+       "公司",
+       "楼",
+       "下",
+       "她",
+       "看见",
+       "一",
+       "位",
+       "女士",
+       "拿",
+       "着",
+       "很",
+       "多",
+       "东西"
+      ]
+     },
+     {
+      "hanzi": "小雪走过去说：我帮您拿一些吧。",
+      "pinyin": "xiǎo xuě zǒu guò qù shuō: wǒ bāng nín ná yī xiē ba.",
+      "fr": "Xiaoxue s'est approchée : « Je vais vous aider à en porter. »",
+      "en": "Xiaoxue went over and said, \"Let me carry some of that for you.\"",
+      "words": [
+       "小",
+       "雪",
+       "走",
+       "过去",
+       "说",
+       "我",
+       "帮",
+       "您",
+       "拿",
+       "一些",
+       "吧"
+      ]
+     },
+     {
+      "hanzi": "女士说：谢谢你，你是新来的吧？",
+      "pinyin": "nǚ shì shuō: xiè xie nǐ, nǐ shì xīn lái de ba?",
+      "fr": "La dame a dit : « Merci ! Vous êtes nouvelle, n'est-ce pas ? »",
+      "en": "The woman said, \"Thank you. You're new here, aren't you?\"",
+      "words": [
+       "女士",
+       "说",
+       "谢谢",
+       "你",
+       "你",
+       "是",
+       "新",
+       "来",
+       "的",
+       "吧"
+      ]
+     },
+     {
+      "hanzi": "小雪说：对，今天第一天，我还什么都不懂呢。",
+      "pinyin": "xiǎo xuě shuō: duì, jīn tiān dì yī tiān, wǒ hái shén me dōu bù dǒng ne.",
+      "fr": "Xiaoxue a répondu : « Oui, c'est mon premier jour, je n'y connais encore rien. »",
+      "en": "Xiaoxue said, \"Yes, it's my first day, I don't know anything yet.\"",
+      "words": [
+       "小",
+       "雪",
+       "说",
+       "对",
+       "今天",
+       "第",
+       "一",
+       "天",
+       "我",
+       "还",
+       "什么",
+       "都",
+       "不",
+       "懂",
+       "呢"
+      ]
+     },
+     {
+      "hanzi": "女士笑了：没关系，不懂就问大家。",
+      "pinyin": "nǚ shì xiào le: méi guān xi, bù dǒng jiù wèn dà jiā.",
+      "fr": "La dame a souri : « Ce n'est pas grave ; si vous ne savez pas, demandez. »",
+      "en": "The woman smiled: \"Don't worry, if you don't know something, just ask.\"",
+      "words": [
+       "女士",
+       "笑",
+       "了",
+       "没关系",
+       "不",
+       "懂",
+       "就",
+       "问",
+       "大家"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "她们一起上了楼。",
+      "pinyin": "tā men yī qǐ shàng le lóu.",
+      "fr": "Elles sont montées ensemble.",
+      "en": "They went up together.",
+      "words": [
+       "她们",
+       "一起",
+       "上",
+       "了",
+       "楼"
+      ]
+     },
+     {
+      "hanzi": "女士告诉她，洗手间在左边，喝咖啡的房间在右边。",
+      "pinyin": "nǚ shì gào su tā, xǐ shǒu jiān zài zuǒ bian, hē kā fēi de fáng jiān zài yòu bian.",
+      "fr": "La dame lui a expliqué que les toilettes étaient à gauche et la salle où l'on prend le café à droite.",
+      "en": "The woman told her that the toilets were on the left and the coffee room on the right.",
+      "words": [
+       "女士",
+       "告诉",
+       "她",
+       "洗手间",
+       "在",
+       "左边",
+       "喝",
+       "咖啡",
+       "的",
+       "房间",
+       "在",
+       "右边"
+      ]
+     },
+     {
+      "hanzi": "小雪问：您在这儿工作很长时间了吧？",
+      "pinyin": "xiǎo xuě wèn: nín zài zhèr gōng zuò hěn cháng shí jiān le ba?",
+      "fr": "Xiaoxue a demandé : « Vous travaillez ici depuis longtemps, sans doute ? »",
+      "en": "Xiaoxue asked, \"You've worked here for a long time, haven't you?\"",
+      "words": [
+       "小",
+       "雪",
+       "问",
+       "您",
+       "在",
+       "这儿",
+       "工作",
+       "很",
+       "长",
+       "时间",
+       "了",
+       "吧"
+      ]
+     },
+     {
+      "hanzi": "女士说：是啊，已经十五年了。",
+      "pinyin": "nǚ shì shuō: shì a, yǐ jīng shí wǔ nián le.",
+      "fr": "La dame a répondu : « Eh oui, quinze ans déjà. »",
+      "en": "The woman said, \"Yes, fifteen years already.\"",
+      "words": [
+       "女士",
+       "说",
+       "是",
+       "啊",
+       "已经",
+       "十",
+       "五",
+       "年",
+       "了"
+      ]
+     }
+    ],
+    [
+     {
+      "hanzi": "九点，公司里的人都到了，大家坐在一起。",
+      "pinyin": "jiǔ diǎn, gōng sī lǐ de rén dōu dào le, dà jiā zuò zài yī qǐ.",
+      "fr": "À neuf heures, tout le personnel était là, assis ensemble.",
+      "en": "At nine, everyone in the company had arrived and they sat down together.",
+      "words": [
+       "九",
+       "点",
+       "公司",
+       "里",
+       "的",
+       "人",
+       "都",
+       "到",
+       "了",
+       "大家",
+       "坐",
+       "在",
+       "一起"
+      ]
+     },
+     {
+      "hanzi": "那位女士站在前面说：今天，我们有一位新朋友。",
+      "pinyin": "nà wèi nǚ shì zhàn zài qián miàn shuō: jīn tiān, wǒ men yǒu yī wèi xīn péng you.",
+      "fr": "La dame, debout devant eux, a dit : « Aujourd'hui, nous accueillons une nouvelle amie. »",
+      "en": "The woman stood at the front and said, \"Today we have a new friend.\"",
+      "words": [
+       "那",
+       "位",
+       "女士",
+       "站",
+       "在",
+       "前面",
+       "说",
+       "今天",
+       "我们",
+       "有",
+       "一",
+       "位",
+       "新",
+       "朋友"
+      ]
+     },
+     {
+      "hanzi": "她叫小雪，第一天上班就帮了我的忙。",
+      "pinyin": "tā jiào xiǎo xuě, dì yī tiān shàng bān jiù bāng le wǒ de máng.",
+      "fr": "« Elle s'appelle Xiaoxue, et dès son premier jour, elle m'a rendu service. »",
+      "en": "\"Her name is Xiaoxue, and on her very first day she helped me.\"",
+      "words": [
+       "她",
+       "叫",
+       "小",
+       "雪",
+       "第",
+       "一",
+       "天",
+       "上班",
+       "就",
+       "帮",
+       "了",
+       "我",
+       "的",
+       "忙"
+      ]
+     },
+     {
+      "hanzi": "小雪问旁边的人：这位女士是谁啊？",
+      "pinyin": "xiǎo xuě wèn páng biān de rén: zhè wèi nǚ shì shì shéi a?",
+      "fr": "Xiaoxue a demandé à son voisin : « Qui est cette dame ? »",
+      "en": "Xiaoxue asked the person next to her, \"Who is this woman?\"",
+      "words": [
+       "小",
+       "雪",
+       "问",
+       "旁边",
+       "的",
+       "人",
+       "这",
+       "位",
+       "女士",
+       "是",
+       "谁",
+       "啊"
+      ]
+     },
+     {
+      "hanzi": "那个人说：你不知道吗？这家公司是她开的！",
+      "pinyin": "nà ge rén shuō: nǐ bù zhī dào ma? zhè jiā gōng sī shì tā kāi de!",
+      "fr": "Il a répondu : « Tu ne sais pas ? C'est elle qui a fondé l'entreprise ! »",
+      "en": "He said, \"Don't you know? She's the one who founded this company!\"",
+      "words": [
+       "那",
+       "个",
+       "人",
+       "说",
+       "你",
+       "不",
+       "知道",
+       "吗",
+       "这",
+       "家",
+       "公司",
+       "是",
+       "她",
+       "开",
+       "的"
+      ]
+     }
+    ]
+   ],
+   "questions": [
+    {
+     "q": {
+      "hanzi": "小雪怎么去公司？",
+      "pinyin": "xiǎo xuě zěn me qù gōng sī?",
+      "fr": "Comment Xiaoxue va-t-elle au travail ?",
+      "en": "How does Xiaoxue get to the company?",
+      "words": [
+       "小",
+       "雪",
+       "怎么",
+       "去",
+       "公司"
+      ]
+     },
+     "a": {
+      "hanzi": "她坐地铁去公司。",
+      "pinyin": "tā zuò dì tiě qù gōng sī.",
+      "fr": "Elle y va en métro.",
+      "en": "She goes by underground.",
+      "words": [
+       "她",
+       "坐",
+       "地铁",
+       "去",
+       "公司"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "在公司楼下，小雪做了什么？",
+      "pinyin": "zài gōng sī lóu xià, xiǎo xuě zuò le shén me?",
+      "fr": "Qu'a fait Xiaoxue au pied de l'immeuble ?",
+      "en": "What did Xiaoxue do outside the building?",
+      "words": [
+       "在",
+       "公司",
+       "楼",
+       "下",
+       "小",
+       "雪",
+       "做",
+       "了",
+       "什么"
+      ]
+     },
+     "a": {
+      "hanzi": "她帮一位女士拿东西。",
+      "pinyin": "tā bāng yī wèi nǚ shì ná dōng xi.",
+      "fr": "Elle a aidé une dame à porter ses affaires.",
+      "en": "She helped a woman carry her things.",
+      "words": [
+       "她",
+       "帮",
+       "一",
+       "位",
+       "女士",
+       "拿",
+       "东西"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "洗手间在哪边？",
+      "pinyin": "xǐ shǒu jiān zài nǎ biān?",
+      "fr": "De quel côté sont les toilettes ?",
+      "en": "Which side are the toilets on?",
+      "words": [
+       "洗手间",
+       "在",
+       "哪",
+       "边"
+      ]
+     },
+     "a": {
+      "hanzi": "洗手间在左边。",
+      "pinyin": "xǐ shǒu jiān zài zuǒ bian.",
+      "fr": "Les toilettes sont à gauche.",
+      "en": "The toilets are on the left.",
+      "words": [
+       "洗手间",
+       "在",
+       "左边"
+      ]
+     }
+    },
+    {
+     "q": {
+      "hanzi": "那位女士是谁？",
+      "pinyin": "nà wèi nǚ shì shì shéi?",
+      "fr": "Qui est cette dame ?",
+      "en": "Who is the woman?",
+      "words": [
+       "那",
+       "位",
+       "女士",
+       "是",
+       "谁"
+      ]
+     },
+     "a": {
+      "hanzi": "她是开这家公司的人。",
+      "pinyin": "tā shì kāi zhè jiā gōng sī de rén.",
+      "fr": "C'est elle qui a fondé l'entreprise.",
+      "en": "She is the one who founded the company.",
+      "words": [
+       "她",
+       "是",
+       "开",
+       "这",
+       "家",
+       "公司",
+       "的",
+       "人"
+      ]
+     }
+    }
+   ],
+   "chars": 241
+  }
+ ]
+}

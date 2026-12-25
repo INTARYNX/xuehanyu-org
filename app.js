@@ -5,15 +5,20 @@ const HSK_LEVELS = [1, 2, 3, 4, 5, 6];
 const HSK_DATA = {};
 const loadingState = {};
 
-async function loadLevel(level) {
-  if (HSK_DATA[level]) return HSK_DATA[level];
-  if (loadingState[level] === 'loading') return null;
+const pending = {};                // niveau -> chargement en cours : deux demandes attendent la même réponse
+
+function loadLevel(level) {
+  if (HSK_DATA[level]) return Promise.resolve(HSK_DATA[level]);
+  return (pending[level] ??= fetchLevel(level).finally(() => { delete pending[level]; }));
+}
+
+async function fetchLevel(level) {
   loadingState[level] = 'loading';
   try {
     const res = await fetch(`data/hsk${level}.json`);
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const raw = await res.json();
-    HSK_DATA[level] = raw.map(toWordItem);
+    HSK_DATA[level] = raw.map(e => ({ ...toWordItem(e), level }));
     loadingState[level] = 'loaded';
   } catch (err) {
     console.error('Erreur chargement HSK', level, err);
@@ -31,10 +36,10 @@ const I18N = {
     navDict:      'Dictionnaire',
     navQuiz:      'Quiz d\'images',
     navLessons:   'Leçons',
-    tagline:      'apprendre le chinois, un caractère à la fois',
+    tagline:      'apprendre le chinois librement',
     h1:           'Dictionnaire de chinois HSK 1 à 6',
-    empty:        'Sélectionnez un caractère pour voir son tracé',
-    search:       'Rechercher…',
+    empty:        'Choisis un mot pour voir son tracé',
+    search:       'Sens, pinyin ou caractère…',
     pinyin:       'pinyin',
     meaning:      'sens',
     pos:          'grammaire',
@@ -45,8 +50,11 @@ const I18N = {
     filterMeaning:'sens',
     loading:      'Chargement…',
     error:        'Erreur de chargement',
-    none:         'Aucun caractère ne correspond',
-    resultsCount: (n, t) => `${n} / ${t} caractères`,
+    none:         'Aucun mot ne correspond',
+    parts:        'Pas d’entrée exacte. Les mots qui la composent :',
+    resultsCount: n => `${n} mots`,
+    found:        n => `${n} ${n > 1 ? 'résultats' : 'résultat'} · HSK 1 à 6`,
+    more:         n => `Afficher la suite (${n})`,
     quizLink:     'Quiz d\'images',
     lessonsLink:  'Leçons'
   },
@@ -55,10 +63,10 @@ const I18N = {
     navDict:      'Dictionary',
     navQuiz:      'Image quiz',
     navLessons:   'Lessons',
-    tagline:      'learn Chinese, one character at a time',
+    tagline:      'learn Chinese freely',
     h1:           'Chinese dictionary, HSK 1 to 6',
-    empty:        'Select a character to see its stroke order',
-    search:       'Search…',
+    empty:        'Pick a word to see its stroke order',
+    search:       'Meaning, pinyin or character…',
     pinyin:       'pinyin',
     meaning:      'meaning',
     pos:          'grammar',
@@ -69,8 +77,11 @@ const I18N = {
     filterMeaning:'meaning',
     loading:      'Loading…',
     error:        'Loading error',
-    none:         'No characters match',
-    resultsCount: (n, t) => `${n} / ${t} characters`,
+    none:         'No words match',
+    parts:        'No exact entry. The words in it:',
+    resultsCount: n => `${n} words`,
+    found:        n => `${n} ${n === 1 ? 'result' : 'results'} · HSK 1 to 6`,
+    more:         n => `Show more (${n})`,
     quizLink:     'Image quiz',
     lessonsLink:  'Lessons'
   }
@@ -108,7 +119,9 @@ function buildLevels() {
     btn.textContent = 'HSK ' + lvl;
     btn.addEventListener('click', async () => {
       currentLevel = lvl;
+      listMax = 300;
       buildLevels();
+      levelsEl.querySelector('.active')?.focus({ preventScroll: true });
       await ensureLevelLoaded(lvl);
       buildCharList();
     });
@@ -149,75 +162,78 @@ filtersEl.querySelectorAll('button').forEach(btn => {
 
 searchInput.addEventListener('input', e => {
   searchQuery = e.target.value;
+  listMax = 300;
   buildCharList();
 });
 
 // =========================================================================
 // CHAR LIST
 // =========================================================================
-function matchesSearch(item, q) {
-  if (!q) return true;
-  const ql = q.toLowerCase();
-  const inChar    = item.char.includes(q);
-  const pinyinND  = (item.pinyin || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const inPinyin  = (item.pinyin || '').toLowerCase().includes(ql) || pinyinND.includes(ql);
-  const inMeaning = (item.fr || '').toLowerCase().includes(ql) || (item.en || '').toLowerCase().includes(ql);
-  switch (searchFilter) {
-    case 'char':    return inChar;
-    case 'pinyin':  return inPinyin;
-    case 'meaning': return inMeaning;
-    default:        return inChar || inPinyin || inMeaning;
-  }
-}
+/** Tous les niveaux déjà en mémoire. */
+const allWords = () => HSK_LEVELS.flatMap(l => HSK_DATA[l] || []);
+let listMax = 300;                 // lignes affichées ; « afficher la suite » en ajoute 300
+let everything = null;             // chargement des autres niveaux, à la première recherche
 
 function buildCharList() {
   const list = HSK_DATA[currentLevel] || [];
   const q = searchQuery.trim();
-  const filtered = list.filter(c => matchesSearch(c, q));
+  const t = I18N[currentLang];
+  // une recherche porte sur les six niveaux : l'apprenant ne sait pas à l'avance où est rangé son mot
+  if (q && !everything) everything = Promise.all(HSK_LEVELS.map(loadLevel)).then(() => {
+    if (searchQuery.trim()) buildCharList();
+    if (HSK_LEVELS.some(l => !HSK_DATA[l])) everything = null;      // un niveau a manqué (réseau) : on réessaiera à la prochaine frappe
+  });
+  let filtered = q ? DictSearch.search(allWords(), q, searchFilter) : list;
+  // 你好, « nihao » : pas une entrée, mais des mots à la suite
+  const split = q && !filtered.length && HSK_LEVELS.every(l => loadingState[l] === 'loaded' || loadingState[l] === 'error') ? DictSearch.parts(allWords(), q, searchFilter) : [];
+  if (split.length) filtered = split;
 
-  resultsCountEl.textContent = I18N[currentLang].resultsCount(filtered.length, list.length);
+  resultsCountEl.textContent = split.length ? t.parts : q ? t.found(filtered.length) : t.resultsCount(list.length);
   charListEl.innerHTML = '';
 
-  if (list.length === 0) {
+  if (list.length === 0 && !filtered.length) {
     const msg = document.createElement('div');
     msg.className = 'empty';
-    msg.textContent = loadingState[currentLevel] === 'error'
-      ? I18N[currentLang].error : I18N[currentLang].loading;
+    msg.textContent = loadingState[currentLevel] === 'error' ? t.error : t.loading;
     charListEl.appendChild(msg);
     return;
   }
   if (filtered.length === 0) {
     const empty = document.createElement('div');
     empty.className = 'empty';
-    empty.textContent = I18N[currentLang].none;
+    empty.textContent = t.none;
     charListEl.appendChild(empty);
     return;
   }
 
-  const MAX = 300;
+  const MAX = listMax;
   const frag = document.createDocumentFragment();
   for (const item of filtered.slice(0, MAX)) {
     const row = document.createElement('div');
-    row.className = 'char-row' + (currentChar?.char === item.char ? ' active' : '');
+    const on = currentChar?.char === item.char;
+    row.className = 'char-row' + (on ? ' active' : '');
     row.dataset.len = Math.min([...item.char].length, 5);
+    row.tabIndex = 0;
+    row.setAttribute('role', 'button');
+    if (on) row.setAttribute('aria-current', 'true');
     row.innerHTML = `
-      <div class="char-row-char">${esc(item.char)}</div>
+      <div class="char-row-char" lang="zh-Hans">${esc(item.char)}</div>
       <div class="char-row-meta">
-        <div class="char-row-pinyin">${esc(item.pinyin)}</div>
+        <div class="char-row-pinyin">${esc(item.pinyin)}${q ? `<span class="char-row-level">HSK ${item.level}</span>` : ''}</div>
         <div class="char-row-meaning">${esc(item[currentLang])}</div>
       </div>`;
     row.addEventListener('click', () => selectChar(item));
+    row.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectChar(item); } });
     frag.appendChild(row);
   }
   charListEl.appendChild(frag);
 
   if (filtered.length > MAX) {
-    const more = document.createElement('div');
-    more.className = 'empty';
-    more.style.fontSize = '0.78rem';
-    more.textContent = currentLang === 'fr'
-      ? `+ ${filtered.length - MAX} autres — affinez la recherche`
-      : `+ ${filtered.length - MAX} more — refine your search`;
+    const more = document.createElement('button');
+    more.type = 'button';
+    more.className = 'btn char-more';
+    more.textContent = t.more(filtered.length - MAX);
+    more.addEventListener('click', () => { listMax += 300; buildCharList(); });
     charListEl.appendChild(more);
   }
 }
@@ -226,7 +242,9 @@ function selectChar(item) {
   stopToneSession();                 // libère le micro si un essai était en cours
   currentChar = item;
   currentCharIndex = 0;
-  buildCharList();
+  const fromList = !!document.activeElement?.closest?.('.char-row');
+  buildCharList();                   // redessine la liste : le clavier garde sa place
+  if (fromList) charListEl.querySelector('.char-row.active')?.focus({ preventScroll: true });
   if (window.innerWidth <= 800) openPopup();
   else renderDetail(detailEl);
 }
@@ -249,17 +267,28 @@ popupOverlay.addEventListener('click', e => { if (e.target === popupOverlay) clo
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closePopup(); });
 
 function openPopup() {
+  detailEl.innerHTML = '';              // téléphone tourné : la fiche de côté porte les mêmes ids et prendrait les clics
   popupTitle.textContent = currentChar.char;
   popupBody.innerHTML = '';
   popupOverlay.classList.add('open');
   document.body.style.overflow = 'hidden';
-  requestAnimationFrame(() => buildControls(popupBody));
+  requestAnimationFrame(() => {
+    if (!popupOverlay.classList.contains('open')) return;
+    buildControls(popupBody);
+    document.querySelector('main').inert = true;           // Tab reste dans la fiche
+    document.getElementById('popupClose').focus({ preventScroll: true });
+  });
 }
 
 function closePopup() {
+  const wasOpen = popupOverlay.classList.contains('open');
   popupOverlay.classList.remove('open');
+  popupBody.innerHTML = '';           // arrête aussi la mini-animation
   document.body.style.overflow = '';
   currentWriter = null;
+  document.querySelector('main').inert = false;
+  if (wasOpen && window.innerWidth > 800) renderDetail(detailEl);     // tourné entre-temps : la fiche revient sur le côté
+  if (wasOpen) charListEl.querySelector('.char-row.active')?.focus({ preventScroll: true });
   stopToneSession();                 // ne pas laisser le micro ouvert
 }
 
@@ -269,8 +298,7 @@ function closePopup() {
 document.querySelectorAll('.lang-switch button').forEach(btn => {
   btn.addEventListener('click', () => {
     currentLang = btn.dataset.lang;
-    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('active', b === btn));
-    document.documentElement.lang = currentLang;
+    Lang.set(currentLang);
     applyI18n();
     buildCharList();
     if (currentChar) {
@@ -307,6 +335,8 @@ const deepLink = (() => {
 })();
 if (deepLink.level) currentLevel = deepLink.level;
 
+currentLang = Lang.get();
+Lang.set(currentLang);
 buildLevels();
 applyI18n();
 (async () => {

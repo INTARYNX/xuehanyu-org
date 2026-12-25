@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Quiz d'images — Vocabulaire HSK 1 | xuehanyu.org</title>
-<meta name="description" content="Quiz d'apprentissage du vocabulaire HSK 1 par l'image : flashcards illustrées, quiz image vers mot et mot vers image. Gratuit, hors-ligne, sans compte.">
+<title>Quiz d'images — Vocabulaire HSK 1 et 2 | xuehanyu</title>
+<meta name="description" content="Quiz d'apprentissage du vocabulaire HSK 1 et 2 (491 mots) par l'image : cartes illustrées ou animées, quiz image vers mot et mot vers image. Gratuit, hors-ligne, sans compte.">
 <meta name="author" content="xuehanyu.org">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.xuehanyu.org/quiz.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="xuehanyu.org">
+<meta property="og:site_name" content="xuehanyu">
 <meta property="og:url" content="https://www.xuehanyu.org/quiz.html">
-<meta property="og:title" content="Quiz d'images — Vocabulaire HSK 1 | xuehanyu.org">
-<meta property="og:description" content="Apprenez le vocabulaire HSK 1 par l'image : flashcards illustrées et quiz à choix multiples.">
+<meta property="og:title" content="Quiz d'images — Vocabulaire HSK 1 et 2 | xuehanyu">
+<meta property="og:description" content="Apprenez le vocabulaire HSK 1 et 2 par l'image : cartes illustrées ou animées et quiz à choix multiples.">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Quiz d'images — Vocabulaire HSK 1">
-<meta name="twitter:description" content="Flashcards illustrées et quiz à choix multiples pour le vocabulaire HSK 1.">
+<meta name="twitter:title" content="Quiz d'images — Vocabulaire HSK 1 et 2">
+<meta name="twitter:description" content="Flashcards illustrées et quiz à choix multiples pour le vocabulaire HSK 1 et 2.">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -25,10 +25,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="xuehanyu">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha384-/o6I2CkkWC//PSjvWC/eYN7l3xM3tJm8ZzVkCOfp//W05QcE3mlGskpoHB6XqI+B" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="fonts/manrope.css?v=20261107w">
-<link rel="stylesheet" href="style.css?v=20261107w">
-<link rel="stylesheet" href="quiz.css?v=20261107w">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261225b">
+<link rel="stylesheet" href="fonts/manrope.css?v=20261225b">
+<link rel="stylesheet" href="style.css?v=20261225b">
+<link rel="stylesheet" href="quiz.css?v=20261225b">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body class="quiz-body">
@@ -38,7 +38,7 @@
 <div class="app quiz-app">
 
   <header class="topbar">
-    <a class="brand" href="index.html" aria-label="xuehanyu.org"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
+    <a class="brand" href="index.html"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
     <div class="header-right">
       <div class="lang-switch" role="group" aria-label="Language">
         <button data-lang="fr" class="active">FR</button>
@@ -68,7 +68,7 @@
         </div>
         <div class="stat card">
           <div class="ring" id="goalRing" style="--p:0"><span id="goalText">0</span></div>
-          <div class="stat-body"><b id="goalSub">0 / 10</b><span data-i18n="statGoal">Objectif du jour</span></div>
+          <div class="stat-body"><b id="goalSub">0 / 10</b><span data-i18n="statGoal">mots pratiqués aujourd’hui</span></div>
         </div>
         <div class="stat card">
           <span class="stat-icon due"><i class="fa-solid fa-calendar-check"></i></span>
@@ -76,7 +76,20 @@
         </div>
       </div>
 
-      <p class="hub-hint" data-i18n="hubHint">Objectif : pratiquer 10 mots par jour.</p>
+      <div class="card learn">
+        <nav class="seg level-tabs" id="levelTabs" aria-label="Niveau" data-en-label="Level"><button type="button" class="level-tab active" disabled>HSK 1</button><button type="button" class="level-tab" disabled>HSK 2</button></nav>
+        <div class="mastery">
+          <div class="mastery-bar" role="presentation"><i id="masteryFill"></i><i id="solidFill" class="solid"></i></div>
+          <span id="masteryText">&nbsp;</span>
+        </div>
+        <div class="focus-lesson" id="focusLesson" hidden></div>
+        <div class="next-words" id="nextWords"><span class="nw"><i></i><b>&nbsp;</b></span><span class="nw"><i></i><b>&nbsp;</b></span><span class="nw"><i></i><b>&nbsp;</b></span><span class="nw"><i></i><b>&nbsp;</b></span><span class="nw"><i></i><b>&nbsp;</b></span></div>
+        <button class="btn primary big learn-btn" id="learnBtn">
+          <span class="learn-text"><b id="learnBtnTitle">Apprendre</b><span id="learnBtnSub">&nbsp;</span></span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <p class="learn-hint" data-i18n="learnHint">Découvre chaque mot, puis retrouve-le en image, à l'oreille et à l'écrit.</p>
+      </div>
 
       <button class="due-cta" id="dueBtn" hidden>
         <span class="due-cta-icon"><i class="fa-solid fa-bolt"></i></span>
@@ -85,15 +98,8 @@
       </button>
 
       <div class="card setup">
-        <h2 class="setup-h" data-i18n="setupLevel">Niveau</h2>
-        <nav class="seg level-tabs" id="levelTabs" aria-label="Niveau"></nav>
-        <div class="mastery">
-          <div class="mastery-bar" role="presentation"><i id="masteryFill"></i></div>
-          <span id="masteryText"></span>
-        </div>
-
-        <h2 class="setup-h" data-i18n="setupMode">Exercice</h2>
-        <div class="mode-grid" id="modeTabs" role="group" aria-label="Exercice">
+        <h2 class="setup-h" data-i18n="freeTitle">Exercices libres</h2>
+        <div class="mode-grid" id="modeTabs" role="group" aria-label="Exercice" data-en-label="Exercise">
           <button class="mode-tab active" data-mode="cards" aria-pressed="true">
             <i class="fa-regular fa-clone"></i>
             <b data-i18n="modeCards">Cartes</b>
@@ -103,6 +109,11 @@
             <i class="fa-solid fa-image"></i>
             <b data-i18n="modeImg2Word">Image → Mot</b>
             <span data-i18n="modeImg2WordHint">Quel mot va avec l'image&nbsp;?</span>
+          </button>
+          <button class="mode-tab" data-mode="listen" aria-pressed="false">
+            <i class="fa-solid fa-headphones"></i>
+            <b data-i18n="modeListen">Écoute</b>
+            <span data-i18n="modeListenHint">Quel mot entends-tu&nbsp;?</span>
           </button>
           <button class="mode-tab" data-mode="word2img" aria-pressed="false">
             <i class="fa-solid fa-language"></i>
@@ -116,10 +127,19 @@
           <span id="reviewToggleLabel">À revoir seulement</span>
         </button>
 
-        <button class="btn primary big" id="startBtn"><span id="startBtnLabel">Commencer</span><i class="fa-solid fa-arrow-right"></i></button>
+        <button class="btn big" id="startBtn"><span id="startBtnLabel">Commencer</span><i class="fa-solid fa-arrow-right"></i></button>
       </div>
 
       <p class="hub-note" id="hubNote" role="status"></p>
+
+      <details class="card word-map-card">
+        <summary><b data-i18n="myWords">Mes mots</b>
+          <span class="wm-legend"><span><i class="wm-dot"></i><span data-i18n="legendNew">à découvrir</span></span><span><i class="wm-dot seen"></i><span data-i18n="legendSeen">en cours</span></span><span><i class="wm-dot solid"></i><span data-i18n="legendSolid">bien connus</span></span></span>
+        </summary>
+        <div class="word-map" id="wordMap"></div>
+      </details>
+
+      <p class="hub-hint" data-i18n="hubHint">Objectif : pratiquer 10 mots par jour.</p>
 
       <section class="card remind" id="remindCard" aria-labelledby="remindTitle" hidden>
         <h2 class="setup-h" id="remindTitle">Rappel quotidien</h2>
@@ -139,9 +159,10 @@
 
     <!-- ============ SESSION: one question at a time ============ -->
     <section class="session" id="session" hidden>
+      <h1 class="sr-only" data-i18n="navQuiz">Quiz d'images</h1>
       <div class="session-top">
-        <button class="btn icon" id="sessionClose" aria-label="Quitter"><i class="fa-solid fa-xmark"></i></button>
-        <div class="progress-track" id="progressTrack" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <button class="btn icon" id="sessionClose" aria-label="Quitter" data-en-label="Quit"><i class="fa-solid fa-xmark"></i></button>
+        <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Progression" data-en-label="Progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
           <div class="progress-fill" id="progressFill"></div>
         </div>
         <div class="quiz-meta"><span id="progressText">—</span><span id="scoreText" class="score-text"></span></div>
@@ -153,8 +174,9 @@
   </main>
 
   <footer class="quiz-footer">
+    <span class="promise" data-en="Completely free · no ads · no tracking">Entièrement gratuit · sans publicité · sans traçage</span>
     <span>
-      <span id="footerNote">Illustrations générées pour ce projet · vocabulaire HSK 1</span>
+      <span id="footerNote">Illustrations et animations créées pour ce projet</span>
       · <span id="quizVersion"></span>
       · <span class="voice-credit">Audio : <a href="https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh" target="_blank" rel="noopener">Kokoro</a> (Apache-2.0)</span>
     </span>
@@ -162,11 +184,17 @@
 
 </div>
 
-<script src="speech.js?v=20261110a"></script>
-<script src="srs.js?v=20261107w"></script>
-<script src="progress.js?v=20261107w"></script>
-<script src="pwa.js?v=20261107w"></script>
-<script src="quiz.js?v=20261107w"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261107w'));</script>
+<script src="speech.js?v=20261225b"></script>
+<script src="confetti.js?v=20261225b"></script>
+<script src="lessons-pinyin.js?v=20261225b"></script>
+<script src="srs.js?v=20261225b"></script>
+<script src="progress.js?v=20261225b"></script>
+<script src="pwa.js?v=20261225b"></script>
+<script src="lang.js?v=20261225b"></script>
+<script src="examples.js?v=20261225b"></script>
+<script src="scenes-kit.js?v=20261225b"></script>
+<script src="scenes.js?v=20261225b"></script>
+<script src="quiz.js?v=20261225b"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261225b'));</script>
 </body>
 </html>

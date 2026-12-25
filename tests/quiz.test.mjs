@@ -12,10 +12,13 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { createRequire } from 'node:module';
 import vm from 'node:vm';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const IMG_DIR = path.join(ROOT, 'assets', 'img');
+
+const Scenes = createRequire(import.meta.url)(path.join(ROOT, 'scenes.js'));
 
 const index = JSON.parse(readFileSync(path.join(IMG_DIR, 'index.json'), 'utf8'));
 
@@ -103,6 +106,7 @@ const store = new Map();
 const sandbox = {
   document, console,
   speechSynthesis: { getVoices: () => [], speak() {}, addEventListener() {} },
+  Speech: { speak() {}, stop() {}, load() {} },
   performance: { now: () => Date.now() },
   requestAnimationFrame: () => 0,
   cancelAnimationFrame: () => {},
@@ -124,7 +128,7 @@ sandbox.window.document = document;
 sandbox.globalThis = sandbox;
 
 const source = readFileSync(path.join(ROOT, 'srs.js'), 'utf8')
-  + readFileSync(path.join(ROOT, 'quiz.js'), 'utf8');
+  + ['lang.js', 'examples.js', 'quiz.js'].map(f => readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
 const exposed = `
 globalThis.__quiz = {
   pickDistractors, shuffle, buildDeck, isConfusable,
@@ -142,7 +146,9 @@ globalThis.__quiz = {
   get cards() { return cards; },
   setCards(c) { cards = c; },
   setOnlyDue(v) { onlyDue = v; },
-  gradeWord
+  gradeWord, learnPlan, learnSteps, freshWords, skipKnown, render, startSession,
+  Examples,
+  get kinds() { return kinds; }, get idx() { return idx; }
 };`;
 
 vm.createContext(sandbox);
@@ -168,20 +174,40 @@ test('chaque mot a tous les champs requis', () => {
     assert.ok(w.en, `sens anglais manquant sur ${w.slug}`);
     assert.ok(w.fr, `sens français manquant sur ${w.slug}`);
     assert.ok(w.cat, `catégorie manquante sur ${w.slug}`);
-    assert.ok(w.image.endsWith('.webp'), `image non webp pour ${w.slug}`);
-    assert.ok([1, 2, 3, 4].includes(w.tone), `ton invalide pour ${w.slug}: ${w.tone}`);
+    // une illustration OU une mini-animation, jamais les deux ni aucune
+    if (w.scene) assert.ok(!w.image && Scenes.has(w.char), `pas de mini-animation pour ${w.slug}`);
+    else assert.ok(w.image.endsWith('.webp'), `image non webp pour ${w.slug}`);
+    assert.ok([0, 1, 2, 3, 4].includes(w.tone), `ton invalide pour ${w.slug}: ${w.tone}`);
   }
+});
+
+test('le quiz couvre TOUT le vocabulaire HSK 1 et HSK 2', () => {
+  for (const lvl of index.levels) {
+    const upstream = JSON.parse(readFileSync(path.join(ROOT, 'tests', 'fixtures', `hsk${lvl.id}-upstream.json`), 'utf8'));
+    const have = new Set(levelWords(lvl.id).map(w => w.char));
+    assert.deepEqual(upstream.map(e => e.simplified).filter(w => !have.has(w)), [], `mots absents du quiz HSK ${lvl.id}`);
+  }
+  assert.equal(allWords.length, 491);
+});
+
+test('chaque mot du quiz a son enregistrement', () => {
+  const { words } = JSON.parse(readFileSync(path.join(ROOT, 'audio', 'index.json'), 'utf8'));
+  const listed = new Set(words);
+  const key = w => [...w].map(c => c.codePointAt(0).toString(16)).join('-');
+  // Régression : build_audio.py réécrivait l'index avec ses seuls mots ; 217 mots étaient devenus muets.
+  assert.deepEqual(allWords.map(w => w.char).filter(w => !listed.has(key(w))), [], 'mots absents de audio/index.json');
+  assert.deepEqual(words.filter(k => !existsSync(path.join(ROOT, 'audio', 'w', `${k}.mp3`))), [], 'fichiers annoncés mais absents');
 });
 
 test('les slugs et les images sont uniques', () => {
   const slugs = manifest.words.map(w => w.slug);
   assert.equal(new Set(slugs).size, slugs.length, 'slugs dupliqués');
-  const imgs = manifest.words.map(w => w.image);
+  const imgs = manifest.words.filter(w => !w.scene).map(w => w.image);
   assert.equal(new Set(imgs).size, imgs.length, 'images dupliquées');
 });
 
 test('tous les fichiers image existent sur le disque', () => {
-  for (const w of manifest.words) {
+  for (const w of manifest.words.filter(w => !w.scene)) {
     const p = path.join(IMG_DIR, `hsk${w.level}`, w.image);
     assert.ok(existsSync(p), `image manquante: hsk${w.level}/${w.image}`);
   }
@@ -336,9 +362,12 @@ test('buildDeck respecte le filtre « à revoir seulement »', () => {
   quiz.buildDeck();
   assert.equal(quiz.deck.length, l1.length, 'deck complet attendu');
 
+  // vus : les 25 premiers, dont 10 sus ; les mots jamais vus ne sont pas « à revoir »
+  quiz.setCards(Object.fromEntries(l1.slice(0, 25).map(w => [w.slug, { ease: 2.5, interval: 1, reps: 1, lapses: 0, due: 0 }])));
   quiz.setOnlyReview(true);
   quiz.buildDeck();
-  assert.equal(quiz.deck.length, l1.length - 10, 'deck filtré attendu');
+  assert.equal(quiz.deck.length, 15, 'deck filtré attendu');
+  quiz.setCards({});
   for (const w of quiz.deck) {
     assert.ok(!quiz.known.has(w.slug), 'un mot déjà maîtrisé reste dans le deck filtré');
   }
@@ -369,4 +398,56 @@ test('noter un mot crée sa carte et un échec la rend échue', () => {
   assert.equal(quiz.cards[w.slug].interval, 1);
   quiz.gradeWord(w, false);
   assert.equal(quiz.cards[w.slug].reps, 0);
+});
+
+// ---------------------------------------------------------------------------
+// « Apprendre »
+// ---------------------------------------------------------------------------
+test('apprendre : chaque mot neuf est présenté avant d’être demandé, puis revient au moins trois fois', () => {
+  quiz.setWords(allWords);
+  quiz.setLevelWords(1, levelWords(1));
+  quiz.setCurrentLevel(1);
+  quiz.setCards({});
+  const plan = quiz.learnPlan();
+  assert.equal(plan.fresh.length, 5);
+  assert.equal(plan.due.length, 0);
+  const steps = quiz.learnSteps(plan);
+  for (const w of plan.fresh) {
+    const mine = steps.filter(s => s[0] === w).map(s => s[1]);
+    assert.equal(mine[0], 'intro', w.char);
+    assert.equal(mine.filter(k => k === 'intro').length, 1);
+    assert.deepEqual([...mine.slice(1)].sort(), ['img2word', 'listen', 'word2img'], w.char);
+  }
+});
+
+test('apprendre : les révisions échues entrent dans la séance, les plus en retard d’abord', () => {
+  const l1 = levelWords(1), cards = {};
+  l1.slice(20, 30).forEach((w, i) => { cards[w.slug] = { ease: 2.5, interval: 1, reps: 1, lapses: 0, due: Date.now() - (i + 1) * 1000 }; });
+  quiz.setCards(cards);
+  const plan = quiz.learnPlan();
+  assert.equal(plan.due.length, 6);
+  assert.equal(plan.due[0].slug, l1[29].slug);
+  const steps = quiz.learnSteps(plan);
+  for (const w of plan.due) assert.equal(steps.filter(s => s[0].slug === w.slug).length, 1);
+});
+
+test('apprendre : « Je le connais déjà » retire le mot de la séance et en présente un autre', () => {
+  quiz.setCards({});
+  quiz.startSession('learn');
+  const first = quiz.deck[0], size = quiz.deck.length;
+  quiz.skipKnown();
+  assert.ok(!quiz.deck.includes(first), 'le mot connu revient dans la séance');
+  assert.equal(quiz.deck.length, size, 'le mot connu n’est pas remplacé');
+  assert.equal(quiz.kinds.length, quiz.deck.length);
+  assert.equal(quiz.kinds[quiz.idx], 'intro');
+  assert.equal(quiz.cards[first.slug].interval, 7);
+  assert.ok(!quiz.freshWords().some(w => w.slug === first.slug));
+});
+
+test('apprendre : le niveau épuisé, il ne reste que les révisions', () => {
+  const cards = {};
+  for (const w of levelWords(1)) cards[w.slug] = { ease: 2.5, interval: 9, reps: 3, lapses: 0, due: Date.now() + 1e9 };
+  quiz.setCards(cards);
+  const plan = quiz.learnPlan();
+  assert.equal(plan.fresh.length + plan.due.length, 0);
 });

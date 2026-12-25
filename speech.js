@@ -34,12 +34,12 @@ const Speech = (() => {
     fr: {
       title: 'Aucune voix chinoise sur cet appareil',
       intro: "La prononciation utilise la voix chinoise du système, et il n'y en a pas ici : elle ne peut donc pas être lue.",
-      windows: 'Windows : Paramètres › Heure et langue › Langue et région › Ajouter une langue › Chinois (simplifié), puis « Options de langue » › installer la synthèse vocale. Redémarrez ensuite le navigateur.',
+      windows: 'Windows : Paramètres › Heure et langue › Langue et région › Ajouter une langue › Chinois (simplifié), puis « Options de langue » › installer la synthèse vocale. Redémarre ensuite le navigateur.',
       mac: 'Mac : Réglages Système › Accessibilité › Contenu énoncé › Voix du système › Gérer les voix › Chinois.',
-      linux: "Linux : installez une voix chinoise pour speech-dispatcher (par exemple espeak-ng avec la voix « cmn »), puis redémarrez le navigateur.",
+      linux: "Linux : installe une voix chinoise pour speech-dispatcher (par exemple espeak-ng avec la voix « cmn »), puis redémarre le navigateur.",
       ios: 'iPhone : Réglages › Accessibilité › Contenu énoncé › Voix › Chinois.',
       android: 'Android : Réglages › Langues et saisie › Synthèse vocale › Moteur Google › installer les données vocales chinoises.',
-      other: 'Installez une voix chinoise dans les réglages de synthèse vocale de votre système.',
+      other: 'Installe une voix chinoise dans les réglages de synthèse vocale de ton système.',
       tip: 'Sur téléphone, la prononciation fonctionne directement.',
       close: 'Fermer',
     },
@@ -73,7 +73,10 @@ const Speech = (() => {
   /** Téléphone : la voix native (Android, iPhone) est bonne et ne coûte aucun téléchargement : on la prend pour les mots, le fichier MP3 ne sert qu'en secours. */
   const nativeFirst = os => os === 'ios' || os === 'android';
 
-  return { isChinese, pickVoice, verdict, platformOf, nativeFirst, audioKey, T };
+  /** Caractères à plusieurs lectures : isolés, la voix du système choisit souvent la mauvaise (长 zhǎng, 教 jiào). Le fichier d'abord. */
+  const READINGS = /^[长教着地得还了都和只少分好过觉给会便重行]$/;
+
+  return { READINGS, isChinese, pickVoice, verdict, platformOf, nativeFirst, audioKey, T };
 })();
 
 if (typeof module !== 'undefined' && module.exports) module.exports = Speech;
@@ -123,6 +126,9 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
   // ---- fichiers audio (voix Kokoro, voir scripts/build_audio.py) : lus en priorité -------------------
   // Un seul élément <audio> réutilisé : sur iOS, il n'est autorisé à jouer qu'après avoir été « débloqué »
   // par un geste, puis il peut enchaîner les lectures (quiz, dialogues) sans nouveau geste.
+  /** À changer quand des enregistrements sont refaits sous le même nom : sinon le navigateur garde les anciens. */
+  const AUDIO_VERSION = '20261225b';
+  const fresh = src => `${src}?v=${AUDIO_VERSION}`;
   const player = new Audio();
   const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
   ['pointerdown', 'touchstart', 'keydown'].forEach(ev => document.addEventListener(ev, () => {
@@ -135,20 +141,24 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
   const indexReady = fetch('audio/index.json').then(r => (r.ok ? r.json() : null))
     .then(j => { if (j && Array.isArray(j.words)) words = new Set(j.words); }).catch(() => {});
 
-  const wordSrc = text => (words && words.has(Speech.audioKey(text)) ? `audio/w/${Speech.audioKey(text)}.mp3` : null);
+  const WORDS_VERSION = '20261225';        // à changer quand des mots sont réenregistrés (Cloudflare et le service worker gardent les fichiers)
+  const wordSrc = text => (words && words.has(Speech.audioKey(text)) ? `audio/w/${Speech.audioKey(text)}.mp3?v=${WORDS_VERSION}` : null);
 
   let cancelAudio = null;                 // coupe la lecture en cours et résout sa promesse
-  async function playFile(src) {
+  async function playFile(src, slow, mine) {
     // fetch + blob (et non src=URL) : le service worker met le fichier en cache sans souci de requêtes « Range » (Safari)
-    const res = await fetch(src);
+    const res = await fetch(fresh(src));
     if (!res.ok) throw new Error('audio ' + res.status);
-    const url = URL.createObjectURL(await res.blob());
+    const blob = await res.blob();
+    if (mine !== seq) return 'stopped';             // coupé ou remplacé pendant le téléchargement
+    const url = URL.createObjectURL(blob);
     try {
       return await new Promise((resolve, reject) => {
         cancelAudio = () => { try { player.pause(); } catch {} resolve('stopped'); };
         player.onended = () => resolve('spoken');
         player.onerror = () => reject(new Error('audio'));
         player.src = url;
+        player.defaultPlaybackRate = player.playbackRate = slow ? 0.7 : 1;      // la hauteur de la voix est conservée
         const p = player.play();
         if (p && p.catch) p.catch(reject);
       });
@@ -161,23 +171,26 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
    */
   let seq = 0;                            // une lecture plus récente annule les secours de la précédente
 
-  async function speak(text, { rate = 0.8, src = null } = {}) {
+  async function speak(text, { rate = 0.8, src = null, slow = false } = {}) {
     stop();
+    if (slow) rate = 0.55;
     const mine = ++seq;
     const isWord = !src;                  // sans `src` : un mot isolé ; les répliques de dialogue portent le leur
     if (isWord) { await Promise.race([indexReady, new Promise(r => setTimeout(r, 600))]); src = wordSrc(text); }
+    if (mine !== seq) return 'stopped';
 
     // Mot sur téléphone : voix native d'abord, silencieusement ; le MP3 seulement si elle manque ou échoue.
-    if (isWord && Speech.nativeFirst(Speech.platformOf(navigator.userAgent, navigator.platform, navigator.maxTouchPoints))) {
+    if (isWord && !(src && Speech.READINGS.test(text)) && Speech.nativeFirst(Speech.platformOf(navigator.userAgent, navigator.platform, navigator.maxTouchPoints))) {
       const r = await speakWithSystemVoice(text, rate, false);
       if (mine !== seq) return 'stopped';           // une autre lecture a pris le relais pendant l'attente
       if (r === 'spoken') return r;
-      if (src) { try { return await playFile(src); } catch { /* fichier absent ou illisible */ } }
+      if (src) { try { return await playFile(src, slow, mine); } catch { if (mine !== seq) return 'stopped'; } }
       if (r === 'no-voice') showNotice();
       return r;
     }
 
-    if (src) { try { return await playFile(src); } catch { /* fichier absent ou illisible : voix du système */ } }
+    // fichier absent ou illisible : voix du système ; mais une lecture remplacée par une autre se tait
+    if (src) { try { return await playFile(src, slow, mine); } catch { if (mine !== seq) return 'stopped'; } }
     return speakWithSystemVoice(text, rate);
   }
 
@@ -185,7 +198,9 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
   async function speakWithSystemVoice(text, rate, notify = true) {
     const warn = () => { if (notify) showNotice(); };
     if (!synth) { warn(); return 'no-voice'; }
+    const mine = seq;
     const list = await voices();
+    if (mine !== seq) return 'stopped';              // arrêtée ou remplacée pendant que les voix se chargeaient
     const v = Speech.verdict(list);
     if (v === 'none') { warn(); return 'no-voice'; }
     return new Promise(resolve => {
@@ -200,7 +215,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
       if (voice) u.voice = voice;
       u.onend = () => finish('spoken');
       u.onerror = e => {
-        if (e && e.error === 'language-unavailable') { warn(); finish('no-voice'); } else finish('error');
+        if (e && e.error === 'language-unavailable') { warn(); finish('no-voice'); } else finish(mine !== seq ? 'stopped' : 'error');      // coupée par une autre lecture, pas en panne
       };
       try { synth.speak(u); } catch { finish('error'); }
     });
@@ -208,9 +223,28 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') (() => {
 
   /** Coupe toute lecture en cours (fichier ou voix du système). */
   function stop() {
+    seq++;
     if (cancelAudio) cancelAudio();
     try { if (synth) synth.cancel(); } catch {}
   }
 
-  window.Speech = Object.assign(Speech, { speak, stop });
+  /**
+   * Va chercher à l'avance des enregistrements (`src`) ou des mots (`text`), un par un, page au repos : la lecture
+   * part sans attendre et reste possible hors ligne (le service worker garde les fichiers). Un nouvel appel
+   * remplace le précédent. Rien en mode économie de données.
+   */
+  let batch = 0;
+  async function preload(items) {
+    if (navigator.connection && navigator.connection.saveData) return;
+    const mine = ++batch;
+    await new Promise(r => setTimeout(r, 1200));
+    await indexReady;
+    for (const it of items) {
+      const src = it.src || wordSrc(it.text);
+      if (mine !== batch) return;
+      if (src) try { await (await fetch(fresh(src))).blob(); } catch { return; }       // hors ligne : inutile d'insister
+    }
+  }
+
+  window.Speech = Object.assign(Speech, { speak, stop, preload });
 })();

@@ -1,15 +1,15 @@
 {
  "version": 2,
  "level": 1,
- "count": 82,
+ "count": 294,
  "words": [
   {
    "char": "书",
    "slug": "shu",
-   "pinyin": "Shū",
+   "pinyin": "shū",
    "tone": 1,
    "freq": 560,
-   "en": "abbr. for 书经",
+   "en": "book",
    "fr": "livre",
    "cat": "school",
    "image": "shu.webp",
@@ -17,7 +17,13 @@
     "du",
     "xie",
     "benzi",
-    "shudian"
+    "shudian",
+    "中文",
+    "学",
+    "学习",
+    "读书",
+    "有意思",
+    "本"
    ]
   },
   {
@@ -31,7 +37,9 @@
    "cat": "place",
    "image": "shudian.webp",
    "confusable": [
-    "shu"
+    "shu",
+    "店",
+    "shangdian"
    ]
   },
   {
@@ -46,7 +54,39 @@
    "image": "ren.webp",
    "confusable": [
     "zhan",
-    "dajia"
+    "dajia",
+    "yisheng",
+    "gege",
+    "didi",
+    "mama",
+    "baba",
+    "meimei",
+    "jiejie",
+    "haizi",
+    "pengyou",
+    "nainai",
+    "yeye",
+    "先生",
+    "女士",
+    "儿子",
+    "女儿",
+    "大学生",
+    "小学生",
+    "中学生",
+    "小孩儿",
+    "男朋友",
+    "女朋友",
+    "丈夫",
+    "妻子",
+    "同学",
+    "shenti",
+    "xuesheng",
+    "laoshi",
+    "谁",
+    "男",
+    "nanhai",
+    "女",
+    "nuhai"
    ]
   },
   {
@@ -61,7 +101,8 @@
    "image": "chuzuche.webp",
    "confusable": [
     "che",
-    "kaiche"
+    "kaiche",
+    "打车"
    ]
   },
   {
@@ -70,13 +111,14 @@
    "pinyin": "bāo zi",
    "tone": 1,
    "freq": 16315,
-   "en": "bao (steamed stuffed bun)",
-   "fr": "bun farci à la vapeur",
+   "en": "steamed stuffed bun",
+   "fr": "brioche farcie à la vapeur",
    "cat": "food",
    "image": "baozi.webp",
    "confusable": [
     "chi",
-    "jiaozi"
+    "jiaozi",
+    "包"
    ]
   },
   {
@@ -89,7 +131,13 @@
    "fr": "médecin",
    "cat": "people",
    "image": "yisheng.webp",
-   "confusable": []
+   "confusable": [
+    "ren",
+    "生病",
+    "病",
+    "看病",
+    "teng"
+   ]
   },
   {
    "char": "医院",
@@ -102,7 +150,9 @@
    "cat": "place",
    "image": "yiyuan.webp",
    "confusable": [
-    "yaodian"
+    "yaodian",
+    "看病",
+    "lou"
    ]
   },
   {
@@ -116,7 +166,12 @@
    "cat": "people",
    "image": "gege.webp",
    "confusable": [
-    "erzi"
+    "儿子",
+    "ren",
+    "zhan",
+    "nanhai",
+    "dadianhua",
+    "男"
    ]
   },
   {
@@ -130,23 +185,34 @@
    "cat": "place",
    "image": "shangdian.webp",
    "confusable": [
-    "chaoshi"
+    "chaoshi",
+    "shudian",
+    "fandian",
+    "店",
+    "yaodian",
+    "shangchang"
    ]
   },
   {
    "char": "大学",
    "slug": "daxue",
-   "pinyin": "Dà xué",
+   "pinyin": "dà xué",
    "tone": 2,
    "freq": 814,
-   "en": "the Great Learning, one of the Four Books 四书 in Confucianism",
+   "en": "university",
    "fr": "université",
    "cat": "school",
    "image": "daxue.webp",
    "confusable": [
     "gongsi",
     "xuexiao",
-    "xuesheng"
+    "xuesheng",
+    "开学",
+    "上学",
+    "小学",
+    "中学",
+    "高中",
+    "大学生"
    ]
   },
   {
@@ -155,8 +221,8 @@
    "pinyin": "tiān",
    "tone": 1,
    "freq": 83,
-   "en": "day",
-   "fr": "ciel",
+   "en": "sky; day",
+   "fr": "ciel ; jour",
    "cat": "nature",
    "image": "tian.webp",
    "confusable": [
@@ -164,7 +230,11 @@
     "qing",
     "baitian",
     "wanshang",
-    "zaoshang"
+    "zaoshang",
+    "上午",
+    "中午",
+    "下午",
+    "天气"
    ]
   },
   {
@@ -173,11 +243,15 @@
    "pinyin": "mā ma",
    "tone": 1,
    "freq": 527,
-   "en": "mama",
+   "en": "mum; mother",
    "fr": "maman",
    "cat": "people",
    "image": "mama.webp",
-   "confusable": []
+   "confusable": [
+    "ren",
+    "女",
+    "家人"
+   ]
   },
   {
    "char": "妹妹",
@@ -190,10 +264,15 @@
    "cat": "people",
    "image": "meimei.webp",
    "confusable": [
-    "nuer",
+    "女儿",
     "haizi",
-    "nühair",
-    "nanhair"
+    "nuhai",
+    "ren",
+    "zhan",
+    "漂亮",
+    "小朋友",
+    "小孩儿",
+    "小学生"
    ]
   },
   {
@@ -206,7 +285,18 @@
    "fr": "grande sœur",
    "cat": "people",
    "image": "jiejie.webp",
-   "confusable": []
+   "confusable": [
+    "女儿",
+    "ren",
+    "大学生",
+    "xuesheng",
+    "du",
+    "读书",
+    "漂亮",
+    "女",
+    "nuhai",
+    "女士"
+   ]
   },
   {
    "char": "学校",
@@ -220,7 +310,12 @@
    "image": "xuexiao.webp",
    "confusable": [
     "daxue",
-    "xuesheng"
+    "xuesheng",
+    "开学",
+    "上学",
+    "小学",
+    "中学",
+    "高中"
    ]
   },
   {
@@ -235,7 +330,15 @@
    "image": "xuesheng.webp",
    "confusable": [
     "daxue",
-    "xuexiao"
+    "xuexiao",
+    "ren",
+    "jiejie",
+    "上课",
+    "同学",
+    "pengyou",
+    "大学生",
+    "小学生",
+    "中学生"
    ]
   },
   {
@@ -249,11 +352,17 @@
    "cat": "people",
    "image": "haizi.webp",
    "confusable": [
-    "erzi",
-    "nuer",
+    "儿子",
+    "女儿",
     "meimei",
-    "nühair",
-    "nanhair"
+    "nuhai",
+    "nanhai",
+    "ren",
+    "zhan",
+    "小朋友",
+    "小孩儿",
+    "小学生",
+    "didi"
    ]
   },
   {
@@ -262,12 +371,19 @@
    "pinyin": "jiā",
    "tone": 1,
    "freq": 124,
-   "en": "used in 家伙 and 家俱",
+   "en": "home; family",
    "fr": "maison ; famille",
    "cat": "home",
    "image": "jia.webp",
    "confusable": [
-    "fangjian"
+    "fangjian",
+    "lou",
+    "回",
+    "回去",
+    "家人",
+    "dajia",
+    "住",
+    "间"
    ]
   },
   {
@@ -281,7 +397,13 @@
    "cat": "people",
    "image": "didi.webp",
    "confusable": [
-    "erzi"
+    "儿子",
+    "ren",
+    "小朋友",
+    "小孩儿",
+    "haizi",
+    "小学生",
+    "nanhai"
    ]
   },
   {
@@ -291,11 +413,14 @@
    "tone": 1,
    "freq": 1357,
    "en": "room",
-   "fr": "chambre",
+   "fr": "chambre ; pièce",
    "cat": "home",
    "image": "fangjian.webp",
    "confusable": [
-    "jia"
+    "jia",
+    "chuang",
+    "住",
+    "间"
    ]
   },
   {
@@ -304,13 +429,14 @@
    "pinyin": "shǒu jī",
    "tone": 1,
    "freq": 857,
-   "en": "cell phone",
+   "en": "mobile phone",
    "fr": "téléphone portable",
    "cat": "tech",
    "image": "shouji.webp",
    "confusable": [
     "dadianhua",
-    "dianhua"
+    "dianhua",
+    "喂"
    ]
   },
   {
@@ -319,8 +445,8 @@
    "pinyin": "yuè",
    "tone": 4,
    "freq": 161,
-   "en": "moon",
-   "fr": "lune",
+   "en": "moon; month",
+   "fr": "lune ; mois",
    "cat": "nature",
    "image": "yue.webp",
    "confusable": [
@@ -334,10 +460,21 @@
    "tone": 2,
    "freq": 280,
    "en": "friend",
-   "fr": "ami ; camarade",
+   "fr": "ami",
    "cat": "people",
    "image": "pengyou.webp",
-   "confusable": []
+   "confusable": [
+    "ren",
+    "小朋友",
+    "再见",
+    "同学",
+    "xuesheng",
+    "认识",
+    "见",
+    "名字",
+    "男朋友",
+    "女朋友"
+   ]
   },
   {
    "char": "杯子",
@@ -345,13 +482,16 @@
    "pinyin": "bēi zi",
    "tone": 1,
    "freq": 6162,
-   "en": "cup",
+   "en": "cup; glass",
    "fr": "tasse ; verre",
    "cat": "home",
    "image": "beizi.webp",
    "confusable": [
     "cha",
-    "niunai"
+    "niunai",
+    "shui",
+    "kafei",
+    "拿"
    ]
   },
   {
@@ -377,7 +517,12 @@
    "cat": "home",
    "image": "yizi.webp",
    "confusable": [
-    "zuo"
+    "zuo",
+    "休息",
+    "shufu",
+    "lei",
+    "位",
+    "请"
    ]
   },
   {
@@ -391,21 +536,25 @@
    "cat": "leisure",
    "image": "ge.webp",
    "confusable": [
-    "chang"
+    "chang",
+    "听见",
+    "ting",
+    "好听"
    ]
   },
   {
    "char": "水",
    "slug": "shui",
-   "pinyin": "Shuǐ",
+   "pinyin": "shuǐ",
    "tone": 3,
    "freq": 335,
-   "en": "surname Shui",
+   "en": "water",
    "fr": "eau",
    "cat": "food",
    "image": "shui.webp",
    "confusable": [
-    "he"
+    "he",
+    "beizi"
    ]
   },
   {
@@ -433,7 +582,11 @@
    "fr": "train",
    "cat": "transport",
    "image": "huoche.webp",
-   "confusable": []
+   "confusable": [
+    "che",
+    "ditie",
+    "chezhan"
+   ]
   },
   {
    "char": "爸爸",
@@ -441,11 +594,15 @@
    "pinyin": "bà ba",
    "tone": 4,
    "freq": 908,
-   "en": "(coll.) father; dad",
+   "en": "dad; father",
    "fr": "papa",
    "cat": "people",
    "image": "baba.webp",
-   "confusable": []
+   "confusable": [
+    "ren",
+    "男",
+    "家人"
+   ]
   },
   {
    "char": "牛奶",
@@ -453,7 +610,7 @@
    "pinyin": "niú nǎi",
    "tone": 3,
    "freq": 2986,
-   "en": "cows milk",
+   "en": "milk",
    "fr": "lait",
    "cat": "food",
    "image": "niunai.webp",
@@ -473,7 +630,10 @@
    "fr": "chien",
    "cat": "animal",
    "image": "gou.webp",
-   "confusable": []
+   "confusable": [
+    "它",
+    "它们"
+   ]
   },
   {
    "char": "猫",
@@ -485,7 +645,13 @@
    "fr": "chat",
    "cat": "animal",
    "image": "mao.webp",
-   "confusable": []
+   "confusable": [
+    "两",
+    "它",
+    "它们",
+    "看见",
+    "kan"
+   ]
   },
   {
    "char": "电影",
@@ -497,7 +663,9 @@
    "fr": "film ; cinéma",
    "cat": "leisure",
    "image": "dianying.webp",
-   "confusable": []
+   "confusable": [
+    "dianyingyuan"
+   ]
   },
   {
    "char": "电影院",
@@ -509,7 +677,9 @@
    "fr": "cinéma",
    "cat": "place",
    "image": "dianyingyuan.webp",
-   "confusable": []
+   "confusable": [
+    "dianying"
+   ]
   },
   {
    "char": "电脑",
@@ -521,7 +691,12 @@
    "fr": "ordinateur",
    "cat": "tech",
    "image": "diannao.webp",
-   "confusable": []
+   "confusable": [
+    "上网",
+    "网上",
+    "工作",
+    "正在"
+   ]
   },
   {
    "char": "电视",
@@ -530,7 +705,7 @@
    "tone": 4,
    "freq": 779,
    "en": "television; TV",
-   "fr": "télévision ; poste TV",
+   "fr": "télévision ; télé",
    "cat": "tech",
    "image": "dianshi.webp",
    "confusable": []
@@ -547,7 +722,8 @@
    "image": "dianhua.webp",
    "confusable": [
     "dadianhua",
-    "shouji"
+    "shouji",
+    "喂"
    ]
   },
   {
@@ -560,7 +736,13 @@
    "fr": "professeur ; enseignant",
    "cat": "school",
    "image": "laoshi.webp",
-   "confusable": []
+   "confusable": [
+    "ren",
+    "上课",
+    "课",
+    "教",
+    "jiaoshi"
+   ]
   },
   {
    "char": "苹果",
@@ -590,7 +772,10 @@
    "confusable": [
     "he",
     "beizi",
-    "niunai"
+    "niunai",
+    "naicha",
+    "红茶",
+    "绿茶"
    ]
   },
   {
@@ -599,12 +784,20 @@
    "pinyin": "cài",
    "tone": 4,
    "freq": 1448,
-   "en": "dish (type of food)",
+   "en": "dish; vegetables",
    "fr": "plat ; légumes",
    "cat": "food",
    "image": "cai.webp",
    "confusable": [
-    "chi"
+    "chi",
+    "rou",
+    "jiaozi",
+    "做饭",
+    "fan",
+    "午饭",
+    "米饭",
+    "晚饭",
+    "yu2"
    ]
   },
   {
@@ -618,7 +811,10 @@
    "cat": "clothes",
    "image": "yifu.webp",
    "confusable": [
-    "chuan"
+    "chuan",
+    "kuzi",
+    "便宜",
+    "件"
    ]
   },
   {
@@ -627,42 +823,55 @@
    "pinyin": "chāo shì",
    "tone": 4,
    "freq": 4427,
-   "en": "supermarket (abbr. for 超级市场)",
+   "en": "supermarket",
    "fr": "supermarché",
    "cat": "place",
    "image": "chaoshi.webp",
    "confusable": [
     "gongsi",
     "fandian",
-    "shangdian"
+    "shangdian",
+    "店",
+    "yaodian",
+    "shangchang"
    ]
   },
   {
    "char": "车",
    "slug": "che",
-   "pinyin": "Chē",
+   "pinyin": "chē",
    "tone": 1,
    "freq": 186,
-   "en": "surname Che",
+   "en": "car; vehicle",
    "fr": "voiture ; véhicule",
    "cat": "transport",
    "image": "che.webp",
    "confusable": [
     "kaiche",
-    "chuzuche"
+    "chuzuche",
+    "gongjiaoche",
+    "huoche",
+    "ditie",
+    "打车"
    ]
   },
   {
    "char": "钱",
    "slug": "qian",
-   "pinyin": "Qián",
+   "pinyin": "qián",
    "tone": 2,
    "freq": 218,
-   "en": "surname Qian",
+   "en": "money",
    "fr": "argent ; monnaie",
    "cat": "money",
    "image": "qian.webp",
-   "confusable": []
+   "confusable": [
+    "元",
+    "块",
+    "贵",
+    "买",
+    "卖"
+   ]
   },
   {
    "char": "雨",
@@ -675,21 +884,25 @@
    "cat": "nature",
    "image": "yu.webp",
    "confusable": [
-    "yin"
+    "yin",
+    "虽然",
+    "下雨",
+    "天气"
    ]
   },
   {
    "char": "雪",
    "slug": "xue",
-   "pinyin": "Xuě",
+   "pinyin": "xuě",
    "tone": 3,
    "freq": 1971,
-   "en": "surname Xue",
+   "en": "snow",
    "fr": "neige",
    "cat": "nature",
    "image": "xue.webp",
    "confusable": [
-    "leng"
+    "leng",
+    "天气"
    ]
   },
   {
@@ -716,7 +929,13 @@
    "fr": "avion",
    "cat": "transport",
    "image": "feiji.webp",
-   "confusable": []
+   "confusable": [
+    "出国",
+    "外国",
+    "旅游",
+    "fei",
+    "机票"
+   ]
   },
   {
    "char": "饭",
@@ -724,12 +943,20 @@
    "pinyin": "fàn",
    "tone": 4,
    "freq": 1529,
-   "en": "cooked rice",
+   "en": "cooked rice; meal",
    "fr": "riz ; repas",
    "cat": "food",
    "image": "fan.webp",
    "confusable": [
-    "chi"
+    "chi",
+    "早饭",
+    "好吃",
+    "做饭",
+    "cai",
+    "午饭",
+    "米饭",
+    "晚饭",
+    "yu2"
    ]
   },
   {
@@ -738,12 +965,16 @@
    "pinyin": "fàn diàn",
    "tone": 4,
    "freq": 3998,
-   "en": "restaurant",
-   "fr": "restaurant",
+   "en": "restaurant; hotel",
+   "fr": "restaurant ; hôtel",
    "cat": "place",
    "image": "fandian.webp",
    "confusable": [
-    "chaoshi"
+    "fanguan",
+    "chaoshi",
+    "店",
+    "shangdian",
+    "jiudian"
    ]
   },
   {
@@ -752,13 +983,15 @@
    "pinyin": "jiǎo zi",
    "tone": 3,
    "freq": 11834,
-   "en": "dumpling",
+   "en": "dumplings",
    "fr": "raviolis chinois",
    "cat": "food",
    "image": "jiaozi.webp",
    "confusable": [
     "chi",
-    "baozi"
+    "baozi",
+    "cai",
+    "包"
    ]
   },
   {
@@ -767,16 +1000,19 @@
    "pinyin": "jī dàn",
    "tone": 4,
    "freq": 3501,
-   "en": "(chicken) egg",
+   "en": "egg",
    "fr": "œuf",
    "cat": "food",
    "image": "jidan.webp",
-   "confusable": []
+   "confusable": [
+    "chi",
+    "早饭"
+   ]
   },
   {
    "char": "吃",
    "slug": "chi",
-   "pinyin": "Chī",
+   "pinyin": "chī",
    "tone": 1,
    "freq": 142,
    "en": "to eat",
@@ -790,17 +1026,19 @@
     "rou",
     "mian",
     "baozi",
-    "danji",
+    "jidan",
     "jiaozi",
     "mianbao",
     "pingguo",
-    "shuiguo"
+    "shuiguo",
+    "好吃",
+    "面条儿"
    ]
   },
   {
    "char": "喝",
    "slug": "he",
-   "pinyin": "Hē",
+   "pinyin": "hē",
    "tone": 1,
    "freq": 428,
    "en": "to drink",
@@ -812,7 +1050,9 @@
     "shui",
     "kafei",
     "naicha",
-    "niunai"
+    "niunai",
+    "红茶",
+    "绿茶"
    ]
   },
   {
@@ -827,13 +1067,19 @@
    "image": "shuijiao.webp",
    "confusable": [
     "lei",
-    "chuang"
+    "chuang",
+    "休息",
+    "生病",
+    "睡",
+    "wanshang",
+    "晚",
+    "没意思"
    ]
   },
   {
    "char": "唱",
    "slug": "chang",
-   "pinyin": "Chàng",
+   "pinyin": "chàng",
    "tone": 4,
    "freq": 813,
    "en": "to sing",
@@ -849,7 +1095,7 @@
   {
    "char": "写",
    "slug": "xie",
-   "pinyin": "Xiě",
+   "pinyin": "xiě",
    "tone": 3,
    "freq": 352,
    "en": "to write",
@@ -859,13 +1105,19 @@
    "confusable": [
     "bi",
     "shu",
-    "benzi"
+    "benzi",
+    "学习",
+    "中文",
+    "汉语",
+    "汉字",
+    "字",
+    "词"
    ]
   },
   {
    "char": "看",
    "slug": "kan",
-   "pinyin": "Kàn",
+   "pinyin": "kàn",
    "tone": 4,
    "freq": 52,
    "en": "to look; to watch",
@@ -873,13 +1125,19 @@
    "cat": "leisure",
    "image": "kan.webp",
    "confusable": [
-    "yanjing"
+    "眼睛",
+    "见",
+    "远",
+    "看见",
+    "mao",
+    "好看",
+    "hua2"
    ]
   },
   {
    "char": "听",
    "slug": "ting",
-   "pinyin": "Tīng",
+   "pinyin": "tīng",
    "tone": 1,
    "freq": 190,
    "en": "to listen",
@@ -887,22 +1145,26 @@
    "cat": "leisure",
    "image": "ting.webp",
    "confusable": [
-    "dadianhua"
+    "dadianhua",
+    "听见",
+    "好听",
+    "ge"
    ]
   },
   {
    "char": "穿",
    "slug": "chuan",
-   "pinyin": "Chuān",
+   "pinyin": "chuān",
    "tone": 1,
    "freq": 430,
-   "en": "to wear",
-   "fr": "porter",
+   "en": "to wear; to put on",
+   "fr": "porter (un vêtement) ; mettre",
    "cat": "clothes",
    "image": "chuan.webp",
    "confusable": [
     "kuzi",
-    "yifu"
+    "yifu",
+    "leng"
    ]
   },
   {
@@ -911,14 +1173,16 @@
    "pinyin": "kāi chē",
    "tone": 1,
    "freq": 2670,
-   "en": "to drive a car",
-   "fr": "conduire (un véhicule)",
+   "en": "to drive",
+   "fr": "conduire",
    "cat": "transport",
    "image": "kaiche.webp",
    "confusable": [
     "che",
     "chuzuche",
-    "gongjiaoche"
+    "gongjiaoche",
+    "开",
+    "打车"
    ]
   },
   {
@@ -927,7 +1191,7 @@
    "pinyin": "dǎ diàn huà",
    "tone": 4,
    "freq": 1218,
-   "en": "to make a telephone call",
+   "en": "to make a phone call",
    "fr": "téléphoner",
    "cat": "tech",
    "image": "dadianhua.webp",
@@ -935,27 +1199,36 @@
     "shuo",
     "ting",
     "shouji",
-    "dianhua"
+    "dianhua",
+    "zhan",
+    "gege",
+    "叫",
+    "喂"
    ]
   },
   {
    "char": "坐",
    "slug": "zuo",
-   "pinyin": "Zuò",
+   "pinyin": "zuò",
    "tone": 4,
    "freq": 435,
    "en": "to sit",
-   "fr": "s'asseoir",
+   "fr": "s'asseoir ; être assis",
    "cat": "home",
    "image": "zuo.webp",
    "confusable": [
-    "yizi"
+    "yizi",
+    "休息",
+    "shufu",
+    "lei",
+    "位",
+    "请"
    ]
   },
   {
    "char": "口",
    "slug": "kou",
-   "pinyin": "Kǒu",
+   "pinyin": "kǒu",
    "tone": 3,
    "freq": 637,
    "en": "mouth",
@@ -964,48 +1237,17 @@
    "image": "kou.webp",
    "confusable": [
     "chi",
-    "xiao",
-    "chang"
-   ]
-  },
-  {
-   "char": "儿子",
-   "slug": "erzi",
-   "pinyin": "ér zi",
-   "tone": 2,
-   "freq": 665,
-   "en": "son",
-   "fr": "fils",
-   "cat": "people",
-   "image": "erzi.webp",
-   "confusable": [
-    "didi",
-    "gege",
-    "haizi",
-    "nanhair"
-   ]
-  },
-  {
-   "char": "女儿",
-   "slug": "nuer",
-   "pinyin": "nǚ ér",
-   "tone": 2,
-   "freq": 879,
-   "en": "daughter",
-   "fr": "fille",
-   "cat": "people",
-   "image": "nuer.webp",
-   "confusable": [
-    "haizi",
-    "jieji",
-    "meimei",
-    "nühair"
+    "笑",
+    "chang",
+    "高兴",
+    "shuo",
+    "说话"
    ]
   },
   {
    "char": "冷",
    "slug": "leng",
-   "pinyin": "Lěng",
+   "pinyin": "lěng",
    "tone": 3,
    "freq": 1027,
    "en": "cold",
@@ -1013,13 +1255,16 @@
    "cat": "nature",
    "image": "leng.webp",
    "confusable": [
-    "xue"
+    "xue",
+    "chuan",
+    "生病",
+    "病"
    ]
   },
   {
    "char": "热",
    "slug": "re",
-   "pinyin": "Rè",
+   "pinyin": "rè",
    "tone": 4,
    "freq": 938,
    "en": "hot",
@@ -1027,7 +1272,9 @@
    "cat": "nature",
    "image": "re.webp",
    "confusable": [
-    "qing"
+    "qing",
+    "生病",
+    "病"
    ]
   },
   {
@@ -1036,13 +1283,20 @@
    "pinyin": "zǎo shang",
    "tone": 3,
    "freq": 1092,
-   "en": "early morning",
+   "en": "morning",
    "fr": "matin",
    "cat": "nature",
    "image": "zaoshang.webp",
    "confusable": [
     "qing",
-    "tian"
+    "tian",
+    "起床",
+    "chuang",
+    "早",
+    "上午",
+    "baitian",
+    "中午",
+    "下午"
    ]
   },
   {
@@ -1051,13 +1305,18 @@
    "pinyin": "wǎn shang",
    "tone": 3,
    "freq": 502,
-   "en": "evening; at night",
-   "fr": "nuit",
+   "en": "evening; night",
+   "fr": "soir ; nuit",
    "cat": "nature",
    "image": "wanshang.webp",
    "confusable": [
     "yue",
-    "tian"
+    "tian",
+    "睡",
+    "shuijiao",
+    "chuang",
+    "晚",
+    "lei"
    ]
   },
   {
@@ -1067,13 +1326,15 @@
    "tone": 1,
    "freq": 220,
    "en": "company; firm",
-   "fr": "société",
+   "fr": "entreprise ; société",
    "cat": "place",
    "image": "gongsi.webp",
    "confusable": [
     "lou",
     "daxue",
-    "chaoshi"
+    "chaoshi",
+    "上班",
+    "下班"
    ]
   },
   {
@@ -1083,12 +1344,19 @@
    "tone": 1,
    "freq": 19,
    "en": "to speak; to say",
-   "fr": "dire",
+   "fr": "parler ; dire",
    "cat": "leisure",
    "image": "shuo.webp",
    "confusable": [
     "chang",
-    "dadianhua"
+    "dadianhua",
+    "kou",
+    "问",
+    "汉语",
+    "说话",
+    "叫",
+    "喂",
+    "告诉"
    ]
   },
   {
@@ -1103,7 +1371,12 @@
    "image": "du.webp",
    "confusable": [
     "shu",
-    "benzi"
+    "benzi",
+    "jiejie",
+    "学",
+    "学习",
+    "读书",
+    "有意思"
    ]
   },
   {
@@ -1113,21 +1386,29 @@
    "tone": 3,
    "freq": 139,
    "en": "to like",
-   "fr": "aimer",
+   "fr": "aimer bien",
    "cat": "people",
    "image": "xihuan.webp",
    "confusable": [
-    "ai"
+    "ai",
+    "笑",
+    "高兴",
+    "好看",
+    "好吃",
+    "好听",
+    "快乐",
+    "有意思",
+    "爱好"
    ]
   },
   {
    "char": "爱",
    "slug": "ai",
-   "pinyin": "Ài",
+   "pinyin": "ài",
    "tone": 4,
    "freq": 130,
    "en": "to love",
-   "fr": "aimer",
+   "fr": "aimer (d'amour) ; adorer",
    "cat": "people",
    "image": "ai.webp",
    "confusable": [
@@ -1142,12 +1423,16 @@
    "tone": 1,
    "freq": 3645,
    "en": "daytime",
-   "fr": "le jour",
+   "fr": "le jour ; la journée",
    "cat": "nature",
    "image": "baitian.webp",
    "confusable": [
     "qing",
-    "tian"
+    "tian",
+    "上午",
+    "zaoshang",
+    "中午",
+    "下午"
    ]
   },
   {
@@ -1161,32 +1446,3445 @@
    "cat": "people",
    "image": "dajia.webp",
    "confusable": [
-    "ren"
+    "ren",
+    "们",
+    "小朋友",
+    "同学",
+    "家人",
+    "jia",
+    "班",
+    "jiaoshi",
+    "介绍"
    ]
   },
   {
    "char": "上",
    "slug": "shang",
-   "pinyin": "Shàng",
+   "pinyin": "shàng",
    "tone": 4,
    "freq": 29,
-   "en": "up; on top of",
+   "en": "on; to go up",
    "fr": "sur ; monter",
    "cat": "position",
    "image": "shang.webp",
-   "confusable": []
+   "confusable": [
+    "上来",
+    "上去",
+    "上面"
+   ]
   },
   {
    "char": "下",
    "slug": "xia",
-   "pinyin": "Xià",
+   "pinyin": "xià",
    "tone": 4,
    "freq": 70,
-   "en": "down; under",
-   "fr": "sous ; en bas",
+   "en": "under; to go down",
+   "fr": "sous ; descendre",
    "cat": "position",
    "image": "xia.webp",
+   "confusable": [
+    "下来",
+    "下去",
+    "下面"
+   ]
+  },
+  {
+   "char": "八",
+   "slug": "八",
+   "pinyin": "bā",
+   "tone": 1,
+   "en": "eight",
+   "fr": "huit",
+   "cat": "num",
+   "scene": true,
    "confusable": []
+  },
+  {
+   "char": "吧",
+   "slug": "吧",
+   "pinyin": "ba",
+   "tone": 0,
+   "en": "(particle for suggestions)",
+   "fr": "(particule de suggestion)",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "说话"
+   ],
+   "hint": true
+  },
+  {
+   "char": "百",
+   "slug": "百",
+   "pinyin": "bǎi",
+   "tone": 3,
+   "en": "hundred",
+   "fr": "cent",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "多"
+   ]
+  },
+  {
+   "char": "半",
+   "slug": "半",
+   "pinyin": "bàn",
+   "tone": 4,
+   "en": "half",
+   "fr": "demi ; moitié",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "一半"
+   ]
+  },
+  {
+   "char": "本",
+   "slug": "本",
+   "pinyin": "běn",
+   "tone": 3,
+   "en": "(measure word for books)",
+   "fr": "(classificateur des livres)",
+   "cat": "measure",
+   "scene": true,
+   "confusable": [
+    "shu"
+   ],
+   "hint": true
+  },
+  {
+   "char": "边",
+   "slug": "边",
+   "pinyin": "biān",
+   "tone": 1,
+   "en": "side; edge",
+   "fr": "bord ; côté",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "旁边"
+   ]
+  },
+  {
+   "char": "便宜",
+   "slug": "便宜",
+   "pinyin": "pián yi",
+   "tone": 2,
+   "en": "cheap; inexpensive",
+   "fr": "bon marché ; pas cher",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "yifu"
+   ]
+  },
+  {
+   "char": "病",
+   "slug": "病",
+   "pinyin": "bìng",
+   "tone": 4,
+   "en": "illness; ill",
+   "fr": "maladie ; malade",
+   "cat": "health",
+   "scene": true,
+   "confusable": [
+    "leng",
+    "re",
+    "生病",
+    "看病",
+    "yisheng",
+    "teng"
+   ]
+  },
+  {
+   "char": "不",
+   "slug": "不",
+   "pinyin": "bù",
+   "tone": 4,
+   "en": "no; not",
+   "fr": "non ; ne… pas",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "不要",
+    "别",
+    "错",
+    "坏"
+   ],
+   "hint": true
+  },
+  {
+   "char": "不客气",
+   "slug": "不客气",
+   "pinyin": "bù kè qi",
+   "tone": 4,
+   "en": "you're welcome",
+   "fr": "de rien",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "没关系",
+    "谢谢"
+   ]
+  },
+  {
+   "char": "不要",
+   "slug": "不要",
+   "pinyin": "bù yào",
+   "tone": 4,
+   "en": "to not want; don't",
+   "fr": "ne pas vouloir ; ne pas (faire)",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "不",
+    "别",
+    "错",
+    "坏"
+   ]
+  },
+  {
+   "char": "大",
+   "slug": "大",
+   "pinyin": "dà",
+   "tone": 4,
+   "en": "big",
+   "fr": "grand",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "gao"
+   ]
+  },
+  {
+   "char": "大学生",
+   "slug": "大学生",
+   "pinyin": "dà xué shēng",
+   "tone": 1,
+   "en": "university student",
+   "fr": "étudiant",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "zhan",
+    "jiejie",
+    "小学生",
+    "中学生",
+    "xuesheng",
+    "daxue"
+   ]
+  },
+  {
+   "char": "到",
+   "slug": "到",
+   "pinyin": "dào",
+   "tone": 4,
+   "en": "to arrive; to",
+   "fr": "arriver ; jusqu'à",
+   "cat": "move",
+   "scene": true,
+   "confusable": [
+    "来",
+    "去"
+   ]
+  },
+  {
+   "char": "的",
+   "slug": "的",
+   "pinyin": "de",
+   "tone": 0,
+   "en": "(possessive particle) 's; of",
+   "fr": "(particule de possession) de",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [],
+   "hint": true
+  },
+  {
+   "char": "第",
+   "slug": "第",
+   "pinyin": "dì",
+   "tone": 4,
+   "en": "(ordinal prefix) -th",
+   "fr": "(préfixe ordinal) -ième",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "最"
+   ]
+  },
+  {
+   "char": "点",
+   "slug": "点",
+   "pinyin": "diǎn",
+   "tone": 3,
+   "en": "o'clock",
+   "fr": "heure (à l'horloge)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "小时",
+    "分",
+    "分钟",
+    "现在",
+    "时",
+    "时候",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "店",
+   "slug": "店",
+   "pinyin": "diàn",
+   "tone": 4,
+   "en": "shop; store",
+   "fr": "magasin ; boutique",
+   "cat": "place",
+   "scene": true,
+   "confusable": [
+    "shudian",
+    "fandian",
+    "fanguan",
+    "shangdian",
+    "yaodian",
+    "chaoshi",
+    "shangchang"
+   ]
+  },
+  {
+   "char": "东西",
+   "slug": "东西",
+   "pinyin": "dōng xi",
+   "tone": 1,
+   "en": "thing; stuff",
+   "fr": "chose ; affaires",
+   "cat": "thing",
+   "scene": true,
+   "confusable": [
+    "事",
+    "事情",
+    "找"
+   ]
+  },
+  {
+   "char": "都",
+   "slug": "都",
+   "pinyin": "dōu",
+   "tone": 1,
+   "en": "all; both",
+   "fr": "tous ; tout",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "每"
+   ],
+   "hint": true
+  },
+  {
+   "char": "读书",
+   "slug": "读书",
+   "pinyin": "dú shū",
+   "tone": 1,
+   "en": "to read; to study",
+   "fr": "lire ; faire des études",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "jiejie",
+    "学",
+    "学习",
+    "du",
+    "shu",
+    "有意思"
+   ]
+  },
+  {
+   "char": "对",
+   "slug": "对",
+   "pinyin": "duì",
+   "tone": 4,
+   "en": "right; correct",
+   "fr": "juste ; correct",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "是",
+    "懂",
+    "真",
+    "好",
+    "不错"
+   ]
+  },
+  {
+   "char": "对不起",
+   "slug": "对不起",
+   "pinyin": "duì bu qǐ",
+   "tone": 3,
+   "en": "sorry",
+   "fr": "pardon ; désolé",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "请问",
+    "没关系",
+    "不好意思"
+   ]
+  },
+  {
+   "char": "多",
+   "slug": "多",
+   "pinyin": "duō",
+   "tone": 1,
+   "en": "many; much",
+   "fr": "beaucoup ; nombreux",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "百",
+    "千",
+    "万"
+   ]
+  },
+  {
+   "char": "多少",
+   "slug": "多少",
+   "pinyin": "duō shǎo",
+   "tone": 3,
+   "en": "how much; how many",
+   "fr": "combien",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "几"
+   ]
+  },
+  {
+   "char": "儿子",
+   "slug": "儿子",
+   "pinyin": "ér zi",
+   "tone": 2,
+   "en": "son",
+   "fr": "fils",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "didi",
+    "gege",
+    "haizi",
+    "nanhai",
+    "ren",
+    "家人",
+    "小朋友",
+    "小孩儿",
+    "小学生"
+   ]
+  },
+  {
+   "char": "二",
+   "slug": "二",
+   "pinyin": "èr",
+   "tone": 4,
+   "en": "two",
+   "fr": "deux",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "两"
+   ]
+  },
+  {
+   "char": "非常",
+   "slug": "非常",
+   "pinyin": "fēi cháng",
+   "tone": 2,
+   "en": "extremely",
+   "fr": "extrêmement",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "高兴",
+    "快乐",
+    "很"
+   ],
+   "hint": true
+  },
+  {
+   "char": "分",
+   "slug": "分",
+   "pinyin": "fēn",
+   "tone": 1,
+   "en": "minute (on the clock)",
+   "fr": "minute (à l'horloge)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "一会儿",
+    "点",
+    "小时",
+    "分钟",
+    "现在",
+    "时",
+    "时候",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "分钟",
+   "slug": "分钟",
+   "pinyin": "fēn zhōng",
+   "tone": 1,
+   "en": "minute (duration)",
+   "fr": "minute (durée)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "一会儿",
+    "点",
+    "小时",
+    "分",
+    "现在",
+    "时",
+    "时候",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "高兴",
+   "slug": "高兴",
+   "pinyin": "gāo xìng",
+   "tone": 4,
+   "en": "glad; happy",
+   "fr": "content ; heureux",
+   "cat": "feeling",
+   "scene": true,
+   "confusable": [
+    "xihuan",
+    "kou",
+    "玩",
+    "好玩儿",
+    "下课",
+    "非常",
+    "快乐",
+    "笑"
+   ]
+  },
+  {
+   "char": "个",
+   "slug": "个",
+   "pinyin": "gè",
+   "tone": 4,
+   "en": "(general measure word)",
+   "fr": "(classificateur général)",
+   "cat": "measure",
+   "scene": true,
+   "confusable": [
+    "名",
+    "位"
+   ],
+   "hint": true
+  },
+  {
+   "char": "给",
+   "slug": "给",
+   "pinyin": "gěi",
+   "tone": 3,
+   "en": "to give; to, for",
+   "fr": "donner ; à, pour",
+   "cat": "action",
+   "scene": true,
+   "confusable": [
+    "送",
+    "打开"
+   ]
+  },
+  {
+   "char": "工作",
+   "slug": "工作",
+   "pinyin": "gōng zuò",
+   "tone": 4,
+   "en": "to work; job",
+   "fr": "travailler ; travail",
+   "cat": "work",
+   "scene": true,
+   "confusable": [
+    "忙",
+    "事",
+    "正在",
+    "上班",
+    "做",
+    "上网",
+    "网上",
+    "diannao"
+   ]
+  },
+  {
+   "char": "贵",
+   "slug": "贵",
+   "pinyin": "guì",
+   "tone": 4,
+   "en": "expensive",
+   "fr": "cher",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "元",
+    "块",
+    "qian"
+   ]
+  },
+  {
+   "char": "国",
+   "slug": "国",
+   "pinyin": "guó",
+   "tone": 2,
+   "en": "country",
+   "fr": "pays",
+   "cat": "travel",
+   "scene": true,
+   "confusable": [
+    "中国",
+    "外国",
+    "出国"
+   ]
+  },
+  {
+   "char": "还",
+   "slug": "还",
+   "pinyin": "hái",
+   "tone": 2,
+   "en": "still; also; in addition",
+   "fr": "encore ; en plus",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "也",
+    "再"
+   ],
+   "hint": true
+  },
+  {
+   "char": "汉语",
+   "slug": "汉语",
+   "pinyin": "hàn yǔ",
+   "tone": 3,
+   "en": "Chinese; Mandarin",
+   "fr": "le chinois (parlé) ; mandarin",
+   "cat": "lang",
+   "scene": true,
+   "confusable": [
+    "中国",
+    "shuo",
+    "说话",
+    "中文",
+    "汉字",
+    "字",
+    "词",
+    "xie"
+   ]
+  },
+  {
+   "char": "汉字",
+   "slug": "汉字",
+   "pinyin": "hàn zì",
+   "tone": 4,
+   "en": "Chinese character",
+   "fr": "caractère chinois",
+   "cat": "lang",
+   "scene": true,
+   "confusable": [
+    "课",
+    "名字",
+    "中文",
+    "汉语",
+    "字",
+    "词",
+    "xie"
+   ]
+  },
+  {
+   "char": "好",
+   "slug": "好",
+   "pinyin": "hǎo",
+   "tone": 3,
+   "en": "good; well",
+   "fr": "bon ; bien",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "好吃",
+    "好看",
+    "好听",
+    "好玩儿",
+    "真",
+    "对",
+    "不错"
+   ]
+  },
+  {
+   "char": "好吃",
+   "slug": "好吃",
+   "pinyin": "hǎo chī",
+   "tone": 1,
+   "en": "tasty; delicious",
+   "fr": "bon (à manger) ; délicieux",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "xihuan",
+    "fan",
+    "好",
+    "chi",
+    "mian",
+    "面条儿"
+   ]
+  },
+  {
+   "char": "好看",
+   "slug": "好看",
+   "pinyin": "hǎo kàn",
+   "tone": 4,
+   "en": "good-looking; nice to watch",
+   "fr": "beau ; agréable à regarder",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "漂亮",
+    "xihuan",
+    "好",
+    "有意思",
+    "hua2",
+    "kan"
+   ]
+  },
+  {
+   "char": "好听",
+   "slug": "好听",
+   "pinyin": "hǎo tīng",
+   "tone": 1,
+   "en": "pleasant to hear",
+   "fr": "agréable à écouter",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "xihuan",
+    "好",
+    "听见",
+    "ting",
+    "ge"
+   ]
+  },
+  {
+   "char": "好玩儿",
+   "slug": "好玩儿",
+   "pinyin": "hǎo wánr",
+   "tone": 2,
+   "en": "fun",
+   "fr": "amusant",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "高兴",
+    "快乐",
+    "好",
+    "有意思",
+    "玩"
+   ]
+  },
+  {
+   "char": "号",
+   "slug": "号",
+   "pinyin": "hào",
+   "tone": 4,
+   "en": "number; date (day of the month)",
+   "fr": "numéro ; le… (date)",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "日"
+   ]
+  },
+  {
+   "char": "和",
+   "slug": "和",
+   "pinyin": "hé",
+   "tone": 2,
+   "en": "and; with",
+   "fr": "et ; avec",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "跟",
+    "一起"
+   ],
+   "hint": true
+  },
+  {
+   "char": "很",
+   "slug": "很",
+   "pinyin": "hěn",
+   "tone": 3,
+   "en": "very",
+   "fr": "très",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "真",
+    "非常"
+   ],
+   "hint": true
+  },
+  {
+   "char": "后",
+   "slug": "后",
+   "pinyin": "hòu",
+   "tone": 4,
+   "en": "back; after",
+   "fr": "derrière ; après",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "后面"
+   ]
+  },
+  {
+   "char": "回",
+   "slug": "回",
+   "pinyin": "huí",
+   "tone": 2,
+   "en": "to return; to go back",
+   "fr": "retourner ; rentrer",
+   "cat": "move",
+   "scene": true,
+   "confusable": [
+    "下班",
+    "回来",
+    "回去",
+    "jia"
+   ]
+  },
+  {
+   "char": "会",
+   "slug": "会",
+   "pinyin": "huì",
+   "tone": 4,
+   "en": "to know how to; can",
+   "fr": "savoir (faire)",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "知道",
+    "可以",
+    "能"
+   ]
+  },
+  {
+   "char": "几",
+   "slug": "几",
+   "pinyin": "jǐ",
+   "tone": 3,
+   "en": "how many (small number); a few",
+   "fr": "combien (petit nombre) ; quelques",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些",
+    "多少"
+   ]
+  },
+  {
+   "char": "家人",
+   "slug": "家人",
+   "pinyin": "jiā rén",
+   "tone": 2,
+   "en": "family members",
+   "fr": "la famille ; les proches",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "mama",
+    "baba",
+    "儿子",
+    "女儿",
+    "过年",
+    "姓",
+    "jia",
+    "dajia"
+   ]
+  },
+  {
+   "char": "见",
+   "slug": "见",
+   "pinyin": "jiàn",
+   "tone": 4,
+   "en": "to see; to meet",
+   "fr": "voir ; rencontrer",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "看见",
+    "kan",
+    "再见",
+    "认识",
+    "pengyou",
+    "名字"
+   ]
+  },
+  {
+   "char": "件",
+   "slug": "件",
+   "pinyin": "jiàn",
+   "tone": 4,
+   "en": "(measure word for clothes, matters)",
+   "fr": "(classificateur des vêtements, des affaires)",
+   "cat": "measure",
+   "scene": true,
+   "confusable": [
+    "yifu"
+   ],
+   "hint": true
+  },
+  {
+   "char": "叫",
+   "slug": "叫",
+   "pinyin": "jiào",
+   "tone": 4,
+   "en": "to be called; to call",
+   "fr": "s'appeler ; appeler",
+   "cat": "speech",
+   "scene": true,
+   "confusable": [
+    "名字",
+    "姓",
+    "dadianhua",
+    "说话",
+    "shuo",
+    "喂"
+   ]
+  },
+  {
+   "char": "今年",
+   "slug": "今年",
+   "pinyin": "jīn nián",
+   "tone": 2,
+   "en": "this year",
+   "fr": "cette année",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "年"
+   ]
+  },
+  {
+   "char": "今天",
+   "slug": "今天",
+   "pinyin": "jīn tiān",
+   "tone": 1,
+   "en": "today",
+   "fr": "aujourd'hui",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "日"
+   ]
+  },
+  {
+   "char": "九",
+   "slug": "九",
+   "pinyin": "jiǔ",
+   "tone": 3,
+   "en": "nine",
+   "fr": "neuf",
+   "cat": "num",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "觉得",
+   "slug": "觉得",
+   "pinyin": "jué de",
+   "tone": 2,
+   "en": "to feel that; to think",
+   "fr": "trouver que ; penser",
+   "cat": "mind",
+   "scene": true,
+   "confusable": [
+    "怎么样",
+    "想",
+    "要",
+    "记得"
+   ]
+  },
+  {
+   "char": "开",
+   "slug": "开",
+   "pinyin": "kāi",
+   "tone": 1,
+   "en": "to open; to drive",
+   "fr": "ouvrir ; conduire",
+   "cat": "action",
+   "scene": true,
+   "confusable": [
+    "kaiche",
+    "men",
+    "门口",
+    "请",
+    "进",
+    "出",
+    "打开"
+   ]
+  },
+  {
+   "char": "看病",
+   "slug": "看病",
+   "pinyin": "kàn bìng",
+   "tone": 4,
+   "en": "to see a doctor",
+   "fr": "consulter un médecin",
+   "cat": "health",
+   "scene": true,
+   "confusable": [
+    "yiyuan",
+    "生病",
+    "病",
+    "yisheng",
+    "teng"
+   ]
+  },
+  {
+   "char": "看见",
+   "slug": "看见",
+   "pinyin": "kàn jiàn",
+   "tone": 4,
+   "en": "to see; to catch sight of",
+   "fr": "voir ; apercevoir",
+   "cat": "sense",
+   "scene": true,
+   "confusable": [
+    "见",
+    "kan",
+    "mao"
+   ]
+  },
+  {
+   "char": "可以",
+   "slug": "可以",
+   "pinyin": "kě yǐ",
+   "tone": 3,
+   "en": "may; to be allowed to",
+   "fr": "pouvoir (avoir la permission)",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "能",
+    "会"
+   ]
+  },
+  {
+   "char": "课",
+   "slug": "课",
+   "pinyin": "kè",
+   "tone": 4,
+   "en": "class; lesson",
+   "fr": "cours ; leçon",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "中文",
+    "字",
+    "汉字",
+    "上课",
+    "教",
+    "jiaoshi",
+    "laoshi"
+   ]
+  },
+  {
+   "char": "块",
+   "slug": "块",
+   "pinyin": "kuài",
+   "tone": 4,
+   "en": "yuan (spoken); piece",
+   "fr": "yuan (à l'oral) ; morceau",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "元",
+    "qian",
+    "贵"
+   ]
+  },
+  {
+   "char": "来",
+   "slug": "来",
+   "pinyin": "lái",
+   "tone": 2,
+   "en": "to come",
+   "fr": "venir",
+   "cat": "move",
+   "scene": true,
+   "confusable": [
+    "到",
+    "进来",
+    "出来",
+    "上来",
+    "下来",
+    "回来",
+    "过来"
+   ]
+  },
+  {
+   "char": "了",
+   "slug": "了",
+   "pinyin": "le",
+   "tone": 0,
+   "en": "(particle) completed action",
+   "fr": "(particule) action accomplie",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "完",
+    "已经"
+   ],
+   "hint": true
+  },
+  {
+   "char": "里",
+   "slug": "里",
+   "pinyin": "lǐ",
+   "tone": 3,
+   "en": "in; inside",
+   "fr": "dans ; à l'intérieur",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "里面"
+   ]
+  },
+  {
+   "char": "两",
+   "slug": "两",
+   "pinyin": "liǎng",
+   "tone": 3,
+   "en": "two (before a measure word)",
+   "fr": "deux (devant un classificateur)",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "mao",
+    "二"
+   ]
+  },
+  {
+   "char": "零",
+   "slug": "零",
+   "pinyin": "líng",
+   "tone": 2,
+   "en": "zero",
+   "fr": "zéro",
+   "cat": "num",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "六",
+   "slug": "六",
+   "pinyin": "liù",
+   "tone": 4,
+   "en": "six",
+   "fr": "six",
+   "cat": "num",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "吗",
+   "slug": "吗",
+   "pinyin": "ma",
+   "tone": 0,
+   "en": "(yes/no question particle)",
+   "fr": "(particule de question oui/non)",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "说话",
+    "呢",
+    "问",
+    "请问",
+    "问题"
+   ],
+   "hint": true
+  },
+  {
+   "char": "买",
+   "slug": "买",
+   "pinyin": "mǎi",
+   "tone": 3,
+   "en": "to buy",
+   "fr": "acheter",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "qian"
+   ]
+  },
+  {
+   "char": "卖",
+   "slug": "卖",
+   "pinyin": "mài",
+   "tone": 4,
+   "en": "to sell",
+   "fr": "vendre",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "qian"
+   ]
+  },
+  {
+   "char": "忙",
+   "slug": "忙",
+   "pinyin": "máng",
+   "tone": 2,
+   "en": "busy",
+   "fr": "occupé",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "工作",
+    "事",
+    "事情"
+   ]
+  },
+  {
+   "char": "没关系",
+   "slug": "没关系",
+   "pinyin": "méi guān xi",
+   "tone": 1,
+   "en": "it's all right; never mind",
+   "fr": "ce n'est pas grave",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "说话",
+    "不客气",
+    "不好意思",
+    "对不起"
+   ]
+  },
+  {
+   "char": "没有",
+   "slug": "没有",
+   "pinyin": "méi yǒu",
+   "tone": 3,
+   "en": "to not have; there is not",
+   "fr": "ne pas avoir ; il n'y a pas",
+   "cat": "modal",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "们",
+   "slug": "们",
+   "pinyin": "men",
+   "tone": 0,
+   "en": "(plural marker for people)",
+   "fr": "(marque du pluriel des personnes)",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "dajia",
+    "她们",
+    "它们",
+    "我们",
+    "你们",
+    "他们"
+   ],
+   "hint": true
+  },
+  {
+   "char": "米饭",
+   "slug": "米饭",
+   "pinyin": "mǐ fàn",
+   "tone": 4,
+   "en": "(cooked) rice",
+   "fr": "riz (cuit)",
+   "cat": "food",
+   "scene": true,
+   "confusable": [
+    "午饭",
+    "fan",
+    "cai"
+   ]
+  },
+  {
+   "char": "面条儿",
+   "slug": "面条儿",
+   "pinyin": "miàn tiáor",
+   "tone": 2,
+   "en": "noodles",
+   "fr": "nouilles",
+   "cat": "food",
+   "scene": true,
+   "confusable": [
+    "好吃",
+    "chi",
+    "mian"
+   ]
+  },
+  {
+   "char": "名字",
+   "slug": "名字",
+   "pinyin": "míng zi",
+   "tone": 2,
+   "en": "name",
+   "fr": "nom ; prénom",
+   "cat": "lang",
+   "scene": true,
+   "confusable": [
+    "叫",
+    "字",
+    "汉字",
+    "认识",
+    "pengyou",
+    "见",
+    "姓",
+    "姓名"
+   ]
+  },
+  {
+   "char": "明年",
+   "slug": "明年",
+   "pinyin": "míng nián",
+   "tone": 2,
+   "en": "next year",
+   "fr": "l'année prochaine",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "年"
+   ]
+  },
+  {
+   "char": "明天",
+   "slug": "明天",
+   "pinyin": "míng tiān",
+   "tone": 1,
+   "en": "tomorrow",
+   "fr": "demain",
+   "cat": "day",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "哪",
+   "slug": "哪",
+   "pinyin": "nǎ",
+   "tone": 3,
+   "en": "which",
+   "fr": "quel ; lequel",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "什么",
+    "怎么",
+    "哪些",
+    "还是"
+   ]
+  },
+  {
+   "char": "哪儿",
+   "slug": "哪儿",
+   "pinyin": "nǎr",
+   "tone": 3,
+   "en": "where",
+   "fr": "où",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "哪里"
+   ]
+  },
+  {
+   "char": "哪里",
+   "slug": "哪里",
+   "pinyin": "nǎ lǐ",
+   "tone": 3,
+   "en": "where",
+   "fr": "où",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "哪儿"
+   ]
+  },
+  {
+   "char": "哪些",
+   "slug": "哪些",
+   "pinyin": "nǎ xiē",
+   "tone": 1,
+   "en": "which ones",
+   "fr": "lesquels ; quels",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "什么",
+    "怎么",
+    "哪",
+    "还是"
+   ]
+  },
+  {
+   "char": "那",
+   "slug": "那",
+   "pinyin": "nà",
+   "tone": 4,
+   "en": "that",
+   "fr": "cela ; ce…-là",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "那么",
+    "那样",
+    "那儿",
+    "那里",
+    "那边"
+   ]
+  },
+  {
+   "char": "那边",
+   "slug": "那边",
+   "pinyin": "nà biān",
+   "tone": 1,
+   "en": "that side; over there",
+   "fr": "de ce côté-là",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "那么",
+    "那样",
+    "那",
+    "那儿",
+    "那里"
+   ]
+  },
+  {
+   "char": "那儿",
+   "slug": "那儿",
+   "pinyin": "nàr",
+   "tone": 4,
+   "en": "there",
+   "fr": "là-bas",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "那么",
+    "那样",
+    "那",
+    "那里",
+    "那边"
+   ]
+  },
+  {
+   "char": "那里",
+   "slug": "那里",
+   "pinyin": "nà lǐ",
+   "tone": 3,
+   "en": "there",
+   "fr": "là-bas",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "那么",
+    "那样",
+    "那",
+    "那儿",
+    "那边"
+   ]
+  },
+  {
+   "char": "那些",
+   "slug": "那些",
+   "pinyin": "nà xiē",
+   "tone": 1,
+   "en": "those",
+   "fr": "ces…-là ; ceux-là",
+   "cat": "dem",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "男",
+   "slug": "男",
+   "pinyin": "nán",
+   "tone": 2,
+   "en": "male; man",
+   "fr": "homme ; masculin",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "zhan",
+    "先生",
+    "gege",
+    "baba",
+    "丈夫",
+    "男朋友",
+    "shenti",
+    "ren",
+    "nanhai"
+   ]
+  },
+  {
+   "char": "男朋友",
+   "slug": "男朋友",
+   "pinyin": "nán péng you",
+   "tone": 2,
+   "en": "boyfriend",
+   "fr": "petit ami",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "男",
+    "pengyou",
+    "丈夫"
+   ]
+  },
+  {
+   "char": "呢",
+   "slug": "呢",
+   "pinyin": "ne",
+   "tone": 0,
+   "en": "(particle) and you?; what about…?",
+   "fr": "(particule) et toi ? ; et… ?",
+   "cat": "gram",
+   "scene": true,
+   "confusable": [
+    "说话",
+    "吗",
+    "问",
+    "请问",
+    "问题"
+   ],
+   "hint": true
+  },
+  {
+   "char": "能",
+   "slug": "能",
+   "pinyin": "néng",
+   "tone": 2,
+   "en": "can; to be able to",
+   "fr": "pouvoir ; être capable de",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "可以",
+    "会"
+   ]
+  },
+  {
+   "char": "你",
+   "slug": "你",
+   "pinyin": "nǐ",
+   "tone": 3,
+   "en": "you",
+   "fr": "tu ; toi",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "您"
+   ]
+  },
+  {
+   "char": "你们",
+   "slug": "你们",
+   "pinyin": "nǐ men",
+   "tone": 3,
+   "en": "you (plural)",
+   "fr": "vous (pluriel)",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "们",
+    "我们",
+    "他们"
+   ]
+  },
+  {
+   "char": "年",
+   "slug": "年",
+   "pinyin": "nián",
+   "tone": 2,
+   "en": "year",
+   "fr": "an ; année",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "今年",
+    "去年",
+    "明年",
+    "天气"
+   ]
+  },
+  {
+   "char": "您",
+   "slug": "您",
+   "pinyin": "nín",
+   "tone": 2,
+   "en": "you (polite)",
+   "fr": "vous (politesse)",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "你"
+   ]
+  },
+  {
+   "char": "女",
+   "slug": "女",
+   "pinyin": "nǚ",
+   "tone": 3,
+   "en": "female; woman",
+   "fr": "femme ; féminin",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "zhan",
+    "mama",
+    "妻子",
+    "女朋友",
+    "漂亮",
+    "jiejie",
+    "nuhai",
+    "女士",
+    "ren"
+   ]
+  },
+  {
+   "char": "女儿",
+   "slug": "女儿",
+   "pinyin": "nǚ ér",
+   "tone": 2,
+   "en": "daughter",
+   "fr": "fille (de ses parents)",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "haizi",
+    "jiejie",
+    "meimei",
+    "nuhai",
+    "ren",
+    "家人",
+    "小朋友",
+    "小孩儿",
+    "小学生"
+   ]
+  },
+  {
+   "char": "女朋友",
+   "slug": "女朋友",
+   "pinyin": "nǚ péng you",
+   "tone": 2,
+   "en": "girlfriend",
+   "fr": "petite amie",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "女",
+    "pengyou",
+    "妻子"
+   ]
+  },
+  {
+   "char": "女士",
+   "slug": "女士",
+   "pinyin": "nǚ shì",
+   "tone": 4,
+   "en": "Ms.; lady",
+   "fr": "madame",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "zhan",
+    "漂亮",
+    "女",
+    "jiejie",
+    "nuhai",
+    "妻子"
+   ]
+  },
+  {
+   "char": "漂亮",
+   "slug": "漂亮",
+   "pinyin": "piào liang",
+   "tone": 4,
+   "en": "pretty; beautiful",
+   "fr": "joli ; beau",
+   "cat": "adj",
+   "scene": true,
+   "confusable": [
+    "好看",
+    "meimei",
+    "女",
+    "jiejie",
+    "nuhai",
+    "女士"
+   ]
+  },
+  {
+   "char": "七",
+   "slug": "七",
+   "pinyin": "qī",
+   "tone": 1,
+   "en": "seven",
+   "fr": "sept",
+   "cat": "num",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "起床",
+   "slug": "起床",
+   "pinyin": "qǐ chuáng",
+   "tone": 2,
+   "en": "to get out of bed",
+   "fr": "se lever (du lit)",
+   "cat": "daily",
+   "scene": true,
+   "confusable": [
+    "起来",
+    "chuang",
+    "zaoshang",
+    "早"
+   ]
+  },
+  {
+   "char": "千",
+   "slug": "千",
+   "pinyin": "qiān",
+   "tone": 1,
+   "en": "thousand",
+   "fr": "mille",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "多"
+   ]
+  },
+  {
+   "char": "前",
+   "slug": "前",
+   "pinyin": "qián",
+   "tone": 2,
+   "en": "front; before",
+   "fr": "devant ; avant",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "前面"
+   ]
+  },
+  {
+   "char": "请",
+   "slug": "请",
+   "pinyin": "qǐng",
+   "tone": 3,
+   "en": "please; to invite",
+   "fr": "s'il vous plaît ; inviter",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "请问",
+    "让",
+    "开",
+    "men",
+    "门口",
+    "进",
+    "出",
+    "位",
+    "yizi",
+    "zuo"
+   ]
+  },
+  {
+   "char": "请问",
+   "slug": "请问",
+   "pinyin": "qǐng wèn",
+   "tone": 4,
+   "en": "excuse me, may I ask…",
+   "fr": "excusez-moi, puis-je demander…",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "说话",
+    "请",
+    "对不起",
+    "不好意思",
+    "吗",
+    "呢",
+    "问",
+    "问题"
+   ]
+  },
+  {
+   "char": "去",
+   "slug": "去",
+   "pinyin": "qù",
+   "tone": 4,
+   "en": "to go",
+   "fr": "aller",
+   "cat": "move",
+   "scene": true,
+   "confusable": [
+    "上班",
+    "上学",
+    "到",
+    "走",
+    "进去",
+    "出去",
+    "上去",
+    "下去",
+    "回去",
+    "过去",
+    "往"
+   ]
+  },
+  {
+   "char": "去年",
+   "slug": "去年",
+   "pinyin": "qù nián",
+   "tone": 2,
+   "en": "last year",
+   "fr": "l'année dernière",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "年"
+   ]
+  },
+  {
+   "char": "认识",
+   "slug": "认识",
+   "pinyin": "rèn shi",
+   "tone": 4,
+   "en": "to know (someone); to meet",
+   "fr": "connaître ; faire connaissance",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "知道",
+    "介绍",
+    "pengyou",
+    "见",
+    "名字"
+   ]
+  },
+  {
+   "char": "日",
+   "slug": "日",
+   "pinyin": "rì",
+   "tone": 4,
+   "en": "day (of the month); sun",
+   "fr": "jour (du mois) ; soleil",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "今天",
+    "号"
+   ]
+  },
+  {
+   "char": "三",
+   "slug": "三",
+   "pinyin": "sān",
+   "tone": 1,
+   "en": "three",
+   "fr": "trois",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些"
+   ]
+  },
+  {
+   "char": "上班",
+   "slug": "上班",
+   "pinyin": "shàng bān",
+   "tone": 1,
+   "en": "to go to work; to be at work",
+   "fr": "aller au travail ; travailler",
+   "cat": "work",
+   "scene": true,
+   "confusable": [
+    "去",
+    "工作",
+    "正在",
+    "做",
+    "gongsi"
+   ]
+  },
+  {
+   "char": "上课",
+   "slug": "上课",
+   "pinyin": "shàng kè",
+   "tone": 4,
+   "en": "to attend class; to have class",
+   "fr": "aller en cours ; avoir cours",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "学",
+    "考试",
+    "班",
+    "课",
+    "教",
+    "jiaoshi",
+    "laoshi",
+    "xuesheng"
+   ]
+  },
+  {
+   "char": "上午",
+   "slug": "上午",
+   "pinyin": "shàng wǔ",
+   "tone": 3,
+   "en": "morning (before noon)",
+   "fr": "le matin (avant midi)",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "zaoshang",
+    "qing",
+    "tian",
+    "baitian",
+    "中午",
+    "下午"
+   ]
+  },
+  {
+   "char": "上学",
+   "slug": "上学",
+   "pinyin": "shàng xué",
+   "tone": 2,
+   "en": "to go to school",
+   "fr": "aller à l'école",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "去",
+    "开学",
+    "xuexiao",
+    "小学",
+    "中学",
+    "高中",
+    "daxue"
+   ]
+  },
+  {
+   "char": "少",
+   "slug": "少",
+   "pinyin": "shǎo",
+   "tone": 3,
+   "en": "few; little",
+   "fr": "peu",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "只",
+    "一",
+    "一点儿",
+    "有点儿"
+   ]
+  },
+  {
+   "char": "什么",
+   "slug": "什么",
+   "pinyin": "shén me",
+   "tone": 2,
+   "en": "what",
+   "fr": "quoi ; quel",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "哪",
+    "哪些",
+    "问题"
+   ]
+  },
+  {
+   "char": "生病",
+   "slug": "生病",
+   "pinyin": "shēng bìng",
+   "tone": 4,
+   "en": "to fall ill",
+   "fr": "tomber malade",
+   "cat": "health",
+   "scene": true,
+   "confusable": [
+    "睡",
+    "shuijiao",
+    "chuang",
+    "leng",
+    "re",
+    "病",
+    "看病",
+    "yisheng",
+    "teng"
+   ]
+  },
+  {
+   "char": "十",
+   "slug": "十",
+   "pinyin": "shí",
+   "tone": 2,
+   "en": "ten",
+   "fr": "dix",
+   "cat": "num",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "时候",
+   "slug": "时候",
+   "pinyin": "shí hou",
+   "tone": 2,
+   "en": "moment; when",
+   "fr": "moment ; quand",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "点",
+    "小时",
+    "分",
+    "分钟",
+    "现在",
+    "时",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "时间",
+   "slug": "时间",
+   "pinyin": "shí jiān",
+   "tone": 1,
+   "en": "time",
+   "fr": "le temps ; durée",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "一会儿",
+    "点",
+    "小时",
+    "分",
+    "分钟",
+    "现在",
+    "时",
+    "时候",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "事",
+   "slug": "事",
+   "pinyin": "shì",
+   "tone": 4,
+   "en": "matter; thing to do",
+   "fr": "affaire ; chose à faire",
+   "cat": "thing",
+   "scene": true,
+   "confusable": [
+    "东西",
+    "工作",
+    "事情",
+    "忙"
+   ]
+  },
+  {
+   "char": "是",
+   "slug": "是",
+   "pinyin": "shì",
+   "tone": 4,
+   "en": "to be",
+   "fr": "être",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "对"
+   ]
+  },
+  {
+   "char": "谁",
+   "slug": "谁",
+   "pinyin": "shéi",
+   "tone": 2,
+   "en": "who",
+   "fr": "qui",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "ren"
+   ]
+  },
+  {
+   "char": "睡",
+   "slug": "睡",
+   "pinyin": "shuì",
+   "tone": 4,
+   "en": "to sleep",
+   "fr": "dormir",
+   "cat": "daily",
+   "scene": true,
+   "confusable": [
+    "休息",
+    "生病",
+    "shuijiao",
+    "chuang",
+    "wanshang",
+    "晚",
+    "lei",
+    "没意思"
+   ]
+  },
+  {
+   "char": "说话",
+   "slug": "说话",
+   "pinyin": "shuō huà",
+   "tone": 4,
+   "en": "to talk; to speak",
+   "fr": "parler",
+   "cat": "speech",
+   "scene": true,
+   "confusable": [
+    "kou",
+    "问",
+    "吗",
+    "呢",
+    "吧",
+    "请问",
+    "没关系",
+    "汉语",
+    "shuo",
+    "叫",
+    "喂",
+    "告诉"
+   ]
+  },
+  {
+   "char": "四",
+   "slug": "四",
+   "pinyin": "sì",
+   "tone": 4,
+   "en": "four",
+   "fr": "quatre",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些"
+   ]
+  },
+  {
+   "char": "岁",
+   "slug": "岁",
+   "pinyin": "suì",
+   "tone": 4,
+   "en": "year (of age)",
+   "fr": "an(s) (âge)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "shengri",
+    "快乐",
+    "记得"
+   ]
+  },
+  {
+   "char": "他",
+   "slug": "他",
+   "pinyin": "tā",
+   "tone": 1,
+   "en": "he; him",
+   "fr": "il ; lui",
+   "cat": "pron",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "他们",
+   "slug": "他们",
+   "pinyin": "tā men",
+   "tone": 1,
+   "en": "they; them",
+   "fr": "ils ; eux",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "们",
+    "我们",
+    "你们"
+   ]
+  },
+  {
+   "char": "它",
+   "slug": "它",
+   "pinyin": "tā",
+   "tone": 1,
+   "en": "it",
+   "fr": "il ; elle (animal, chose)",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "mao",
+    "gou"
+   ]
+  },
+  {
+   "char": "它们",
+   "slug": "它们",
+   "pinyin": "tā men",
+   "tone": 1,
+   "en": "they; them (animals, things)",
+   "fr": "ils ; elles (animaux, choses)",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "们",
+    "mao",
+    "gou"
+   ]
+  },
+  {
+   "char": "她",
+   "slug": "她",
+   "pinyin": "tā",
+   "tone": 1,
+   "en": "she; her",
+   "fr": "elle",
+   "cat": "pron",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "她们",
+   "slug": "她们",
+   "pinyin": "tā men",
+   "tone": 1,
+   "en": "they; them (women)",
+   "fr": "elles",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "们"
+   ]
+  },
+  {
+   "char": "太",
+   "slug": "太",
+   "pinyin": "tài",
+   "tone": 4,
+   "en": "too (much)",
+   "fr": "trop",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [],
+   "hint": true
+  },
+  {
+   "char": "天气",
+   "slug": "天气",
+   "pinyin": "tiān qì",
+   "tone": 4,
+   "en": "weather",
+   "fr": "le temps (météo)",
+   "cat": "nature",
+   "scene": true,
+   "confusable": [
+    "下雨",
+    "yu",
+    "yin",
+    "qing",
+    "xue",
+    "tian",
+    "年"
+   ]
+  },
+  {
+   "char": "听见",
+   "slug": "听见",
+   "pinyin": "tīng jiàn",
+   "tone": 4,
+   "en": "to hear",
+   "fr": "entendre",
+   "cat": "sense",
+   "scene": true,
+   "confusable": [
+    "ting",
+    "好听",
+    "ge"
+   ]
+  },
+  {
+   "char": "同学",
+   "slug": "同学",
+   "pinyin": "tóng xué",
+   "tone": 2,
+   "en": "classmate",
+   "fr": "camarade de classe",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "小朋友",
+    "班",
+    "dajia",
+    "pengyou",
+    "xuesheng"
+   ]
+  },
+  {
+   "char": "外",
+   "slug": "外",
+   "pinyin": "wài",
+   "tone": 4,
+   "en": "outside; outer",
+   "fr": "dehors ; extérieur",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "左",
+    "左边",
+    "外面",
+    "外边",
+    "右",
+    "右边",
+    "旁边"
+   ]
+  },
+  {
+   "char": "外边",
+   "slug": "外边",
+   "pinyin": "wài bian",
+   "tone": 4,
+   "en": "outside",
+   "fr": "dehors",
+   "cat": "position",
+   "scene": true,
+   "confusable": [
+    "出门",
+    "出",
+    "外",
+    "外面",
+    "右",
+    "右边",
+    "旁边"
+   ]
+  },
+  {
+   "char": "玩",
+   "slug": "玩",
+   "pinyin": "wán",
+   "tone": 2,
+   "en": "to play; to have fun",
+   "fr": "jouer ; s'amuser",
+   "cat": "leisure",
+   "scene": true,
+   "confusable": [
+    "高兴",
+    "快乐",
+    "好玩儿"
+   ]
+  },
+  {
+   "char": "晚",
+   "slug": "晚",
+   "pinyin": "wǎn",
+   "tone": 3,
+   "en": "late",
+   "fr": "tard",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "睡",
+    "shuijiao",
+    "chuang",
+    "wanshang",
+    "lei"
+   ]
+  },
+  {
+   "char": "晚饭",
+   "slug": "晚饭",
+   "pinyin": "wǎn fàn",
+   "tone": 4,
+   "en": "dinner",
+   "fr": "dîner",
+   "cat": "food",
+   "scene": true,
+   "confusable": [
+    "fan",
+    "cai",
+    "yu2"
+   ]
+  },
+  {
+   "char": "喂",
+   "slug": "喂",
+   "pinyin": "wèi",
+   "tone": 4,
+   "en": "hello (on the phone)",
+   "fr": "allô",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "说话",
+    "shuo",
+    "叫",
+    "dadianhua",
+    "dianhua",
+    "shouji"
+   ]
+  },
+  {
+   "char": "问",
+   "slug": "问",
+   "pinyin": "wèn",
+   "tone": 4,
+   "en": "to ask",
+   "fr": "demander ; poser une question",
+   "cat": "speech",
+   "scene": true,
+   "confusable": [
+    "shuo",
+    "说话",
+    "吗",
+    "呢",
+    "请问",
+    "问题"
+   ]
+  },
+  {
+   "char": "问题",
+   "slug": "问题",
+   "pinyin": "wèn tí",
+   "tone": 2,
+   "en": "question; problem",
+   "fr": "question ; problème",
+   "cat": "thing",
+   "scene": true,
+   "confusable": [
+    "题",
+    "吗",
+    "呢",
+    "问",
+    "请问",
+    "什么"
+   ]
+  },
+  {
+   "char": "我",
+   "slug": "我",
+   "pinyin": "wǒ",
+   "tone": 3,
+   "en": "I; me",
+   "fr": "je ; moi",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "自己"
+   ]
+  },
+  {
+   "char": "我们",
+   "slug": "我们",
+   "pinyin": "wǒ men",
+   "tone": 3,
+   "en": "we; us",
+   "fr": "nous",
+   "cat": "pron",
+   "scene": true,
+   "confusable": [
+    "们",
+    "你们",
+    "他们"
+   ]
+  },
+  {
+   "char": "五",
+   "slug": "五",
+   "pinyin": "wǔ",
+   "tone": 3,
+   "en": "five",
+   "fr": "cinq",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些"
+   ]
+  },
+  {
+   "char": "午饭",
+   "slug": "午饭",
+   "pinyin": "wǔ fàn",
+   "tone": 4,
+   "en": "lunch",
+   "fr": "déjeuner",
+   "cat": "food",
+   "scene": true,
+   "confusable": [
+    "fan",
+    "cai",
+    "米饭"
+   ]
+  },
+  {
+   "char": "下班",
+   "slug": "下班",
+   "pinyin": "xià bān",
+   "tone": 1,
+   "en": "to finish work",
+   "fr": "quitter le travail",
+   "cat": "work",
+   "scene": true,
+   "confusable": [
+    "回",
+    "gongsi"
+   ]
+  },
+  {
+   "char": "下课",
+   "slug": "下课",
+   "pinyin": "xià kè",
+   "tone": 4,
+   "en": "to finish class",
+   "fr": "finir le cours",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "高兴"
+   ]
+  },
+  {
+   "char": "下午",
+   "slug": "下午",
+   "pinyin": "xià wǔ",
+   "tone": 3,
+   "en": "afternoon",
+   "fr": "l'après-midi",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "上午",
+    "zaoshang",
+    "qing",
+    "tian",
+    "baitian",
+    "中午"
+   ]
+  },
+  {
+   "char": "下雨",
+   "slug": "下雨",
+   "pinyin": "xià yǔ",
+   "tone": 3,
+   "en": "to rain",
+   "fr": "pleuvoir",
+   "cat": "nature",
+   "scene": true,
+   "confusable": [
+    "虽然",
+    "yu",
+    "yin",
+    "天气"
+   ]
+  },
+  {
+   "char": "先生",
+   "slug": "先生",
+   "pinyin": "xiān sheng",
+   "tone": 1,
+   "en": "Mr.; sir",
+   "fr": "monsieur",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "zhan",
+    "男",
+    "丈夫"
+   ]
+  },
+  {
+   "char": "现在",
+   "slug": "现在",
+   "pinyin": "xiàn zài",
+   "tone": 4,
+   "en": "now",
+   "fr": "maintenant",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "点",
+    "小时",
+    "分",
+    "分钟",
+    "时",
+    "时候",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "想",
+   "slug": "想",
+   "pinyin": "xiǎng",
+   "tone": 3,
+   "en": "to feel like; to think",
+   "fr": "avoir envie de ; penser",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "知道",
+    "希望",
+    "要",
+    "觉得",
+    "记得"
+   ]
+  },
+  {
+   "char": "小",
+   "slug": "小",
+   "pinyin": "xiǎo",
+   "tone": 3,
+   "en": "small",
+   "fr": "petit",
+   "cat": "adj",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "小朋友",
+   "slug": "小朋友",
+   "pinyin": "xiǎo péng yǒu",
+   "tone": 3,
+   "en": "child; kids",
+   "fr": "enfant ; petit camarade",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "pengyou",
+    "同学",
+    "dajia",
+    "小孩儿",
+    "haizi",
+    "小学生",
+    "儿子",
+    "didi",
+    "nanhai",
+    "女儿",
+    "meimei",
+    "nuhai"
+   ]
+  },
+  {
+   "char": "小时",
+   "slug": "小时",
+   "pinyin": "xiǎo shí",
+   "tone": 2,
+   "en": "hour (duration)",
+   "fr": "heure (durée)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "一会儿",
+    "点",
+    "分",
+    "分钟",
+    "现在",
+    "时",
+    "时候",
+    "时间",
+    "shoubiao"
+   ]
+  },
+  {
+   "char": "小学",
+   "slug": "小学",
+   "pinyin": "xiǎo xué",
+   "tone": 2,
+   "en": "primary school",
+   "fr": "école primaire",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "开学",
+    "上学",
+    "xuexiao",
+    "中学",
+    "高中",
+    "daxue"
+   ]
+  },
+  {
+   "char": "小学生",
+   "slug": "小学生",
+   "pinyin": "xiǎo xué shēng",
+   "tone": 1,
+   "en": "primary school pupil",
+   "fr": "écolier",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "zhan",
+    "小朋友",
+    "小孩儿",
+    "haizi",
+    "儿子",
+    "didi",
+    "nanhai",
+    "女儿",
+    "meimei",
+    "nuhai",
+    "大学生",
+    "中学生",
+    "xuesheng"
+   ]
+  },
+  {
+   "char": "些",
+   "slug": "些",
+   "pinyin": "xiē",
+   "tone": 1,
+   "en": "some; a few",
+   "fr": "quelques (indéfini)",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "一点儿",
+    "几",
+    "三",
+    "四",
+    "五",
+    "一些",
+    "有些",
+    "有的"
+   ]
+  },
+  {
+   "char": "谢谢",
+   "slug": "谢谢",
+   "pinyin": "xiè xie",
+   "tone": 4,
+   "en": "thank you",
+   "fr": "merci",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "不客气"
+   ]
+  },
+  {
+   "char": "新",
+   "slug": "新",
+   "pinyin": "xīn",
+   "tone": 1,
+   "en": "new",
+   "fr": "neuf ; nouveau",
+   "cat": "adj",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "星期",
+   "slug": "星期",
+   "pinyin": "xīng qī",
+   "tone": 1,
+   "en": "week",
+   "fr": "semaine",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "周"
+   ]
+  },
+  {
+   "char": "星期日",
+   "slug": "星期日",
+   "pinyin": "xīng qī rì",
+   "tone": 4,
+   "en": "Sunday",
+   "fr": "dimanche",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "周",
+    "星期天"
+   ]
+  },
+  {
+   "char": "星期天",
+   "slug": "星期天",
+   "pinyin": "xīng qī tiān",
+   "tone": 1,
+   "en": "Sunday",
+   "fr": "dimanche",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "周",
+    "星期日"
+   ]
+  },
+  {
+   "char": "休息",
+   "slug": "休息",
+   "pinyin": "xiū xi",
+   "tone": 1,
+   "en": "to rest",
+   "fr": "se reposer",
+   "cat": "daily",
+   "scene": true,
+   "confusable": [
+    "睡",
+    "shuijiao",
+    "没意思",
+    "zuo",
+    "shufu",
+    "yizi",
+    "lei"
+   ]
+  },
+  {
+   "char": "学",
+   "slug": "学",
+   "pinyin": "xué",
+   "tone": 2,
+   "en": "to learn",
+   "fr": "apprendre",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "上课",
+    "学习",
+    "读书",
+    "du",
+    "shu",
+    "有意思"
+   ]
+  },
+  {
+   "char": "学习",
+   "slug": "学习",
+   "pinyin": "xué xí",
+   "tone": 2,
+   "en": "to study",
+   "fr": "étudier",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "xie",
+    "没意思",
+    "学",
+    "读书",
+    "du",
+    "shu",
+    "有意思"
+   ]
+  },
+  {
+   "char": "要",
+   "slug": "要",
+   "pinyin": "yào",
+   "tone": 4,
+   "en": "to want; must",
+   "fr": "vouloir ; devoir",
+   "cat": "modal",
+   "scene": true,
+   "confusable": [
+    "想",
+    "觉得",
+    "记得"
+   ]
+  },
+  {
+   "char": "也",
+   "slug": "也",
+   "pinyin": "yě",
+   "tone": 3,
+   "en": "also; too",
+   "fr": "aussi",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "还"
+   ],
+   "hint": true
+  },
+  {
+   "char": "一",
+   "slug": "一",
+   "pinyin": "yī",
+   "tone": 1,
+   "en": "one",
+   "fr": "un",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "只",
+    "少"
+   ]
+  },
+  {
+   "char": "一半",
+   "slug": "一半",
+   "pinyin": "yī bàn",
+   "tone": 4,
+   "en": "one half",
+   "fr": "la moitié",
+   "cat": "num",
+   "scene": true,
+   "confusable": [
+    "半"
+   ]
+  },
+  {
+   "char": "一点儿",
+   "slug": "一点儿",
+   "pinyin": "yī diǎnr",
+   "tone": 3,
+   "en": "a little; a bit",
+   "fr": "un peu (de)",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "一些",
+    "些",
+    "有点儿",
+    "少"
+   ]
+  },
+  {
+   "char": "一些",
+   "slug": "一些",
+   "pinyin": "yī xiē",
+   "tone": 1,
+   "en": "some; a few",
+   "fr": "quelques ; un peu de",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "一点儿",
+    "几",
+    "三",
+    "四",
+    "五",
+    "些",
+    "有些",
+    "有的"
+   ]
+  },
+  {
+   "char": "有",
+   "slug": "有",
+   "pinyin": "yǒu",
+   "tone": 3,
+   "en": "to have; there is",
+   "fr": "avoir ; il y a",
+   "cat": "modal",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "有的",
+   "slug": "有的",
+   "pinyin": "yǒu de",
+   "tone": 3,
+   "en": "some (of them)",
+   "fr": "certains",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些",
+    "有些"
+   ]
+  },
+  {
+   "char": "有点儿",
+   "slug": "有点儿",
+   "pinyin": "yǒu diǎnr",
+   "tone": 3,
+   "en": "a bit; somewhat",
+   "fr": "un peu (devant un adjectif)",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "一点儿",
+    "少"
+   ],
+   "hint": true
+  },
+  {
+   "char": "有些",
+   "slug": "有些",
+   "pinyin": "yǒu xiē",
+   "tone": 1,
+   "en": "some; a number of",
+   "fr": "certains ; quelques-uns",
+   "cat": "quantity",
+   "scene": true,
+   "confusable": [
+    "些",
+    "一些",
+    "有的"
+   ]
+  },
+  {
+   "char": "元",
+   "slug": "元",
+   "pinyin": "yuán",
+   "tone": 2,
+   "en": "yuan (currency)",
+   "fr": "yuan (monnaie)",
+   "cat": "money",
+   "scene": true,
+   "confusable": [
+    "块",
+    "qian",
+    "贵"
+   ]
+  },
+  {
+   "char": "再",
+   "slug": "再",
+   "pinyin": "zài",
+   "tone": 4,
+   "en": "again; once more",
+   "fr": "de nouveau ; encore une fois",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "次",
+    "还"
+   ],
+   "hint": true
+  },
+  {
+   "char": "再见",
+   "slug": "再见",
+   "pinyin": "zài jiàn",
+   "tone": 4,
+   "en": "goodbye",
+   "fr": "au revoir",
+   "cat": "social",
+   "scene": true,
+   "confusable": [
+    "pengyou",
+    "见"
+   ]
+  },
+  {
+   "char": "在",
+   "slug": "在",
+   "pinyin": "zài",
+   "tone": 4,
+   "en": "to be at; at",
+   "fr": "se trouver à ; à",
+   "cat": "modal",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "早",
+   "slug": "早",
+   "pinyin": "zǎo",
+   "tone": 3,
+   "en": "early; good morning",
+   "fr": "tôt ; bonjour (le matin)",
+   "cat": "time",
+   "scene": true,
+   "confusable": [
+    "起床",
+    "chuang",
+    "zaoshang"
+   ]
+  },
+  {
+   "char": "早饭",
+   "slug": "早饭",
+   "pinyin": "zǎo fàn",
+   "tone": 4,
+   "en": "breakfast",
+   "fr": "petit déjeuner",
+   "cat": "food",
+   "scene": true,
+   "confusable": [
+    "fan",
+    "jidan"
+   ]
+  },
+  {
+   "char": "怎么",
+   "slug": "怎么",
+   "pinyin": "zěn me",
+   "tone": 3,
+   "en": "how",
+   "fr": "comment (faire)",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "哪",
+    "哪些",
+    "怎么样"
+   ]
+  },
+  {
+   "char": "怎么样",
+   "slug": "怎么样",
+   "pinyin": "zěn me yàng",
+   "tone": 4,
+   "en": "how is it?; how about it?",
+   "fr": "comment est-ce ? ; ça va ?",
+   "cat": "question",
+   "scene": true,
+   "confusable": [
+    "觉得",
+    "怎么"
+   ]
+  },
+  {
+   "char": "找",
+   "slug": "找",
+   "pinyin": "zhǎo",
+   "tone": 3,
+   "en": "to look for",
+   "fr": "chercher",
+   "cat": "action",
+   "scene": true,
+   "confusable": [
+    "东西"
+   ]
+  },
+  {
+   "char": "这",
+   "slug": "这",
+   "pinyin": "zhè",
+   "tone": 4,
+   "en": "this",
+   "fr": "ceci ; ce",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "这儿",
+    "这里",
+    "这边"
+   ]
+  },
+  {
+   "char": "这边",
+   "slug": "这边",
+   "pinyin": "zhè biān",
+   "tone": 1,
+   "en": "this side; over here",
+   "fr": "de ce côté-ci",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "这",
+    "这儿",
+    "这里"
+   ]
+  },
+  {
+   "char": "这儿",
+   "slug": "这儿",
+   "pinyin": "zhèr",
+   "tone": 4,
+   "en": "here",
+   "fr": "ici",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "这",
+    "这里",
+    "这边"
+   ]
+  },
+  {
+   "char": "这里",
+   "slug": "这里",
+   "pinyin": "zhè lǐ",
+   "tone": 3,
+   "en": "here",
+   "fr": "ici",
+   "cat": "dem",
+   "scene": true,
+   "confusable": [
+    "这",
+    "这儿",
+    "这边"
+   ]
+  },
+  {
+   "char": "这些",
+   "slug": "这些",
+   "pinyin": "zhè xiē",
+   "tone": 1,
+   "en": "these",
+   "fr": "ces ; ceux-ci",
+   "cat": "dem",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "真",
+   "slug": "真",
+   "pinyin": "zhēn",
+   "tone": 1,
+   "en": "really; true",
+   "fr": "vraiment ; vrai",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "很",
+    "对",
+    "好",
+    "不错"
+   ],
+   "hint": true
+  },
+  {
+   "char": "正在",
+   "slug": "正在",
+   "pinyin": "zhèng zài",
+   "tone": 4,
+   "en": "in the middle of (doing)",
+   "fr": "être en train de",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "正",
+    "着",
+    "工作",
+    "上班",
+    "做",
+    "上网",
+    "网上",
+    "diannao"
+   ],
+   "hint": true
+  },
+  {
+   "char": "知道",
+   "slug": "知道",
+   "pinyin": "zhī dào",
+   "tone": 4,
+   "en": "to know",
+   "fr": "savoir",
+   "cat": "mind",
+   "scene": true,
+   "confusable": [
+    "想",
+    "认识",
+    "会",
+    "懂",
+    "告诉"
+   ]
+  },
+  {
+   "char": "只",
+   "slug": "只",
+   "pinyin": "zhǐ",
+   "tone": 3,
+   "en": "only",
+   "fr": "seulement",
+   "cat": "adverb",
+   "scene": true,
+   "confusable": [
+    "少",
+    "一"
+   ],
+   "hint": true
+  },
+  {
+   "char": "中国",
+   "slug": "中国",
+   "pinyin": "zhōng guó",
+   "tone": 2,
+   "en": "China",
+   "fr": "la Chine",
+   "cat": "travel",
+   "scene": true,
+   "confusable": [
+    "中文",
+    "汉语",
+    "国",
+    "外国",
+    "出国"
+   ]
+  },
+  {
+   "char": "中文",
+   "slug": "中文",
+   "pinyin": "zhōng wén",
+   "tone": 2,
+   "en": "Chinese (language)",
+   "fr": "le chinois (langue)",
+   "cat": "lang",
+   "scene": true,
+   "confusable": [
+    "中国",
+    "shu",
+    "课",
+    "汉语",
+    "汉字",
+    "字",
+    "词",
+    "xie"
+   ]
+  },
+  {
+   "char": "中午",
+   "slug": "中午",
+   "pinyin": "zhōng wǔ",
+   "tone": 3,
+   "en": "noon",
+   "fr": "midi",
+   "cat": "day",
+   "scene": true,
+   "confusable": [
+    "上午",
+    "zaoshang",
+    "qing",
+    "tian",
+    "baitian",
+    "下午"
+   ]
+  },
+  {
+   "char": "中学",
+   "slug": "中学",
+   "pinyin": "zhōng xué",
+   "tone": 2,
+   "en": "secondary school",
+   "fr": "collège ; lycée",
+   "cat": "school",
+   "scene": true,
+   "confusable": [
+    "开学",
+    "上学",
+    "xuexiao",
+    "小学",
+    "高中",
+    "daxue"
+   ]
+  },
+  {
+   "char": "中学生",
+   "slug": "中学生",
+   "pinyin": "zhōng xué shēng",
+   "tone": 1,
+   "en": "secondary school student",
+   "fr": "collégien ; lycéen",
+   "cat": "people",
+   "scene": true,
+   "confusable": [
+    "ren",
+    "zhan",
+    "大学生",
+    "小学生",
+    "xuesheng"
+   ]
+  },
+  {
+   "char": "住",
+   "slug": "住",
+   "pinyin": "zhù",
+   "tone": 4,
+   "en": "to live (somewhere); to stay",
+   "fr": "habiter ; loger",
+   "cat": "action",
+   "scene": true,
+   "confusable": [
+    "jia",
+    "fangjian",
+    "间"
+   ]
+  },
+  {
+   "char": "字",
+   "slug": "字",
+   "pinyin": "zì",
+   "tone": 4,
+   "en": "character; written word",
+   "fr": "caractère ; mot écrit",
+   "cat": "lang",
+   "scene": true,
+   "confusable": [
+    "课",
+    "名字",
+    "意思",
+    "中文",
+    "汉语",
+    "汉字",
+    "词",
+    "xie"
+   ]
+  },
+  {
+   "char": "昨天",
+   "slug": "昨天",
+   "pinyin": "zuó tiān",
+   "tone": 1,
+   "en": "yesterday",
+   "fr": "hier",
+   "cat": "day",
+   "scene": true,
+   "confusable": []
+  },
+  {
+   "char": "做",
+   "slug": "做",
+   "pinyin": "zuò",
+   "tone": 4,
+   "en": "to do; to make",
+   "fr": "faire ; fabriquer",
+   "cat": "action",
+   "scene": true,
+   "confusable": [
+    "包",
+    "做饭",
+    "工作",
+    "正在",
+    "上班"
+   ]
+  },
+  {
+   "char": "做饭",
+   "slug": "做饭",
+   "pinyin": "zuò fàn",
+   "tone": 4,
+   "en": "to cook",
+   "fr": "faire la cuisine",
+   "cat": "daily",
+   "scene": true,
+   "confusable": [
+    "做",
+    "fan",
+    "cai"
+   ]
   }
  ]
 }
