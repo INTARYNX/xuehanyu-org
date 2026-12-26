@@ -124,10 +124,12 @@ const titleOf = base => (width(base + BRAND) <= 58 ? base + BRAND : fit(base, 58
 const wordUrl = w => `/mot/${w.slug}.html`;
 const deepLink = w => `/app.html?w=${encodeURIComponent(w.char)}&l=${w.level}`;
 
-const FOOTER = [['/textes/', 'Textes'], ['/films/', 'Films'], ['/dialogues/', 'Dialogues'], ['/grammaire/', 'Grammaire'], ['/vocabulaire-hsk-1.html', 'Vocabulaire HSK 1'], ['/vocabulaire-hsk-2.html', 'Vocabulaire HSK 2']]
+const FOOTER = [['/textes/', 'Textes', 'Texts'], ['/films/', 'Films', 'Films'], ['/dialogues/', 'Dialogues', 'Dialogues'], ['/grammaire/', 'Grammaire', 'Grammar'], ['/vocabulaire-hsk-1.html', 'Vocabulaire HSK 1', 'HSK 1 vocabulary'], ['/vocabulaire-hsk-2.html', 'Vocabulaire HSK 2', 'HSK 2 vocabulary']]
   .filter(([u]) => existsSync(join(ROOT, 'texts', { '/textes/': 'hsk1.json', '/films/': 'films.json' }[u] || '')));
 
-function shell({ title, desc, canonical, body, jsonld, extraHead = '', base = false }) {
+/** `titleEn` : la page existe aussi en anglais ; elle reçoit le sélecteur FR / EN (lang.js, seo.js). */
+function shell({ title, desc, canonical, body, jsonld, extraHead = '', base = false, titleEn = '' }) {
+  const L = (en, attr = 'data-en') => (titleEn ? ` ${attr}="${esc(en)}"` : '');
   return `<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -159,21 +161,27 @@ ${extraHead}<link rel="stylesheet" href="/fonts/manrope.css?v=${V}">
 <div id="paper-bg" aria-hidden="true"></div>
 <div class="app">
   <header class="topbar">
-    <a class="brand" href="/" aria-label="xuehanyu.org"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
+    <a class="brand" href="/" aria-label="xuehanyu.org"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>${titleEn ? `
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Langue" data-en-label="Language">
+        <button type="button" data-lang="fr" class="active" aria-pressed="true" aria-label="Français" lang="fr">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+      </div>
+    </div>` : ''}
   </header>
   <nav class="site-nav" aria-label="Navigation">
-    <a href="/"><i class="fa-solid fa-house"></i><span>Accueil</span></a>
-    <a href="/app.html"><i class="fa-solid fa-book-open"></i><span>Dictionnaire</span></a>
-    <a href="/quiz.html"><i class="fa-solid fa-images"></i><span>Quiz d'images</span></a>
-    <a href="/lessons.html"><i class="fa-solid fa-comments"></i><span>Leçons</span></a>
+    <a href="/"><i class="fa-solid fa-house"></i><span${L('Home')}>Accueil</span></a>
+    <a href="/app.html"><i class="fa-solid fa-book-open"></i><span${L('Dictionary')}>Dictionnaire</span></a>
+    <a href="/quiz.html"><i class="fa-solid fa-images"></i><span${L('Image quiz')}>Quiz d'images</span></a>
+    <a href="/lessons.html"><i class="fa-solid fa-comments"></i><span${L('Lessons')}>Leçons</span></a>
   </nav>
-  <main class="seo-main">
+  <main class="seo-main"${L(titleEn, 'data-title-en')}>
 ${body}
   </main>
   <footer class="seo-footer">
-    <nav aria-label="Lire et réviser">${FOOTER.map(([u, t]) => `<a href="${u}">${t}</a>`).join(' ')}</nav>
-    <p>Entièrement gratuit · sans publicité · sans traçage</p>
-    Données <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" rel="noopener">CC-CEDICT</a> et
+    <nav aria-label="Lire et réviser"${L('Read and review', 'data-en-label')}>${FOOTER.map(([u, t, en]) => `<a href="${u}"${L(en)}>${t}</a>`).join(' ')}</nav>
+    <p${L('Completely free · no ads · no tracking')}>Entièrement gratuit · sans publicité · sans traçage</p>
+    ${titleEn ? '<span data-en="Data:">Données</span>' : 'Données'} <a href="https://www.mdbg.net/chinese/dictionary?page=cc-cedict" rel="noopener">CC-CEDICT</a> ${titleEn ? '<span data-en="and">et</span>' : 'et'}
     <a href="https://chine.in/mandarin/open/CFDICT/" rel="noopener">CFDICT</a> (CC BY-SA) ·
     <a href="/">xuehanyu.org</a>
   </footer>

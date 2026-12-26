@@ -43,11 +43,13 @@ const DICTIONARY = [
 ];
 
 let server, browser, base;
+let stalled = null;        // adresses auxquelles le serveur ne répond plus : ni donnée ni erreur, comme un réseau de téléphone figé
 
 before(async () => {
   if (skip) return;
   server = createServer(async (req, res) => {
     const url = new URL(req.url, 'http://x').pathname;
+    if (stalled && stalled.test(url)) return;
     if (url === '/data/hsk1.json') {
       res.writeHead(200, { 'content-type': TYPES['.json'] });
       return res.end(JSON.stringify(DICTIONARY));
@@ -782,6 +784,7 @@ test('lessons: the card is byte-for-byte the dictionary\'s (one implementation, 
   try {
     await dict.p.waitForSelector('#detail .word-hero');
     await openFamilyWord(les.p, '爸爸');
+    for (const x of [dict.p, les.p]) await x.waitForSelector('.word-examples .q-example');      // les phrases arrivent après la fiche
     const a = strip(await dict.p.innerHTML('#detail'));
     const b = strip(await les.p.innerHTML('#wordBody'));
     assert.ok(a.length > 500, 'the dictionary card is unexpectedly small');
@@ -1214,7 +1217,7 @@ test('lessons → quiz: « Apprendre ces mots » learns the words of that lesson
       return deck.filter(w => !words.includes(w.char)).map(w => w.char);
     });
     assert.deepEqual(outside, []);
-    await p.click('#sessionClose');
+    await p.evaluate(() => document.getElementById('sessionClose').click());      // sans voix sur la machine de test, un avis peut couvrir le bouton
     await p.click('#focusLesson button');
     assert.equal(await p.isVisible('#focusLesson'), false);
     assert.ok(!p.url().includes('lesson='));
@@ -1254,4 +1257,86 @@ test('no page asks a third-party server for anything (the site promises « sans 
       assert.deepEqual([...new Set(out)].filter(h => h !== 'analytics.mintaka.cc'), [], name);      // our own anonymous counter
     } finally { await ctx.close(); }
   }
+});
+
+for (const [what, rx] of [['the data', /\.json$/], ['the whole site', /./]]) {
+  test(`quiz: when the network stalls on ${what} (no error, no answer), the installed app opens from its cache`, { skip }, async () => {
+    const ctx = await browser.newContext({ viewport: VIEWPORTS.phone });
+    try {
+      const p = await ctx.newPage();
+      await p.route(u => !u.toString().startsWith(base), r => r.abort());
+      await p.goto(`${base}/quiz.html`);
+      await p.waitForFunction(() => navigator.serviceWorker.controller);
+      stalled = rx;
+      await p.goto(`${base}/quiz.html`, { waitUntil: 'commit', timeout: 15000 });
+      await p.waitForSelector('.level-tab[data-level="2"]', { timeout: 15000 });
+      await p.waitForSelector('#learnBtn:not([disabled])', { timeout: 5000 });
+      await p.click('#learnBtn');
+      await p.waitForSelector('.intro-card', { timeout: 5000 });
+    } finally { stalled = null; await ctx.close(); }
+  });
+}
+
+test('quiz: a failed load is tried again when the learner taps the button', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  try {
+    const p = await ctx.newPage();
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    await p.route('**/manifest.json', r => r.abort());
+    await p.goto(`${base}/quiz.html`);
+    await p.waitForFunction(() => document.getElementById('hubNote').textContent === 'Erreur de chargement');
+    await p.unroute('**/manifest.json');
+    await p.click('#startBtn');
+    await p.waitForSelector('.level-tab[data-level="2"]', { timeout: 5000 });
+  } finally { await ctx.close(); }
+});
+
+test('quiz: the hub at rest animates nothing; a tap animates one word, then it rests again', { skip }, async () => {
+  const { p, ctx, errors } = await open('quiz.html', 'phone');
+  try {
+    await p.waitForSelector('#nextWords canvas');
+    assert.equal(await p.evaluate(() => Scenes.playing()), 0);
+    const blank = await p.evaluate(() => { const c = document.querySelector('#nextWords canvas'); return !c.getContext('2d').getImageData(0, 0, c.width, c.height).data.some((v, i) => i % 4 !== 3 && v < 200); });
+    assert.equal(blank, false, 'the still picture is empty');
+    await p.click('#nextWords .nw:has(canvas)');
+    assert.equal(await p.evaluate(() => Scenes.playing()), 1);
+    await p.waitForFunction(() => Scenes.playing() === 0, null, { timeout: 9000 });
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
+});
+
+const READING = ['films/index.html', 'films/titanic.html', 'textes/index.html', 'textes/le-chat-et-le-lait.html', 'dialogues/index.html', 'dialogues/h2-cafe.html', 'grammaire/index.html', 'grammaire/hsk1-shi.html'];
+test('reading pages: the FR / EN switch translates the page, shows one translation, and is remembered', { skip: skip || (!existsSync(path.join(ROOT, 'films/titanic.html')) && 'pages non générées') }, async () => {
+  const { p, ctx, errors } = await open('films/titanic.html', 'phone');
+  try {
+    const shown = sel => p.$$eval(sel, e => e.filter(x => x.offsetParent).length);
+    assert.ok(await shown('.tr-fr') > 0);
+    assert.equal(await shown('.tr-en'), 0);
+    await p.click('.lang-switch [data-lang="en"]');
+    assert.equal(await shown('.tr-fr'), 0);
+    assert.ok(await shown('.tr-en') > 0);
+    assert.equal(await p.textContent('#playAll span'), 'Listen to all');
+    await p.click('[data-toggle="tr"]');
+    assert.equal(await shown('.tr-en'), 0);
+    for (const page of READING) {
+      await p.goto(`${base}/${page}`);
+      assert.equal(await p.getAttribute('html', 'lang'), 'en', page);
+      // plus un mot de français visible, et le chinois toujours marqué
+      const left = await p.evaluate(() => {
+        const fr = /[éèêàçù«»]|\b(les|des|mots|avec|une|dans|pour|du|et)\b/i, bad = [];
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        for (let n; (n = w.nextNode());) {
+          const e = n.parentElement, s = n.data.trim();
+          if (!s || !e.offsetParent || e.closest('script, .py, .read-py, .lang-switch, [lang^="zh"]')) continue;
+          if (fr.test(s.replace(/Amélie|café/g, '')) || /[\u4e00-\u9fff]/.test(s)) bad.push(s.slice(0, 80));
+        }
+        return bad;
+      });
+      assert.deepEqual(left, [], page);
+      assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${page}: overflow`);
+    }
+    await p.click('.lang-switch [data-lang="fr"]');
+    assert.match(await p.textContent('h1'), /是\s: être/);
+    assert.deepEqual(errors, []);
+  } finally { await ctx.close(); }
 });

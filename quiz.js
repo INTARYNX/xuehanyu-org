@@ -345,7 +345,7 @@ function gradeWord(word, ok) {
   cards[word.slug] = SRS.grade(cards[word.slug], ok);
   if (ok) known.add(word.slug); else known.delete(word.slug);      // quel que soit l'exercice
   saveStore();
-  if (typeof updateHub === 'function') updateHub();
+  if (view === 'hub') updateHub();                                 // caché pendant une séance : showHub le remet à jour
 }
 
 // -------------------------------------------------------------------------
@@ -472,12 +472,19 @@ function updateNextWords(fresh) {
   nextShown = key;
   box.hidden = !fresh.length;
   box.innerHTML = fresh.map(w => `<button type="button" class="nw" aria-label="${esc(w.char)}, ${esc(w.pinyin)} : ${esc(meaningOf(w))}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${picture(w)}<b lang="zh-Hans">${esc(w.char)}</b></button>`).join('');
-  box.querySelectorAll('.nw').forEach((b, i) => b.addEventListener('click', () => speak(fresh[i].char)));
-  playScenes(box);
+  box.querySelectorAll('.nw').forEach((b, i) => b.addEventListener('click', () => {
+    speak(fresh[i].char);
+    if (typeof Scenes !== 'undefined') Scenes.play(b.querySelector('canvas'));
+  }));
+  if (typeof Scenes !== 'undefined') Scenes.mount(box, { still: true });      // cinq animations en continu occupaient tout le téléphone : chacune se lance au toucher
 }
 
+const wordMapCard = document.querySelector('.word-map-card');
+wordMapCard?.addEventListener('toggle', () => updateWordMap());
+
 /** « Mes mots » : tout le niveau d'un coup d'œil, chaque mot mène à sa fiche du dictionnaire. */
-function updateWordMap(words) {
+function updateWordMap(words = LEVEL_WORDS[currentLevel] || []) {
+  if (wordMapCard && !wordMapCard.open) return;       // replié : des centaines de liens pour rien
   document.getElementById('wordMap').innerHTML = words.map(w => {
     const cls = isSolid(w) ? 'solid' : cards[w.slug] || known.has(w.slug) ? 'seen' : '';
     return `<a class="wm ${cls}" lang="zh-Hans" href="app.html?w=${encodeURIComponent(w.char)}&l=${currentLevel}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${esc(w.char)}</a>`;
@@ -929,6 +936,7 @@ function startSession(kind = 'free') {
     onlyDue = false;
   }
   if (!deck.length) {
+    if (loadFailed) init();                            // un nouvel essai : le réseau est peut-être revenu
     hubNote.textContent = !WORDS.length ? (loadFailed ? t().error : t().loading) : due ? t().noDue : t().noWords;
     showHub();
     return;
@@ -1078,17 +1086,14 @@ document.addEventListener('visibilitychange', () => {
 
 /** Charge l'index des niveaux puis le manifeste de chaque niveau. */
 async function loadData() {
-  const res = await fetch(INDEX_URL);
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  const index = await res.json();
-  LEVELS = index.levels || [];
-
-  for (const lvl of LEVELS) {
-    const r = await fetch(`assets/img/${lvl.manifest}`);
+  const json = async url => {
+    const r = await fetch(url);
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    const m = await r.json();
-    LEVEL_WORDS[lvl.id] = (m.words || []).map(w => ({ ...w, level: lvl.id }));
-  }
+    return r.json();
+  };
+  LEVELS = (await json(INDEX_URL)).levels || [];
+  const manifests = await Promise.all(LEVELS.map(l => json(`assets/img/${l.manifest}`)));       // ensemble, pas l'un après l'autre
+  LEVELS.forEach((l, i) => { LEVEL_WORDS[l.id] = (manifests[i].words || []).map(w => ({ ...w, level: l.id })); });
   WORDS = Object.values(LEVEL_WORDS).flat();
   if (!LEVEL_WORDS[currentLevel]) {
     currentLevel = LEVELS.length ? LEVELS[0].id : 1;
@@ -1105,12 +1110,15 @@ function buildLevelTabs() {
 }
 
 let loadFailed = false;
-(async function init() {
+async function init() {
+  loadFailed = false;
   try {
     lang = Lang.get();
     Lang.set(lang);
+    const examples = Examples.load();       // ordre des mots neufs et phrases d'exemple, demandés en même temps
     await loadData();
-    await Examples.load();       // ordre des mots neufs et phrases d'exemple
+    buildLevelTabs();                       // les niveaux n'attendent pas les phrases d'exemple
+    await examples;
     await focusFromUrl();
     buildLevelTabs();
     buildDeck();
@@ -1122,4 +1130,6 @@ let loadFailed = false;
     hubNote.textContent = t().error;
     setVersion();
   }
-})();
+}
+init();
+window.addEventListener('online', () => { if (loadFailed) init(); });

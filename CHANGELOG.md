@@ -27,6 +27,9 @@
 - Meanings: slang and vulgar senses are filtered out of the dictionary data; 55 meanings corrected, and no quiz question offers two right answers.
 - 19 recordings with a wrong tone or a cut-off syllable redone; recordings carry a version, so returning visitors get the new ones.
 - Accessibility: names, headings, landmarks and contrast fixed until axe-core reports nothing on any screen; full English for labels, parts of speech and credits.
+- Installed app: when the phone's network stalls without an error, pages and data come from the cache after 2 seconds instead of waiting forever; a failed load of the quiz is tried again on tap or when the network returns.
+- Quiz hub: the next-words pictures are still and play when tapped, animations are capped at 30 frames per second and stop off screen (the hub kept the processor busy all the time).
+- Texts, films, dialogues and grammar pages have the FR / EN switch of the other pages; one *Translation* button replaces *Français* and *English*.
 
 ## Unreleased — interface redesign
 

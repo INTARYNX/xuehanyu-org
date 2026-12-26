@@ -10,12 +10,16 @@ const Lang = (() => {
   const get = () => { if (forced) return forced; try { return localStorage.getItem(KEY) === 'en' ? 'en' : 'fr'; } catch { return 'fr'; } };
   /**
    * Petits textes fixes d'une page, traduits dans le HTML même : `data-en="…"` pour le texte d'un élément,
-   * `data-en-label="…"` pour son aria-label. Le français est celui de la page, gardé au premier passage.
+   * `data-en-html="…"` s'il contient des balises (caractères chinois marqués, liens), `data-en-label="…"` pour son aria-label. Le français est celui de la page, gardé au premier passage.
    */
   function fixed(l) {
     document.querySelectorAll('[data-en]').forEach(e => {
       e.dataset.fr ??= e.textContent;
       e.textContent = l === 'en' ? e.dataset.en : e.dataset.fr;
+    });
+    document.querySelectorAll('[data-en-html]').forEach(e => {
+      e.dataset.frHtml ??= e.innerHTML;
+      e.innerHTML = l === 'en' ? e.dataset.enHtml : e.dataset.frHtml;
     });
     document.querySelectorAll('[data-en-label]').forEach(e => {
       e.dataset.frLabel ??= e.getAttribute('aria-label');

@@ -1,8 +1,8 @@
 // Service worker: makes the app usable offline once visited.
-// - same-origin pages, scripts, styles and data: network first, cache as fallback
+// - same-origin pages, scripts, styles and data: network first, cache as fallback (also when the network stalls)
 // - images and pinned CDN assets: cache first (they never change in place)
 // Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
-const VERSION = 'v30';
+const VERSION = 'v31';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
@@ -32,6 +32,30 @@ async function store(req, res) {
   return res;
 }
 
+/**
+ * Réseau d'abord, mais sans l'attendre sans fin : sur un téléphone, une connexion figée ne renvoie ni réponse ni
+ * erreur, et la page restait vide alors que tout était en cache. Passé le délai, on sert le cache ; la réponse, si elle
+ * arrive, le met à jour. Pendant les secondes qui suivent, les autres fichiers ne refont pas l'attente.
+ */
+const PATIENCE = 2000, PATIENCE_OTHER_VERSION = 5000, SLOW_FOR = 15000;
+let slowUntil = 0;
+async function networkFirst(req, url) {
+  const exact = () => caches.match(req);
+  const any = async () => (await exact()) || caches.match(req, { ignoreSearch: true });
+  const net = fetch(req).then(res => { slowUntil = 0; return store(req, res); })
+    .catch(async () => (await any()) || Response.error());
+  const late = (async () => {
+    // un script en cache sous une autre version (?v=) : on laisse plus de temps au bon
+    const wait = Date.now() < slowUntil ? 0 : url.searchParams.has('v') && !(await exact()) ? PATIENCE_OTHER_VERSION : PATIENCE;
+    await new Promise(ok => setTimeout(ok, wait));
+    const hit = await any();
+    if (!hit) return net;
+    slowUntil = Date.now() + SLOW_FOR;
+    return hit;
+  })();
+  return Promise.race([net, late]);
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || !req.url.startsWith('http')) return;
@@ -42,13 +66,10 @@ self.addEventListener('fetch', e => {
 
   const fixed = sameOrigin && /^\/(audio\/[ltw]|strokes|fonts|vendor\/fontawesome\/webfonts)\//.test(url.pathname);     // ne changent pas sous le même nom
   if (!sameOrigin || req.destination === 'image' || fixed) {
-    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => store(req, res))
-      .catch(async () => (await caches.match(req, { ignoreSearch: true })) || Response.error())));     // hors ligne : mieux vaut l'ancien enregistrement que rien
+    e.respondWith(caches.match(req).then(hit => hit || networkFirst(req, url)));     // hors ligne ou réseau figé : mieux vaut l'ancienne version que rien
     return;
   }
-  e.respondWith(
-    fetch(req).then(res => store(req, res)).catch(async () => (await caches.match(req)) || caches.match(req, { ignoreSearch: true }))
-  );
+  e.respondWith(networkFirst(req, url));
 });
 
 // ---------------------------------------------------------------- push (rappel quotidien)

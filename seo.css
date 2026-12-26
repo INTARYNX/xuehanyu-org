@@ -73,7 +73,8 @@
 .py { color: var(--accent); font-weight: 600; }
 .hz { font-family: var(--hanzi); }
 .tr-en { color: var(--ink-soft); }
-.no-py .py, .no-fr .tr-fr, .no-en .tr-en { display: none; }
+/* une seule traduction à la fois, celle de la langue choisie en haut de la page (lang.js) */
+html:lang(fr) .tr-en, html:lang(en) .tr-fr, .no-py .py, .no-tr .tr-fr, .no-tr .tr-en { display: none; }
 .seo-main .card > h2:first-child { margin-top: 0; }
 .read-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; padding: 0.5rem 0; background: var(--surface); }
 .read-tools .chip {
@@ -144,7 +145,7 @@
 .film-note { padding: 0.7rem 1rem; background: var(--surface-2); border-radius: var(--r-md); }
 .seo-main .film-title { margin: 1.2rem 0 0.8rem; font-size: 1.15rem; }
 .film-title span { display: block; }
-.no-py .film-title .read-py, .no-fr .film-title .tr-fr { display: none; }
+.no-py .film-title .read-py, .no-tr .film-title .tr-fr, .no-tr .film-title .tr-en, html:lang(fr) .film-title .tr-en, html:lang(en) .film-title .tr-fr { display: none; }
 .film-title .read-zh { font-size: clamp(1.7rem, 6vw, 2.3rem); }
 .film-list li { display: flex; align-items: flex-start; gap: 0.8rem; }
 .film-list li > div { min-width: 0; }

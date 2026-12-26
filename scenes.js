@@ -4,6 +4,7 @@
 //
 //   Scenes.has('也')            le mot a-t-il une scène ?
 //   Scenes.html('也', 'classe') le <canvas> à insérer dans un gabarit
+//   Scenes.mount(racine, { still: true })   dessine une image fixe ; Scenes.play(canvas, s) l'anime quelques secondes
 //   Scenes.mount(racine)        anime tous les canvas de `racine` (s'arrête seul quand ils quittent la page)
 //
 // Conventions : le locuteur (« moi ») est en ROUGE, l'interlocuteur (« toi ») en BLEU ; le repère rouge qui
@@ -537,26 +538,50 @@ const Scenes = (() => {
 
   const live = new Set(); let raf = 0;
   const calm = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FRAME = 1000 / 30 - 4;             // 30 images par seconde suffisent, et laissent du temps aux appuis
+  let last = 0;
+  // Un canvas hors de l'écran ne se dessine pas : une page ouverte sans rien faire ne doit pas occuper le téléphone.
+  const seen = typeof IntersectionObserver === 'function' ? new IntersectionObserver(list => {
+    for (const e of list) for (const s of live) if (s.el === e.target) s.off = !e.isIntersecting;
+    wake();
+  }, { rootMargin: '80px' }) : null;
+  function drop(s) { live.delete(s); if (seen) seen.unobserve(s.el); }
+  function wake() { if (!raf && [...live].some(s => !s.off)) raf = requestAnimationFrame(frame); }
+  function still(cv) {
+    const px = cv.clientWidth ? Math.min(800, Math.round(cv.clientWidth * Math.min(2, window.devicePixelRatio || 1))) : cv.width;
+    if (cv.width !== px) cv.width = cv.height = px;
+    draw(cv.getContext('2d'), cv.dataset.scene, STILL_AT[cv.dataset.scene] || STILL, px);
+  }
+  function add(cv, until = Infinity) {
+    for (const s of live) if (s.el === cv) { s.until = until; return; }
+    live.add({ el: cv, word: cv.dataset.scene, t0: performance.now(), until });
+    if (seen) seen.observe(cv);
+    wake();
+  }
+  /** Anime un dessin fixe pendant quelques secondes, puis le remet au repos. */
+  function play(cv, seconds = 5) { if (cv && has(cv.dataset.scene) && !calm()) add(cv, performance.now() + seconds * 1000); }
   function frame(now) {
     raf = 0;
+    if (now - last < FRAME) { wake(); return; }
+    last = now;
     for (const s of live) {
-      if (!s.el.isConnected) { live.delete(s); continue; }
+      if (!s.el.isConnected) { drop(s); continue; }
+      if (now > s.until) { drop(s); still(s.el); continue; }
+      if (s.off) continue;
       const w = s.el.clientWidth; if (!w) continue;                                  // caché : on attend
       const px = Math.min(800, Math.round(w * Math.min(2, window.devicePixelRatio || 1)));
       if (s.el.width !== px) { s.el.width = s.el.height = px; }
-      try { draw(s.el.getContext('2d'), s.word, (now - s.t0) / 1000, px); } catch (e) { console.error(s.word, e); live.delete(s); }
+      try { draw(s.el.getContext('2d'), s.word, (now - s.t0) / 1000, px); } catch (e) { console.error(s.word, e); drop(s); }
     }
-    if (live.size) raf = requestAnimationFrame(frame);
+    wake();
   }
-  function mount(root) {
+  function mount(root, opts = {}) {
     root.querySelectorAll('canvas[data-scene]').forEach(cv => {
       if (cv.dataset.on || !has(cv.dataset.scene)) return;
       cv.dataset.on = '1';
-      if (calm()) { draw(cv.getContext('2d'), cv.dataset.scene, STILL_AT[cv.dataset.scene] || STILL, cv.width); return; }
-      live.add({ el: cv, word: cv.dataset.scene, t0: performance.now() });
+      if (opts.still || calm()) still(cv); else add(cv);
     });
-    if (live.size && !raf) raf = requestAnimationFrame(frame);
   }
-  return { has, html, mount, draw, words: () => Object.keys(SC), playing: () => live.size };
+  return { has, html, mount, play, draw, words: () => Object.keys(SC), playing: () => live.size };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = Scenes;
