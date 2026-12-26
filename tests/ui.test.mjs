@@ -1340,3 +1340,54 @@ test('reading pages: the FR / EN switch translates the page, shows one translati
     assert.deepEqual(errors, []);
   } finally { await ctx.close(); }
 });
+
+async function lessonPage(prepare) {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  const p = await ctx.newPage();
+  await p.route(u => !u.toString().startsWith(base), r => r.abort());
+  await p.route('**/audio/**', r => r.abort());
+  await prepare(p);
+  await p.goto(`${base}/lessons.html`);
+  return { p, ctx };
+}
+const comeBack = p => p.evaluate(() => { document.dispatchEvent(new Event('visibilitychange')); });
+
+test('lessons: a failed load is tried again by itself', { skip }, async () => {
+  let tries = 0;
+  const { p, ctx } = await lessonPage(p => p.route('**/lessons/hsk1.json', r => ++tries === 1 ? r.abort() : r.continue()));
+  try {
+    await p.waitForSelector('.loading[data-i18n="loadError"]');
+    await p.waitForSelector('.exchange', { timeout: 6000 });
+    assert.equal(tries, 2);
+    const twice = await p.evaluate(() => GRAMMAR.length - new Set(GRAMMAR.map(g => g.id)).size);
+    assert.equal(twice, 0, 'grammar points loaded twice');
+  } finally { await ctx.close(); }
+});
+
+test('lessons: coming back to the app shows the lesson when the first load is stuck, or when it was emptied', { skip }, async () => {
+  let tries = 0;
+  const { p, ctx } = await lessonPage(p => p.route('**/lessons/hsk1.json', r => { if (++tries > 1) return r.continue(); }));   // le premier appel ne répond jamais
+  try {
+    await p.waitForTimeout(500);
+    assert.equal(await p.$$eval('.exchange', l => l.length), 0);
+    await comeBack(p);
+    await p.waitForSelector('.exchange', { timeout: 2000 });
+    await p.evaluate(() => { dialogue.innerHTML = ''; });
+    await comeBack(p);
+    assert.ok(await p.$$eval('.exchange', l => l.length) > 0);
+  } finally { await ctx.close(); }
+});
+
+test('lessons: network stuck, the cached copy is shown after a few seconds', { skip }, async () => {
+  const { p, ctx } = await lessonPage(() => {});
+  try {
+    await p.waitForSelector('.exchange');
+    await p.evaluate(async () => {
+      const c = await caches.open('test');
+      await c.addAll([1, 2].flatMap(n => ['', '-vocab', '-grammar'].map(f => `lessons/hsk${n}${f}.json`)));
+    });
+    await p.route('**/lessons/*.json', () => {});
+    await p.reload();
+    await p.waitForSelector('.exchange', { timeout: 6000 });
+  } finally { await ctx.close(); }
+});

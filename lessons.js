@@ -45,6 +45,8 @@ const I18N = {
     pathCount: (n, total) => `${n} / ${total} revues`,
     firstName: 'prénom',
     learnWords: 'Apprendre ces mots',
+    loading: 'Chargement…',
+    loadError: 'Chargement impossible pour l’instant. Nouvel essai dans quelques secondes…',
   },
   en: {
     navHome:      'Home',
@@ -83,6 +85,8 @@ const I18N = {
     pathCount: (n, total) => `${n} / ${total} reviewed`,
     firstName: 'first name',
     learnWords: 'Learn these words',
+    loading: 'Loading…',
+    loadError: 'Could not load yet. Trying again in a few seconds…',
   },
 };
 
@@ -590,23 +594,64 @@ window.addEventListener('storage', e => {
   updateReviewButton();
 });
 
+const CACHE_AFTER = 3000, GIVE_UP_AFTER = 20000;
+/** Un fichier de données. Réseau figé ou en échec (fréquent quand l'app installée se réveille) : la copie en cache. */
+async function getJson(url) {
+  const ctl = new AbortController();
+  const giveUp = setTimeout(() => ctl.abort(), GIVE_UP_AFTER);
+  const net = fetch(url, { signal: ctl.signal }).then(r => {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  });
+  const cached = async () => {
+    const hit = await caches.match(url, { ignoreSearch: true });
+    if (!hit) throw new Error('hors cache : ' + url);
+    return hit.json();
+  };
+  const late = new Promise(r => setTimeout(r, CACHE_AFTER)).then(cached).catch(() => net);
+  try { return await Promise.race([net.catch(cached), late]); }
+  finally { clearTimeout(giveUp); }
+}
+
+let retryTimer = 0, retryWait = 2000;
+/** Retour dans l'app ou réseau revenu : si la leçon n'est pas à l'écran, on la recharge sans attendre. */
+function ensureLesson() {
+  if (document.hidden) return;
+  if (!LESSONS.length) { retryWait = 2000; init(); }
+  else if (!dialogue.querySelector('.exchange')) selectLesson(currentLesson);
+}
+document.addEventListener('visibilitychange', ensureLesson);
+window.addEventListener('pageshow', e => { if (e.persisted) ensureLesson(); });
+window.addEventListener('online', ensureLesson);
+
+/** Peut être relancé pendant un essai resté bloqué : le premier qui aboutit affiche la leçon. */
 async function init() {
+  clearTimeout(retryTimer);
   loadReviewed();
   if (Lang.get() !== lang) setLang(Lang.get());      // tout de suite : la page ne reste pas en français pendant le chargement
-  const load = (level, file) => fetch(`lessons/hsk${level}${file}.json`).then(r => r.json());
+  const load = (level, file) => getJson(`lessons/hsk${level}${file}.json`);
   try {
+    const sets = {}, points = [];
     await Promise.all(LEVELS.map(async level => {
       const [lr, vr, gr] = await Promise.all([
         load(level, ''),
         load(level, '-vocab'),
         load(level, '-grammar').catch(() => ({ points: [] })),   // la grammaire est un plus : sans elle, la leçon reste complète
       ]);
-      SETS[level] = { lessons: lr.lessons || [], words: vr.words || {} };
-      GRAMMAR.push(...(gr.points || []));
+      sets[level] = { lessons: lr.lessons || [], words: vr.words || {} };
+      points.push(...(gr.points || []));
     }));
+    if (LESSONS.length) return;                      // un autre essai a déjà abouti
+    SETS = sets;
+    GRAMMAR = points;
     VOCAB = Object.assign({}, ...LEVELS.map(level => SETS[level].words));
   } catch (err) {
-    dialogue.innerHTML = `<div class="loading">${lang === 'fr' ? 'Chargement impossible.' : 'Could not load.'}</div>`;
+    if (LESSONS.length) return;
+    console.error(err);
+    dialogue.innerHTML = `<div class="loading" data-i18n="loadError">${t('loadError')}</div>`;
+    clearTimeout(retryTimer);
+    retryTimer = setTimeout(init, retryWait);
+    retryWait = Math.min(retryWait * 2, 15000);
     return;
   }
   // resume where the learner left off: the last level opened, its first lesson not reviewed yet

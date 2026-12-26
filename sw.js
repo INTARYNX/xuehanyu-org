@@ -2,7 +2,7 @@
 // - same-origin pages, scripts, styles and data: network first, cache as fallback (also when the network stalls)
 // - images and pinned CDN assets: cache first (they never change in place)
 // Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
-const VERSION = 'v31';
+const VERSION = 'v32';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
