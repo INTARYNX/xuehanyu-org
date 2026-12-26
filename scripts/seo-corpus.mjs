@@ -6,6 +6,8 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
 
+import { nameEn, enUrl, localize, slugify } from './seo-lang.mjs';
+
 const LessonsPinyin = createRequire(import.meta.url)('../lessons-pinyin.js');
 
 // Une page de grammaire par mot-clé, pas par point : plusieurs points des leçons expliquent le même mot, et une page
@@ -72,6 +74,11 @@ const GROUPS = [
   { level: 2, slug: 'de-adverbe-complement', en: "the way of doing something", key: '得 et 地', title: "la manière d'agir", ids: ['h2_de_comp', 'h2_de_adv'], tok: ['得', '地'] },
   { level: 2, slug: 'keneng-xiwang', en: "supposing, hoping", key: '可能 et 希望', title: 'supposer, espérer', ids: ['h2_keneng', 'h2_xiwang'], tok: ['可能', '希望'] },
 ];
+// Les adresses anglaises des pages de grammaire dont le nom est en français ; les autres gardent leur pinyin.
+const SLUG_EN = {
+  classificateurs: 'measure-words', 'classificateurs-2': 'measure-words-2', questions: 'question-words', 'heure-date': 'time-date', 'zai-encore': 'zai-again',
+  'duree-le': 'duration-le', resultat: 'result', direction: 'direction', 'de-nom': 'de-noun', 'de-adverbe-complement': 'de-adverb-complement', 'duo-shao-verbe': 'duo-shao-verb',
+};
 const TOKENS = { h2_zui: ['最'], h2_haishi: ['还是'], h2_rang: ['让'] };
 const RX = { h2_shihou: /的时候/, h2_suiran: /虽然/, h2_yinwei: /因为|所以/ };
 // Films racontés : un mot du texte dont l'illustration (la nôtre) ouvre la page ; jamais d'affiche, de photo ni de logo.
@@ -114,6 +121,8 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
     films.push(load(t, { slug, kind: 'film', url: `/films/${slug}.html`, name: t.film.fr, nameEn: t.film.en }));
   }
   const docs = [...texts, ...films, ...dialogues];
+  // Une adresse anglaise vient du titre anglais : le changer change l'adresse.
+  for (const d of docs) nameEn(d.url, d.kind === 'dialogue' ? `/en${d.url}` : `/en/${d.kind}s/${slugify(d.nameEn)}.html`.replace('/textes/', '/texts/'));
   const KIND_EN = { texte: 'Text', film: 'Film', dialogue: 'Dialogue' };
   const KIND = { texte: 'Texte', film: 'Film', dialogue: 'Dialogue' };
   // Les enregistrements arrivent après les textes : une phrase n'a son bouton, et une page ne promet l'audio, que si les fichiers existent.
@@ -135,7 +144,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
       + `<p class="py">${esc(say(s))}</p><p class="hz" lang="zh-Hans">${text}</p><p class="tr-fr">${zh(s.fr)}</p><p class="tr-en" lang="en">${zh(s.en)}</p></div></li>`;
   };
   const tools = `<div class="read-tools" hidden>
-        <button type="button" class="chip" id="playAll"><i class="fa-solid fa-play" aria-hidden="true"></i> <span>Tout écouter</span></button>
+        <button type="button" class="chip" id="playAll"><i class="fa-solid fa-play" aria-hidden="true"></i> <span${en('Listen to all')}>Tout écouter</span></button>
         <button type="button" class="chip" data-toggle="py" aria-pressed="true">Pinyin</button>
         <button type="button" class="chip" data-toggle="tr" aria-pressed="true"${en('Translation')}>Traduction</button>
         <button type="button" class="chip" id="printPage"${en('Print')}>Imprimer</button>
@@ -161,21 +170,25 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
     const a = list[i - 1], b = list[i + 1];
     return `<nav class="seo-pager" aria-label="Pages voisines" data-en-label="Nearby pages">${a ? `<a href="${a.url}" rel="prev"${en(`← ${a.nameEn}`)}>← ${zh(a.name)}</a>` : '<span></span>'}<a href="${hub}"${en(labelEn)}>${label}</a>${b ? `<a href="${b.url}" rel="next"${en(`${b.nameEn} →`)}>${zh(b.name)} →</a>` : '<span></span>'}</nav>`;
   };
-  const extraHead = `<script defer src="/speech.js?v=${V}"></script>\n<script defer src="/lang.js?v=${V}"></script>\n<script defer src="/seo.js?v=${V}"></script>\n`;
+  const extraHead = `<script defer src="/speech.js?v=${V}"></script>\n<script defer src="/seo.js?v=${V}"></script>\n`;
   const pages = [];
-  const page = ({ url, title, titleEn, desc, trail, html, ld = {}, level, priority = '0.7' }) => pages.push({
-    url, priority,
-    html: shell({
-      title, titleEn: `${titleEn} | xuehanyu`, desc, canonical: url, extraHead, base: true, body: `    ${crumbs(trail)}\n${html}`,
-      jsonld: { '@context': 'https://schema.org', '@graph': [
-        { '@type': 'LearningResource', name: title, description: desc, url: SITE + url, inLanguage: ['zh-Hans', 'fr', 'en'], isAccessibleForFree: true,
-          ...(level ? { educationalLevel: `HSK ${level}` } : {}), publisher: { '@type': 'Organization', name: 'xuehanyu', url: SITE + '/' }, ...ld },
-        breadcrumb(trail, url),
-      ] },
-    }),
-  });
   const pickTitle = (...options) => options.flatMap(t => [`${t} | xuehanyu`, t]).find(t => width(t) <= 60) || fit(options[options.length - 1], 60, width);
   const pickDesc = (...options) => options.find(t => t.length <= 158) || fit(options[options.length - 1], 158);
+  /** Une page de lecture : `html` porte les deux langues, localize() n'en garde qu'une. */
+  const page = ({ url, title, titleEn, desc, descEn, trail, html, ld = {}, ldEn = ld, level, priority = '0.7' }) => pages.push({
+    url, priority,
+    html: lang => {
+      const en = lang === 'en', name = en ? pickTitle(...[titleEn].flat()) : title, description = en ? descEn : desc, own = en ? enUrl(url) : url;
+      return shell({
+        lang, url, title: name, desc: description, extraHead, base: true, body: `    ${localize(`${crumbs(trail)}\n${html}`, lang)}`,
+        jsonld: { '@context': 'https://schema.org', '@graph': [
+          { '@type': 'LearningResource', name, description, url: SITE + own, inLanguage: ['zh-Hans', lang], isAccessibleForFree: true,
+            ...(level ? { educationalLevel: `HSK ${level}` } : {}), publisher: { '@type': 'Organization', name: 'xuehanyu', url: SITE + '/' }, ...(en ? ldEn : ld) },
+          breadcrumb(en ? trail.map(([, u, n]) => [n, u && enUrl(u)]) : trail, own),
+        ] },
+      });
+    },
+  });
 
   // ------------------------------------------------------------------ grammaire : une page par mot-clé
   const grouped = new Set(GROUPS.flatMap(g => g.ids));
@@ -193,6 +206,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
     g.keyEn = g.key.replace(' et ', ' and ');
     g.nameEn = g.en ? `${g.keyEn}: ${g.en}` : g.points[0].title.en;
     g.url = `/grammaire/hsk${g.level}-${g.slug}.html`;
+    nameEn(g.url, `/en/grammar/hsk${g.level}-${SLUG_EN[g.slug] || g.slug}.html`);
     for (const p of g.points) p.page = g;
     const used = new Set(g.points.map(p => lessonOf.get(p.lesson)?.exchanges[p.line].hanzi));
     const hit = s => (g.tok ? g.tok.some(t => s.words.includes(t)) : g.rx.test(s.hanzi)) && !(g.not && g.not.test(s.hanzi));
@@ -227,7 +241,13 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
         : pickDesc(`${d.scene.fr} Dialogue HSK ${d.level} avec pinyin, traduction, audio, vocabulaire et grammaire.`, `${d.name} : dialogue HSK ${d.level} en ${d.lines.length} répliques, avec pinyin, traduction française et anglaise, audio, vocabulaire et grammaire.`);
       page({
         url: d.url, title, desc, level: d.level, trail: [HOME, [label, hub, labelEn], [d.name, null, d.nameEn]],
-        titleEn: `${d.nameEn}: HSK ${d.level} Chinese ${isText ? 'text' : 'dialogue'}`,
+        titleEn: isText
+          ? [`HSK ${d.level} Chinese text with pinyin and translation: ${d.nameEn}`, `HSK ${d.level} Chinese text with pinyin: ${d.nameEn}`, `HSK ${d.level} Chinese text: ${d.nameEn}`]
+          : [`HSK ${d.level} Chinese dialogue with pinyin and translation: ${d.nameEn}`, `HSK ${d.level} Chinese dialogue with pinyin: ${d.nameEn}`, `HSK ${d.level} Chinese dialogue: ${d.nameEn}`],
+        descEn: isText
+          ? pickDesc(`${d.summary.en} HSK ${d.level} text of ${d.chars} characters, with pinyin, translation${d.audio ? ', audio' : ''} and questions.`, `${d.summary.en} HSK ${d.level} text with pinyin and translation.`, d.summary.en)
+          : pickDesc(`${d.scene.en} HSK ${d.level} dialogue with pinyin, translation, audio, vocabulary and grammar.`, `${d.nameEn}: an HSK ${d.level} dialogue in ${d.lines.length} lines, with pinyin, English translation, audio, vocabulary and grammar.`),
+        ldEn: { learningResourceType: isText ? 'Reading text' : 'Dialogue', ...(isText ? { alternateName: d.title.hanzi } : {}) },
         ld: { learningResourceType: isText ? 'Texte de lecture' : 'Dialogue', ...(isText ? { alternateName: d.title.hanzi } : {}) },
         html: `    <article class="card read">
       <h1>${isText ? `<span class="read-zh" lang="zh-Hans">${esc(d.title.hanzi)}</span> <span class="read-py">${esc(say(d.title))}</span> ` : ''}<span${en(d.nameEn)}>${zh(d.name)}</span></h1>
@@ -237,7 +257,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
       ${body(d)}${isText ? `\n      <p class="read-learn">${learn(d, 'Apprendre les mots de ce texte', 'Learn the words of this text')}</p>` : ''}
     </article>
     ${isText ? questions(d) : ''}${pts.length ? `<section class="card"><h2${en('The grammar of the dialogue')}>La grammaire du dialogue</h2>
-      <ul class="gram-list">${pts.map(p => `<li><a href="${p.page.url}"${en(p.title.en)}>${zh(p.title.fr)}</a> <span>${zh(p.pattern)}</span></li>`).join('')}</ul>
+      <ul class="gram-list">${pts.map(p => `<li><a href="${p.page.url}"${en(p.title.en)}>${zh(p.title.fr)}</a> <span${en(LessonsPinyin.patternEn(p.pattern))}>${zh(p.pattern)}</span></li>`).join('')}</ul>
     </section>` : ''}
     ${lexicon(d)}
     <section class="card read-next"><h2${en('Keep going')}>Pour continuer</h2>
@@ -259,14 +279,17 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   films.forEach((d, i) => {
     const f = d.film, people = f.director.split(/,\s*/);
     page({
-      url: d.url, level: d.level, trail: [HOME, ['Films', '/films/', 'Films'], [f.fr, null, f.en]], titleEn: `${f.en} in easy Chinese (HSK 2)`,
+      url: d.url, level: d.level, trail: [HOME, ['Films', '/films/', 'Films'], [f.fr, null, f.en]], 
+      titleEn: [`${f.en} retold in easy Chinese (HSK 2), with pinyin and translation`, `${f.en} in easy Chinese (HSK 2), pinyin and translation`, `${f.en} retold in easy Chinese (HSK 2)`, `${f.en} in easy Chinese (HSK 2)`, `${f.en} in easy Chinese`],
+      descEn: pickDesc(`${f.en} (${f.year}) retold in Chinese with HSK 1 and 2 words only: ${d.chars} characters, pinyin, sentence-by-sentence translation${d.audio ? ', audio' : ''} and questions.`, `${f.en} (${f.year}) retold in Chinese with HSK 1 and 2 words only, with pinyin and translation.`),
       title: pickTitle(`${f.fr} raconté en chinois facile (HSK 2), avec pinyin et traduction`, `${f.fr} en chinois facile (HSK 2), pinyin et traduction`, `${f.fr} raconté en chinois facile (HSK 2)`, `${f.fr} en chinois facile (HSK 2)`, `${f.fr} en chinois facile`),
       desc: pickDesc(`${f.fr} (${f.year}) raconté en chinois avec les mots du HSK 1 et 2 : ${d.chars} caractères, pinyin, traduction phrase par phrase${d.audio ? ', audio' : ''} et questions.`, `${f.fr} (${f.year}) raconté en chinois avec les mots du HSK 1 et 2, pinyin et traduction.`),
       ld: { learningResourceType: 'Texte de lecture', alternateName: d.title.hanzi, about: { '@type': 'Movie', name: f.fr, ...(f.en !== f.fr ? { alternateName: f.en } : {}), director: people.map(name => ({ '@type': 'Person', name })), datePublished: String(f.year) } },
+      ldEn: { learningResourceType: 'Reading text', alternateName: d.title.hanzi, about: { '@type': 'Movie', name: f.en, director: people.map(name => ({ '@type': 'Person', name })), datePublished: String(f.year) } },
       html: `    <article class="card read">
       <div class="film-head">${filmPicture(d, true)}<div>
         <h1${en(f.en)}>${zh(f.fr)}</h1>
-        <dl class="film-facts">${f.en !== f.fr ? `<dt${en(NOT_ENGLISH.includes(d.slug) ? 'English title' : 'Original title')}>Titre ${NOT_ENGLISH.includes(d.slug) ? 'anglais' : 'original'}</dt><dd lang="en">${esc(f.en)}</dd>` : ''}<dt${en('Year')}>Année</dt><dd>${f.year}</dd><dt${en('Directed by')}>Réalisation</dt><dd${en(people.join(' and '))}>${esc(people.join(' et '))}</dd>
+        <dl class="film-facts">${f.en !== f.fr ? `<dt data-only="fr">Titre ${NOT_ENGLISH.includes(d.slug) ? 'anglais' : 'original'}</dt><dd data-only="fr" lang="en">${esc(f.en)}</dd>` : ''}<dt${en('Year')}>Année</dt><dd>${f.year}</dd><dt${en('Directed by')}>Réalisation</dt><dd${en(people.join(' and '))}>${esc(people.join(' et '))}</dd>
           <dt${en('Title in China')}>Titre en Chine</dt><dd><span lang="zh-Hans">${esc(f.zh)}</span> <span class="py">${esc(f.pinyin)}</span> <small${en('(words outside the HSK 1 and 2 lists)')}>(mots hors des listes HSK 1 et 2)</small></dd></dl>
         ${badges(d)}
         <p${en(d.summary.en)}>${zh(d.summary.fr)}</p>
@@ -291,7 +314,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
     const first = VOUS.reduce((s, [a, b]) => s.replace(a, b), g.points[0].text.fr);
     page({
       url: g.url, title, desc: pickDesc(`${g.name}. ${first} Avec exemples, pinyin et traduction.`, `${g.name}. ${first}`), level: g.level,
-      titleEn: `HSK ${g.level} Chinese grammar: ${g.nameEn}`, trail: [HOME, ['Grammaire', '/grammaire/', 'Grammar'], [g.name, null, g.nameEn]], ld: { learningResourceType: 'Point de grammaire' },
+      titleEn: [`HSK ${g.level} Chinese grammar: ${g.nameEn}`, `HSK ${g.level} grammar: ${g.nameEn}`], descEn: pickDesc(`${g.nameEn}. ${g.points[0].text.en} With examples, pinyin and translation.`, `${g.nameEn}. ${g.points[0].text.en}`), ldEn: { learningResourceType: 'Grammar point' }, trail: [HOME, ['Grammaire', '/grammaire/', 'Grammar'], [g.name, null, g.nameEn]], ld: { learningResourceType: 'Point de grammaire' },
       html: `    <article class="card read">
       <h1${en(g.nameEn)}>${zh(g.name)}</h1>
       <p class="seo-badges"><span class="level-badge">HSK ${g.level}</span></p>
@@ -299,7 +322,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
       ${g.points.map(p => {
         const d = lessonOf.get(p.lesson), s = d.lines[p.line];
         return `<section class="gram-point"><h2${en(p.title.en)}>${zh(p.title.fr)}</h2>
-        <p class="gram-pattern">${zh(p.pattern)}</p>
+        <p class="gram-pattern"${en(LessonsPinyin.patternEn(p.pattern))}>${zh(p.pattern)}</p>
         <p${en(p.text.en)}>${zh(VOUS.reduce((t, [a, b]) => t.replace(a, b), p.text.fr))}</p>
         <ol class="phrases">${line(s, null, p.mark)}</ol>
         <p class="from">Dialogue <a href="${d.url}"${en(d.nameEn)}>${zh(d.name)}</a></p></section>`;
@@ -320,6 +343,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   if (texts.length) page({
     url: '/textes/', priority: '0.8', trail: [HOME, ['Textes', null, 'Texts']], titleEn: 'HSK 1 and HSK 2 Chinese texts with pinyin and translation',
     title: 'Textes chinois HSK 1 et HSK 2 avec pinyin et traduction',
+    descEn: pickDesc(`${texts.length} easy Chinese texts written with HSK 1 and HSK 2 words only: pinyin, sentence-by-sentence translation${texts.every(d => d.audio) ? ', audio' : ''} and questions.`),
     desc: pickDesc(`${texts.length} textes chinois faciles, écrits avec les seuls mots du HSK 1 et du HSK 2 : pinyin, traduction phrase par phrase${texts.every(d => d.audio) ? ', audio' : ''} et questions.`),
     html: `    <article class="card"><h1${en('Chinese texts with pinyin and translation')}>Textes chinois avec pinyin et traduction</h1>
       <p${en(`${texts.length} short texts written only with words from the HSK 1 and HSK 2 lists. Each sentence has its pinyin${texts.every(d => d.audio) ? ', its translation and a button to listen to it' : ' and its translation'}. You can hide the pinyin or the translation, and print the page.`)}>${texts.length} textes courts écrits avec les seuls mots des listes HSK 1 et HSK 2. Chaque phrase a son pinyin${texts.every(d => d.audio) ? ", sa traduction et un bouton pour l'écouter" : ' et sa traduction'}. Vous pouvez masquer le pinyin ou la traduction, et imprimer la page.</p></article>
@@ -330,6 +354,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   if (films.length) page({
     url: '/films/', priority: '0.8', level: 2, trail: [HOME, ['Films', null, 'Films']], titleEn: 'Films retold in easy Chinese (HSK 2), with pinyin',
     title: pickTitle('Films racontés en chinois facile (HSK 2), avec pinyin'),
+    descEn: pickDesc(`${films.length} famous films retold in Chinese with HSK 1 and HSK 2 words only: pinyin, sentence-by-sentence translation${films.every(d => d.audio) ? ', audio' : ''} and questions.`),
     desc: pickDesc(`${films.length} films célèbres racontés en chinois avec les seuls mots du HSK 1 et du HSK 2 : pinyin, traduction phrase par phrase${films.every(d => d.audio) ? ', audio' : ''} et questions.`),
     html: `    <article class="card"><h1${en('Films you already know, in easy Chinese')}>Les films que vous connaissez, en chinois facile</h1>
       <p${en(`You already know the story, so the Chinese is easier to follow. Here are ${films.length} films retold only with words from the HSK 1 and HSK 2 lists, ${rangeEn(films)}, with pinyin and a translation of each sentence.`)}>Vous connaissez déjà l'histoire : vous comprendrez mieux le chinois. Voici ${films.length} films racontés avec les seuls mots des listes HSK 1 et HSK 2, ${range(films)}, avec le pinyin et la traduction de chaque phrase.</p>
@@ -339,6 +364,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   page({
     url: '/dialogues/', priority: '0.8', trail: [HOME, ['Dialogues', null, 'Dialogues']], titleEn: 'HSK 1 and HSK 2 Chinese dialogues with pinyin and audio',
     title: 'Dialogues chinois HSK 1 et HSK 2 avec pinyin et audio',
+    descEn: `${dialogues.length} Chinese dialogues written with HSK 1 and HSK 2 words only: pinyin, translation, audio and grammar points.`,
     desc: `${dialogues.length} dialogues chinois écrits avec les seuls mots du HSK 1 et du HSK 2 : pinyin, traduction, audio et points de grammaire.`,
     html: `    <article class="card"><h1${en('Chinese dialogues with pinyin and translation')}>Dialogues chinois avec pinyin et traduction</h1>
       <p${en(`${dialogues.length} everyday dialogues, written only with words from the HSK 1 and HSK 2 lists. Each line has its pinyin, its translation and its recording.`)}>${dialogues.length} dialogues de la vie courante, écrits avec les seuls mots des listes HSK 1 et HSK 2. Chaque réplique a son pinyin, sa traduction et son audio.</p></article>
@@ -347,6 +373,7 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   page({
     url: '/grammaire/', priority: '0.8', trail: [HOME, ['Grammaire', null, 'Grammar']], titleEn: 'HSK 1 and HSK 2 Chinese grammar, with examples',
     title: 'Grammaire chinoise HSK 1 et HSK 2, avec exemples',
+    descEn: `${points.length} HSK 1 and HSK 2 Chinese grammar points explained in plain English, each with sentences in context, pinyin and translation.`,
     desc: `${points.length} points de grammaire chinoise HSK 1 et HSK 2 expliqués en français, chacun avec des phrases en contexte, le pinyin et la traduction.`,
     html: `    <article class="card"><h1${en('HSK 1 and HSK 2 Chinese grammar')}>Grammaire chinoise HSK 1 et HSK 2</h1>
       <p${en(`${points.length} grammar points, grouped by keyword. Each page gives the rule, the pattern and sentences taken from the dialogues${texts.length ? ' and texts' : ''} of the site.`)}>${points.length} points de grammaire, réunis par mot-clé. Chaque page donne la règle, le modèle et des phrases tirées des dialogues${texts.length ? ' et des textes' : ''} du site.</p></article>
@@ -356,23 +383,25 @@ export function buildCorpus({ ROOT, SITE, V, esc, zh, nb, fit, width, short, she
   // ------------------------------------------------------------------ liens depuis les fiches de mots et les listes
   const uses = new Map();
   for (const d of docs) for (const c of d.words) (uses.get(c) || uses.set(c, []).get(c)).push(d);
-  const count = (n, one) => (n ? `${n} ${one}${n > 1 ? 's' : ''}` : '');
-  const wordLinks = w => {
-    const list = w.level <= 2 && uses.get(w.char);
+  const wordLinks = (w, lang) => {
+    const list = w.level <= 2 && uses.get(w.char), eng = lang === 'en';
     if (!list) return '';
     const freq = d => d.lines.reduce((n, s) => n + s.words.filter(x => x === w.char).length, 0) / d.lines.length;
     const pick = kind => list.filter(d => d.kind === kind).sort((a, b) => freq(b) - freq(a));
-    const t = pick('texte'), f = pick('film'), g = pick('dialogue');
-    return `      <h2>À lire avec ce mot</h2>
-      <p>Ce mot figure dans ${[count(t.length, 'texte'), count(f.length, 'film') && `${count(f.length, 'film')} raconté${f.length > 1 ? 's' : ''}`, count(g.length, 'dialogue')].filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' et $1')}.</p>
-      <ul class="gram-list">${[...t.slice(0, 4), ...f.slice(0, 3), ...g.slice(0, 4)].map(d => `<li><a href="${d.url}">${zh(d.name)}</a> <span>${KIND[d.kind].toLowerCase()} HSK ${d.level}</span></li>`).join('')}</ul>
+    const t = pick('texte'), f = pick('film'), g = pick('dialogue'), s = n => (n > 1 ? 's' : '');
+    const counts = (eng ? [t.length && `${t.length} text${s(t.length)}`, f.length && `${f.length} film summar${f.length > 1 ? 'ies' : 'y'}`, g.length && `${g.length} dialogue${s(g.length)}`]
+      : [t.length && `${t.length} texte${s(t.length)}`, f.length && `${f.length} film${s(f.length)} raconté${s(f.length)}`, g.length && `${g.length} dialogue${s(g.length)}`])
+      .filter(Boolean).join(', ').replace(/, ([^,]*)$/, eng ? ' and $1' : ' et $1');
+    return `      <h2>${eng ? 'Read with this word' : 'À lire avec ce mot'}</h2>
+      <p>${eng ? `This word appears in ${counts}` : `Ce mot figure dans ${counts}`}.</p>
+      <ul class="gram-list">${[...t.slice(0, 4), ...f.slice(0, 3), ...g.slice(0, 4)].map(d => `<li><a href="${d.url}">${zh(eng ? d.nameEn : d.name)}</a> <span>${eng ? `HSK ${d.level} ${KIND_EN[d.kind].toLowerCase()}` : `${KIND[d.kind].toLowerCase()} HSK ${d.level}`}</span></li>`).join('')}</ul>
 `;
   };
-  const levelLinks = level => {
-    const t = texts.filter(d => d.level === level), g = dialogues.filter(d => d.level === level);
+  const levelLinks = (level, lang) => {
+    const t = texts.filter(d => d.level === level), g = dialogues.filter(d => d.level === level), eng = lang === 'en';
     if (!g.length) return '';
-    const ul = x => `<ul class="gram-list">${x.map(d => `<li><a href="${d.url}">${zh(d.name)}</a></li>`).join('')}</ul>`;
-    return `\n    <section class="card">${t.length ? `<h2>Textes HSK ${level}</h2>${ul(t)}` : ''}${level === 2 && films.length ? `<h2>Films racontés HSK 2</h2>${ul(films)}` : ''}<h2>Dialogues HSK ${level}</h2>${ul(g)}<h2>Grammaire HSK ${level}</h2>${ul(grammar.filter(x => x.level === level))}</section>`;
+    const ul = (fr, name, x) => `<h2>${eng ? name : fr}</h2><ul class="gram-list">${x.map(d => `<li><a href="${d.url}">${zh(eng ? d.nameEn : d.name)}</a></li>`).join('')}</ul>`;
+    return `\n    <section class="card">${t.length ? ul(`Textes HSK ${level}`, `HSK ${level} texts`, t) : ''}${level === 2 && films.length ? ul('Films racontés HSK 2', 'Films retold, HSK 2', films) : ''}${ul(`Dialogues HSK ${level}`, `HSK ${level} dialogues`, g)}${ul(`Grammaire HSK ${level}`, `HSK ${level} grammar`, grammar.filter(x => x.level === level))}</section>`;
   };
   return { pages, wordLinks, levelLinks, grammar, counts: { textes: texts.length, films: films.length, dialogues: dialogues.length, grammaire: grammar.length } };
 }

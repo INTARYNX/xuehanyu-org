@@ -1,18 +1,8 @@
 'use strict';
-// Pages de lecture générées (textes/, films/, dialogues/, grammaire/) : choisir le français ou l'anglais, afficher ou
+// Pages de lecture générées (textes/, films/, dialogues/, grammaire/, et leurs jumelles anglaises sous en/) : afficher ou
 // masquer le pinyin et la traduction, écouter une phrase ou tout le texte, imprimer. Sans JavaScript, tout le contenu reste affiché.
 (() => {
-  const isEn = () => document.documentElement.lang === 'en';
-  const frTitle = document.title;
-  let relabel = () => {};                                            // le bouton d'écoute change de texte en cours de lecture
-  function setLang(l) {
-    Lang.set(l);
-    document.title = (l === 'en' && document.querySelector('.seo-main')?.dataset.titleEn) || frTitle;
-    relabel();
-  }
-  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-  setLang(Lang.get());
-
+  const isEn = document.documentElement.lang === 'en';
   const main = document.querySelector('.seo-main'), tools = document.querySelector('.read-tools');
   if (!main || !tools) return;
   tools.hidden = false;
@@ -46,9 +36,7 @@
     current = b;
     if (b) b.closest('.ph').classList.add('on');
   }
-  function reading(on) { label.textContent = isEn() ? (on ? 'Stop' : 'Listen to all') : (on ? 'Arrêter' : 'Tout écouter'); icon.className = `fa-solid ${on ? 'fa-stop' : 'fa-play'}`; all.dataset.on = on ? '1' : ''; }
-  relabel = () => reading(!!all.dataset.on);
-  relabel();
+  function reading(on) { label.textContent = isEn ? (on ? 'Stop' : 'Listen to all') : (on ? 'Arrêter' : 'Tout écouter'); icon.className = `fa-solid ${on ? 'fa-stop' : 'fa-play'}`; all.dataset.on = on ? '1' : ''; }
   function stop() { run++; Speech.stop(); light(null); reading(false); }
   const speak = b => { light(b); return Speech.speak(b.dataset.text, { src: b.dataset.src }); };
 

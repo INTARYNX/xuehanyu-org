@@ -277,7 +277,7 @@ function renderVocab() {
       </span>`);
   }
   vocabBox.innerHTML = `<div class="lesson-vocab-head"><h2 class="lesson-vocab-title">${t('vocab')}</h2>
-      <a class="btn" href="quiz.html?lesson=${encodeURIComponent(l.id)}"><i class="fa-solid fa-images" aria-hidden="true"></i> ${t('learnWords')}</a></div>
+      <a class="btn" href="${Lang.url(`quiz.html?lesson=${encodeURIComponent(l.id)}`)}"><i class="fa-solid fa-images" aria-hidden="true"></i> ${t('learnWords')}</a></div>
     <div class="vocab-grid">${items.join('')}</div>`;
 }
 
@@ -317,7 +317,7 @@ function renderGrammar() {
         ? `<span class="gp-tag reuse" title="${esc(t('tagReuseHint'))}">${t('tagReuse')}</span>`
         : `<span class="gp-tag new">${t('tagNew')}</span>`;
       return `<article class="gp" data-gp="${esc(p.id)}">
-        <div class="gp-head"><span class="gp-pattern" lang="zh-Hans">${esc(p.pattern)}</span>${tag}</div>
+        <div class="gp-head"><span class="gp-pattern" lang="zh-Hans">${esc(lang === 'en' ? LessonsPinyin.patternEn(p.pattern) : p.pattern)}</span>${tag}</div>
         <h3 class="gp-title">${zh(p.title[lang])}</h3>
         <p class="gp-text">${zh(p.text[lang])}</p>
         <button type="button" class="gp-example" data-line="${p.line}" title="${esc(t('listenExample'))}">

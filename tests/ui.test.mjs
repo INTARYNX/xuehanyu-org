@@ -55,7 +55,7 @@ before(async () => {
       return res.end(JSON.stringify(DICTIONARY));
     }
     try {
-      const file = path.join(ROOT, url === '/' ? 'index.html' : url);
+      const file = path.join(ROOT, url.endsWith('/') ? `${url}index.html` : url);
       if (!file.startsWith(ROOT)) throw new Error('outside root');
       const body = await readFile(file);
       res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
@@ -468,7 +468,7 @@ for (const page of ['quiz.html', 'app.html', 'lessons.html', 'mot/a1-554a.html',
     const { p, ctx } = await open(page, 'phone');
     try {
       for (const lang of ['fr', 'en']) {
-        if (lang === 'en') { const b = await p.$('.lang-switch [data-lang="en"]'); if (!b) break; await b.click(); await p.waitForTimeout(200); }
+        if (lang === 'en') { const b = await p.$('.lang-switch [data-lang="en"]'); if (!b) break; await b.click(); await p.waitForTimeout(500); }
         await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
         await p.waitForTimeout(150);
         const m = await p.evaluate(() => {
@@ -1194,6 +1194,48 @@ test('lessons: ticking, unticking and ticking a lesson counts its words once a d
   } finally { await ctx.close(); }
 });
 
+test('the address says the language: /en/ pages are English at once, the switch changes text, links and address without reloading', { skip: skip || (!existsSync(path.join(ROOT, 'en/quiz.html')) && 'pages non générées') }, async () => {
+  for (const page of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
+    const { p, ctx, errors } = await open(`en/${page}`, 'phone');
+    try {
+      const look = () => p.evaluate(() => ({
+        lang: document.documentElement.lang, path: location.pathname, title: document.title, canonical: document.querySelector('link[rel=canonical]').href,
+        links: [...document.querySelectorAll('a[href]')].map(a => a.getAttribute('href')).filter(h => !/^(https?:|mailto:)/.test(h)), kept: window.kept, stored: localStorage.getItem('xuehanyu.lang'),
+        text: document.body.innerText,
+      }));
+      const en = await look();
+      assert.deepEqual([en.lang, en.path, en.stored], ['en', `/en/${page}`, 'en'], page);
+      assert.deepEqual(en.links.filter(h => !h.startsWith('/en/')), [], page);
+      assert.doesNotMatch(en.text, /\b(les|des|mots|avec|une|dans|leçon|jour)\b/i, page);
+      await p.evaluate(() => { window.kept = true; });
+      await p.click('[data-lang="fr"]');
+      const fr = await look();
+      assert.deepEqual([fr.lang, fr.path, fr.stored, fr.kept], ['fr', `/${page}`, 'fr', true], page);
+      assert.deepEqual(fr.links.filter(h => /^\/?en\//.test(h)), [], page);
+      assert.notEqual(fr.title, en.title);
+      assert.equal(fr.canonical, en.canonical.replace('/en/', '/'));
+      await p.click('[data-lang="en"]');
+      const back = await look();
+      assert.deepEqual([back.path, back.title, back.canonical, back.text.length], [en.path, en.title, en.canonical, en.text.length], page);
+      await p.goto(`${base}/${page}`);
+      await p.waitForTimeout(500);
+      assert.equal((await look()).path, `/en/${page}`, 'the choice is kept on the French address');
+      assert.deepEqual(errors, [], page);
+    } finally { await ctx.close(); }
+  }
+});
+
+test('a French reader who opens an English link reads it in English and keeps French elsewhere', { skip: skip || (!existsSync(path.join(ROOT, 'en/quiz.html')) && 'pages non générées') }, async () => {
+  const { p, ctx } = await open('quiz.html', 'phone');
+  try {
+    for (const [url, lang] of [['en/lessons.html', 'en'], ['en/texts/the-cat-and-the-milk.html', 'en'], ['lessons.html', 'fr'], ['textes/le-chat-et-le-lait.html', 'fr']]) {
+      await p.goto(`${base}/${url}`);
+      await p.waitForTimeout(400);
+      assert.deepEqual([await p.getAttribute('html', 'lang'), new URL(p.url()).pathname], [lang, `/${url}`]);
+    }
+  } finally { await ctx.close(); }
+});
+
 test('lessons: ?lang=en opens the page in English, and the switch still works', { skip }, async () => {
   const { p, ctx } = await open('lessons.html?lang=en', 'phone');
   try {
@@ -1313,13 +1355,15 @@ test('reading pages: the FR / EN switch translates the page, shows one translati
     assert.ok(await shown('.tr-fr') > 0);
     assert.equal(await shown('.tr-en'), 0);
     await p.click('.lang-switch [data-lang="en"]');
+    await p.waitForURL('**/en/films/titanic.html');
     assert.equal(await shown('.tr-fr'), 0);
     assert.ok(await shown('.tr-en') > 0);
     assert.equal(await p.textContent('#playAll span'), 'Listen to all');
     await p.click('[data-toggle="tr"]');
     assert.equal(await shown('.tr-en'), 0);
     for (const page of READING) {
-      await p.goto(`${base}/${page}`);
+      await p.goto(`${base}/${page}`, { waitUntil: 'commit' });          // l'anglais est retenu : la page française mène à sa jumelle
+      await p.waitForURL('**/en/**');
       assert.equal(await p.getAttribute('html', 'lang'), 'en', page);
       // plus un mot de français visible, et le chinois toujours marqué
       const left = await p.evaluate(() => {
@@ -1336,6 +1380,7 @@ test('reading pages: the FR / EN switch translates the page, shows one translati
       assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${page}: overflow`);
     }
     await p.click('.lang-switch [data-lang="fr"]');
+    await p.waitForURL('**/grammaire/hsk1-shi.html');
     assert.match(await p.textContent('h1'), /是\s: être/);
     assert.deepEqual(errors, []);
   } finally { await ctx.close(); }

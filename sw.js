@@ -2,7 +2,7 @@
 // - same-origin pages, scripts, styles and data: network first, cache as fallback (also when the network stalls)
 // - images and pinned CDN assets: cache first (they never change in place)
 // Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
-const VERSION = 'v32';
+const VERSION = 'v33';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
@@ -15,8 +15,12 @@ const SHELL = [
   'assets/img/index.json', 'assets/img/hsk1/manifest.json', 'assets/img/hsk2/manifest.json', 'audio/index.json'
 ];
 
+// Les pages anglaises sont générées (scripts/build-seo.mjs) : leur absence sur une copie de travail n'empêche pas l'installation.
+const ENGLISH = ['en/', 'en/app.html', 'en/quiz.html', 'en/lessons.html'];
+
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  const fresh = u => new Request(u, { cache: 'reload' });
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(fresh)).then(() => Promise.allSettled(ENGLISH.map(u => c.add(fresh(u)))))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

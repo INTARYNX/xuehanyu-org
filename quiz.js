@@ -487,7 +487,7 @@ function updateWordMap(words = LEVEL_WORDS[currentLevel] || []) {
   if (wordMapCard && !wordMapCard.open) return;       // replié : des centaines de liens pour rien
   document.getElementById('wordMap').innerHTML = words.map(w => {
     const cls = isSolid(w) ? 'solid' : cards[w.slug] || known.has(w.slug) ? 'seen' : '';
-    return `<a class="wm ${cls}" lang="zh-Hans" href="app.html?w=${encodeURIComponent(w.char)}&l=${currentLevel}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${esc(w.char)}</a>`;
+    return `<a class="wm ${cls}" lang="zh-Hans" href="${Lang.url(`app.html?w=${encodeURIComponent(w.char)}&l=${currentLevel}`)}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${esc(w.char)}</a>`;
   }).join('');
 }
 

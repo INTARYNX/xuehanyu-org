@@ -15,9 +15,10 @@ const read = f => readFileSync(join(ROOT, f), 'utf8');
 const json = f => JSON.parse(read(f).replace(/^\ufeff/, ''));
 const list = d => (existsSync(join(ROOT, d)) ? readdirSync(join(ROOT, d)).filter(f => f.endsWith('.html')).map(f => `${d}/${f}`) : []);
 
-const reading = ['textes', 'films', 'dialogues', 'grammaire'].flatMap(list);
-const lists = [1, 2, 3, 4, 5, 6].map(n => `vocabulaire-hsk-${n}.html`).filter(f => existsSync(join(ROOT, f)));
-const mots = list('mot');
+const reading = ['textes', 'films', 'dialogues', 'grammaire', 'en/texts', 'en/films', 'en/dialogues', 'en/grammar'].flatMap(list);
+const lists = [1, 2, 3, 4, 5, 6].flatMap(n => [`vocabulaire-hsk-${n}.html`, `en/hsk-${n}-vocabulary.html`]).filter(f => existsSync(join(ROOT, f)));
+const mots = [...list('mot'), ...list('en/word')];
+const APP = ['index.html', 'app.html', 'quiz.html', 'lessons.html'], app = [...APP, ...APP.map(f => `en/${f}`).filter(f => existsSync(join(ROOT, f)))];
 const skip = reading.length && mots.length ? false : 'pages non générées : node scripts/build-seo.mjs';
 const all = [...reading, ...lists, ...mots];
 const html = new Map(all.map(f => [f, read(f)]));
@@ -34,7 +35,7 @@ const one = (s, rx) => (s.match(rx) || [])[1];
 
 test('every internal link, script, stylesheet and image resolves to a file', { skip }, () => {
   const known = new Map(), bad = [];
-  for (const [f, s] of [...html, ['index.html', read('index.html')]]) for (const m of s.matchAll(/[\s](?:href|src)="([^"]+)"/g)) {
+  for (const [f, s] of [...html, ...app.map(f => [f, read(f)])]) for (const m of s.matchAll(/[\s](?:href|src)="([^"]+)"/g)) {
     let u = m[1].replace(/&amp;/g, '&');
     if (/^(https?:|mailto:|#|data:)/.test(u) && !u.startsWith('https://www.xuehanyu.org')) continue;
     if (!u.startsWith('/') && !u.startsWith('http')) u = '/' + u;
@@ -45,9 +46,10 @@ test('every internal link, script, stylesheet and image resolves to a file', { s
 });
 
 test('titles, descriptions and canonicals are unique', { skip }, () => {
-  for (const [what, rx] of [['title', /<title>([^<]+)/], ['description', /name="description" content="([^"]+)/], ['canonical', /rel="canonical" href="([^"]+)/]]) {
+  const pages = [...html, ...app.map(f => [f, read(f)])];
+  for (const [what, rx] of [['title', /<title[^>]*>([^<]+)/], ['description', /name="description"[^>]* content="([^"]+)/], ['canonical', /rel="canonical" href="([^"]+)/]]) {
     const seen = new Map(), dup = [];
-    for (const [f, s] of html) { const v = one(s, rx); assert.ok(v, `${f}: ${what} missing`); if (seen.has(v)) dup.push(`${f} = ${seen.get(v)}`); seen.set(v, f); }
+    for (const [f, s] of pages) { const v = one(s, rx); assert.ok(v, `${f}: ${what} missing`); if (seen.has(v)) dup.push(`${f} = ${seen.get(v)}`); seen.set(v, f); }
     assert.deepEqual(dup.slice(0, 10), [], what);
   }
 });
@@ -71,6 +73,32 @@ test('every page is in the sitemap, and the sitemap lists only existing pages', 
   for (const [f, s] of html) assert.ok(inMap.has(one(s, /rel="canonical" href="([^"]+)/)), `${f} absent du sitemap`);
 });
 
+test('every page has its twin in the other language, linked both ways, and speaks one language only', { skip }, () => {
+  const all = new Map([...html, ...app.map(f => [f, read(f)])]), bad = [];
+  const byUrl = new Map([...all].map(([f, s]) => [one(s, /rel="canonical" href="([^"]+)/), f]));
+  for (const [f, s] of all) {
+    const lang = f.startsWith('en/') ? 'en' : 'fr', alt = Object.fromEntries([...s.matchAll(/rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m => [m[1], m[2]]));
+    const twin = all.get(byUrl.get(alt[lang === 'en' ? 'fr' : 'en']));
+    if (one(s, /<html lang="(\w+)"/) !== lang || alt[lang] !== one(s, /rel="canonical" href="([^"]+)/) || alt['x-default'] !== alt.en || !twin) { bad.push(`${f}: hreflang`); continue; }
+    for (const a of Object.values(alt)) if (!twin.includes(`href="${a}"`)) bad.push(`${f}: twin does not link back`);
+    // les liens restent dans la langue de la page (sauf le sélecteur FR / EN)
+    for (const m of s.matchAll(/<a (?![^>]*data-lang=)[^>]*?(?<!-)href="(\/[^"]*)"/g)) if (m[1].startsWith('/en/') !== (lang === 'en')) bad.push(`${f} -> ${m[1]}`);
+    if (!app.includes(f) && / data-(en|only)/.test(s)) bad.push(`${f}: template attribute left`);
+  }
+  assert.deepEqual(bad.slice(0, 10), []);
+});
+
+test('no French is left in the English pages', { skip }, () => {
+  const bad = [], fr = /[«»œç]|\b(les|des|mots|avec|une|dans|sont|cette|sens|voir|verbe|lieu|leçons?|dictionnaire|traduction|écouter|réponse)\b/i   /* des mots qui n'existent pas en anglais */;
+  for (const [f, s] of [...html, ...app.map(x => [x, read(x)])]) {
+    if (!f.startsWith('en/')) continue;
+    const clean = s.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<(\w+)[^>]* class="(?:py|seo-pinyin|ex-py|read-py|line-py|rule-py|from)"[^>]*>[^<]*/g, '').replace(/ (?:rel="(?:prev|next)"|data-[\w-]+="[^"]*")/g, '').replace(/ (?:href|src|class|id|name|property|lang)="[^"]*"/g, '');
+    const text = [clean.replace(/<[^>]+>/g, '\n'), ...[...clean.matchAll(/ (?:aria-label|alt|title|placeholder|content)="([^"]*)"/g)].map(m => m[1])].join('\n');
+    for (const l of text.split('\n')) if (fr.test(l) && !/^(Français|CFDICT)$/.test(l.trim())) bad.push(`${f}: ${l.trim().slice(0, 90)}`);
+  }
+  assert.deepEqual([...new Set(bad)].slice(0, 25), []);
+});
+
 test('Chinese is always marked lang="zh-Hans" (or zh-Hant)', { skip }, () => {
   for (const f of [...reading, ...lists]) {
     const body = html.get(f).replace(/^[\s\S]*<body/, '').replace(/<script[\s\S]*?<\/script>/g, '');
@@ -90,6 +118,8 @@ test('texts use only the words of their level, and each has its page', { skip: s
     const page = html.get(t.page);
     assert.ok(page, `${t.page} absent`);
     assert.ok(page.includes(`href="/quiz.html?text=${t.id}"`), `${t.page}: lien vers le quiz du texte`);
+    const english = html.get(one(page, /hreflang="en" href="https:\/\/www\.xuehanyu\.org\/([^"]+)/));
+    assert.ok(english.includes(`href="/en/quiz.html?text=${t.id}"`) && t.paragraphs.flat().every(l => english.includes(l.hanzi)), `${t.page}: page anglaise`);
     const lines = [t.title, ...t.paragraphs.flat(), ...t.questions.flatMap(q => [q.q, q.a])];
     for (const s of lines) {
       for (const w of s.words) assert.ok(allowed[t.level].has(w), `${t.id}: « ${w} » hors du HSK ${t.level}`);

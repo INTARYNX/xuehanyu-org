@@ -158,20 +158,9 @@ const COPY = {
   }
 };
 
-// Titre et description de l'onglet ; ceux du français sont dans index.html.
-const HEAD = {
-  fr: { title: document.title, desc: document.querySelector('meta[name="description"]').content },
-  en: {
-    title: 'xuehanyu — learn Chinese freely',
-    desc: 'Learn Chinese completely free, with no ads and no tracking: over 5,000 HSK 1 to 6 words, pictures, stroke order, dialogues with audio. No account.'
-  }
-};
-
 function applyLang(l) {
   const t = COPY[l];
   if (!t) return;
-  document.title = HEAD[l].title;
-  document.querySelector('meta[name="description"]').content = HEAD[l].desc;
   Lang.set(l);
   // Generic: fill every [data-t] node from the dictionary. No hardcoded ids.
   document.querySelectorAll('[data-t]').forEach(el => {
@@ -190,18 +179,10 @@ function applyLang(l) {
 document.getElementById('langToggle').addEventListener('click', e => {
   const btn = e.target.closest('button');
   if (!btn) return;
-  if (urlLang) {                       // le choix du visiteur l'emporte sur ?lang=
-    history.replaceState(null, '', location.pathname + location.hash);
-    document.querySelector('link[rel="canonical"]').href = 'https://www.xuehanyu.org/';
-  }
   applyLang(btn.dataset.lang);
 });
 
-// ?lang=en : l'adresse anglaise déclarée en hreflang. Elle est sa propre page canonique.
-const asked = new URLSearchParams(location.search).get('lang');
-const urlLang = asked === 'fr' || asked === 'en' ? asked : null;
-if (urlLang === 'en') document.querySelector('link[rel="canonical"]').href = 'https://www.xuehanyu.org/?lang=en';
-applyLang(urlLang || Lang.get());
+applyLang(Lang.get());
 
 const STILL = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

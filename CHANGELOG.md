@@ -29,6 +29,7 @@
 - Accessibility: names, headings, landmarks and contrast fixed until axe-core reports nothing on any screen; full English for labels, parts of speech and credits.
 - Installed app: when the phone's network stalls without an error, pages and data come from the cache after 2 seconds instead of waiting forever; a failed load of the quiz is tried again on tap or when the network returns. A lesson that failed to load is tried again by itself after a few seconds, and at once when the learner comes back to the app.
 - Quiz hub: the next-words pictures are still and play when tapped, animations are capped at 30 frames per second and stop off screen (the hub kept the processor busy all the time).
+- English pages: the whole site also exists under `/en/`, with English addresses, titles and descriptions in the HTML, so that search engines see it (before, English was only filled in by JavaScript at the French address). The switch changes language without losing the session on the app pages. Grammar patterns are translated too (“要 + noun / verb”).
 - Texts, films, dialogues and grammar pages have the FR / EN switch of the other pages; one *Translation* button replaces *Français* and *English*.
 
 ## Unreleased — interface redesign

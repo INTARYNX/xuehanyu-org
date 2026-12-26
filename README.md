@@ -9,7 +9,7 @@ xuehanyu, *apprendre le chinois librement*: a free web app to learn Mandarin (HS
 - **Lessons** — 25 HSK 1 dialogues that only use HSK 1 words and 20 HSK 2 dialogues that only use HSK 1–2 words, with pinyin as pronounced (tone sandhi applied), translations, recordings at normal and slow speed, grammar points and exercises built from the dialogue.
 - **Reading** — 40 graded texts (20 per level) and 22 well-known films retold with HSK 1–2 words only, with pinyin, translation, recordings and questions.
 
-The UI is in French and English. Once a page has been visited it works offline; the recordings of the open lesson and of the current session are fetched ahead.
+The UI is in French (`/`) and English (`/en/`). Once a page has been visited it works offline; the recordings of the open lesson and of the current session are fetched ahead.
 
 ## Run it
 
@@ -37,6 +37,8 @@ python3 -m http.server 8080
 ```bash
 node scripts/build-seo.mjs     # word, level, text, film, dialogue and grammar pages + sitemap-mots.xml (git-ignored, rebuilt by deploy.ps1)
 ```
+
+Every page exists in French at the root and in English under `/en/`, at an English address (`/films/roi-lion.html` ↔ `/en/films/the-lion-king.html`), linked by `hreflang`; `x-default` is English. The four app pages are hand-written in French with their English in `data-en…` attributes and in the scripts; their `/en/` versions are generated from them. The English address of a text or film comes from its English title: changing the title changes the address. The build fails when a link or an interface text has no English.
 
 The texts and films are written by hand in `texts/source-*.json` and checked by `python3 scripts/build_texts.py`, which refuses any word outside the lists (see `texts/README.md`). The film summaries are our own: nothing is taken from Wikipedia, and no poster or still is used.
 

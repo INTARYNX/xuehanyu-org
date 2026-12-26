@@ -122,5 +122,15 @@
     return syllables.map((s, i) => (out[i] !== tones[i] ? applyTone(s, out[i]) : s)).join(' ');
   }
 
-  return { toneOf, applyTone, sandhi, phrasePinyin, TONE_MARKS };
+  // Les modèles des points de grammaire (« 要 + nom / verbe ») sont écrits une fois, en français.
+  const PATTERN_EN = {
+    'mot interrogatif': 'question word', 'réponse courte': 'short answer', 'état nouveau': 'new situation', 'sans nom': 'no noun', 'le même': 'the same',
+    verbe: 'verb', nom: 'noun', lieu: 'place', ou: 'or', nombre: 'number', classificateur: 'measure word', moyen: 'vehicle', temps: 'time', sujet: 'subject',
+    proche: 'relative', personne: 'person', devoir: 'must', 'durée': 'duration', chose: 'thing', phrase: 'sentence', heure: 'time', pronom: 'pronoun',
+    'vêtement': 'garment', pays: 'country', 'passé': 'past', direction: 'direction', moment: 'moment', 'pièce': 'room', 'métier': 'job', adj: 'adj',
+  };
+  const PATTERN_RX = new RegExp(`(?<![a-zà-ÿ])(${Object.keys(PATTERN_EN).join('|')})(?![a-zà-ÿ])`, 'gi');
+  const patternEn = s => s.replace(PATTERN_RX, w => PATTERN_EN[w.toLowerCase()]);
+
+  return { toneOf, applyTone, sandhi, phrasePinyin, patternEn, TONE_MARKS };
 });

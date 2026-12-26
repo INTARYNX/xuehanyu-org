@@ -166,7 +166,7 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
   font-size: 0.8rem;
   font-weight: 600;
 }
-.lang-switch button {
+.lang-switch :is(button, a) {
   border: 0;
   background: transparent;
   min-width: 40px;
@@ -177,7 +177,8 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
   color: var(--ink-soft);
   transition: background 0.15s, color 0.15s;
 }
-.lang-switch button.active { background: var(--ink); color: var(--surface); }
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.lang-switch .active { background: var(--ink); color: var(--surface); }
 
 /* tabs — desktop : une rangée de pastilles sous l'en-tête */
 .site-nav {
@@ -903,7 +904,7 @@ footer a { color: var(--ink-soft); text-decoration: underline; text-underline-of
 
 /* au doigt : des cibles d'au moins 40 px */
 @media (pointer: coarse) {
-  .filter-chip, .lang-switch button, .level-btn, .level-tab { min-height: 40px; }
+  .filter-chip, .lang-switch :is(button, a), .level-btn, .level-tab { min-height: 40px; }
   .filter-chip { padding: 0 0.9rem; }
 }
 
