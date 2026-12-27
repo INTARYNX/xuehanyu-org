@@ -51,6 +51,7 @@ const I18N = {
     modeWord2Img:  'Mot → Image',
     loading:       'Chargement…',
     error:         'Erreur de chargement',
+    retrying:      'Chargement impossible pour l’instant, nouvel essai…',
     listen:        'Écouter',
     correct:       'Correct !',
     wrong:         'Pas tout à fait',
@@ -140,6 +141,7 @@ const I18N = {
     modeWord2Img:  'Word → Image',
     loading:       'Loading…',
     error:         'Loading error',
+    retrying:      'Could not load yet, trying again…',
     listen:        'Listen',
     correct:       'Correct!',
     wrong:         'Not quite',
@@ -360,6 +362,7 @@ function noteActivity(n = 1) {
 // -------------------------------------------------------------------------
 // ÉTAT DE SESSION
 // -------------------------------------------------------------------------
+let loadFailed = false;    // le dernier chargement a échoué (nouvel essai prévu)
 let view = 'hub';          // 'hub' | 'session'
 let revealed = false;      // flashcard : réponse affichée ?
 let sessionTotal = 0;      // taille initiale du deck (sans les mots remis en jeu)
@@ -447,8 +450,8 @@ function updateHub() {
 
   const plan = learnPlan();
   document.getElementById('learnBtnTitle').textContent = t().learn;
-  document.getElementById('learnBtnSub').textContent = t().learnSub(plan.fresh.length, plan.due.length);
-  document.getElementById('learnBtn').disabled = !plan.fresh.length && !plan.due.length;
+  document.getElementById('learnBtnSub').textContent = WORDS.length ? t().learnSub(plan.fresh.length, plan.due.length) : loadFailed ? t().retrying : t().loading;
+  document.getElementById('learnBtn').disabled = WORDS.length > 0 && !plan.fresh.length && !plan.due.length;      // pas encore chargé : un appui relance
   updateFocus();
   updateNextWords(plan.fresh);
   updateWordMap(words);
@@ -468,7 +471,7 @@ let nextShown = '';
 function updateNextWords(fresh) {
   const box = document.getElementById('nextWords');
   const key = lang + fresh.map(w => w.slug).join();
-  if (!box || key === nextShown) return;
+  if (!box || key === nextShown || !WORDS.length) return;
   nextShown = key;
   box.hidden = !fresh.length;
   box.innerHTML = fresh.map(w => `<button type="button" class="nw" aria-label="${esc(w.char)}, ${esc(w.pinyin)} : ${esc(meaningOf(w))}" title="${esc(w.pinyin)} — ${esc(meaningOf(w))}">${picture(w)}<b lang="zh-Hans">${esc(w.char)}</b></button>`).join('');
@@ -504,7 +507,7 @@ let focusLesson = null;
 async function readingText(id) {
   for (const file of id.startsWith('film-') ? ['films'] : ['hsk1', 'hsk2']) {
     try {
-      const found = (await (await fetch(`texts/${file}.json`)).json()).texts.find(x => x.id === id);
+      const found = (await getJson(`texts/${file}.json`)).texts.find(x => x.id === id);
       if (found) return { title: found.film || found.title, level: found.level, isText: true, words: found.paragraphs.flat().flatMap(s => s.words) };
     } catch { /* hors ligne : tout le niveau */ }
   }
@@ -936,7 +939,7 @@ function startSession(kind = 'free') {
     onlyDue = false;
   }
   if (!deck.length) {
-    if (loadFailed) init();                            // un nouvel essai : le réseau est peut-être revenu
+    if (!WORDS.length) init();                         // un nouvel essai : le réseau est peut-être revenu
     hubNote.textContent = !WORDS.length ? (loadFailed ? t().error : t().loading) : due ? t().noDue : t().noWords;
     showHub();
     return;
@@ -1002,13 +1005,16 @@ function setLevel(level) {
 // -------------------------------------------------------------------------
 // LANGUE
 // -------------------------------------------------------------------------
-function applyI18n() {
+function translatePage() {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const k = el.dataset.i18n;
     if (typeof t()[k] === 'string') el.textContent = t()[k];
   });
   document.documentElement.lang = lang;
   setVersion();
+}
+function applyI18n() {
+  translatePage();
   updateHub();
   render();
   window.dispatchEvent(new Event('langchange'));
@@ -1086,13 +1092,10 @@ document.addEventListener('visibilitychange', () => {
 
 /** Charge l'index des niveaux puis le manifeste de chaque niveau. */
 async function loadData() {
-  const json = async url => {
-    const r = await fetch(url);
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
-  };
-  LEVELS = (await json(INDEX_URL)).levels || [];
-  const manifests = await Promise.all(LEVELS.map(l => json(`assets/img/${l.manifest}`)));       // ensemble, pas l'un après l'autre
+  const levels = (await getJson(INDEX_URL)).levels || [];
+  const manifests = await Promise.all(levels.map(l => getJson(`assets/img/${l.manifest}`)));       // ensemble, pas l'un après l'autre
+  if (WORDS.length) return;                           // un autre essai a déjà abouti
+  LEVELS = levels;
   LEVELS.forEach((l, i) => { LEVEL_WORDS[l.id] = (manifests[i].words || []).map(w => ({ ...w, level: l.id })); });
   WORDS = Object.values(LEVEL_WORDS).flat();
   if (!LEVEL_WORDS[currentLevel]) {
@@ -1109,27 +1112,55 @@ function buildLevelTabs() {
     </button>`).join('');
 }
 
-let loadFailed = false;
+let ready = false;            // les mots sont chargés, l'écran est à jour
+let retryTimer = 0, retryWait = 2000;
+const EXAMPLES_WAIT = 4000;   // au-delà, le quiz s'ouvre sans l'ordre des leçons ni les phrases d'exemple
+
+/** Peut être relancé pendant un essai resté bloqué : le premier qui aboutit remplit l'écran. */
 async function init() {
+  if (ready) return;
+  clearTimeout(retryTimer);
   loadFailed = false;
   try {
-    lang = Lang.get();
-    Lang.set(lang);
-    const examples = Examples.load();       // ordre des mots neufs et phrases d'exemple, demandés en même temps
+    const examples = Examples.load(true);   // ordre des mots neufs et phrases d'exemple, demandés en même temps
     await loadData();
+    if (ready) return;
     buildLevelTabs();                       // les niveaux n'attendent pas les phrases d'exemple
-    await examples;
+    const late = !new URLSearchParams(location.search).has('lesson') && new Promise(r => setTimeout(r, EXAMPLES_WAIT));
+    await (late ? Promise.race([examples, late]) : examples);
     await focusFromUrl();
+    if (ready) return;
+    ready = true;
     buildLevelTabs();
-    buildDeck();
-    applyI18n();          // langue + version + hub
     hubNote.textContent = '';
+    if (view === 'hub') { buildDeck(); applyI18n(); }      // une séance déjà commencée continue telle quelle
+    document.documentElement.dataset.ready = '';
+    examples.then(() => { if (view === 'hub') updateHub(); });
   } catch (err) {
+    if (ready || WORDS.length) return;
     console.error(err);
     loadFailed = true;
     hubNote.textContent = t().error;
-    setVersion();
+    updateHub();
+    clearTimeout(retryTimer);
+    retryTimer = setTimeout(init, retryWait);
+    retryWait = Math.min(retryWait * 2, 15000);
   }
 }
+
+/** Retour dans l'app ou réseau revenu : ce qui n'est pas arrivé est redemandé sans attendre. */
+function ensureQuiz() {
+  if (document.hidden) return;
+  if (!ready) { retryWait = 2000; init(); }
+  document.querySelectorAll('.quiz-main img').forEach(i => { if (!i.complete || !i.naturalWidth) i.src = i.src; });
+}
+document.addEventListener('visibilitychange', ensureQuiz);
+window.addEventListener('pageshow', e => { if (e.persisted) ensureQuiz(); });
+window.addEventListener('online', ensureQuiz);
+
+document.documentElement.dataset.started = '';      // voir le script de secours de quiz.html
+lang = Lang.get();
+Lang.set(lang);
+translatePage();                                    // tout de suite : la page ne reste pas en français pendant le chargement
+updateHub();
 init();
-window.addEventListener('online', () => { if (loadFailed) init(); });

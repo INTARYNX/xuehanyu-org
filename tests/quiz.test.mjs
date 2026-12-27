@@ -112,6 +112,7 @@ const sandbox = {
   cancelAnimationFrame: () => {},
   setTimeout: () => 0,
   clearTimeout: () => {},
+  AbortController,
   fetch: () => Promise.reject(new Error('offline')),
   localStorage: {
     getItem: (k) => (store.has(k) ? store.get(k) : null),
@@ -128,7 +129,7 @@ sandbox.window.document = document;
 sandbox.globalThis = sandbox;
 
 const source = readFileSync(path.join(ROOT, 'srs.js'), 'utf8')
-  + ['lang.js', 'examples.js', 'quiz.js'].map(f => readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
+  + ['lang.js', 'load.js', 'examples.js', 'quiz.js'].map(f => readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
 const exposed = `
 globalThis.__quiz = {
   pickDistractors, shuffle, buildDeck, isConfusable,

@@ -2,12 +2,12 @@
 // - same-origin pages, scripts, styles and data: network first, cache as fallback (also when the network stalls)
 // - images and pinned CDN assets: cache first (they never change in place)
 // Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
-const VERSION = 'v33';
+const VERSION = 'v34';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
   'index.css', 'index.js', 'style.css', 'quiz.css', 'lessons.css',
-  'app.js', 'word-detail.js', 'word-fixes.js', 'word-readings.js', 'fr-typos.js', 'lang.js', 'examples.js', 'practice.js', 'dict-search.js', 'scenes-kit.js', 'scenes.js', 'quiz.js', 'lessons.js', 'lessons-pinyin.js', 'srs.js', 'progress.js', 'pwa.js', 'speech.js', 'confetti.js', 'tone-dsp.js',
+  'app.js', 'word-detail.js', 'word-fixes.js', 'word-readings.js', 'fr-typos.js', 'lang.js', 'load.js', 'examples.js', 'practice.js', 'dict-search.js', 'scenes-kit.js', 'scenes.js', 'quiz.js', 'lessons.js', 'lessons-pinyin.js', 'srs.js', 'progress.js', 'pwa.js', 'speech.js', 'confetti.js', 'tone-dsp.js',
   'vendor/fontawesome/all.min.css', 'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'vendor/fontawesome/webfonts/fa-regular-400.woff2', 'vendor/hanzi-writer.min.js',
   'fonts/manrope.css', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/brand-zh.woff2',
   'data/hsk1.json', 'data/hsk2.json',
@@ -39,14 +39,19 @@ async function store(req, res) {
 /**
  * Réseau d'abord, mais sans l'attendre sans fin : sur un téléphone, une connexion figée ne renvoie ni réponse ni
  * erreur, et la page restait vide alors que tout était en cache. Passé le délai, on sert le cache ; la réponse, si elle
- * arrive, le met à jour. Pendant les secondes qui suivent, les autres fichiers ne refont pas l'attente.
+ * arrive, le met à jour. Une réponse ne compte que reçue en entier : figée au milieu d'un fichier, elle bloquait la page
+ * pour toujours (script ou données à moitié lus). Pendant les secondes qui suivent, les autres fichiers ne refont pas l'attente.
  */
 const PATIENCE = 2000, PATIENCE_OTHER_VERSION = 5000, SLOW_FOR = 15000;
 let slowUntil = 0;
 async function networkFirst(req, url) {
   const exact = () => caches.match(req);
   const any = async () => (await exact()) || caches.match(req, { ignoreSearch: true });
-  const net = fetch(req).then(res => { slowUntil = 0; return store(req, res); })
+  const net = fetch(req).then(async res => {
+    await res.clone().arrayBuffer();
+    slowUntil = 0;
+    return store(req, res);
+  })
     .catch(async () => (await any()) || Response.error());
   const late = (async () => {
     // un script en cache sous une autre version (?v=) : on laisse plus de temps au bon

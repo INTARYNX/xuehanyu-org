@@ -27,12 +27,21 @@ const Examples = (() => {
   const score = ex => ex.level * 1000 + (ex.words.length < 3 ? 500 : 0) + ex.hanzi.length;
   function sort() { for (const list of byWord.values()) list.sort((a, b) => score(a) - score(b)); }
 
-  /** Charge les leçons une seule fois. Sans réseau ni cache, tout reste vide : l'exemple est un plus. */
-  function load() {
-    loading ??= Promise.all(LEVELS.map(async n => {
-      try { return [n, (await (await fetch(`lessons/hsk${n}.json`)).json()).lessons]; } catch { return [n, []]; }
-    })).then(sets => { for (const [n, list] of sets) index(n, list); sort(); });
-    return loading;
+  /**
+   * Charge les leçons une seule fois. Sans réseau ni cache, tout reste vide (l'exemple est un plus) et le prochain appel
+   * réessaie. `again` : ne pas attendre un essai en cours, peut-être bloqué ; le premier qui aboutit l'emporte.
+   */
+  const loaded = new Set();        // niveaux déjà rangés
+  function load(again = false) {
+    if (loading && !again) return loading;
+    const mine = loading = Promise.all(LEVELS.filter(n => !loaded.has(n)).map(async n => {
+      try { return [n, (await getJson(`lessons/hsk${n}.json`)).lessons]; } catch { return null; }
+    })).then(sets => {
+      for (const set of sets) if (set && !loaded.has(set[0])) { loaded.add(set[0]); index(...set); }
+      sort();
+      if (loaded.size < LEVELS.length && loading === mine) loading = null;
+    });
+    return mine;
   }
 
   const best = w => (byWord.get(w) || [])[0] || null;

@@ -44,6 +44,7 @@ const DICTIONARY = [
 
 let server, browser, base;
 let stalled = null;        // adresses auxquelles le serveur ne répond plus : ni donnée ni erreur, comme un réseau de téléphone figé
+let cut = null;            // adresses dont la réponse commence puis s'arrête au milieu, sans erreur
 
 before(async () => {
   if (skip) return;
@@ -59,6 +60,7 @@ before(async () => {
       if (!file.startsWith(ROOT)) throw new Error('outside root');
       const body = await readFile(file);
       res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
+      if (cut && cut.test(url)) return void res.write(body.subarray(0, body.length >> 1));
       res.end(body);
     } catch {
       res.writeHead(404); res.end();
@@ -1318,6 +1320,80 @@ for (const [what, rx] of [['the data', /\.json$/], ['the whole site', /./]]) {
     } finally { stalled = null; await ctx.close(); }
   });
 }
+
+for (const [what, rx] of [['the data', /\.json$/], ['the scripts', /\.js$/], ['the whole site', /./]]) {
+  test(`quiz: when ${what} stops halfway (headers received, then nothing), the installed app opens from its cache`, { skip }, async () => {
+    const ctx = await browser.newContext({ viewport: VIEWPORTS.phone });
+    try {
+      const p = await ctx.newPage();
+      await p.route(u => !u.toString().startsWith(base), r => r.abort());
+      await p.goto(`${base}/quiz.html`);
+      await p.waitForFunction(() => navigator.serviceWorker.controller);
+      cut = rx;
+      await p.goto(`${base}/quiz.html`, { waitUntil: 'commit', timeout: 15000 });
+      await p.waitForSelector('.level-tab[data-level="2"]', { timeout: 15000 });
+      await p.click('#learnBtn');
+      await p.waitForSelector('.intro-card', { timeout: 5000 });
+    } finally { cut = null; await ctx.close(); }
+  });
+}
+
+/** Le quiz sans service worker ; `file` ne répond jamais au premier appel. */
+async function stuckQuiz(file) {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  const p = await ctx.newPage();
+  let tries = 0;
+  await p.route(u => !u.toString().startsWith(base), r => r.abort());
+  await p.route(file, r => { if (++tries > 1) return r.continue(); });
+  await p.goto(`${base}/quiz.html`, { waitUntil: 'commit' });
+  return { p, ctx };
+}
+
+for (const file of ['**/hsk1/manifest.json', '**/lessons/hsk1.json', '**/quiz.js*']) {
+  test(`quiz: coming back to the app loads it when ${file} is stuck`, { skip }, async () => {
+    const { p, ctx } = await stuckQuiz(file);
+    try {
+      await p.waitForTimeout(file.includes('quiz.js') ? 3200 : 700);      // le secours laisse 3 s aux scripts
+      assert.equal(await p.evaluate(() => document.documentElement.dataset.ready ?? null), null);
+      await comeBack(p);
+      await p.waitForSelector('html[data-ready] #nextWords canvas, html[data-ready] #nextWords img', { timeout: 4000 });
+      await p.click('#learnBtn');
+      await p.waitForSelector('.intro-card', { timeout: 2000 });
+    } finally { await ctx.close(); }
+  });
+}
+
+test('quiz: a failed load is tried again by itself', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  try {
+    const p = await ctx.newPage();
+    let tries = 0;
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    await p.route('**/hsk1/manifest.json', r => (++tries === 1 ? r.abort() : r.continue()));
+    await p.goto(`${base}/quiz.html`);
+    await p.waitForSelector('html[data-ready]', { timeout: 6000 });
+    assert.equal(await p.textContent('#hubNote'), '');
+  } finally { await ctx.close(); }
+});
+
+test('quiz: a load that ends late never disturbs a session already started', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  try {
+    const p = await ctx.newPage();
+    let held = null;
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    await p.route('**/hsk1/manifest.json', r => { if (held) return r.continue(); held = r; });
+    await p.goto(`${base}/quiz.html`);
+    await p.waitForTimeout(300);
+    await comeBack(p);
+    await p.waitForSelector('html[data-ready]');
+    await p.click('#learnBtn');
+    const word = await p.textContent('.intro-card .flash-hanzi');
+    await held.continue();
+    await p.waitForTimeout(600);
+    assert.equal(await p.textContent('.intro-card .flash-hanzi'), word);
+  } finally { await ctx.close(); }
+});
 
 test('quiz: a failed load is tried again when the learner taps the button', { skip }, async () => {
   const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });

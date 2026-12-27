@@ -29,10 +29,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="xuehanyu">
-<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261226c">
-<link rel="stylesheet" href="fonts/manrope.css?v=20261226c">
-<link rel="stylesheet" href="style.css?v=20261226c">
-<link rel="stylesheet" href="quiz.css?v=20261226c">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261227a">
+<link rel="stylesheet" href="fonts/manrope.css?v=20261227a">
+<link rel="stylesheet" href="style.css?v=20261227a">
+<link rel="stylesheet" href="quiz.css?v=20261227a">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body class="quiz-body">
@@ -188,17 +188,33 @@
 
 </div>
 
-<script src="speech.js?v=20261226c"></script>
-<script src="confetti.js?v=20261226c"></script>
-<script src="lessons-pinyin.js?v=20261226c"></script>
-<script src="srs.js?v=20261226c"></script>
-<script src="progress.js?v=20261226c"></script>
-<script src="pwa.js?v=20261226c"></script>
-<script src="lang.js?v=20261226c"></script>
-<script src="examples.js?v=20261226c"></script>
-<script src="scenes-kit.js?v=20261226c"></script>
-<script src="scenes.js?v=20261226c"></script>
-<script src="quiz.js?v=20261226c"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261226c'));</script>
+<script>
+// Secours : un script resté bloqué laisse la page vide et inerte. On recharge au retour dans l'app, ou une fois après 12 s.
+(function () {
+  var t0 = Date.now(), KEY = 'xuehanyu.reload';
+  function stuck() { return !document.hidden && !('started' in document.documentElement.dataset); }
+  document.addEventListener('visibilitychange', function () { if (stuck() && Date.now() - t0 > 3000) location.reload(); });
+  setTimeout(function () {
+    try {
+      if (!stuck() || Date.now() - (sessionStorage.getItem(KEY) || 0) < 60000) return;
+      sessionStorage.setItem(KEY, Date.now());
+      location.reload();
+    } catch (e) {}
+  }, 12000);
+})();
+</script>
+<script src="speech.js?v=20261227a"></script>
+<script src="confetti.js?v=20261227a"></script>
+<script src="lessons-pinyin.js?v=20261227a"></script>
+<script src="srs.js?v=20261227a"></script>
+<script src="progress.js?v=20261227a"></script>
+<script src="pwa.js?v=20261227a"></script>
+<script src="lang.js?v=20261227a"></script>
+<script src="load.js?v=20261227a"></script>
+<script src="examples.js?v=20261227a"></script>
+<script src="scenes-kit.js?v=20261227a"></script>
+<script src="scenes.js?v=20261227a"></script>
+<script src="quiz.js?v=20261227a"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261227a'));</script>
 </body>
 </html>
