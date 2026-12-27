@@ -53,16 +53,6 @@ try {
     Write-Host ""
     Write-Host "Collecting all local files..." -ForegroundColor Cyan
 
-    # Récupère tous les fichiers du dossier sans distinction de statut Git
-    $allFiles = Get-ChildItem -Path $base -Recurse -File | ForEach-Object {
-        # Transforme le chemin absolu en chemin relatif par rapport à la racine
-        $_.FullName.Substring($base.Length + 1).Replace('\', '/')
-    }
-
-    if (-not $allFiles -or $allFiles.Count -eq 0) {
-        throw "No local files found."
-    }
-
     # ── Filter ONLY with .webignore ───────────────────────────────────────────
 
     $webIgnoreFile = Join-Path $base '.webignore'
@@ -78,28 +68,14 @@ try {
         }
     }
 
-    $filesToDeploy = $allFiles | Where-Object {
-        $file = $_
-        $keep = $true
-        foreach ($pattern in $ignoredPatterns) {
-            $wildcard = $pattern
-            # Si le pattern se termine par /, c'est un dossier entier à exclure
-            if ($wildcard.EndsWith('/')) {
-                $wildcard = "*$wildcard*"
-            }
-            else {
-                if (-not $wildcard.StartsWith('*')) { $wildcard = "*$wildcard" }
-                if (-not $wildcard.EndsWith('*')) { $wildcard = "$wildcard*" }
-            }
-            
-            if ($file -like $wildcard) {
-                $keep = $false
-                break
-            }
-        }
-        $keep
+    # Liste et empreintes en un seul passage, sans entrer dans les dossiers exclus (scripts/deploy-list.mjs)
+    [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+    $localHashes = @{}
+    foreach ($line in (& node (Join-Path $base 'scripts/deploy-list.mjs') ($ignoredPatterns -join '|'))) {
+        if ($line -match '^([0-9a-f]{64})  (.+)$') { $localHashes[$Matches[2]] = $Matches[1] }
     }
-
+    if ($LASTEXITCODE -ne 0) { throw "Listing the local files failed." }
+    $filesToDeploy = @($localHashes.Keys)
     if (-not $filesToDeploy -or $filesToDeploy.Count -eq 0) {
         throw "No files left to deploy after filtering."
     }
@@ -109,13 +85,6 @@ try {
     $REMOTE_NEW = "$REMOTE_DIR.new"
     $REMOTE_OLD = "$REMOTE_DIR.old"
     $sshArgs = @('-i', $SSH_KEY, '-o', 'StrictHostKeyChecking=accept-new', "$SSH_USER@$SSH_HOST")
-
-    function Get-FileSha256([string]$path) {
-        $sha = [System.Security.Cryptography.SHA256]::Create()
-        $fs  = [System.IO.File]::OpenRead($path)
-        try { return ([BitConverter]::ToString($sha.ComputeHash($fs)) -replace '-', '').ToLower() }
-        finally { $fs.Dispose(); $sha.Dispose() }
-    }
 
     Write-Host ""
     Write-Host "Comparing with the live site..." -ForegroundColor Cyan
@@ -132,10 +101,8 @@ try {
     $changed = @()
     $localSet = @{}
     foreach ($file in $filesToDeploy) {
-        $src = Join-Path $base $file
-        if (-not (Test-Path $src)) { continue }
         $localSet[$file] = $true
-        if ($remoteHashes[$file] -ne (Get-FileSha256 $src)) { $changed += $file }
+        if ($remoteHashes[$file] -ne $localHashes[$file]) { $changed += $file }
     }
     $removed = @($remoteHashes.Keys | Where-Object { -not $localSet.ContainsKey($_) })
 
