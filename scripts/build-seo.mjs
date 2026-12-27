@@ -26,8 +26,9 @@ const LessonsPinyin = createRequire(import.meta.url)('../lessons-pinyin.js');
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const LEVELS = [1, 2, 3, 4, 5, 6];
 const TODAY = new Date().toISOString().slice(0, 10);
-// Même paramètre de version que les pages de l'app : un nouveau déploiement contourne le cache de Cloudflare.
-const V = (readFileSync(join(ROOT, 'quiz.html'), 'utf8').match(/style\.css\?v=(\w+)/) || [])[1] || TODAY.replace(/-/g, '');
+// Version des styles, scripts et images dans les pages générées. Fixe, et sans lien avec celle des pages de l'app : la changer
+// réécrit et renvoie plus de 10 000 pages. Sans changement ici, un style modifié arrive tout seul en 4 h au plus (cache Cloudflare).
+const V = '20261226c';
 
 const POS = {
   v: 'verbe', n: 'nom', vn: 'nom verbal', m: 'nombre', t: 'temps', b: 'attribut', r: 'pronom',
