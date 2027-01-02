@@ -904,7 +904,7 @@ footer a { color: var(--ink-soft); text-decoration: underline; text-underline-of
 
 /* au doigt : des cibles d'au moins 40 px */
 @media (pointer: coarse) {
-  .filter-chip, .lang-switch :is(button, a), .level-btn, .level-tab { min-height: 40px; }
+  .filter-chip, .level-btn, .level-tab { min-height: 40px; }
   .filter-chip { padding: 0 0.9rem; }
 }
 

@@ -451,6 +451,24 @@ test('a blocked permission keeps a retry button, which subscribes once the permi
   } finally { await ctx.close(); }
 });
 
+test('the home page has the same top bar as the app: title, language buttons, bell', { skip }, async () => {
+  const seen = {};
+  for (const page of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
+    const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block', isMobile: true, hasTouch: true });
+    const p = await ctx.newPage();
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    try {
+      await p.goto(`${base}/${page}`);
+      await p.waitForTimeout(800);
+      seen[page] = JSON.parse(await p.evaluate(() => JSON.stringify(['.topbar', '.topbar .brand', '.topbar .brand .zh, .topbar .brand b', '.lang-switch', '.lang-switch .active', '.lang-switch button:not(.active)', '#remindBell'].map(s => {
+      const e = document.querySelector(s), r = e.getBoundingClientRect(), c = getComputedStyle(e);
+      return [s, ...[r.x, r.y, r.width, r.height].map(Math.round), c.color, c.backgroundColor, c.fontSize, c.fontWeight, c.fontFamily, c.lineHeight, c.borderTopColor];
+    }))));
+    } finally { await ctx.close(); }
+  }
+  for (const page in seen) assert.deepEqual(seen[page], seen['app.html'], page);
+});
+
 test('every page of the app has the reminder bell at the top right, closed until asked', { skip }, async () => {
   for (const page of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
     const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });

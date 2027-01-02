@@ -1,5 +1,6 @@
 /* La barre du haut et le menu, les mêmes que dans l'app (copie des règles de style.css : à tenir à jour ensemble). */
-.app-bar { --surface-2: #f7eed9; --line-strong: rgba(60, 35, 15, 0.28); --r-pill: 999px; --tabbar-h: 63px; --topbar-h: 60px; --lift: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 1px 2px rgba(60, 35, 15, 0.1), 0 6px 18px -8px rgba(60, 35, 15, 0.25);
+.app-bar { --surface: #fffbf2; --line: rgba(60, 35, 15, 0.14); --ink: #1d1611; --ink-soft: #5a4a3c; --accent: #b8211f; line-height: 1.45; -webkit-font-smoothing: antialiased; color: var(--ink);
+  --surface-2: #f7eed9; --line-strong: rgba(60, 35, 15, 0.28); --r-pill: 999px; --tabbar-h: 63px; --topbar-h: 60px; --lift: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 1px 2px rgba(60, 35, 15, 0.1), 0 6px 18px -8px rgba(60, 35, 15, 0.25);
   max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(0.75rem, 2vw, 1.25rem);
   padding: env(safe-area-inset-top, 0px) max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-right, 0px)) 0 max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-left, 0px)); }
 .topbar {
