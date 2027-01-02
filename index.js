@@ -5,6 +5,7 @@
 // ========================================================================
 const COPY = {
   fr: {
+    navHome: 'Accueil', navDict: 'Dictionnaire', navQuiz: "Quiz d'images", navLessons: 'Leçons',
     tagline:    'Apprendre le chinois librement',
     cta:        'Commencer à apprendre',
     ctaLessons: 'Leçons',
@@ -81,6 +82,7 @@ const COPY = {
     b3:         'Sans traçage'
   },
   en: {
+    navHome: 'Home', navDict: 'Dictionary', navQuiz: 'Image quiz', navLessons: 'Lessons',
     tagline:    'Learn Chinese freely',
     cta:        'Start learning',
     ctaLessons: 'Lessons',

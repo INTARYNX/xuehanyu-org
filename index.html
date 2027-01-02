@@ -129,22 +129,34 @@
 }
 </script>
 
-<link rel="stylesheet" href="fonts/manrope.css?v=20270102b">
-<link rel="stylesheet" href="index.css?v=20270102b">
-<link rel="stylesheet" href="remind.css?v=20270102b">
+<link rel="stylesheet" href="fonts/manrope.css?v=20270102c">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20270102c">
+<link rel="stylesheet" href="index.css?v=20270102c">
+<link rel="stylesheet" href="home-bar.css?v=20270102c">
+<link rel="stylesheet" href="remind.css?v=20270102c">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body>
 
 <!-- ============ HERO ============ -->
 <div class="hero">
-  <header class="masthead">
-    <div class="brand-title"><span class="zh" lang="zh-Hans">学汉语</span>xuehanyu.org</div>
-    <div class="lang-toggle" id="langToggle" role="group" aria-label="Langue" data-en-label="Language">
-      <button type="button" data-lang="fr" class="active" aria-pressed="true" aria-label="Français" lang="fr">FR</button>
-      <button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+  <div class="app-bar">
+  <header class="topbar">
+    <a class="brand" href="index.html" data-en-href="/en/"><span class="zh" lang="zh-Hans">学汉语</span><span class="brand-name sr-only">xuehanyu.org</span></a>
+    <div class="header-right">
+      <div class="lang-switch" id="langToggle" role="group" aria-label="Langue" data-en-label="Language">
+        <button type="button" data-lang="fr" class="active" aria-pressed="true" aria-label="Français" lang="fr">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+      </div>
     </div>
   </header>
+  <nav class="site-nav" aria-label="Navigation">
+    <a href="index.html" data-en-href="/en/" aria-current="page"><i class="fa-solid fa-house"></i><span data-t="navHome">Accueil</span></a>
+    <a href="app.html" data-en-href="/en/app.html"><i class="fa-solid fa-book-open"></i><span data-t="navDict">Dictionnaire</span></a>
+    <a href="quiz.html" data-en-href="/en/quiz.html"><i class="fa-solid fa-images"></i><span data-t="navQuiz">Quiz d'images</span></a>
+    <a href="lessons.html" data-en-href="/en/lessons.html"><i class="fa-solid fa-comments"></i><span data-t="navLessons">Leçons</span></a>
+  </nav>
+  </div>
 
   <main id="main">
   <section class="intro">
@@ -166,7 +178,7 @@
     <div class="demo">
       <p class="demo-title" data-t="demoTitle">Dans la leçon « Faire des courses »</p>
       <ul class="words">
-        <li><img src="assets/img/hsk1/pingguo.webp?v=20270102b" width="512" height="512" alt=""><b lang="zh-Hans">苹果</b><span>píng guǒ</span><em data-t="wApple">pomme</em></li>
+        <li><img src="assets/img/hsk1/pingguo.webp?v=20270102c" width="512" height="512" alt=""><b lang="zh-Hans">苹果</b><span>píng guǒ</span><em data-t="wApple">pomme</em></li>
         <li><canvas class="scene" width="400" height="400" data-scene="买" aria-hidden="true"></canvas><b lang="zh-Hans">买</b><span>mǎi</span><em data-t="wBuy">acheter</em></li>
         <li><canvas class="scene" width="400" height="400" data-scene="贵" aria-hidden="true"></canvas><b lang="zh-Hans">贵</b><span>guì</span><em data-t="wDear">cher</em></li>
       </ul>
@@ -198,10 +210,10 @@
         <div class="try" id="try">
           <p class="try-q"><span class="try-word"><b lang="zh-Hans">猫</b> <span>māo</span></span><span data-t="tryQ">Quelle image correspond à ce mot ?</span></p>
           <div class="try-pics">
-            <button type="button" data-ok="0" data-zh="狗" data-py="gǒu" data-fr-w="un chien" data-en-w="a dog" aria-label="un chien" data-en-label="a dog"><img src="assets/img/hsk1/gou.webp?v=20270102b" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
-            <button type="button" data-ok="0" data-zh="茶" data-py="chá" data-fr-w="du thé" data-en-w="tea" aria-label="du thé" data-en-label="tea"><img src="assets/img/hsk1/cha.webp?v=20270102b" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
-            <button type="button" data-ok="1" data-zh="猫" data-py="māo" data-fr-w="un chat" data-en-w="a cat" aria-label="un chat" data-en-label="a cat"><img src="assets/img/hsk1/mao.webp?v=20270102b" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
-            <button type="button" data-ok="0" data-zh="水" data-py="shuǐ" data-fr-w="de l'eau" data-en-w="water" aria-label="de l'eau" data-en-label="water"><img src="assets/img/hsk1/shui.webp?v=20270102b" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
+            <button type="button" data-ok="0" data-zh="狗" data-py="gǒu" data-fr-w="un chien" data-en-w="a dog" aria-label="un chien" data-en-label="a dog"><img src="assets/img/hsk1/gou.webp?v=20270102c" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
+            <button type="button" data-ok="0" data-zh="茶" data-py="chá" data-fr-w="du thé" data-en-w="tea" aria-label="du thé" data-en-label="tea"><img src="assets/img/hsk1/cha.webp?v=20270102c" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
+            <button type="button" data-ok="1" data-zh="猫" data-py="māo" data-fr-w="un chat" data-en-w="a cat" aria-label="un chat" data-en-label="a cat"><img src="assets/img/hsk1/mao.webp?v=20270102c" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
+            <button type="button" data-ok="0" data-zh="水" data-py="shuǐ" data-fr-w="de l'eau" data-en-w="water" aria-label="de l'eau" data-en-label="water"><img src="assets/img/hsk1/shui.webp?v=20270102c" width="512" height="512" alt="" loading="lazy" decoding="async"></button>
           </div>
           <p class="try-out" id="tryOut" role="status"></p>
           <a class="more" href="quiz.html" data-en-href="/en/quiz.html" data-t="tryGo">Continuer avec le quiz</a>
@@ -368,14 +380,14 @@
   © xuehanyu.org, <span data-t="badge">un projet</span> <a href="https://www.intarynx.com" target="_blank" rel="noopener">intarynx</a>
 </footer>
 
-<script defer src="vendor/hanzi-writer.min.js?v=20270102b"></script>
-<script defer src="lang.js?v=20270102b"></script>
-<script defer src="scenes-kit.js?v=20270102b"></script>
-<script defer src="scenes.js?v=20270102b"></script>
-<script defer src="speech.js?v=20270102b"></script>
-<script defer src="progress.js?v=20270102b"></script>
-<script defer src="pwa.js?v=20270102b"></script>
-<script defer src="index.js?v=20270102b"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20270102b'));</script>
+<script defer src="vendor/hanzi-writer.min.js?v=20270102c"></script>
+<script defer src="lang.js?v=20270102c"></script>
+<script defer src="scenes-kit.js?v=20270102c"></script>
+<script defer src="scenes.js?v=20270102c"></script>
+<script defer src="speech.js?v=20270102c"></script>
+<script defer src="progress.js?v=20270102c"></script>
+<script defer src="pwa.js?v=20270102c"></script>
+<script defer src="index.js?v=20270102c"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20270102c'));</script>
 </body>
 </html>

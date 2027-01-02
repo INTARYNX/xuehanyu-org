@@ -38,41 +38,6 @@ img, canvas, svg { display: block; }
 ul, ol { list-style: none; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
-/* ============ EN-TÊTE ============ */
-.masthead {
-  max-width: var(--wrap); margin: 0 auto;
-  padding: calc(0.9rem + env(safe-area-inset-top, 0px)) var(--side) 0.9rem;
-  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
-}
-.brand-title {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.1rem, 5vw, 1.9rem);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-  white-space: nowrap;
-  /* centrage vertical : sur la ligne de base, les caractères chinois paraissent plus bas que le latin */
-  display: flex;
-  align-items: center;
-}
-.brand-title .zh {
-  line-height: 1;
-  font-family: "Xuehanyu Brand", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
-  font-weight: 900;
-  color: var(--accent);
-  margin-right: 0.3em;
-}
-.lang-toggle {
-  flex: none; display: inline-flex; padding: 3px;
-  background: rgba(60, 35, 15, 0.1); border-radius: 999px; font-size: 0.85rem;
-}
-.lang-toggle button {
-  border: 0; background: transparent; font-weight: 600;
-  min-width: 42px; min-height: 40px; padding: 0 0.7rem; border-radius: 999px;
-  cursor: pointer; color: var(--ink-soft); transition: background 0.2s, color 0.2s;
-}
-.lang-toggle button.active { background: var(--ink); color: var(--paper-light); }
-
 /* ============ INTRODUCTION ============ */
 .intro {
   max-width: var(--wrap); margin: 0 auto;

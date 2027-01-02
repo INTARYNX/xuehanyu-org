@@ -1,0 +1,164 @@
+/* La barre du haut et le menu, les mêmes que dans l'app (copie des règles de style.css : à tenir à jour ensemble). */
+.app-bar { --surface-2: #f7eed9; --line-strong: rgba(60, 35, 15, 0.28); --r-pill: 999px; --tabbar-h: 63px; --topbar-h: 60px; --lift: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 1px 2px rgba(60, 35, 15, 0.1), 0 6px 18px -8px rgba(60, 35, 15, 0.25);
+  max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(0.75rem, 2vw, 1.25rem);
+  padding: env(safe-area-inset-top, 0px) max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-right, 0px)) 0 max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-left, 0px)); }
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--topbar-h);
+  padding: 0.5rem 0;
+}
+.brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+/* Les caractères seuls, en graisse forte : le serif/kaiti par défaut était trop fin à cette taille. */
+.brand .zh {
+  font-family: "Xuehanyu Brand", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--accent);
+}
+.brand-name { color: var(--ink); }
+.header-right { display: flex; align-items: center; gap: 0.75rem; }
+
+.lang-switch {
+  display: inline-flex;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.lang-switch :is(button, a) {
+  border: 0;
+  background: transparent;
+  min-width: 40px;
+  min-height: 32px;
+  padding: 0 0.7rem;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  color: var(--ink-soft);
+  transition: background 0.15s, color 0.15s;
+}
+.lang-switch a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.lang-switch .active { background: var(--ink); color: var(--surface); }
+
+/* tabs — desktop : une rangée de pastilles sous l'en-tête */
+.site-nav {
+  display: flex;
+  align-self: center;
+  gap: 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 4px;
+  box-shadow: var(--lift);
+}
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 42px;
+  padding: 0 1rem;
+  border-radius: var(--r-pill);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+.site-nav a i { font-size: 0.95rem; width: 1.1em; text-align: center; }
+.site-nav a:hover { background: var(--surface-2); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--accent); color: #fff; }
+
+/* tabs — mobile : barre BASSE, copie de `.app-nav` d'Enlistia (routes/u/+layout.svelte).
+   Ancrée au VIEWPORT (`fixed; bottom: 0`), sans JS, hors du flux ; le document défile
+   normalement. `top: auto` est OBLIGATOIRE (sinon la barre s'étire sur tout l'écran). La zone
+   sûre (home indicator) est remplie par un ::after SOUS la barre, pas dans son padding : voir plus bas. */
+@media (max-width: 800px) {
+  .site-nav {
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    /* Hauteur FIXE : pas de zone sûre dans le padding. Chrome Android la déclare (≈ 35px) alors
+       que la barre système ne recouvre pas la page : bande vide sous les libellés, et la barre
+       grandissait/rétrécissait au repli de la barre d'adresse. La zone sûre est remplie par le
+       ::after ci-dessous, SOUS la barre : si le navigateur dessine la page sous la barre système,
+       le fond la couvre ; sinon il tombe hors écran. */
+    padding: 10px 12px;
+    z-index: 10000;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: saturate(140%) blur(14px);
+    -webkit-backdrop-filter: saturate(140%) blur(14px);
+    box-shadow: 0 -10px 30px rgb(15 23 42 / 0.09);
+    border: 0;
+    border-top: 1px solid color-mix(in srgb, var(--line-strong) 80%, transparent);
+    border-radius: 0;
+  }
+  .site-nav::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: env(safe-area-inset-bottom, 0px);
+    background: var(--surface);
+  }
+  /* `.nav-tab` d'Enlistia en mobile ; max-width 84px au lieu de 60px : nos libellés sont plus longs */
+  .site-nav a {
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+    flex: 1;
+    max-width: 84px;
+    min-height: 0;
+    text-align: center;
+    background: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    color: var(--ink);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: normal;
+  }
+  .site-nav a:hover { background: none; color: var(--ink); }
+  .site-nav a i {
+    flex: none;
+    width: 19px;
+    height: 19px;
+    font-size: 19px;
+    line-height: 19px;
+    color: color-mix(in srgb, var(--ink) 60%, var(--ink-soft));
+  }
+  .site-nav a span { display: block; margin-top: 4px; white-space: nowrap; }
+  .site-nav a[aria-current="page"] { background: none; color: var(--accent); font-weight: 700; }
+  .site-nav a[aria-current="page"] i { color: inherit; }
+}
+
+
+@media (min-width: 801px) {
+  .topbar + .site-nav { margin-top: calc(-1 * (var(--topbar-h) + clamp(0.75rem, 2vw, 1.25rem) - 3px)); position: relative; z-index: 2; }
+}
+/* le bas de la page reste au-dessus du menu */
+@media (max-width: 800px) { body > footer { padding-bottom: calc(63px + 1.5rem); } }

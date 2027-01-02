@@ -32,11 +32,8 @@
 .remind-note { min-height: 1.2em; font-size: 0.88rem; color: var(--ink-soft, #555); }
 .remind-note:empty { display: none; }
 
-/* Très petits écrans : l'accueil a aussi le nom du site, tout se resserre pour tenir sur une ligne. */
+/* Très petits écrans : tout se resserre pour tenir sur une ligne. */
 @media (max-width: 380px) {
   .remind-group { gap: 0.25rem; }
   .remind-bell { width: 40px; height: 40px; }
-  .masthead { gap: 0.4rem; }
-  .masthead .brand-title { font-size: 0.95rem; }
-  .masthead .remind-group button[data-lang] { min-width: 34px; padding: 0 0.4rem; }
 }
