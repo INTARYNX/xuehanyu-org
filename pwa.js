@@ -68,6 +68,7 @@ const Pwa = (() => {
       time: 'Heure du rappel',
       enable: 'Activer le rappel',
       disable: 'Désactiver',
+      retry: 'Réessayer',
       on: 'Rappel actif tous les jours à',
       denied: "Les notifications sont bloquées pour ce site. Autorise-les dans les réglages du navigateur, puis reviens ici.",
       error: "Impossible d'activer le rappel pour le moment. Réessaie plus tard.",
@@ -89,6 +90,7 @@ const Pwa = (() => {
       time: 'Reminder time',
       enable: 'Turn on the reminder',
       disable: 'Turn off',
+      retry: 'Try again',
       on: 'Reminder on, every day at',
       denied: 'Notifications are blocked for this site. Allow them in the browser settings, then come back.',
       error: "Couldn't turn the reminder on right now. Please try again later.",
@@ -141,6 +143,7 @@ if (typeof document !== 'undefined') (() => {
   let deferredPrompt = null;
   let subscribed = false;
   let busy = false;
+  let answer = '-';                 // dernière réponse à une demande d'autorisation
   let message = '';
 
   const lang = () => (document.documentElement.lang === 'en' ? 'en' : 'fr');
@@ -189,16 +192,24 @@ if (typeof document !== 'undefined') (() => {
     els.install.hidden = d.install !== 'prompt';
     els.install.textContent = t.installBtn;
 
-    const canPush = d.push === 'off' || d.push === 'on' || d.push === 'denied';
     els.timeRow.hidden = !(d.push === 'off' || d.push === 'on');
     els.timeLabel.textContent = t.time;
     els.time.value = time;
-    els.btn.hidden = !(d.push === 'off' || d.push === 'on');
+    // bloqué : on garde un bouton, l'autorisation a pu être rendue dans les réglages depuis
+    els.btn.hidden = !(d.push === 'off' || d.push === 'on' || d.push === 'denied');
     els.btn.disabled = busy;
-    els.btn.textContent = d.push === 'on' ? t.disable : t.enable;
+    els.btn.textContent = d.push === 'on' ? t.disable : d.push === 'denied' ? t.retry : t.enable;
     els.btn.classList.toggle('primary', d.push !== 'on');
     els.note.textContent = d.push === 'denied' ? t.denied : message;
-    if (!canPush && d.push !== 'denied') els.note.textContent = message;
+    if (d.push === 'denied') diagnose();
+  }
+
+  // Ce que répond le navigateur, affiché quand il dit « bloqué » : une capture suffit alors pour savoir d'où vient le refus.
+  async function diagnose() {
+    const query = await navigator.permissions?.query({ name: 'notifications' }).then(s => s.state).catch(e => e.name);
+    const chrome = (navigator.userAgent.match(/(?:Chrome|Firefox|Version)\/(\d+)/) || [])[0] || '?';
+    if (Notification.permission !== 'denied') return render();
+    els.note.textContent = `${tr().denied} [${location.host} · ${standalone() ? 'app' : 'onglet'} · ${chrome} · permission=${Notification.permission} · demande=${answer} · query=${query}]`;
   }
 
   function open(show) {
@@ -249,7 +260,8 @@ if (typeof document !== 'undefined') (() => {
     const time = Pwa.validTime(els.time.value) ? els.time.value : Pwa.DEFAULT_TIME;
     busy = true; message = ''; render();
     try {
-      if ((await Notification.requestPermission()) !== 'granted') { busy = false; render(); return; }
+      answer = await Notification.requestPermission();
+      if (answer !== 'granted') { busy = false; render(); return; }
       const reg = await navigator.serviceWorker.ready;
       const { key } = await (await fetch(Pwa.API + '/key')).json();
       let sub = await reg.pushManager.getSubscription();
@@ -290,7 +302,10 @@ if (typeof document !== 'undefined') (() => {
     busy = false; render();
   }
 
-  els.btn.addEventListener('click', () => (subscribed ? disable() : enable()));
+  els.btn.addEventListener('click', () => (subscribed && Notification.permission === 'granted' ? disable() : enable()));
+  // de retour des réglages : l'autorisation a pu changer
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) render(); });
+  navigator.permissions?.query({ name: 'notifications' }).then(st => { st.onchange = render; }).catch(() => {});
 
   els.time.addEventListener('change', async () => {
     if (!Pwa.validTime(els.time.value)) return;

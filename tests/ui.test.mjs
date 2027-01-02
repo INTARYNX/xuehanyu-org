@@ -432,6 +432,25 @@ test('quiz: the bell stays out of the way when neither install nor push is possi
   try { assert.equal(await p.isVisible('#remindBell'), false); } finally { await ctx.close(); }
 });
 
+test('a blocked permission keeps a retry button, which subscribes once the permission is given back', { skip }, async () => {
+  const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+  await ctx.addInitScript(() => localStorage.setItem('__perm', 'denied'));
+  await ctx.addInitScript(FAKE_PUSH);
+  const p = await ctx.newPage();
+  await p.route(u => !u.toString().startsWith(base), r => r.abort());
+  await p.route('**/api/push/*', r => r.fulfill({ json: { ok: true, key: VAPID_KEY } }));
+  try {
+    await p.goto(`${base}/quiz.html`);
+    await p.waitForTimeout(500);
+    await p.click('#remindBell');
+    assert.match(await p.textContent('#remindBtn'), /Réessayer/);
+    assert.match(await p.textContent('#remindNote'), /bloquées/);
+    await p.click('#remindBtn');      // FAKE_PUSH accorde à la demande
+    await p.waitForTimeout(500);
+    assert.match(await p.textContent('#remindBtn'), /Désactiver/);
+  } finally { await ctx.close(); }
+});
+
 test('every page of the app has the reminder bell at the top right, closed until asked', { skip }, async () => {
   for (const page of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
     const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
