@@ -1,9 +1,12 @@
-"""Rappels quotidiens (Web Push) pour xuehanyu.org.
+"""Rappels quotidiens (Web Push) pour xuehanyu.org et melayu.intarynx.com.
 
 Un petit service HTTP + un ordonnanceur, sans compte ni identité : l'abonnement push
 du navigateur est le seul identifiant. Chaque minute, pour chaque abonné dont l'heure
 de rappel est passée dans SON fuseau, on envoie une notification s'il n'a pas encore
 pratiqué ce jour-là (le client signale son activité via /activity).
+
+Les deux sites partagent ce service : nginx transmet l'en-tête Host, dont on déduit le site
+de l'abonné (et donc le titre et le texte de sa notification).
 
     POST /api/push/subscribe     crée ou met à jour (heure, fuseau, langue, activité)
     POST /api/push/resubscribe   le navigateur a renouvelé l'abonnement
@@ -44,17 +47,35 @@ MAX_FAILS = 5
 DAY_FMT = "%Y-%m-%d"
 
 MESSAGES = {
-    "fr": {
+    "xuehanyu": {
         "title": "学汉语",
-        "streak": "Ta série de {n} jours t'attend : quelques mots suffisent pour la garder.",
-        "plain": "C'est l'heure de ta pratique du jour : quelques mots, quelques minutes.",
+        "fr": {
+            "streak": "Ta série de {n} jours t'attend : quelques mots suffisent pour la garder.",
+            "plain": "C'est l'heure de ta pratique du jour : quelques mots, quelques minutes.",
+        },
+        "en": {
+            "streak": "Your {n}-day streak is waiting: a few words are enough to keep it.",
+            "plain": "Time for today's practice: a few words, a few minutes.",
+        },
     },
-    "en": {
-        "title": "学汉语",
-        "streak": "Your {n}-day streak is waiting: a few words are enough to keep it.",
-        "plain": "Time for today's practice: a few words, a few minutes.",
+    "melayu": {
+        "title": "bahasa melayu",
+        "fr": {
+            "streak": "Ta série de {n} jours t'attend : quelques mots de malais suffisent pour la garder.",
+            "plain": "C'est l'heure de ton malais du jour : quelques mots, quelques minutes.",
+        },
+        "en": {
+            "streak": "Your {n}-day streak is waiting: a few Malay words are enough to keep it.",
+            "plain": "Time for today's Malay: a few words, a few minutes.",
+        },
     },
 }
+LANGS = ("fr", "en")
+
+
+def site_of(host):
+    """Le site d'après l'en-tête Host transmis par nginx."""
+    return "melayu" if (host or "").lower().startswith("melayu.") else "xuehanyu"
 
 
 @dataclass
@@ -111,6 +132,7 @@ CREATE TABLE IF NOT EXISTS subs (
   last_active_day TEXT,
   last_sent_day TEXT,
   fails INTEGER NOT NULL DEFAULT 0,
+  site TEXT NOT NULL DEFAULT 'xuehanyu',
   created_at TEXT NOT NULL,
   updated_at TEXT NOT NULL
 );
@@ -124,6 +146,10 @@ def connect(path):
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA journal_mode=WAL")
     db.executescript(SCHEMA)
+    # base créée avant l'arrivée du second site
+    if "site" not in [c["name"] for c in db.execute("PRAGMA table_info(subs)")]:
+        db.execute("ALTER TABLE subs ADD COLUMN site TEXT NOT NULL DEFAULT 'xuehanyu'")
+        db.commit()
     return db
 
 
@@ -184,20 +210,21 @@ def upsert(db, body):
     remind, tz, lang = body.get("time"), body.get("tz"), body.get("lang")
     if not valid_time(remind) or not valid_tz(tz):
         raise ValueError("heure ou fuseau invalide")
-    lang = lang if lang in MESSAGES else "fr"
+    lang = lang if lang in LANGS else "fr"
+    site = body.get("site") if body.get("site") in MESSAGES else "xuehanyu"
     day = body.get("day") if valid_day(body.get("day")) else None
     active = day if day and (body.get("today") or 0) > 0 else None
     streak = clean_streak(body["streak"]) if "streak" in body else None   # absent : on garde l'ancienne valeur
     now = now_iso()
     db.execute("""
-      INSERT INTO subs (id, endpoint, p256dh, auth, remind, tz, lang, streak, last_active_day, created_at, updated_at)
-      VALUES (:id, :endpoint, :p256dh, :auth, :remind, :tz, :lang, COALESCE(:streak, 0), :active, :now, :now)
+      INSERT INTO subs (id, endpoint, p256dh, auth, remind, tz, lang, streak, last_active_day, site, created_at, updated_at)
+      VALUES (:id, :endpoint, :p256dh, :auth, :remind, :tz, :lang, COALESCE(:streak, 0), :active, :site, :now, :now)
       ON CONFLICT(endpoint) DO UPDATE SET
-        p256dh=:p256dh, auth=:auth, remind=:remind, tz=:tz, lang=:lang, fails=0, updated_at=:now,
+        p256dh=:p256dh, auth=:auth, remind=:remind, tz=:tz, lang=:lang, site=:site, fails=0, updated_at=:now,
         streak=COALESCE(:streak, subs.streak),
         last_active_day=COALESCE(:active, subs.last_active_day)
     """, {"id": sub_id(endpoint), "endpoint": endpoint, "p256dh": p256dh, "auth": auth, "remind": remind,
-          "tz": tz, "lang": lang, "streak": streak, "active": active, "now": now})
+          "tz": tz, "lang": lang, "streak": streak, "active": active, "site": site, "now": now})
     db.commit()
 
 
@@ -227,7 +254,8 @@ def resubscribe(db, body):
     if not old or not valid_endpoint(sub.get("endpoint", "")):
         raise ValueError("ancien abonnement inconnu")
     upsert(db, {"subscription": {"endpoint": sub["endpoint"], "keys": keys}, "time": old["remind"],
-                "tz": old["tz"], "lang": old["lang"], "streak": old["streak"]})
+                "tz": old["tz"], "lang": old["lang"], "streak": old["streak"],
+                "site": old["site"]})
     unsubscribe(db, {"endpoint": old["endpoint"]})
 
 
@@ -253,10 +281,11 @@ def due(row, now_utc):
 def message_for(row, now_utc):
     local = now_utc.astimezone(ZoneInfo(row["tz"]))
     yesterday = (local - timedelta(days=1)).strftime(DAY_FMT)
-    m = MESSAGES.get(row["lang"], MESSAGES["fr"])
+    site = MESSAGES.get(row["site"], MESSAGES["xuehanyu"])
+    m = site.get(row["lang"], site["fr"])
     alive = row["last_active_day"] == yesterday and row["streak"] >= 2
-    return {"title": m["title"], "body": m["streak"].format(n=row["streak"]) if alive else m["plain"],
-            "url": "/quiz.html"}
+    return {"title": site["title"], "body": m["streak"].format(n=row["streak"]) if alive else m["plain"],
+            "url": "/en/quiz.html" if row["site"] == "melayu" and row["lang"] == "en" else "/quiz.html"}
 
 
 def default_sender(vapid, subject):
@@ -380,6 +409,7 @@ def make_handler(db, lock, public_key, limiter):
                 body = json.loads(self.rfile.read(length))
                 if not isinstance(body, dict):
                     raise ValueError("objet attendu")
+                body["site"] = site_of(self.headers.get("Host"))   # jamais celui qu'annonce le client
                 with lock:
                     handler(db, body)
             except (ValueError, TypeError, json.JSONDecodeError) as e:

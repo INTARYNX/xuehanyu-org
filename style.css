@@ -384,7 +384,7 @@ main {
   overflow: hidden;
 }
 @media (max-width: 800px) {
-  .sidebar { position: static; height: auto; max-height: calc(100dvh - var(--topbar-h) - var(--tabbar-h) - 2rem); }
+  /* défilement mobile : voir en fin de fichier */
 }
 
 .levels {
@@ -931,3 +931,21 @@ footer a { color: var(--ink-soft); text-decoration: underline; text-underline-of
 
 /* la promesse du site, en tête du pied de page */
 .promise { display: block; margin-bottom: 0.4rem; font-weight: 700; color: var(--ink-soft); }
+
+@media (max-width: 800px) {
+  /* Un seul défilement, celui de la page : une liste qui défile dans son cadre passait sous la barre d'onglets. */
+  main { flex: none; }
+  .sidebar { position: static; height: auto; overflow: visible; min-width: 0; }
+  .char-list { flex: none; overflow: visible; }
+  .search { position: sticky; top: 0; z-index: 3; background: var(--surface); margin: 0 -0.4rem; padding: 0.4rem; }
+}
+
+/* Sur téléphone, les écrans de l'app n'ont pas de pied de page : liens et crédits restent sur l'accueil. */
+@media (max-width: 800px) {
+  .app > footer:not(.seo-footer) { display: none; }
+}
+
+/* 320 px : les six niveaux HSK tiennent sur une ligne. */
+@media (max-width: 360px) {
+  .level-btn { min-width: 0; padding: 0; font-size: 0.74rem; }
+}

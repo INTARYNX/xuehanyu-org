@@ -1,6 +1,7 @@
 import base64
 import json
 import os
+import sqlite3
 import tempfile
 import threading
 import unittest
@@ -154,6 +155,27 @@ class Scheduling(Base):
 
         self.assertEqual(ps.run_once(self.db, send, utc(2026, 11, 7, 18, 0)), 1)
         self.assertEqual(len(calls), 2)
+
+    def test_each_site_gets_its_own_notification(self):
+        ps.upsert(self.db, body(site="melayu", lang="en"))
+        msg = ps.message_for(self.row(), utc(2026, 11, 8, 18, 0))
+        self.assertEqual((msg["title"], msg["url"]), ("bahasa melayu", "/en/quiz.html"))
+        self.assertIn("Malay", msg["body"])
+        self.assertEqual(ps.site_of("melayu.intarynx.com"), "melayu")
+        self.assertEqual(ps.site_of("www.xuehanyu.org"), "xuehanyu")
+        self.assertEqual(ps.site_of(None), "xuehanyu")
+
+    def test_an_older_database_gets_the_site_column(self):
+        path = os.path.join(self.dir.name, "old.db")
+        old = sqlite3.connect(path)
+        old.executescript(ps.SCHEMA.replace("  site TEXT NOT NULL DEFAULT 'xuehanyu',\n", ""))
+        old.close()
+        db = ps.connect(path)
+        try:
+            ps.upsert(db, body())
+            self.assertEqual(db.execute("SELECT site FROM subs").fetchone()["site"], "xuehanyu")
+        finally:
+            db.close()
 
     def test_message_mentions_the_streak_only_when_it_is_alive(self):
         ps.activity(self.db, {"endpoint": FCM, "day": "2026-11-07", "today": 5, "streak": 6})

@@ -2,11 +2,11 @@
 // - same-origin pages, scripts, styles and data: network first, cache as fallback (also when the network stalls)
 // - images and pinned CDN assets: cache first (they never change in place)
 // Bump VERSION to drop every cached file (the shell is then fetched past the HTTP cache).
-const VERSION = 'v34';
+const VERSION = 'v35';
 const CACHE = 'xuehanyu-' + VERSION;
 const SHELL = [
   './', 'app.html', 'quiz.html', 'lessons.html',
-  'index.css', 'index.js', 'style.css', 'quiz.css', 'lessons.css',
+  'index.css', 'index.js', 'style.css', 'quiz.css', 'lessons.css', 'remind.css',
   'app.js', 'word-detail.js', 'word-fixes.js', 'word-readings.js', 'fr-typos.js', 'lang.js', 'load.js', 'examples.js', 'practice.js', 'dict-search.js', 'scenes-kit.js', 'scenes.js', 'quiz.js', 'lessons.js', 'lessons-pinyin.js', 'srs.js', 'progress.js', 'pwa.js', 'speech.js', 'confetti.js', 'tone-dsp.js',
   'vendor/fontawesome/all.min.css', 'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'vendor/fontawesome/webfonts/fa-regular-400.woff2', 'vendor/hanzi-writer.min.js',
   'fonts/manrope.css', 'fonts/manrope-latin-wght-normal.woff2', 'fonts/manrope-latin-ext-wght-normal.woff2', 'fonts/brand-zh.woff2',

@@ -87,8 +87,8 @@ function objectOf(js, name) {
 const FILLED = {
   'app.html': { tout: 'all', 'caractère': 'character', sens: 'meaning' },
   'quiz.html': {
-    Apprendre: 'Learn', 'Réviser maintenant': 'Review now', 'À revoir seulement': 'To review only', Commencer: 'Start', 'Rappel quotidien': 'Daily reminder',
-    'Heure du rappel': 'Reminder time', "Installer l'app": 'Install the app', 'Activer le rappel': 'Turn on the reminder', 'Illustrations et animations créées pour ce projet': 'Illustrations and animations made for this project',
+    Apprendre: 'Learn', 'Réviser maintenant': 'Review now', 'À revoir seulement': 'To review only', Commencer: 'Start',
+    'Illustrations et animations créées pour ce projet': 'Illustrations and animations made for this project',
   },
   'lessons.html': { 'Dialogues restreints au vocabulaire HSK 1': 'Dialogues restricted to HSK 1 vocabulary' },
 };

@@ -164,6 +164,9 @@ searchInput.addEventListener('input', e => {
   searchQuery = e.target.value;
   listMax = 300;
   buildCharList();
+  // sur téléphone c'est la page qui défile : on revient au premier résultat
+  const panel = charListEl.closest('.sidebar');
+  if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView();
 });
 
 // =========================================================================

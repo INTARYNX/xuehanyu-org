@@ -29,10 +29,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="xuehanyu">
-<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20261227c">
-<link rel="stylesheet" href="fonts/manrope.css?v=20261227c">
-<link rel="stylesheet" href="style.css?v=20261227c">
-<link rel="stylesheet" href="quiz.css?v=20261227c">
+<link rel="stylesheet" href="vendor/fontawesome/all.min.css?v=20270102a">
+<link rel="stylesheet" href="fonts/manrope.css?v=20270102a">
+<link rel="stylesheet" href="style.css?v=20270102a">
+<link rel="stylesheet" href="quiz.css?v=20270102a">
+<link rel="stylesheet" href="remind.css?v=20270102a">
 <script defer src="https://analytics.mintaka.cc/script.js" data-website-id="c0e37aec-f56b-4e80-b592-3365e058f635" data-domains="www.xuehanyu.org" data-do-not-track="true"></script>
 </head>
 <body class="quiz-body">
@@ -145,20 +146,6 @@
 
       <p class="hub-hint" data-i18n="hubHint">Objectif : pratiquer 10 mots par jour.</p>
 
-      <section class="card remind" id="remindCard" aria-labelledby="remindTitle" hidden>
-        <h2 class="setup-h" id="remindTitle">Rappel quotidien</h2>
-        <p class="remind-text" id="remindText"></p>
-        <div class="remind-steps" id="remindSteps" hidden></div>
-        <div class="remind-row" id="remindTimeRow" hidden>
-          <label for="remindTime" id="remindTimeLabel">Heure du rappel</label>
-          <input type="time" id="remindTime" value="19:00">
-        </div>
-        <div class="remind-actions">
-          <button class="btn" id="installBtn" hidden><i class="fa-solid fa-mobile-screen"></i><span>Installer l'app</span></button>
-          <button class="btn primary" id="remindBtn" hidden><i class="fa-solid fa-bell"></i><span>Activer le rappel</span></button>
-        </div>
-        <p class="remind-note" id="remindNote" role="status" aria-live="polite"></p>
-      </section>
     </section>
 
     <!-- ============ SESSION: one question at a time ============ -->
@@ -203,18 +190,18 @@
   }, 12000);
 })();
 </script>
-<script src="speech.js?v=20261227c"></script>
-<script src="confetti.js?v=20261227c"></script>
-<script src="lessons-pinyin.js?v=20261227c"></script>
-<script src="srs.js?v=20261227c"></script>
-<script src="progress.js?v=20261227c"></script>
-<script src="pwa.js?v=20261227c"></script>
-<script src="lang.js?v=20261227c"></script>
-<script src="load.js?v=20261227c"></script>
-<script src="examples.js?v=20261227c"></script>
-<script src="scenes-kit.js?v=20261227c"></script>
-<script src="scenes.js?v=20261227c"></script>
-<script src="quiz.js?v=20261227c"></script>
-<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20261227c'));</script>
+<script src="speech.js?v=20270102a"></script>
+<script src="confetti.js?v=20270102a"></script>
+<script src="lessons-pinyin.js?v=20270102a"></script>
+<script src="srs.js?v=20270102a"></script>
+<script src="progress.js?v=20270102a"></script>
+<script src="pwa.js?v=20270102a"></script>
+<script src="lang.js?v=20270102a"></script>
+<script src="load.js?v=20270102a"></script>
+<script src="examples.js?v=20270102a"></script>
+<script src="scenes-kit.js?v=20270102a"></script>
+<script src="scenes.js?v=20270102a"></script>
+<script src="quiz.js?v=20270102a"></script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js?v=20270102a'));</script>
 </body>
 </html>

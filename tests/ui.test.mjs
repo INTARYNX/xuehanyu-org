@@ -333,7 +333,7 @@ const FAKE_PUSH = `
 `;
 const VAPID_KEY = 'BI-BcM1NJWPwdIlLWojxAzOe2w7ATOYLYWEZ4TWjX0B89thp8-ORnpz9bYlrlvMcOSc0ULjItsiHM6F3FknVTIE';
 
-test('quiz: the reminder card turns the daily reminder on and off against the push API', { skip }, async () => {
+test('quiz: the bell panel turns the daily reminder on and off against the push API', { skip }, async () => {
   const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
   await ctx.addInitScript(FAKE_PUSH);
   const p = await ctx.newPage();
@@ -347,6 +347,7 @@ test('quiz: the reminder card turns the daily reminder on and off against the pu
   try {
     await p.goto(`${base}/quiz.html`);
     await p.waitForTimeout(500);
+    await p.click('#remindBell');
     assert.equal(await p.isVisible('#remindCard'), true);
     assert.equal(await p.inputValue('#remindTime'), '19:00');
     assert.match(await p.textContent('#remindBtn'), /Activer le rappel/);
@@ -354,6 +355,7 @@ test('quiz: the reminder card turns the daily reminder on and off against the pu
     await p.fill('#remindTime', '08:30');
     await p.click('#remindBtn');
     await p.waitForTimeout(500);
+    await p.click('#remindBell');
     const sent = posts.find(x => x[0] === '/api/push/subscribe');
     assert.ok(sent, 'no subscribe request');
     assert.equal(sent[1].time, '08:30');
@@ -366,6 +368,7 @@ test('quiz: the reminder card turns the daily reminder on and off against the pu
 
     await p.reload();
     await p.waitForTimeout(500);
+    await p.click('#remindBell');
     assert.match(await p.textContent('#remindBtn'), /Désactiver/, 'state is restored after a reload');
     await p.click('#remindBtn');
     await p.waitForTimeout(400);
@@ -391,6 +394,7 @@ test('quiz: practising while subscribed tells the server (silences the reminder 
   try {
     await p.goto(`${base}/quiz.html`);
     await p.waitForTimeout(500);
+    await p.click('#remindBell');
     assert.match(await p.textContent('#remindBtn'), /Désactiver/);
     await p.evaluate(() => Progress.add(3));
     await p.waitForTimeout(2200);
@@ -402,7 +406,7 @@ test('quiz: practising while subscribed tells the server (silences the reminder 
   } finally { await ctx.close(); }
 });
 
-test('quiz: on an iPhone Safari tab the card explains how to install the app instead of offering push', { skip }, async () => {
+test('quiz: on an iPhone Safari tab the bell panel explains how to install the app instead of offering push', { skip }, async () => {
   const ctx = await browser.newContext({
     viewport: VIEWPORTS.phone, serviceWorkers: 'block',
     userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1'
@@ -413,6 +417,7 @@ test('quiz: on an iPhone Safari tab the card explains how to install the app ins
   try {
     await p.goto(`${base}/quiz.html`);
     await p.waitForTimeout(500);
+    await p.click('#remindBell');
     assert.equal(await p.isVisible('#remindCard'), true);
     assert.match(await p.textContent('#remindSteps'), /Partager/);
     assert.match(await p.textContent('#remindSteps'), /écran d'accueil/);
@@ -422,9 +427,29 @@ test('quiz: on an iPhone Safari tab the card explains how to install the app ins
   } finally { await ctx.close(); }
 });
 
-test('quiz: the reminder card stays out of the way when neither install nor push is possible', { skip }, async () => {
+test('quiz: the bell stays out of the way when neither install nor push is possible', { skip }, async () => {
   const { p, ctx } = await open('quiz.html', 'desktop', () => { delete window.PushManager; });
-  try { assert.equal(await p.isVisible('#remindCard'), false); } finally { await ctx.close(); }
+  try { assert.equal(await p.isVisible('#remindBell'), false); } finally { await ctx.close(); }
+});
+
+test('every page of the app has the reminder bell at the top right, closed until asked', { skip }, async () => {
+  for (const page of ['index.html', 'app.html', 'quiz.html', 'lessons.html']) {
+    const ctx = await browser.newContext({ viewport: VIEWPORTS.phone, serviceWorkers: 'block' });
+    await ctx.addInitScript(FAKE_PUSH);
+    const p = await ctx.newPage();
+    await p.route(u => !u.toString().startsWith(base), r => r.abort());
+    try {
+      await p.goto(`${base}/${page}`);
+      await p.waitForTimeout(500);
+      const box = await p.locator('#remindBell').boundingBox();
+      assert.ok(box && box.x + box.width > VIEWPORTS.phone.width - 60 && box.x + box.width <= VIEWPORTS.phone.width && box.y < 80, `${page}: ${JSON.stringify(box)}`);
+      assert.equal(await p.isVisible('#remindCard'), false);
+      await p.click('#remindBell');
+      assert.equal(await p.isVisible('#remindBtn'), true, page);
+      await p.keyboard.press('Escape');
+      assert.equal(await p.isVisible('#remindCard'), false);
+    } finally { await ctx.close(); }
+  }
 });
 
 test('dictionary: a ?w=…&l=1 link opens that word (deep link from the static SEO pages)', { skip }, async () => {

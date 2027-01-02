@@ -1,5 +1,6 @@
 // =========================================================================
 // PWA — installation de l'app et rappel quotidien (notifications push).
+// Tout se règle depuis la cloche en haut à droite de chaque page (styles : remind.css).
 // Logique pure en haut (testée dans tests/pwa.test.mjs), DOM et réseau en bas.
 //
 // iPhone/iPad : le push web n'existe QUE pour une app ajoutée à l'écran d'accueil
@@ -54,12 +55,15 @@ const Pwa = (() => {
   const T = {
     fr: {
       title: 'Rappel quotidien',
+      bell: 'Notifications',
+      bellOn: 'Notifications : rappel actif',
+      close: 'Fermer',
       intro: "Une notification à l'heure de ton choix, seulement si tu n'as pas encore pratiqué aujourd'hui.",
       installBtn: "Installer l'app",
       installMenu: "Pour installer l'app : menu ⋮ du navigateur, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».",
       iosTitle: "Sur iPhone, installe d'abord l'app :",
-      iosStep1: 'Touche <b>Partager</b> <i class="fa-solid fa-arrow-up-from-bracket"></i> en bas de Safari',
-      iosStep2: 'Choisis <b>Sur l\'écran d\'accueil</b> <i class="fa-regular fa-square-plus"></i>',
+      iosStep1: 'Touche <b>Partager</b> en bas de Safari',
+      iosStep2: 'Choisis <b>Sur l\'écran d\'accueil</b>',
       iosStep3: "Ouvre 学汉语 depuis son icône : le rappel s'active alors ici",
       time: 'Heure du rappel',
       enable: 'Activer le rappel',
@@ -72,12 +76,15 @@ const Pwa = (() => {
     },
     en: {
       title: 'Daily reminder',
+      bell: 'Notifications',
+      bellOn: 'Notifications: reminder on',
+      close: 'Close',
       intro: "A notification at the time you choose, only if you haven't practised yet today.",
       installBtn: 'Install the app',
       installMenu: 'To install the app: browser menu ⋮, then “Install app” or “Add to Home screen”.',
       iosTitle: 'On iPhone, install the app first:',
-      iosStep1: 'Tap <b>Share</b> <i class="fa-solid fa-arrow-up-from-bracket"></i> at the bottom of Safari',
-      iosStep2: 'Choose <b>Add to Home Screen</b> <i class="fa-regular fa-square-plus"></i>',
+      iosStep1: 'Tap <b>Share</b> at the bottom of Safari',
+      iosStep2: 'Choose <b>Add to Home Screen</b>',
       iosStep3: 'Open 学汉语 from its icon: the reminder can then be enabled here',
       time: 'Reminder time',
       enable: 'Turn on the reminder',
@@ -97,9 +104,34 @@ if (typeof module !== 'undefined' && module.exports) module.exports = Pwa;
 
 // ------------------------------------------------------------------ DOM
 if (typeof document !== 'undefined') (() => {
-  const card = document.getElementById('remindCard');
-  if (!card) return;
   const $ = id => document.getElementById(id);
+  // En haut à droite : à côté du choix de langue (pages de l'app et page d'accueil).
+  const langBox = document.querySelector('.header-right .lang-switch, .masthead .lang-toggle, .masthead .lang-switch');
+  if (!langBox) return;
+
+  const ICON = d => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+  const group = document.createElement('div');
+  group.className = 'remind-group';
+  langBox.replaceWith(group);
+  group.append(langBox);
+  group.insertAdjacentHTML('beforeend', `<button type="button" class="remind-bell" id="remindBell" aria-haspopup="dialog" aria-expanded="false" aria-controls="remindCard" hidden>${ICON('M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0')}</button>`);
+  // Dans <body> : ni l'en-tête ni la barre d'onglets ne peuvent le recouvrir.
+  document.body.insertAdjacentHTML('beforeend', `
+    <div class="remind-panel" id="remindCard" role="dialog" aria-labelledby="remindTitle" hidden>
+      <div class="remind-head"><h2 id="remindTitle"></h2><button type="button" class="remind-close" id="remindClose">${ICON('M6 6l12 12M18 6L6 18')}</button></div>
+      <p class="remind-text" id="remindText"></p>
+      <div class="remind-steps" id="remindSteps" hidden></div>
+      <div class="remind-row" id="remindTimeRow" hidden>
+        <label for="remindTime" id="remindTimeLabel"></label>
+        <input type="time" id="remindTime" value="19:00">
+      </div>
+      <div class="remind-actions">
+        <button type="button" class="remind-btn" id="installBtn" hidden></button>
+        <button type="button" class="remind-btn primary" id="remindBtn" hidden></button>
+      </div>
+      <p class="remind-note" id="remindNote" role="status" aria-live="polite"></p>
+    </div>`);
+  const card = $('remindCard'), bell = $('remindBell'), closeBtn = $('remindClose');
   const els = {
     title: $('remindTitle'), text: $('remindText'), steps: $('remindSteps'),
     timeRow: $('remindTimeRow'), timeLabel: $('remindTimeLabel'), time: $('remindTime'),
@@ -133,8 +165,12 @@ if (typeof document !== 'undefined') (() => {
   function render() {
     const t = tr();
     const d = Pwa.decide(env());
-    card.hidden = !d.visible;
-    if (!d.visible) return;
+    bell.hidden = !d.visible;
+    bell.classList.toggle('on', d.push === 'on');
+    bell.setAttribute('aria-label', d.push === 'on' ? t.bellOn : t.bell);
+    bell.title = t.bell;
+    closeBtn.setAttribute('aria-label', t.close);
+    if (!d.visible) { open(false); return; }
 
     els.title.textContent = t.title;
     const time = readStore().time || Pwa.DEFAULT_TIME;
@@ -151,7 +187,7 @@ if (typeof document !== 'undefined') (() => {
     }
 
     els.install.hidden = d.install !== 'prompt';
-    els.install.querySelector('span').textContent = t.installBtn;
+    els.install.textContent = t.installBtn;
 
     const canPush = d.push === 'off' || d.push === 'on' || d.push === 'denied';
     els.timeRow.hidden = !(d.push === 'off' || d.push === 'on');
@@ -159,11 +195,27 @@ if (typeof document !== 'undefined') (() => {
     els.time.value = time;
     els.btn.hidden = !(d.push === 'off' || d.push === 'on');
     els.btn.disabled = busy;
-    els.btn.querySelector('span').textContent = d.push === 'on' ? t.disable : t.enable;
+    els.btn.textContent = d.push === 'on' ? t.disable : t.enable;
     els.btn.classList.toggle('primary', d.push !== 'on');
     els.note.textContent = d.push === 'denied' ? t.denied : message;
     if (!canPush && d.push !== 'denied') els.note.textContent = message;
   }
+
+  function open(show) {
+    if (!show) message = '';
+    card.hidden = !show;
+    bell.setAttribute('aria-expanded', String(show));
+    if (!show) return;
+    const r = bell.getBoundingClientRect();
+    card.style.top = `${Math.round(r.bottom + 8)}px`;
+    card.style.right = `${Math.max(8, Math.round(document.documentElement.clientWidth - r.right))}px`;
+    card.style.maxHeight = `calc(100dvh - ${Math.round(r.bottom + 16)}px)`;
+  }
+  bell.addEventListener('click', () => { open(card.hidden); render(); });
+  closeBtn.addEventListener('click', () => { open(false); bell.focus(); });
+  document.addEventListener('pointerdown', e => { if (!card.hidden && !card.contains(e.target) && !bell.contains(e.target)) open(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !card.hidden) { open(false); bell.focus(); } });
+  addEventListener('resize', () => { if (!card.hidden) open(true); });
 
   function activity() {
     if (typeof Progress === 'undefined') return {};
@@ -259,10 +311,13 @@ if (typeof document !== 'undefined') (() => {
 
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; render(); });
   window.addEventListener('appinstalled', () => { deferredPrompt = null; render(); });
-  window.addEventListener('langchange', async () => {
-    render();
+  let shownLang = lang();
+  new MutationObserver(async () => {
+    if (lang() === shownLang) return;
+    shownLang = lang();
+    message = ''; render();
     if (subscribed) { try { const sub = await currentSub(); if (sub) await register(sub, readStore().time || Pwa.DEFAULT_TIME); } catch {} }
-  });
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
   // L'activité du jour (une réponse suffit) coupe le rappel du jour : on la signale au serveur.
   let syncTimer = null;
@@ -283,5 +338,8 @@ if (typeof document !== 'undefined') (() => {
   currentSub().then(sub => {
     subscribed = !!sub && Notification.permission === 'granted' && readStore().on !== false;
     render();
+    // pratique faite sur une page qui n'a pas pu la signaler (hors ligne, autre onglet) : on rattrape
+    const a = activity();
+    if (subscribed && a.today > 0) post('/activity', { endpoint: sub.endpoint, ...a }).catch(() => {});
   }).catch(() => {});
 })();

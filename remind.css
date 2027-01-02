@@ -1,0 +1,42 @@
+/* Rappel quotidien : la cloche en haut à droite et son panneau (pwa.js). */
+.remind-group { display: flex; align-items: center; gap: 0.5rem; flex: none; }
+.remind-bell { position: relative; flex: none; width: 44px; height: 44px; display: grid; place-items: center; padding: 0; border-radius: 50%;
+  border: 1px solid var(--line, rgba(0, 0, 0, 0.14)); background: var(--surface, #fff); color: var(--ink, #222); cursor: pointer; }
+.remind-bell[hidden] { display: none; }
+.remind-bell svg { width: 21px; height: 21px; }
+.remind-bell.on { color: var(--accent, #2a3c98); }
+.remind-bell.on::after { content: ''; position: absolute; top: 9px; right: 10px; width: 9px; height: 9px; border-radius: 50%; background: #1f9d55; border: 2px solid var(--surface, #fff); }
+
+.remind-panel { position: fixed; z-index: 10001; width: min(340px, calc(100vw - 16px)); overflow: auto; box-sizing: border-box;
+  display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem; text-align: left;
+  background: var(--surface, #fff); color: var(--ink, #222); border: 1px solid var(--line-strong, rgba(0, 0, 0, 0.25)); border-radius: 16px; box-shadow: 0 14px 40px rgba(15, 23, 42, 0.22); }
+.remind-panel[hidden] { display: none; }
+.remind-panel p { margin: 0; }
+.remind-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.remind-head h2 { margin: 0; font-size: 1.05rem; }
+.remind-close { width: 40px; height: 40px; margin: -0.5rem -0.5rem -0.5rem 0; display: grid; place-items: center; border: 0; background: none; color: inherit; cursor: pointer; }
+.remind-close svg { width: 18px; height: 18px; }
+.remind-text { color: var(--ink-soft, #555); font-size: 0.95rem; }
+.remind-steps { background: var(--surface-2, #f3f3f3); border-radius: 12px; padding: 0.75rem 1rem; font-size: 0.92rem; }
+.remind-panel .remind-steps p { margin: 0 0 0.4rem; }
+.remind-panel .remind-steps p:last-child { margin: 0; }
+.remind-steps ol { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.3rem; }
+.remind-steps[hidden], .remind-row[hidden], .remind-btn[hidden] { display: none; }
+.remind-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.remind-row label { font-weight: 600; }
+.remind-row input { font: inherit; min-height: 44px; padding: 0 0.6rem; border-radius: 10px; border: 1px solid var(--line-strong, #bbb); background: var(--surface, #fff); color: inherit; }
+.remind-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.remind-btn { flex: 1; min-height: 48px; padding: 0 1rem; font: inherit; font-weight: 600; cursor: pointer; border-radius: 12px; border: 1px solid var(--line-strong, #bbb); background: var(--surface, #fff); color: inherit; }
+.remind-btn.primary { background: var(--accent, #2a3c98); border-color: var(--accent, #2a3c98); color: #fff; }
+.remind-btn:disabled { opacity: 0.4; cursor: default; }
+.remind-note { min-height: 1.2em; font-size: 0.88rem; color: var(--ink-soft, #555); }
+.remind-note:empty { display: none; }
+
+/* Très petits écrans : l'accueil a aussi le nom du site, tout se resserre pour tenir sur une ligne. */
+@media (max-width: 380px) {
+  .remind-group { gap: 0.25rem; }
+  .remind-bell { width: 40px; height: 40px; }
+  .masthead { gap: 0.4rem; }
+  .masthead .brand-title { font-size: 0.95rem; }
+  .masthead .remind-group button[data-lang] { min-width: 34px; padding: 0 0.4rem; }
+}
